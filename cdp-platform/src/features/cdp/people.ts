@@ -124,6 +124,8 @@ function keyOf(name: string) {
   }
   let first = skeleton(merged[0] ?? "");
   first = FIRST_NAME_ALIASES[first] ?? first;
+  // Keep a leading vowel (a/e/i/o/u, ا/أ/إ/آ/ع) so Aslam ≠ Salim, Asif ≠ Siva, Ajmal ≠ Jamal — Ahmed = احمد and Omar = عمر still match.
+  if (first && /^([aeiou]|[اأإآع])/i.test(normalize(merged[0] ?? ""))) first = "_" + first;
   const rest = merged.slice(1).filter((w) => w.length > 2 && !/^(al|el|ال|bin|bint|بن|بنت)$/i.test(normalize(w)));
   return { first, last: rest.map((w) => skeleton(stripAl(w))).join("") };
 }
