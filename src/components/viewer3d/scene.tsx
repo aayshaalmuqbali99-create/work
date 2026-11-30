@@ -155,7 +155,7 @@ function IllustrativePart({ part, state, dimmed, onSelect }: { part: PartSpec; s
       onPointerOut={() => setHover(false)}
     >
       {part.meshes.map((m, i) => (
-        <mesh key={i} position={m.pos} rotation={m.shape.kind === "plane" ? [-Math.PI / 2, 0, 0] : (m.rot ?? [0, 0, 0])} castShadow receiveShadow>
+        <mesh key={i} position={m.pos} rotation={m.shape.kind === "plane" ? (m.rot ?? [-Math.PI / 2, 0, 0]) : (m.rot ?? [0, 0, 0])} castShadow receiveShadow>
           <Geometry m={m} />
           {m.textureUrl ? (
             <PhotoMaterial

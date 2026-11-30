@@ -926,8 +926,107 @@ const kl93063: Archetype = {
   ],
 };
 
+/**
+ * DAZHENG PS-1502D DC power supply — built from photos of the actual unit (front, left side and rear).
+ * Only parts visible from outside are modelled; nothing inside the case is shown, since it was not photographed.
+ */
+const PSW = 2.4, PSH = 2.35, PSD = 2.6;
+const psFront = (u: number, v: number, dz = 0): V3 => [(u - 0.5) * PSW, (0.5 - v) * PSH, PSD / 2 + 0.03 + dz];
+const psBack = (u: number, v: number, dz = 0): V3 => [-(u - 0.5) * PSW, (0.5 - v) * PSH, -PSD / 2 - 0.03 - dz];
+const photo = (url: string, size: [number, number], pos: V3, rot: V3): MeshSpec => ({ shape: { kind: "plane", size }, pos, rot, color: C.white, textureUrl: url });
+const ps1502d: Archetype = {
+  key: "ps-1502d", en: "DAZHENG PS-1502D DC power supply", ar: "مزود طاقة DAZHENG PS-1502D", size: 3.2, basis: "photos",
+  parts: [
+    {
+      id: "front-panel", en: "Front panel", ar: "اللوحة الأمامية",
+      fnEn: "Carries the model label, the two digital displays, the voltage controls, the output terminals and the power button.",
+      fnAr: "تحمل اسم الموديل والشاشتين الرقميتين ومقابض ضبط الجهد وأطراف الخرج وزر التشغيل.",
+      meshes: [box([PSW, PSH, 0.06], [0, 0, PSD / 2], "#d9d8d2"), photo("/devices/ps-1502d/tex-front.jpg", [PSW, PSH], [0, 0, PSD / 2 + 0.031], [0, 0, 0])],
+      explode: [0, 0, 1.4],
+    },
+    {
+      id: "displays", en: "Digital displays", ar: "الشاشتان الرقميتان",
+      fnEn: "Show the output readings while the supply is on.",
+      fnAr: "تعرضان قراءات الخرج أثناء تشغيل الجهاز.",
+      meshes: [box([0.9, 0.56, 0.04], psFront(0.26, 0.3, 0.02), "#111418", { glass: true }), box([0.9, 0.56, 0.04], psFront(0.72, 0.29, 0.02), "#111418", { glass: true })],
+      explode: [0, 0.4, 2.2], parent: "front-panel",
+    },
+    {
+      id: "voltage-knobs", en: "Voltage knobs (COARSE / FINE)", ar: "مقبضا الجهد (تقريبي / دقيق)",
+      fnEn: "COARSE sets the output voltage roughly, FINE adjusts it precisely; the C.V. lamp shows constant-voltage operation.",
+      fnAr: "يضبط المقبض التقريبي (COARSE) جهد الخرج بشكل عام، ويضبطه الدقيق (FINE) بدقة؛ ومؤشر C.V. يبين العمل بجهد ثابت.",
+      meshes: [cyl(0.13, 0.16, psFront(0.67, 0.67, 0.08), "#e9e6de", "z"), cyl(0.13, 0.16, psFront(0.88, 0.67, 0.08), "#e9e6de", "z")],
+      explode: [0.5, 0, 2.4], parent: "front-panel",
+    },
+    {
+      id: "terminals", en: "Output terminals (+ / − / GND)", ar: "أطراف الخرج (+ / − / الأرضي)",
+      fnEn: "The circuit under test is connected here: red is positive, black is negative.",
+      fnAr: "تُوصَل بها الدائرة المراد تغذيتها: الأحمر موجب والأسود سالب.",
+      meshes: [cyl(0.075, 0.18, psFront(0.17, 0.68, 0.09), C.red, "z"), cyl(0.075, 0.18, psFront(0.38, 0.68, 0.09), C.black, "z")],
+      explode: [-0.5, 0, 2.4], parent: "front-panel",
+    },
+    {
+      id: "power-button", en: "POWER button", ar: "زر التشغيل POWER",
+      fnEn: "Switches the supply on and off.",
+      fnAr: "لتشغيل الجهاز وإطفائه.",
+      meshes: [box([0.55, 0.22, 0.06], psFront(0.24, 0.93, 0.03), "#d4d2cb")],
+      explode: [-0.3, -0.5, 2.2], parent: "front-panel",
+    },
+    {
+      id: "cover", en: "Metal cover with ventilation slots", ar: "الغطاء المعدني وفتحات التهوية",
+      fnEn: "Protects the inside of the unit; the side slots let heat escape.",
+      fnAr: "يحمي الأجزاء الداخلية للجهاز، وتسمح الفتحات الجانبية بخروج الحرارة.",
+      meshes: [
+        box([PSW - 0.04, 0.04, PSD - 0.1], [0, PSH / 2 - 0.02, -0.03], "#cfcdc6", { metal: 0.3 }),
+        box([0.04, PSH - 0.04, PSD - 0.1], [-PSW / 2 + 0.02, 0, -0.03], "#cfcdc6"),
+        box([0.04, PSH - 0.04, PSD - 0.1], [PSW / 2 - 0.02, 0, -0.03], "#cfcdc6"),
+        photo("/devices/ps-1502d/tex-side.jpg", [PSD - 0.1, PSH - 0.04], [-PSW / 2 - 0.001, 0, -0.03], [0, -Math.PI / 2, 0]),
+      ],
+      explode: [0, 1.6, 0],
+    },
+    {
+      id: "rear-panel", en: "Rear panel", ar: "اللوحة الخلفية",
+      fnEn: "Holds the safety label (mains 115 V / 230 V selection, 0.5 A fuse), the fuse holder and the power cord.",
+      fnAr: "تحمل ملصق السلامة (اختيار جهد 115 أو 230 فولت، ومصهر 0.5 أمبير)، وحامل المصهر، وسلك الكهرباء.",
+      meshes: [box([PSW, PSH, 0.04], [0, 0, -PSD / 2], "#9a9884", { metal: 0.4 }), photo("/devices/ps-1502d/tex-back.jpg", [PSW, PSH], [0, 0, -PSD / 2 - 0.021], [0, Math.PI, 0])],
+      explode: [0, 0, -1.5],
+    },
+    {
+      id: "power-transistor", en: "Power transistor MJ15003", ar: "ترانزستور القدرة MJ15003",
+      fnEn: "The main regulating transistor; mounting it on the metal rear panel helps cool it.",
+      fnAr: "ترانزستور التنظيم الرئيسي؛ تثبيته على اللوحة الخلفية المعدنية يساعد على تبريده.",
+      meshes: [cyl(0.24, 0.1, psBack(0.5, 0.42, 0.05), C.glass, "z", { glass: true })],
+      explode: [0, 0.3, -2.4], parent: "rear-panel",
+    },
+    {
+      id: "fuse", en: "Fuse holder (0.5 A 250 V)", ar: "حامل المصهر (0.5 أمبير 250 فولت)",
+      fnEn: "Protects the unit and the mains if a fault draws too much current.",
+      fnAr: "يحمي الجهاز وشبكة الكهرباء إذا سحب عطلٌ تياراً زائداً.",
+      meshes: [cyl(0.09, 0.12, psBack(0.24, 0.83, 0.06), C.black, "z")],
+      explode: [-0.4, -0.3, -2.4], parent: "rear-panel",
+    },
+    {
+      id: "power-cord", en: "Power cord", ar: "سلك الكهرباء",
+      fnEn: "Connects the unit to the mains; its earth conductor must be grounded.",
+      fnAr: "يوصل الجهاز بالكهرباء، ويجب توصيل سلكه الأرضي بالتأريض.",
+      meshes: [cyl(0.06, 0.5, psBack(0.79, 0.82, 0.25), C.black, "z")],
+      explode: [0.5, -0.3, -2.4], parent: "rear-panel",
+    },
+    {
+      id: "base", en: "Base and feet", ar: "القاعدة والأقدام",
+      fnEn: "Bottom of the case with rubber feet that keep the unit steady on the bench.",
+      fnAr: "أسفل الهيكل مع أقدام مطاطية تثبت الجهاز على الطاولة.",
+      meshes: [
+        box([PSW - 0.04, 0.04, PSD - 0.1], [0, -PSH / 2 + 0.02, -0.03], "#bdbbb3"),
+        ...[[-0.9, 0.9], [0.9, 0.9], [-0.9, -0.9], [0.9, -0.9]].map(([x, z]) => cyl(0.12, 0.08, [x, -PSH / 2 - 0.04, z], C.black)),
+      ],
+      explode: [0, -1.4, 0],
+    },
+  ],
+};
+
 export const archetypes: Record<string, Archetype> = Object.fromEntries(
-  [powerSupply, oscilloscope, benchInstrument, trainingBoard, kl93063, telephone, networkUnit, solderingStation, solderingGun, microscope, fan, airPurifier, motor, variac, lightbox, multimeter, kitCase].map((a) => [a.key, a]),
+  [powerSupply, oscilloscope, benchInstrument, trainingBoard, kl93063, ps1502d, telephone, networkUnit, solderingStation, solderingGun, microscope, fan, airPurifier, motor, variac, lightbox, multimeter, kitCase].map((a) => [a.key, a]),
 );
 
 export function getArchetype(key: string): Archetype | undefined {

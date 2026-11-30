@@ -5,10 +5,26 @@
       "id": "2026-11-30-ps-1502d-photos-specs",
       "sourceKey": "inventory-v1:45",
       "images": [
-        { "url": "/devices/ps-1502d/front.jpg", "width": 1050, "height": 1400 },
-        { "url": "/devices/ps-1502d/top.jpg", "width": 1050, "height": 1400 },
-        { "url": "/devices/ps-1502d/side.jpg", "width": 1400, "height": 1050 },
-        { "url": "/devices/ps-1502d/back.jpg", "width": 1050, "height": 1400 }
+        {
+          "url": "/devices/ps-1502d/front.jpg",
+          "width": 1050,
+          "height": 1400
+        },
+        {
+          "url": "/devices/ps-1502d/top.jpg",
+          "width": 1050,
+          "height": 1400
+        },
+        {
+          "url": "/devices/ps-1502d/side.jpg",
+          "width": 1400,
+          "height": 1050
+        },
+        {
+          "url": "/devices/ps-1502d/back.jpg",
+          "width": 1050,
+          "height": 1400
+        }
       ],
       "brand": "DAZHENG",
       "model": "PS-1502D",
@@ -42,6 +58,11 @@
         "Made in: China",
         "Power switch: POWER push button (ON/OFF)"
       ]
+    },
+    {
+      "id": "2026-11-30-ps-1502d-3d",
+      "sourceKey": "inventory-v1:45",
+      "archetype": "ps-1502d"
     }
   ]
 }

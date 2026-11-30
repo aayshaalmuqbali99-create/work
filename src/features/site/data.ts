@@ -12,7 +12,7 @@ const loadPublished = unstable_cache(
     const v = await db.siteVersion.findFirst({ where: { status: "PUBLISHED" }, orderBy: { publishedAt: "desc" } });
     return readSite(v?.data);
   },
-  ["site-published-v5"],
+  ["site-published", process.env.VERCEL_GIT_COMMIT_SHA ?? process.env.BUILD_ID ?? "local-6"],
   { tags: [SITE_TAG], revalidate: 3600 },
 );
 

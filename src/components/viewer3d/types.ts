@@ -5,7 +5,7 @@ export type Shape =
   | { kind: "cyl"; r: number; h: number; rTop?: number; seg?: number }
   | { kind: "torus"; r: number; tube: number; arc?: number }
   | { kind: "sphere"; r: number }
-  /** Flat rectangle lying on the XZ plane (faces up), used to show real photos. */
+  /** Flat rectangle for real photos: faces up by default; set `rot` to face another way ([0,0,0] = front). */
   | { kind: "plane"; size: [number, number] };
 
 export interface MeshSpec {

@@ -79,7 +79,7 @@ const loadPublished = unstable_cache(
     const rows = await db.device.findMany({ where: publishedWhere, include, orderBy: [{ sortOrder: "asc" }, { createdAt: "asc" }] });
     return rows.map(toDevice);
   },
-  ["catalog-published-v3"],
+  ["catalog-published", process.env.VERCEL_GIT_COMMIT_SHA ?? process.env.BUILD_ID ?? "local-4"],
   { tags: [CATALOG_TAG], revalidate: 3600 },
 );
 

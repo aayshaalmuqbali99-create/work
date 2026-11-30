@@ -147,10 +147,25 @@ async function main() {
     if (await db.auditLog.findFirst({ where: { entity: "seed", entityId: u.id } })) continue;
     const dev = await db.device.findUnique({ where: { sourceKey: u.sourceKey } });
     if (!dev) continue;
+    // Each field is optional: only what the update lists is changed.
+    const upd = u as { images?: { url: string; width: number; height: number }[]; brand?: string; model?: string; specsAr?: string[]; specsEn?: string[]; archetype?: string };
     await db.$transaction([
-      db.deviceImage.deleteMany({ where: { deviceId: dev.id } }),
-      db.deviceImage.createMany({ data: u.images.map((im, k) => ({ deviceId: dev.id, ...im, sortOrder: k })) }),
-      db.device.update({ where: { id: dev.id }, data: { brand: u.brand, model: u.model, specsAr: u.specsAr, specsEn: u.specsEn } }),
+      ...(upd.images
+        ? [
+            db.deviceImage.deleteMany({ where: { deviceId: dev.id } }),
+            db.deviceImage.createMany({ data: upd.images.map((im, k) => ({ deviceId: dev.id, ...im, sortOrder: k })) }),
+          ]
+        : []),
+      db.device.update({
+        where: { id: dev.id },
+        data: {
+          ...(upd.brand !== undefined ? { brand: upd.brand } : {}),
+          ...(upd.model !== undefined ? { model: upd.model } : {}),
+          ...(upd.specsAr ? { specsAr: upd.specsAr } : {}),
+          ...(upd.specsEn ? { specsEn: upd.specsEn } : {}),
+          ...(upd.archetype ? { archetype: upd.archetype } : {}),
+        },
+      }),
       db.auditLog.create({ data: { action: "seed.update", entity: "seed", entityId: u.id, after: { device: dev.slug } } }),
     ]);
     console.log(`Applied update ${u.id} to ${dev.slug}`);
