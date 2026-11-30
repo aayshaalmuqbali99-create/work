@@ -1300,8 +1300,95 @@ const tgr1040: Archetype = {
   ],
 };
 
+/**
+ * TTi EX4210R 42 V 10 A DC power supply — built from photos of the actual unit (front, top, rear).
+ * Nothing inside the case is modelled because it was not photographed.
+ */
+const XW = 2.0, XH = 1.89, XD = 4.1;
+const exFront = (u: number, v: number, dz = 0): V3 => [(u - 0.5) * XW, (0.5 - v) * XH, XD / 2 + 0.03 + dz];
+const ex4210r: Archetype = {
+  key: "ex4210r", en: "TTi EX4210R 42 V 10 A power supply", ar: "مزود طاقة TTi EX4210R بجهد 42 فولت وتيار 10 أمبير", size: 3.9, basis: "photos",
+  parts: [
+    {
+      id: "front-panel", en: "Front panel", ar: "اللوحة الأمامية",
+      fnEn: "Volts and amps displays, voltage (coarse/fine) and current controls, output terminals, sense terminals and the power switch.",
+      fnAr: "شاشتا الجهد والتيار، ومقابض ضبط الجهد (تقريبي/دقيق) والتيار، وأطراف الخرج، وأطراف الاستشعار، ومفتاح التشغيل.",
+      meshes: [box([XW, XH, 0.05], [0, 0, XD / 2], "#e9e3cc"), photo("/devices/ex4210r/tex-front.jpg", [XW, XH], [0, 0, XD / 2 + 0.026], [0, 0, 0])],
+      explode: [0, 0, 1.6],
+    },
+    {
+      id: "displays", en: "Volts and amps displays", ar: "شاشتا الجهد والتيار",
+      fnEn: "Red LED displays showing the output voltage and current.",
+      fnAr: "شاشتان حمراوان (LED) تعرضان جهد وتيار الخرج.",
+      meshes: [box([1.6, 0.45, 0.03], exFront(0.5, 0.21, 0.015), "#3a0d0d", { glass: true })],
+      explode: [0, 0.5, 2.5], parent: "front-panel",
+    },
+    {
+      id: "controls", en: "Voltage (COARSE / FINE) and CURRENT knobs", ar: "مقابض الجهد (تقريبي / دقيق) والتيار",
+      fnEn: "Set the output voltage roughly and precisely, and the current limit; the CC lamp lights when the supply is limiting current.",
+      fnAr: "تضبط جهد الخرج بشكل تقريبي ودقيق، وحد التيار؛ ويضيء مصباح CC عندما يحدّ الجهاز التيار.",
+      meshes: [0.254, 0.523, 0.8].map((u, k) => cyl(0.16, 0.18, exFront(u, [0.606, 0.585, 0.569][k], 0.09), "#ece6d2", "z")),
+      explode: [0.3, 0.1, 2.8], parent: "front-panel",
+    },
+    {
+      id: "terminals", en: "Output terminals (− / + and earth)", ar: "أطراف الخرج (− / + والأرضي)",
+      fnEn: "The load is connected between the black (−) and red (+) terminals; the third terminal is earth.",
+      fnAr: "يُوصل الحمل بين الطرف الأسود (−) والأحمر (+)، والطرف الثالث للتأريض.",
+      meshes: [
+        cyl(0.075, 0.2, exFront(0.329, 0.936, 0.1), "#e6dfc8", "z"),
+        cyl(0.075, 0.2, exFront(0.475, 0.936, 0.1), C.black, "z"),
+        cyl(0.075, 0.2, exFront(0.604, 0.936, 0.1), C.red, "z"),
+      ],
+      explode: [0, -0.4, 2.7], parent: "front-panel",
+    },
+    {
+      id: "sense", en: "Remote sense terminals and LOCAL/REMOTE switch", ar: "أطراف الاستشعار ومفتاح LOCAL/REMOTE",
+      fnEn: "Sense terminals measure the voltage directly at the load to correct for lead losses; the switch selects local or remote sensing.",
+      fnAr: "تقيس أطراف الاستشعار الجهد مباشرة عند الحمل لتعويض الفقد في الأسلاك، ويختار المفتاح بين الاستشعار المحلي والبعيد.",
+      meshes: [box([0.2, 0.12, 0.08], exFront(0.78, 0.856, 0.04), "#d9cdb0"), box([0.08, 0.05, 0.05], exFront(0.76, 0.918, 0.025), C.black)],
+      explode: [0.7, -0.2, 2.5], parent: "front-panel",
+    },
+    {
+      id: "power", en: "Power switch and output ON", ar: "مفتاح التشغيل وزر الخرج ON",
+      fnEn: "Rocker switch turns the unit on; the button with ON lamp switches the output.",
+      fnAr: "يشغّل المفتاح القلّاب الجهاز، ويشغّل الزر مع مصباح ON الخرج.",
+      meshes: [box([0.17, 0.22, 0.06], exFront(0.183, 0.915, 0.03), "#f2efe4"), cyl(0.045, 0.08, exFront(0.94, 0.915, 0.04), C.black, "z")],
+      explode: [-0.6, -0.3, 2.5], parent: "front-panel",
+    },
+    {
+      id: "case", en: "Case with carrying handle", ar: "الهيكل ومقبض الحمل",
+      fnEn: "Light grey metal case with a strap handle on top for carrying.",
+      fnAr: "هيكل معدني رمادي فاتح مع مقبض شريطي أعلاه للحمل.",
+      meshes: [
+        box([XW, 0.04, XD], [0, XH / 2 - 0.02, 0], "#dcdcd4"),
+        box([0.04, XH, XD], [-XW / 2 + 0.02, 0, 0], "#dcdcd4"),
+        box([0.04, XH, XD], [XW / 2 - 0.02, 0, 0], "#dcdcd4"),
+        photo("/devices/ex4210r/tex-top.jpg", [XW, XD], [0, XH / 2 + 0.002, 0], [-Math.PI / 2, 0, 0]),
+      ],
+      explode: [0, 1.5, 0],
+    },
+    {
+      id: "rear-panel", en: "Rear panel with cooling fan", ar: "اللوحة الخلفية ومروحة التبريد",
+      fnEn: "Fan grille, mains inlet (set for 230 V), 10 A(T) fuse note, 800 VA max rating, CE mark and earth bond point.",
+      fnAr: "شبكة مروحة التبريد، ومدخل الكهرباء (مضبوط على 230 فولت)، وبيانات المصهر 10 أمبير، وقدرة قصوى 800 VA، وعلامة CE، ونقطة التأريض.",
+      meshes: [box([XW, XH, 0.04], [0, 0, -XD / 2], "#a9a066", { metal: 0.6 }), photo("/devices/ex4210r/tex-back.jpg", [XW, XH], [0, 0, -XD / 2 - 0.021], [0, Math.PI, 0])],
+      explode: [0, 0, -1.6],
+    },
+    {
+      id: "base", en: "Base and feet", ar: "القاعدة والأقدام",
+      fnEn: "Bottom of the case with feet.",
+      fnAr: "أسفل الهيكل مع الأقدام.",
+      meshes: [
+        box([XW - 0.05, 0.04, XD - 0.05], [0, -XH / 2 + 0.02, 0], "#cfcfc6"),
+        ...[[-1, 1], [1, 1], [-1, -1], [1, -1]].map(([x, z]) => cyl(0.11, 0.08, [x * (XW / 2 - 0.25), -XH / 2 - 0.04, z * (XD / 2 - 0.3)], "#d8d2bd")),
+      ],
+      explode: [0, -1.3, 0],
+    },
+  ],
+};
+
 export const archetypes: Record<string, Archetype> = Object.fromEntries(
-  [powerSupply, oscilloscope, benchInstrument, trainingBoard, kl93063, ps1502d, sso603, gordak952a, tgr1040, telephone, networkUnit, solderingStation, solderingGun, microscope, fan, airPurifier, motor, variac, lightbox, multimeter, kitCase].map((a) => [a.key, a]),
+  [powerSupply, oscilloscope, benchInstrument, trainingBoard, kl93063, ps1502d, sso603, gordak952a, tgr1040, ex4210r, telephone, networkUnit, solderingStation, solderingGun, microscope, fan, airPurifier, motor, variac, lightbox, multimeter, kitCase].map((a) => [a.key, a]),
 );
 
 export function getArchetype(key: string): Archetype | undefined {

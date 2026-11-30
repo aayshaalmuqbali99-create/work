@@ -137,6 +137,96 @@
         "Manufacturer: GORDAK Corporation — Guangdong, China",
         "Top label: certificate of conformity (合格证), barcode L0186406-5"
       ]
+    },
+    {
+      "sourceKey": "manual:ex4210r",
+      "slug": "tti-ex4210r-42v-10a-power-supply",
+      "status": "PUBLISHED",
+      "category": "electronics",
+      "archetype": "ex4210r",
+      "brand": "TTi (Thurlby Thandar Instruments)",
+      "model": "EX4210R",
+      "nameEn": "TTi EX4210R DC Power Supply 42 V 10 A",
+      "nameAr": "مزود طاقة للتيار المستمر TTi EX4210R بجهد 42 فولت وتيار 10 أمبير",
+      "descEn": "A high-current laboratory DC power supply rated 42 V 10 A, with red LED volts and amps displays, coarse and fine voltage controls, a current limit control with CC indicator, remote sense terminals with a LOCAL/REMOTE switch, and fan cooling.",
+      "descAr": "مزود طاقة مختبري للتيار المستمر بتيار عالٍ، مقنن على 42 فولت و10 أمبير، مزود بشاشتين حمراوين (LED) للجهد والتيار، ومقبضي ضبط الجهد التقريبي والدقيق، ومقبض حد التيار مع مؤشر CC، وأطراف استشعار بعيد مع مفتاح LOCAL/REMOTE، وتبريد بمروحة.",
+      "usesEn": [
+        "Powering circuits and motors that need high current",
+        "Studying constant-voltage and constant-current operation",
+        "Testing loads and power electronics",
+        "Using remote sense to compensate for lead losses"
+      ],
+      "usesAr": [
+        "تغذية الدوائر والمحركات التي تحتاج تياراً عالياً",
+        "دراسة العمل بجهد ثابت وتيار ثابت",
+        "اختبار الأحمال وإلكترونيات القدرة",
+        "استخدام الاستشعار البعيد لتعويض الفقد في الأسلاك"
+      ],
+      "benefitsEn": [
+        "Shows professional bench power supply features beyond basic units",
+        "Safe current limiting protects student circuits",
+        "Suitable for power electronics and machines labs"
+      ],
+      "benefitsAr": [
+        "يعرّف الطلاب بمزايا مزودات الطاقة الاحترافية أكثر من الأجهزة البسيطة",
+        "تحديد التيار يحمي دوائر الطلاب",
+        "مناسب لمختبرات إلكترونيات القدرة والآلات"
+      ],
+      "quantity": 1,
+      "marketPriceOMR": null,
+      "images": [
+        {
+          "url": "/devices/ex4210r/front-studio.jpg",
+          "width": 1178,
+          "height": 1494
+        },
+        {
+          "url": "/devices/ex4210r/top-studio.jpg",
+          "width": 1020,
+          "height": 2222
+        },
+        {
+          "url": "/devices/ex4210r/back-studio.jpg",
+          "width": 1227,
+          "height": 1606
+        }
+      ],
+      "specsAr": [
+        "العلامة التجارية: TTi — Thurlby Thandar Instruments",
+        "الموديل: EX4210R",
+        "النوع: مزود طاقة للتيار المستمر",
+        "الخرج المقنن: 42 فولت، 10 أمبير",
+        "الشاشات: شاشتان رقميتان حمراوان (VOLTS وAMPS)",
+        "ضبط الجهد: مقبضان COARSE وFINE",
+        "ضبط التيار: مقبض CURRENT مع مؤشر CC (تيار ثابت)",
+        "أطراف الخرج: سالب (−) أسود، موجب (+) أحمر، وطرف تأريض",
+        "الاستشعار: أطراف SENSE (− / +) ومفتاح LOCAL / REMOTE",
+        "التشغيل: مفتاح POWER وزر الخرج مع مؤشر ON",
+        "جهد التغذية: 220–240 أو 110–120 فولت متردد 50/60 هرتز — مضبوط على 230 فولت",
+        "المصهر: 10 أمبير (T) 250 فولت HBC (داخلي، يُصل إليه بإزالة الغطاء العلوي)",
+        "القدرة: 800 VA كحد أقصى",
+        "التبريد: مروحة خلفية",
+        "الحمل: مقبض شريطي أعلى الجهاز",
+        "شهادة: CE"
+      ],
+      "specsEn": [
+        "Brand: TTi — Thurlby Thandar Instruments",
+        "Model: EX4210R",
+        "Type: DC power supply",
+        "Rated output: 42 V, 10 A",
+        "Displays: two red digital displays (VOLTS and AMPS)",
+        "Voltage control: COARSE and FINE knobs",
+        "Current control: CURRENT knob with CC (constant current) indicator",
+        "Output terminals: negative (−) black, positive (+) red, and earth",
+        "Sensing: SENSE (− / +) terminals and LOCAL / REMOTE switch",
+        "Switching: POWER switch and output button with ON indicator",
+        "Mains: 220–240 V or 110–120 V AC 50/60 Hz — set for 230 V",
+        "Fuse: 10 A(T) 250 V HBC (internal, remove top cover to access)",
+        "Power: 800 VA max",
+        "Cooling: rear fan",
+        "Carrying: strap handle on top",
+        "Marking: CE"
+      ]
     }
   ]
 }
