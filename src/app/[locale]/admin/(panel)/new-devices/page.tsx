@@ -54,7 +54,10 @@ export default async function NewDevicesPage({ params }: { params: Promise<{ loc
 
   return (
     <div className="space-y-5">
-      <h1 className="text-2xl font-bold text-navy">{t("newDevicesTitle")}</h1>
+      <div className="flex flex-wrap items-center justify-between gap-3">
+        <h1 className="text-2xl font-bold text-navy">{t("newDevicesTitle")}</h1>
+        <Link href="/equipment/new" target="_blank" className="inline-flex items-center gap-2 rounded-full bg-navy px-5 py-2.5 text-sm font-semibold text-white hover:bg-teal"><ExternalLink className="size-4" />{t("openNewPage")}</Link>
+      </div>
       <p className="text-sm text-muted">{t("newDevicesIntro")}</p>
       <Card title={`${t("addedOutside")} (${added.length})`}><List items={added} /></Card>
     </div>

@@ -176,7 +176,11 @@
     "pricingNotesTitle": "About the prices",
     "related": "Other devices in this category",
     "currency": "OMR",
-    "specs": "Specifications & details"
+    "specs": "Specifications & details",
+    "newTitle": "Newly added devices",
+    "newIntro": "Devices added to the platform that were not in the original inventory list.",
+    "newBadge": "New",
+    "newCount": "{n, plural, one {# device} other {# devices}}"
   },
   "Viewer": {
     "title": "Interactive 3D viewer",
@@ -528,7 +532,8 @@
     "photosCount": "{n} photos",
     "has3dPhotos": "3D from photos",
     "addedOn": "Added on",
-    "noneYet": "None."
+    "noneYet": "None.",
+    "openNewPage": "Visitor page"
   },
   "Access": {
     "title": "Private preview",
