@@ -310,6 +310,94 @@
         "Case: red painted steel with ventilation slots and carrying handle",
         "Inventory tag: 150/19"
       ]
+    },
+    {
+      "sourceKey": "manual:ps-1502a",
+      "slug": "dazheng-ps-1502a-analogue-dc-power-supply",
+      "status": "PUBLISHED",
+      "category": "electronics",
+      "archetype": "ps-1502a",
+      "brand": "DAZHENG",
+      "model": "PS-1502A",
+      "nameEn": "DAZHENG PS-1502A Analogue DC Power Supply 0–15 V 0–2 A",
+      "nameAr": "مزود طاقة DAZHENG PS-1502A بعدادات تناظرية 0–15 فولت 0–2 أمبير",
+      "descEn": "A laboratory DC power supply with analogue ammeter (0–2 A) and voltmeter (0–15 V), FINE and COARSE controls for both current and voltage, C.C. and C.V. indicator lamps, and black (−), yellow (GND) and red (+) output terminals.",
+      "descAr": "مزود طاقة مختبري للتيار المستمر بعدادين تناظريين للتيار (0–2 أمبير) والجهد (0–15 فولت)، ومقابض ضبط دقيق (FINE) وتقريبي (COARSE) للتيار والجهد، ولمبتي C.C. وC.V.، وأطراف خرج أسود (−) وأصفر (GND) وأحمر (+).",
+      "usesEn": [
+        "Powering student circuits and small projects",
+        "Studying constant-voltage (C.V.) and constant-current (C.C.) operation",
+        "Reading voltage and current on analogue meters",
+        "Testing components such as LEDs, resistors and small motors"
+      ],
+      "usesAr": [
+        "تغذية دوائر الطلاب والمشاريع الصغيرة",
+        "دراسة العمل بجهد ثابت (C.V.) وتيار ثابت (C.C.)",
+        "قراءة الجهد والتيار على عدادات تناظرية",
+        "اختبار القطع مثل الثنائيات الضوئية والمقاومات والمحركات الصغيرة"
+      ],
+      "benefitsEn": [
+        "Analogue needles make changes in voltage and current easy to see",
+        "Adjustable current limit protects student circuits",
+        "Simple and robust for daily lab use"
+      ],
+      "benefitsAr": [
+        "إبر العدادات توضح تغيّر الجهد والتيار بسهولة",
+        "حد التيار القابل للضبط يحمي دوائر الطلاب",
+        "بسيط ومتين للاستخدام اليومي في المختبر"
+      ],
+      "quantity": 1,
+      "marketPriceOMR": null,
+      "images": [
+        {
+          "url": "/devices/ps-1502a/front-studio.jpg",
+          "width": 1090,
+          "height": 1294
+        },
+        {
+          "url": "/devices/ps-1502a/back-studio.jpg",
+          "width": 1465,
+          "height": 1551
+        },
+        {
+          "url": "/devices/ps-1502a/side-studio.jpg",
+          "width": 1427,
+          "height": 1277
+        }
+      ],
+      "specsAr": [
+        "العلامة التجارية: DAZHENG",
+        "الموديل: PS-1502A",
+        "النوع: مزود طاقة للتيار المستمر (DC Power Supply)",
+        "عداد التيار: تناظري 0–2 أمبير، دقة الفئة 2.5",
+        "عداد الجهد: تناظري 0–15 فولت، دقة الفئة 2.5",
+        "ضبط التيار: مقبضان FINE وCOARSE مع لمبة C.C.",
+        "ضبط الجهد: مقبضان FINE وCOARSE مع لمبة C.V.",
+        "أطراف الخرج: سالب (−) أسود، أرضي (GND) أصفر، موجب (+) أحمر",
+        "التشغيل: زر POWER (مضغوط = تشغيل)",
+        "جهد التغذية: 220 فولت متردد ±10%",
+        "المصهر: 1.5 أمبير 250 فولت (في الخلف)",
+        "ترانزستور القدرة: ST 2N3055 مثبت على اللوحة الخلفية للتبريد",
+        "التبريد: فتحات تهوية جانبية",
+        "الرقم التسلسلي: 20015922",
+        "بلد الصنع: الصين — ملصق Q.C. PASSED"
+      ],
+      "specsEn": [
+        "Brand: DAZHENG",
+        "Model: PS-1502A",
+        "Type: DC power supply",
+        "Ammeter: analogue 0–2 A, class 2.5",
+        "Voltmeter: analogue 0–15 V, class 2.5",
+        "Current control: FINE and COARSE knobs with C.C. lamp",
+        "Voltage control: FINE and COARSE knobs with C.V. lamp",
+        "Output terminals: negative (−) black, GND yellow, positive (+) red",
+        "Switching: POWER push button (in = ON)",
+        "Mains input: AC 220 V ±10%",
+        "Fuse: 1.5 A 250 V (rear panel)",
+        "Power transistor: ST 2N3055 mounted on the rear panel for cooling",
+        "Cooling: side ventilation slots",
+        "Serial number: 20015922",
+        "Made in: China — Q.C. PASSED sticker"
+      ]
     }
   ]
 }

@@ -1478,8 +1478,98 @@ const mz6: Archetype = {
   ],
 };
 
+/**
+ * DAZHENG PS-1502A analogue DC power supply — built from photos of the actual unit (front, rear, side).
+ * The depth is estimated from the side photo; nothing inside the case is modelled because it was not photographed.
+ */
+const AW = 1.77, AH = 2.0, AD = 2.9;
+const paFront = (u: number, v: number, dz = 0): V3 => [(u - 0.5) * AW, (0.5 - v) * AH, AD / 2 + 0.03 + dz];
+const ps1502a: Archetype = {
+  key: "ps-1502a", en: "DAZHENG PS-1502A analogue DC power supply", ar: "مزود طاقة DAZHENG PS-1502A بعدادات تناظرية", size: 2.9, basis: "photos",
+  parts: [
+    {
+      id: "front-panel", en: "Front panel", ar: "اللوحة الأمامية",
+      fnEn: "Model label, ammeter and voltmeter, current and voltage controls, CC/CV lamps, power button and output terminals.",
+      fnAr: "اسم الموديل، وعدادا التيار والجهد، ومقابض ضبط التيار والجهد، ولمبتا CC وCV، وزر التشغيل، وأطراف الخرج.",
+      meshes: [box([AW, AH, 0.05], [0, 0, AD / 2], "#d6d2c6"), photo("/devices/ps-1502a/tex-front.jpg", [AW, AH], [0, 0, AD / 2 + 0.026], [0, 0, 0])],
+      explode: [0, 0, 1.5],
+    },
+    {
+      id: "meters", en: "Ammeter (0–2 A) and voltmeter (0–15 V)", ar: "عداد التيار (0–2 أمبير) وعداد الجهد (0–15 فولت)",
+      fnEn: "Moving-coil meters (class 2.5) showing the output current and voltage.",
+      fnAr: "عدادان بملف متحرك (دقة الفئة 2.5) يبيّنان تيار وجهد الخرج.",
+      meshes: [box([0.72, 0.44, 0.04], paFront(0.27, 0.27, 0.02), "#eef2f5", { glass: true }), box([0.72, 0.44, 0.04], paFront(0.72, 0.27, 0.02), "#eef2f5", { glass: true })],
+      explode: [0, 0.5, 2.3], parent: "front-panel",
+    },
+    {
+      id: "current", en: "CURRENT knobs (FINE / COARSE) and C.C. lamp", ar: "مقبضا التيار (دقيق / تقريبي) ولمبة C.C.",
+      fnEn: "Set the current limit; the C.C. lamp lights when the supply is limiting current.",
+      fnAr: "تضبط حد التيار، وتضيء لمبة C.C. عندما يحدّ الجهاز التيار.",
+      meshes: [cyl(0.13, 0.16, paFront(0.14, 0.655, 0.08), "#ece8dc", "z"), cyl(0.13, 0.16, paFront(0.36, 0.655, 0.08), "#ece8dc", "z")],
+      explode: [-0.4, 0, 2.6], parent: "front-panel",
+    },
+    {
+      id: "voltage", en: "VOLTAGE knobs (FINE / COARSE) and C.V. lamp", ar: "مقبضا الجهد (دقيق / تقريبي) ولمبة C.V.",
+      fnEn: "Set the output voltage roughly and precisely; the C.V. lamp lights in constant-voltage mode.",
+      fnAr: "تضبط جهد الخرج بشكل تقريبي ودقيق، وتضيء لمبة C.V. في وضع الجهد الثابت.",
+      meshes: [cyl(0.13, 0.16, paFront(0.61, 0.655, 0.08), "#ece8dc", "z"), cyl(0.13, 0.16, paFront(0.85, 0.655, 0.08), "#ece8dc", "z")],
+      explode: [0.4, 0, 2.6], parent: "front-panel",
+    },
+    {
+      id: "terminals", en: "Output terminals (− / GND / +)", ar: "أطراف الخرج (− / الأرضي / +)",
+      fnEn: "Black negative, yellow earth (GND) and red positive terminals.",
+      fnAr: "طرف سالب أسود، وطرف أرضي (GND) أصفر، وطرف موجب أحمر.",
+      meshes: [cyl(0.07, 0.2, paFront(0.555, 0.9, 0.1), C.black, "z"), cyl(0.07, 0.2, paFront(0.69, 0.9, 0.1), "#e8c020", "z"), cyl(0.07, 0.2, paFront(0.83, 0.9, 0.1), C.red, "z")],
+      explode: [0.3, -0.5, 2.4], parent: "front-panel",
+    },
+    {
+      id: "power", en: "POWER button", ar: "زر التشغيل POWER",
+      fnEn: "Push button: pressed in = ON, out = OFF.",
+      fnAr: "زر ضغط: مضغوط = تشغيل، مرفوع = إيقاف.",
+      meshes: [box([0.45, 0.2, 0.08], paFront(0.25, 0.9, 0.04), "#e4e0d4")],
+      explode: [-0.4, -0.5, 2.4], parent: "front-panel",
+    },
+    {
+      id: "case", en: "Metal case", ar: "الهيكل المعدني",
+      fnEn: "Beige painted steel cover with ventilation slots on the side.",
+      fnAr: "غطاء فولاذي مطلي بلون بيج مع فتحات تهوية على الجانب.",
+      meshes: [
+        box([AW, 0.04, AD], [0, AH / 2 - 0.02, 0], "#dcd8cc"),
+        box([0.04, AH, AD], [-AW / 2 + 0.02, 0, 0], "#dcd8cc"),
+        box([0.04, AH, AD], [AW / 2 - 0.02, 0, 0], "#dcd8cc"),
+        photo("/devices/ps-1502a/tex-side.jpg", [AD, AH], [-AW / 2 - 0.002, 0, 0], [0, -Math.PI / 2, 0]),
+      ],
+      explode: [0, 1.3, 0],
+    },
+    {
+      id: "rear-panel", en: "Rear panel with power transistor", ar: "اللوحة الخلفية وترانزستور القدرة",
+      fnEn: "Metal rear plate acting as heat sink for the 2N3055 power transistor, fuse holder (1.5 A 250 V), mains cable and safety label.",
+      fnAr: "لوح خلفي معدني يعمل مشتتاً للحرارة لترانزستور القدرة 2N3055، وحامل المصهر (1.5 أمبير 250 فولت)، وكيبل الكهرباء، وملصق السلامة.",
+      meshes: [box([AW, AH, 0.04], [0, 0, -AD / 2], "#9aa0a6", { metal: 0.6 }), photo("/devices/ps-1502a/tex-back.jpg", [AW, AH], [0, 0, -AD / 2 - 0.021], [0, Math.PI, 0])],
+      explode: [0, 0, -1.5],
+    },
+    {
+      id: "transistor", en: "2N3055 power transistor", ar: "ترانزستور القدرة 2N3055",
+      fnEn: "The series pass transistor that regulates the output; mounted outside so the rear plate cools it.",
+      fnAr: "ترانزستور التمرير الذي ينظّم الخرج، مركّب من الخارج ليبرده اللوح الخلفي.",
+      meshes: [cyl(0.14, 0.1, [0, AH / 2 - AH * 0.345, -AD / 2 - 0.08], "#c9ccd0", "z", { metal: 0.8 })],
+      explode: [0, 0.3, -2.4], parent: "rear-panel",
+    },
+    {
+      id: "base", en: "Base and feet", ar: "القاعدة والأقدام",
+      fnEn: "Bottom of the case with feet.",
+      fnAr: "أسفل الهيكل مع الأقدام.",
+      meshes: [
+        box([AW - 0.05, 0.04, AD - 0.05], [0, -AH / 2 + 0.02, 0], "#cfcbbf"),
+        ...[[-1, 1], [1, 1], [-1, -1], [1, -1]].map(([x, z]) => cyl(0.09, 0.06, [x * (AW / 2 - 0.2), -AH / 2 - 0.03, z * (AD / 2 - 0.25)], C.black)),
+      ],
+      explode: [0, -1.1, 0],
+    },
+  ],
+};
+
 export const archetypes: Record<string, Archetype> = Object.fromEntries(
-  [powerSupply, oscilloscope, benchInstrument, trainingBoard, kl93063, ps1502d, sso603, gordak952a, tgr1040, ex4210r, mz6, telephone, networkUnit, solderingStation, solderingGun, microscope, fan, airPurifier, motor, variac, lightbox, multimeter, kitCase].map((a) => [a.key, a]),
+  [powerSupply, oscilloscope, benchInstrument, trainingBoard, kl93063, ps1502d, sso603, gordak952a, tgr1040, ex4210r, mz6, ps1502a, telephone, networkUnit, solderingStation, solderingGun, microscope, fan, airPurifier, motor, variac, lightbox, multimeter, kitCase].map((a) => [a.key, a]),
 );
 
 export function getArchetype(key: string): Archetype | undefined {
