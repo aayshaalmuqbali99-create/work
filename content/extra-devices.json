@@ -398,6 +398,97 @@
         "Serial number: 20015922",
         "Made in: China — Q.C. PASSED sticker"
       ]
+    },
+    {
+      "sourceKey": "manual:kl-68007",
+      "slug": "kl-68007-linear-scale-trainer",
+      "status": "PUBLISHED",
+      "category": "automation",
+      "archetype": "kl-68007",
+      "brand": "King Instrument Electronics (K&H)",
+      "model": "KL-68007",
+      "nameEn": "KL-68007 Linear Scale Trainer",
+      "nameAr": "جهاز تدريب المسطرة الخطية KL-68007",
+      "descEn": "A training unit for studying linear position measurement. A sealed linear scale with a 0–20 cm ruler and a moving read head is mounted on a steel base; a small motor pulls the read head left or right through a wire and pulleys at adjustable speed. The read head signal is available at the SIGNAL OUT socket for counting pulses and measuring distance. Supplied with a signal cable.",
+      "descAr": "جهاز تدريبي لدراسة قياس الموضع الخطي. على قاعدة فولاذية مسطرة خطية مغلقة بتدريج 0–20 سم ورأس قراءة متحرك، ويسحب محرك صغير رأس القراءة يميناً أو يساراً عبر سلك وبكرات بسرعة قابلة للضبط. تخرج إشارة رأس القراءة من مقبس SIGNAL OUT لعدّ النبضات وقياس المسافة. يأتي معه كيبل إشارة.",
+      "usesEn": [
+        "Studying how linear encoders measure position and distance",
+        "Counting encoder pulses and finding direction of motion",
+        "Interfacing a position sensor with counters, PLCs or microcontrollers",
+        "Measuring speed of a moving axis"
+      ],
+      "usesAr": [
+        "دراسة كيف تقيس المساطر الخطية (Encoders) الموضع والمسافة",
+        "عدّ نبضات المسطرة ومعرفة اتجاه الحركة",
+        "ربط حساس الموضع بالعدادات أو PLC أو المتحكمات الدقيقة",
+        "قياس سرعة محور متحرك"
+      ],
+      "benefitsEn": [
+        "Shows the same type of scale used on CNC machines and digital readouts",
+        "Motorised movement makes experiments repeatable",
+        "Safe 5 V signals for students"
+      ],
+      "benefitsAr": [
+        "يعرّف الطلاب بنفس نوع المساطر المستخدمة في مكائن CNC وشاشات القراءة الرقمية",
+        "الحركة بالمحرك تجعل التجارب قابلة للتكرار",
+        "إشارات 5 فولت آمنة للطلاب"
+      ],
+      "quantity": 1,
+      "marketPriceOMR": null,
+      "images": [
+        {
+          "url": "/devices/kl-68007/top-studio.jpg",
+          "width": 1727,
+          "height": 1468
+        },
+        {
+          "url": "/devices/kl-68007/detail-left.jpg",
+          "width": 2016,
+          "height": 1512
+        },
+        {
+          "url": "/devices/kl-68007/detail-right.jpg",
+          "width": 2016,
+          "height": 1512
+        },
+        {
+          "url": "/devices/kl-68007/bottom-studio.jpg",
+          "width": 2400,
+          "height": 1236
+        }
+      ],
+      "specsAr": [
+        "الشركة المصنّعة: King Instrument Electronics Co., Ltd. (شعار KI)",
+        "الموديل: KL-68007 LINEAR SCALE",
+        "المسطرة الخطية: موديل AT11-200T، رقم الكود 529-433-2، صناعة اليابان",
+        "تدريج المسطرة: 0–20 سم",
+        "الرقم التسلسلي للمسطرة: 276538",
+        "رأس القراءة: متحرك على قضيبي توجيه، وكيبله داخل أنبوب معدني مرن، وعليه علامة CE",
+        "التحريك: محرك بسلك وبكرات مع ثقل للشد",
+        "مفتاح الحركة: LEFT / OFF / RIGHT",
+        "ضبط السرعة: مقبض SPEED ADJ. من SLOW إلى FAST",
+        "الخرج: مقبس SIGNAL OUT دائري (DIN)",
+        "التغذية: طرفا +5V وGND",
+        "الملحقات: كيبل إشارة بموصلين DIN",
+        "الرقم التسلسلي للجهاز: 025149",
+        "بلد الصنع: تايوان — ملصق Q.C. OK"
+      ],
+      "specsEn": [
+        "Manufacturer: King Instrument Electronics Co., Ltd. (KI logo)",
+        "Model: KL-68007 LINEAR SCALE",
+        "Linear scale: model AT11-200T, code No. 529-433-2, made in Japan",
+        "Scale ruler: 0–20 cm",
+        "Scale serial number: 276538",
+        "Read head: moves on two guide rods; cable in flexible metal conduit; CE marked",
+        "Drive: motor with wire and pulleys, tension weight",
+        "Direction switch: LEFT / OFF / RIGHT",
+        "Speed: SPEED ADJ. knob, SLOW to FAST",
+        "Output: SIGNAL OUT round (DIN) socket",
+        "Power: +5V and GND terminals",
+        "Accessories: signal cable with two DIN plugs",
+        "Unit serial number: 025149",
+        "Made in: Taiwan — Q.C. OK sticker"
+      ]
     }
   ]
 }

@@ -1830,8 +1830,89 @@ const ufs3Hwk: Archetype = {
   ],
 };
 
+/**
+ * KL-68007 linear scale trainer — built from photos of the actual unit (top, bottom, close-ups of both ends).
+ * Base height is estimated from the close-ups; nothing inside the base is modelled because it was not photographed.
+ */
+const LW = 4.0, LD = 2.0, LH = 0.4;
+const lsTop = (u: number, v: number, dy = 0): V3 => [(u - 0.5) * LW, LH / 2 + dy, (v - 0.5) * LD];
+const kl68007: Archetype = {
+  key: "kl-68007", en: "KL-68007 linear scale trainer", ar: "جهاز تدريب المسطرة الخطية KL-68007", size: 3.0, basis: "photos",
+  parts: [
+    {
+      id: "base", en: "Base and control panel", ar: "القاعدة ولوحة التحكم",
+      fnEn: "Grey steel base carrying the scale, the drive and the controls; rubber feet underneath.",
+      fnAr: "قاعدة فولاذية رمادية تحمل المسطرة والمحرك وأزرار التحكم، وتحتها أرجل مطاطية.",
+      meshes: [
+        box([LW, LH, LD], [0, 0, 0], "#d9d9d2"),
+        photo("/devices/kl-68007/tex-top.jpg", [LW, LD], [0, LH / 2 + 0.002, 0], [-Math.PI / 2, 0, 0]),
+        photo("/devices/kl-68007/tex-bottom.jpg", [LW, LD], [0, -LH / 2 - 0.002, 0], [Math.PI / 2, 0, 0]),
+      ],
+      explode: [0, -0.8, 0],
+    },
+    {
+      id: "scale", en: "Linear scale (AT11-200T, 0–20 cm)", ar: "المسطرة الخطية (AT11-200T، 0–20 سم)",
+      fnEn: "Sealed aluminium scale with a printed 0–20 cm ruler; the glass grating inside lets the read head measure position.",
+      fnAr: "مسطرة ألمنيوم مغلقة عليها تدريج 0–20 سم، وبداخلها شبكة دقيقة تسمح لرأس القراءة بقياس الموضع.",
+      meshes: [
+        box([LW * 0.9, 0.22, 0.32], lsTop(0.5, 0.12, 0.3), "#e4e6e8", { metal: 0.5 }),
+        box([0.26, 0.3, 0.36], lsTop(0.04, 0.12, 0.3), C.black),
+        box([0.26, 0.3, 0.36], lsTop(0.955, 0.12, 0.3), C.black),
+        box([0.3, 0.15, 0.4], lsTop(0.04, 0.2, 0.08), C.metal, { metal: 0.8 }),
+        box([0.3, 0.15, 0.4], lsTop(0.955, 0.2, 0.08), C.metal, { metal: 0.8 }),
+      ],
+      explode: [0, 1.4, -0.4],
+    },
+    {
+      id: "head", en: "Read head", ar: "رأس القراءة",
+      fnEn: "Slides along the scale and turns the movement into electrical pulses; its signal leaves through the metal-armoured cable.",
+      fnAr: "ينزلق على المسطرة ويحوّل الحركة إلى نبضات كهربائية، وتخرج إشارته عبر الكيبل المغلف بالمعدن.",
+      meshes: [box([0.85, 0.16, 0.2], lsTop(0.73, 0.27, 0.32), "#cfd2d6", { metal: 0.6 }), box([0.14, 0.28, 0.16], lsTop(0.66, 0.33, 0.14), C.black), box([0.14, 0.28, 0.16], lsTop(0.83, 0.33, 0.14), C.black)],
+      explode: [0.4, 1.9, 0.2], parent: "scale",
+    },
+    {
+      id: "drive", en: "Motor drive: guide rods, wire and pulleys", ar: "نظام التحريك: قضبان التوجيه والسلك والبكرات",
+      fnEn: "A wire running over small pulleys pulls the read head left or right along two guide rods.",
+      fnAr: "سلك يمر على بكرات صغيرة يسحب رأس القراءة يميناً أو يساراً على قضيبي توجيه.",
+      meshes: [
+        cyl(0.025, LW * 0.88, lsTop(0.5, 0.35, 0.12), C.metal, "x", { metal: 0.9, rough: 0.2 }),
+        cyl(0.025, LW * 0.88, lsTop(0.5, 0.39, 0.12), C.metal, "x", { metal: 0.9, rough: 0.2 }),
+        ...[[0.1, 0.43], [0.1, 0.57], [0.88, 0.38], [0.88, 0.47]].map(([u, v]) => cyl(0.04, 0.2, lsTop(u, v, 0.1), C.metal, "y", { metal: 0.8 })),
+      ],
+      explode: [0, 1.0, 0.5],
+    },
+    {
+      id: "weight", en: "Tension weight", ar: "ثقل الشد",
+      fnEn: "Small weight that keeps the drive wire tight.",
+      fnAr: "ثقل صغير يحافظ على شد سلك التحريك.",
+      meshes: [cyl(0.09, 0.22, lsTop(0.24, 0.6, 0.11), C.metal, "y", { metal: 0.85, rough: 0.25 }), cyl(0.2, 0.01, lsTop(0.245, 0.62, 0.005), "#e8e8e8", "y", { glass: true })],
+      explode: [-0.6, 1.2, 0.5],
+    },
+    {
+      id: "cable", en: "Armoured signal cable", ar: "كيبل الإشارة المغلف بالمعدن",
+      fnEn: "Flexible metal conduit protecting the read head cable on its way into the base.",
+      fnAr: "أنبوب معدني مرن يحمي كيبل رأس القراءة حتى يدخل القاعدة.",
+      meshes: [torus(0.5, 0.035, lsTop(0.3, 0.3, 0.25), C.metal, [Math.PI / 2, 0, 0], { metal: 0.85 })],
+      explode: [-0.8, 1.6, 0],
+    },
+    {
+      id: "controls", en: "Controls and outputs", ar: "أزرار التحكم والمخارج",
+      fnEn: "SIGNAL OUT socket, SPEED ADJ. knob (slow–fast), LEFT / OFF / RIGHT switch for the motor, and +5 V / GND terminals.",
+      fnAr: "مقبس خرج الإشارة SIGNAL OUT، ومقبض ضبط السرعة (بطيء–سريع)، ومفتاح يسار / إيقاف / يمين للمحرك، وطرفا +5 فولت والأرضي.",
+      meshes: [
+        cyl(0.09, 0.04, lsTop(0.39, 0.89, 0.02), "#2b2b2b"),
+        cyl(0.08, 0.16, lsTop(0.55, 0.85, 0.08), C.black),
+        box([0.04, 0.14, 0.04], lsTop(0.72, 0.83, 0.07), C.red),
+        cyl(0.035, 0.06, lsTop(0.87, 0.82, 0.03), C.red),
+        cyl(0.035, 0.06, lsTop(0.925, 0.82, 0.03), C.black),
+      ],
+      explode: [0, 0.9, 1.1],
+    },
+  ],
+};
+
 export const archetypes: Record<string, Archetype> = Object.fromEntries(
-  [powerSupply, oscilloscope, benchInstrument, trainingBoard, kl93063, ps1502d, sso603, gordak952a, tgr1040, ex4210r, mz6, ps1502a, fibreTx, bee421c, ufs3Hwk, telephone, networkUnit, solderingStation, solderingGun, microscope, fan, airPurifier, motor, variac, lightbox, multimeter, kitCase].map((a) => [a.key, a]),
+  [powerSupply, oscilloscope, benchInstrument, trainingBoard, kl93063, ps1502d, sso603, gordak952a, tgr1040, ex4210r, mz6, ps1502a, fibreTx, bee421c, ufs3Hwk, kl68007, telephone, networkUnit, solderingStation, solderingGun, microscope, fan, airPurifier, motor, variac, lightbox, multimeter, kitCase].map((a) => [a.key, a]),
 );
 
 export function getArchetype(key: string): Archetype | undefined {
