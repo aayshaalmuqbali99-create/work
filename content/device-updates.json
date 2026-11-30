@@ -283,6 +283,100 @@
         "Made in: England",
         "Serial number: 195020"
       ]
+    },
+    {
+      "id": "2026-11-30-fibre-optics-tx-photos-specs-3d",
+      "sourceKey": "inventory-v1:17",
+      "slug": "ellmax-fibre-optics-educator-transmitter",
+      "status": "PUBLISHED",
+      "category": "telecom",
+      "archetype": "fibre-optics-tx",
+      "brand": "ELLMAX Electronics",
+      "model": "Fibre-Optics Educator — Transmitter",
+      "nameEn": "ELLMAX Fibre-Optics Educator — Transmitter Unit",
+      "nameAr": "وحدة مرسل تعليم الألياف الضوئية ELLMAX",
+      "descEn": "The transmitter unit of a fibre-optics teaching system. It sends digital or analogue signals through an optical fibre using an infra-red LED, with a built-in signal generator (square wave, pseudo-random signal), digital inputs for TTL, CMOS and RS232, a Morse key, analogue inputs (high and low impedance), and adjustable output power. Runs on a 9 V PP3 battery or an external +9 to +15 V DC supply.",
+      "descAr": "وحدة الإرسال في نظام تعليمي للألياف الضوئية. ترسل إشارات رقمية أو تناظرية عبر ليف ضوئي باستخدام ثنائي باعث للأشعة تحت الحمراء، وفيها مولد إشارة مدمج (موجة مربعة وإشارة شبه عشوائية)، ومداخل رقمية لـ TTL وCMOS وRS232، ومفتاح مورس، ومداخل تناظرية (ممانعة عالية ومنخفضة)، وقدرة خرج قابلة للضبط. تعمل ببطارية 9 فولت PP3 أو بتغذية خارجية من +9 إلى +15 فولت مستمر.",
+      "usesEn": [
+        "Teaching how data and sound are sent over optical fibre",
+        "Comparing digital (TTL, CMOS, RS232) and analogue transmission",
+        "Sending Morse code over a fibre link",
+        "Studying the effect of output power and gain on the received signal"
+      ],
+      "usesAr": [
+        "تعليم كيف تنتقل البيانات والصوت عبر الألياف الضوئية",
+        "المقارنة بين الإرسال الرقمي (TTL وCMOS وRS232) والتناظري",
+        "إرسال شفرة مورس عبر وصلة ليف ضوئي",
+        "دراسة تأثير قدرة الخرج والكسب على الإشارة المستقبلة"
+      ],
+      "benefitsEn": [
+        "Hands-on introduction to fibre-optic communication, the basis of modern telecom networks",
+        "Battery operation makes it safe and portable for classrooms",
+        "Many signal types in one unit"
+      ],
+      "benefitsAr": [
+        "مدخل عملي لاتصالات الألياف الضوئية التي تقوم عليها شبكات الاتصالات الحديثة",
+        "التشغيل بالبطارية يجعله آمناً وسهل النقل في الفصول",
+        "أنواع كثيرة من الإشارات في جهاز واحد"
+      ],
+      "images": [
+        {
+          "url": "/devices/fibre-optics-tx/front-studio.jpg",
+          "width": 1654,
+          "height": 1091
+        },
+        {
+          "url": "/devices/fibre-optics-tx/top-studio.jpg",
+          "width": 1396,
+          "height": 2078
+        },
+        {
+          "url": "/devices/fibre-optics-tx/end-studio.jpg",
+          "width": 1625,
+          "height": 1329
+        },
+        {
+          "url": "/devices/fibre-optics-tx/bottom-studio.jpg",
+          "width": 1133,
+          "height": 1748
+        }
+      ],
+      "specsAr": [
+        "الشركة المصنّعة: ELLMAX Electronics (مكتوب على اللوحة)",
+        "الجهاز: Fibre-Optics Educator — وحدة المرسل (TRANSMITTER)",
+        "بلد الصنع: إنجلترا — Patent Pending",
+        "مصدر الضوء: ثنائي باعث للأشعة تحت الحمراء (إشعاع غير مرئي)",
+        "التغذية: بطارية 9 فولت PP3، أو تغذية خارجية من +9 إلى +15 فولت مستمر",
+        "مفتاح التغذية: OFF / BATTERY ON مع مؤشر التغذية",
+        "مولد الإشارة: مقبض التردد (MIN–MAX)",
+        "مصادر الإشارة الرقمية: TTL contact / Morse، وCMOS، وRS232، وإشارة شبه عشوائية، وموجة مربعة",
+        "الوضع: مفتاح DIGITAL / ANALOGUE",
+        "المداخل الرقمية: TTL contact، وCMOS، وRS232 / مراقبة مولد الإشارة، وأرضي",
+        "المداخل التناظرية: HIGH Z وLOW Z مع مقبض ANALOGUE GAIN",
+        "الخرج: مقبض OUTPUT POWER ولمبة OUTPUT INDICATOR",
+        "مفتاح مورس: MORSE KEY",
+        "الهيكل: بلاستيك أسود ولوحة ألمنيوم، مع أربع أرجل مطاطية",
+        "تحذير على الجهاز: لا تضع عينك مباشرة أمام فتحة الثنائي",
+        "ملاحظة: في الإكسل مكتوب FEEDBACK، لكن الاسم على الجهاز ELLMAX Electronics"
+      ],
+      "specsEn": [
+        "Manufacturer: ELLMAX Electronics (printed on the panel)",
+        "Unit: Fibre-Optics Educator — TRANSMITTER",
+        "Made in: England — Patent Pending",
+        "Light source: infra-red LED (invisible radiation)",
+        "Power: 9 V PP3 battery, or external +9 V to +15 V DC supply",
+        "Supply switch: OFF / BATTERY ON with supply indicator",
+        "Signal generator: FREQUENCY knob (MIN–MAX)",
+        "Digital sources: TTL contact / Morse, CMOS, RS232, pseudo-random signal, square wave",
+        "Mode: DIGITAL / ANALOGUE switch",
+        "Digital inputs: TTL contact, CMOS, RS232 / signal generator monitor, ground",
+        "Analogue inputs: HIGH Z and LOW Z with ANALOGUE GAIN knob",
+        "Output: OUTPUT POWER knob and OUTPUT INDICATOR lamp",
+        "Morse key: MORSE KEY switch",
+        "Case: black plastic with aluminium panel, four rubber feet",
+        "Warning on unit: do not position eye directly against the LED opening",
+        "Note: the workbook lists the brand as FEEDBACK; the unit is marked ELLMAX Electronics"
+      ]
     }
   ]
 }

@@ -150,7 +150,8 @@ async function main() {
     const dev = await db.device.findUnique({ where: { sourceKey: u.sourceKey } });
     if (!dev) continue;
     // Each field is optional: only what the update lists is changed.
-    const upd = u as { images?: { url: string; width: number; height: number }[]; brand?: string; model?: string; nameEn?: string; nameAr?: string; descEn?: string; descAr?: string; specsAr?: string[]; specsEn?: string[]; archetype?: string };
+    const upd = u as { images?: { url: string; width: number; height: number }[]; brand?: string; model?: string; nameEn?: string; nameAr?: string; descEn?: string; descAr?: string; specsAr?: string[]; specsEn?: string[]; archetype?: string; slug?: string; status?: "PUBLISHED"; category?: string; usesEn?: string[]; usesAr?: string[]; benefitsEn?: string[]; benefitsAr?: string[] };
+    const cat = upd.category ? await db.category.findUnique({ where: { key: upd.category } }) : null;
     await db.$transaction([
       ...(upd.images
         ? [
@@ -170,6 +171,13 @@ async function main() {
           ...(upd.specsAr ? { specsAr: upd.specsAr } : {}),
           ...(upd.specsEn ? { specsEn: upd.specsEn } : {}),
           ...(upd.archetype ? { archetype: upd.archetype } : {}),
+          ...(upd.slug ? { slug: upd.slug } : {}),
+          ...(upd.status ? { status: upd.status } : {}),
+          ...(cat ? { categoryId: cat.id } : {}),
+          ...(upd.usesEn ? { usesEn: upd.usesEn } : {}),
+          ...(upd.usesAr ? { usesAr: upd.usesAr } : {}),
+          ...(upd.benefitsEn ? { benefitsEn: upd.benefitsEn } : {}),
+          ...(upd.benefitsAr ? { benefitsAr: upd.benefitsAr } : {}),
         },
       }),
       db.auditLog.create({ data: { action: "seed.update", entity: "seed", entityId: u.id, after: { device: dev.slug } } }),

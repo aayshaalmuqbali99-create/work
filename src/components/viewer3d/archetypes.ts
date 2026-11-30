@@ -1568,8 +1568,114 @@ const ps1502a: Archetype = {
   ],
 };
 
+/**
+ * ELLMAX Fibre-Optics Educator — Transmitter, built from photos of the actual unit (panel, LED end, bottom).
+ * Height is estimated from the end photo; nothing inside the case is modelled because it was not photographed.
+ */
+const FW = 3.0, FD = 1.88, FH = 0.9;
+const foTop = (u: number, v: number, dy = 0): V3 => [(u - 0.5) * FW, FH / 2 + 0.03 + dy, (v - 0.5) * FD];
+const foEnd = (u: number, v: number, dx = 0): V3 => [FW / 2 + 0.03 + dx, (0.5 - v) * FH, -(u - 0.5) * FD];
+const fibreTx: Archetype = {
+  key: "fibre-optics-tx", en: "ELLMAX Fibre-Optics Educator transmitter", ar: "مرسل تعليم الألياف الضوئية ELLMAX", size: 2.6, basis: "photos",
+  parts: [
+    {
+      id: "panel", en: "Control panel", ar: "لوحة التحكم",
+      fnEn: "Aluminium top panel with all controls, sockets and indicators of the transmitter.",
+      fnAr: "اللوحة العلوية المصنوعة من الألمنيوم وعليها كل مقابض ومقابس ومؤشرات المرسل.",
+      meshes: [box([FW, 0.04, FD], [0, FH / 2, 0], "#1d1e24"), photo("/devices/fibre-optics-tx/tex-top.jpg", [FW, FD], [0, FH / 2 + 0.022, 0], [-Math.PI / 2, 0, 0])],
+      explode: [0, 1.0, 0],
+    },
+    {
+      id: "signal-gen", en: "Signal generator FREQUENCY knob", ar: "مقبض تردد مولد الإشارة",
+      fnEn: "Sets the frequency (MIN–MAX) of the built-in signal generator.",
+      fnAr: "يضبط تردد مولد الإشارة المدمج من الأدنى إلى الأعلى.",
+      meshes: [cyl(0.16, 0.18, foTop(0.47, 0.27, 0.09), C.black)],
+      explode: [0, 1.8, -0.3], parent: "panel",
+    },
+    {
+      id: "mode", en: "DIGITAL / ANALOGUE switch", ar: "مفتاح رقمي / تناظري",
+      fnEn: "Chooses whether the transmitter sends a digital or an analogue signal.",
+      fnAr: "يختار هل يرسل المرسل إشارة رقمية أو تناظرية.",
+      meshes: [cyl(0.15, 0.18, foTop(0.66, 0.23, 0.09), C.black)],
+      explode: [0.2, 1.8, -0.4], parent: "panel",
+    },
+    {
+      id: "output-power", en: "OUTPUT POWER knob and output indicator", ar: "مقبض قدرة الخرج ومؤشر الخرج",
+      fnEn: "Sets the optical output power of the infra-red LED; the red lamp shows the output is active.",
+      fnAr: "يضبط قدرة الضوء الصادر من الثنائي تحت الأحمر، وتبيّن اللمبة الحمراء أن الخرج يعمل.",
+      meshes: [cyl(0.17, 0.18, foTop(0.87, 0.25, 0.09), C.black), cyl(0.03, 0.05, foTop(0.865, 0.46, 0.025), "#d0202a")],
+      explode: [0.6, 1.8, -0.3], parent: "panel",
+    },
+    {
+      id: "source", en: "Digital source selector", ar: "مفتاح اختيار مصدر الإشارة الرقمية",
+      fnEn: "Selects TTL contact/Morse, CMOS, RS232, pseudo-random signal or square wave.",
+      fnAr: "يختار بين TTL أو مفتاح مورس، وCMOS، وRS232، وإشارة شبه عشوائية، وموجة مربعة.",
+      meshes: [cyl(0.15, 0.18, foTop(0.57, 0.58, 0.09), C.black)],
+      explode: [0, 1.8, 0.3], parent: "panel",
+    },
+    {
+      id: "gain", en: "ANALOGUE GAIN knob", ar: "مقبض كسب الإشارة التناظرية",
+      fnEn: "Adjusts the gain of the analogue input signal.",
+      fnAr: "يضبط تكبير الإشارة التناظرية الداخلة.",
+      meshes: [cyl(0.15, 0.18, foTop(0.74, 0.62, 0.09), C.black)],
+      explode: [0.4, 1.8, 0.4], parent: "panel",
+    },
+    {
+      id: "inputs", en: "Supply, digital and analogue input sockets", ar: "مقابس التغذية والدخل الرقمي والتناظري",
+      fnEn: "External +9 to +15 V DC supply and ground, digital inputs (TTL contact, CMOS, RS232 / signal generator monitor, ground) and analogue inputs (HIGH Z / LOW Z).",
+      fnAr: "تغذية خارجية من +9 إلى +15 فولت مستمر مع الأرضي، ومداخل رقمية (TTL، وCMOS، وRS232 / مراقبة مولد الإشارة، والأرضي)، ومداخل تناظرية (HIGH Z / LOW Z).",
+      meshes: [
+        ...([[0.1, C.red], [0.25, "#1f9d4c"], [0.42, "#1e5bd6"], [0.52, "#e8c020"], [0.61, "#f2f2ee"], [0.71, "#1f9d4c"]] as [number, string][]).map(([u, c]) => cyl(0.07, 0.22, foTop(u, 0.88, 0.11), c)),
+        cyl(0.04, 0.05, foTop(0.81, 0.85, 0.025), C.metal, "y", { metal: 0.8 }),
+        cyl(0.04, 0.05, foTop(0.88, 0.85, 0.025), C.metal, "y", { metal: 0.8 }),
+      ],
+      explode: [0, 1.6, 0.9], parent: "panel",
+    },
+    {
+      id: "battery", en: "9 V PP3 battery compartment and supply switch", ar: "حجرة بطارية 9 فولت PP3 ومفتاح التغذية",
+      fnEn: "Holds a 9 V PP3 battery; the OFF / BATTERY ON switch and the supply indicator meter are above it. A Morse key switch sits below.",
+      fnAr: "تحمل بطارية 9 فولت من نوع PP3، وفوقها مفتاح OFF / BATTERY ON ومؤشر التغذية، وتحتها مفتاح مورس.",
+      meshes: [box([0.62, 0.05, 0.4], foTop(0.17, 0.4, 0.02), "#111216"), cyl(0.06, 0.06, foTop(0.05, 0.17, 0.03), C.metal, "y", { metal: 0.8 }), box([0.06, 0.12, 0.1], foTop(0.17, 0.14, 0.06), C.black)],
+      explode: [-0.6, 1.7, 0], parent: "panel",
+    },
+    {
+      id: "case", en: "Case", ar: "الهيكل",
+      fnEn: "Black moulded plastic case.",
+      fnAr: "هيكل بلاستيكي أسود مقولب.",
+      meshes: [
+        box([FW, FH, 0.04], [0, 0, FD / 2 - 0.02], "#18191d"),
+        box([FW, FH, 0.04], [0, 0, -FD / 2 + 0.02], "#18191d"),
+        box([0.04, FH, FD], [-FW / 2 + 0.02, 0, 0], "#18191d"),
+      ],
+      explode: [0, 0, 0],
+    },
+    {
+      id: "led-end", en: "Infra-red LED output (fibre connector)", ar: "مخرج الثنائي تحت الأحمر (موصل الليف)",
+      fnEn: "End face with the openings where the optical fibre connects to the infra-red LED. Warning label: invisible radiation — do not look into the opening.",
+      fnAr: "الطرف الذي فيه فتحات توصيل الليف الضوئي بالثنائي الباعث للأشعة تحت الحمراء. ملصق تحذير: إشعاع غير مرئي — لا تنظر داخل الفتحة.",
+      meshes: [
+        box([0.04, FH, FD], [FW / 2 - 0.02, 0, 0], "#18191d"),
+        photo("/devices/fibre-optics-tx/tex-end.jpg", [FD, FH], [FW / 2 + 0.002, 0, 0], [0, Math.PI / 2, 0]),
+        cyl(0.07, 0.06, foEnd(0.73, 0.6, 0.0), "#2a2b30", "x"),
+      ],
+      explode: [1.3, 0, 0],
+    },
+    {
+      id: "base", en: "Base with rubber feet", ar: "القاعدة والأرجل المطاطية",
+      fnEn: "Bottom cover held by screws, with four rubber feet.",
+      fnAr: "غطاء سفلي مثبت بمسامير، مع أربع أرجل مطاطية.",
+      meshes: [
+        box([FW - 0.04, 0.04, FD - 0.04], [0, -FH / 2 + 0.02, 0], "#202127"),
+        photo("/devices/fibre-optics-tx/tex-bottom.jpg", [FW, FD], [0, -FH / 2 - 0.002, 0], [Math.PI / 2, 0, 0]),
+        ...[[-1, 1], [1, 1], [-1, -1], [1, -1]].map(([x, z]) => cyl(0.09, 0.07, [x * (FW / 2 - 0.3), -FH / 2 - 0.04, z * (FD / 2 - 0.25)], "#2b2b2b")),
+      ],
+      explode: [0, -1.0, 0],
+    },
+  ],
+};
+
 export const archetypes: Record<string, Archetype> = Object.fromEntries(
-  [powerSupply, oscilloscope, benchInstrument, trainingBoard, kl93063, ps1502d, sso603, gordak952a, tgr1040, ex4210r, mz6, ps1502a, telephone, networkUnit, solderingStation, solderingGun, microscope, fan, airPurifier, motor, variac, lightbox, multimeter, kitCase].map((a) => [a.key, a]),
+  [powerSupply, oscilloscope, benchInstrument, trainingBoard, kl93063, ps1502d, sso603, gordak952a, tgr1040, ex4210r, mz6, ps1502a, fibreTx, telephone, networkUnit, solderingStation, solderingGun, microscope, fan, airPurifier, motor, variac, lightbox, multimeter, kitCase].map((a) => [a.key, a]),
 );
 
 export function getArchetype(key: string): Archetype | undefined {
