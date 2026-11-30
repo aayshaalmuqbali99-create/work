@@ -464,6 +464,98 @@
         "Case: sloped, teal end cheeks and cream panel, with feet",
         "Note: the workbook lists EE421C; the unit is marked BEE 421C"
       ]
+    },
+    {
+      "id": "2026-11-30-ufs3-hwk-photos-specs-3d",
+      "sourceKey": "inventory-v1:15",
+      "slug": "tornado-ufs3-hwk-phone-service-kit",
+      "status": "PUBLISHED",
+      "category": "telecom",
+      "archetype": "ufs3-hwk",
+      "brand": "Tornado (SarasSoft)",
+      "model": "UFS-3 + HWK",
+      "nameEn": "Tornado UFS-3 + HWK Mobile Phone Service (Flashing) Kit",
+      "nameAr": "عدة صيانة وبرمجة الجوالات Tornado UFS-3 مع HWK",
+      "descEn": "A mobile phone service kit used by repair technicians to connect a phone to a computer and work on its software. It contains the blue Tornado UFS-3 interface box with the HWK hardware module, the HWK-3 software CD, a USB cable, phone adapter cables (the box states 68 cables) and a feature sheet. It supports flashing (upgrade, downgrade, change language), unlocking, backup and repair of dead phones for Nokia, Samsung, LG, Sharp and Sony Ericsson models of its era.",
+      "descAr": "عدة يستخدمها فنيو صيانة الجوالات لربط الجوال بالكمبيوتر والعمل على برنامجه. تحتوي على صندوق الواجهة الأزرق Tornado UFS-3 مع وحدة HWK، وقرص برنامج HWK-3، وكيبل USB، وكيبلات محوّلة للجوالات (مكتوب على العلبة 68 كيبل)، وورقة المزايا. تدعم تحميل البرامج (ترقية وتنزيل وتغيير اللغة)، وفك القفل، والنسخ الاحتياطي، وإصلاح الجوالات المعطلة لموديلات نوكيا وسامسونج وإل جي وشارب وسوني إريكسون في وقتها.",
+      "usesEn": [
+        "Teaching how phone firmware is flashed through a service interface",
+        "Practical training on phone software repair and backup",
+        "Showing how adapter cables connect to phone service ports",
+        "Mobile phone maintenance courses"
+      ],
+      "usesAr": [
+        "تعليم كيف يُحمّل برنامج الجوال (Firmware) عبر واجهة صيانة",
+        "تدريب عملي على إصلاح برامج الجوالات والنسخ الاحتياطي",
+        "توضيح كيف تتصل الكيبلات المحوّلة بمنافذ الصيانة في الجوال",
+        "دورات صيانة الجوالات"
+      ],
+      "benefitsEn": [
+        "Real tools used in phone repair shops",
+        "Complete kit with box, cables, software and documentation",
+        "Links well with the mobile phone trainer systems in the lab"
+      ],
+      "benefitsAr": [
+        "أدوات حقيقية تُستخدم في محلات صيانة الجوالات",
+        "عدة كاملة فيها الصندوق والكيبلات والبرنامج والورقة",
+        "تتكامل مع أجهزة تدريب صيانة الجوالات في المختبر"
+      ],
+      "images": [
+        {
+          "url": "/devices/ufs3-hwk/kit-studio.jpg",
+          "width": 1707,
+          "height": 1778
+        },
+        {
+          "url": "/devices/ufs3-hwk/box-label.jpg",
+          "width": 2016,
+          "height": 1512
+        },
+        {
+          "url": "/devices/ufs3-hwk/sheet-studio.jpg",
+          "width": 1589,
+          "height": 2219
+        },
+        {
+          "url": "/devices/ufs3-hwk/kit-2.jpg",
+          "width": 1512,
+          "height": 2016
+        }
+      ],
+      "specsAr": [
+        "الجهاز: صندوق Tornado UFS-3 (أزرق) مع وحدة HWK",
+        "الوصف على العلبة: New additional hardware for UFS — UFS3+HWK، ولوحة PCB2.1",
+        "التوافق: HWK يركب في أي صندوق Saras (PowerFlasher، UFS-2/3، TornadoFlasher، TwisterFlasher، n-Box)",
+        "محتويات العدة: صندوق UFS-3، وقرص HWK-3، وكيبل USB، وكيس كيبلات محوّلة للجوالات، وورقة المزايا",
+        "عدد الكيبلات: مكتوب على العلبة INCLUDE 68 CABLE",
+        "نوكيا: تحميل سريع غير محدود",
+        "سامسونج: D500 وD508",
+        "إل جي: U8110، U8120، U8130، U8138، U8180، U8330، U8380",
+        "شارب: V801SH، V802SH، V902SH",
+        "سوني إريكسون: موديلات D750i، F500i، J300، K300 حتى K750، S600–S710، V600i، V800i، W600، W800، Z500–Z800، Z1010 وغيرها",
+        "الوظائف: تحميل البرنامج (ترقية / تنزيل / تغيير اللغة)، Full De-brand / Brand، مدير ملفات",
+        "الوظائف: قراءة / كتابة GDFS، قراءة الذاكرة كاملة، نسخ واستعادة منطقة الأمان",
+        "الوظائف: فك القفل وإعادته، Cross CID Flashing، إصلاح الجوالات المعطلة (Flash Recovery)، برمجة لوحة فارغة",
+        "الوظائف: تعديل Bandlocks وCodec Rates، تصفير العدادات والمؤقتات، شحن البطارية، Debug Monitor",
+        "ملاحظة: في الإكسل مكتوب «Assorted Data Communication / Interface Accessories and Cables»، وصورته في الإكسل (Photo 14) نفس هذه العدة"
+      ],
+      "specsEn": [
+        "Unit: Tornado UFS-3 interface box (blue) with HWK module",
+        "Box label: New additional hardware for UFS — UFS3+HWK, PCB2.1",
+        "Compatibility: HWK can be installed in any Saras box (PowerFlasher, UFS-2/3, TornadoFlasher, TwisterFlasher, n-Box)",
+        "Kit contents: UFS-3 box, HWK-3 CD, USB cable, bag of phone adapter cables, feature sheet",
+        "Cables: box states INCLUDE 68 CABLE",
+        "Nokia: unlimited fast flashing",
+        "Samsung: D500 and D508",
+        "LG: U8110, U8120, U8130, U8138, U8180, U8330, U8380",
+        "Sharp: V801SH, V802SH, V902SH",
+        "Sony Ericsson: D750i, F500i, J300, K300–K750, S600–S710, V600i, V800i, W600, W800, Z500–Z800, Z1010 and others",
+        "Functions: flash software (upgrade / downgrade / change language), full de-brand / brand, file system manager",
+        "Functions: read / write full GDFS, read entire flash memory, backup / restore security area",
+        "Functions: unlock / re-lock, cross CID flashing, flash recovery for dead phones, empty board programming",
+        "Functions: change bandlocks and codec rates, reset counters and timers, charge battery, debug monitor",
+        "Note: the workbook lists 'Assorted Data Communication / Interface Accessories and Cables'; its photo (Photo 14) shows this kit"
+      ]
     }
   ]
 }

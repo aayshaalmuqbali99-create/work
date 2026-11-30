@@ -1775,8 +1775,63 @@ const bee421c: Archetype = {
   ],
 };
 
+/**
+ * Tornado UFS-3 + HWK phone service kit — built from photos of the actual kit contents.
+ * Only the top of each item was photographed; thicknesses and cable shapes are illustrative.
+ */
+const ufsTop = (url: string, size: [number, number], pos: V3): MeshSpec => photo(url, size, pos, [-Math.PI / 2, 0, 0]);
+const ufs3Hwk: Archetype = {
+  key: "ufs3-hwk", en: "Tornado UFS-3 + HWK phone service kit", ar: "عدة صيانة الجوالات Tornado UFS-3 مع HWK", size: 2.6, basis: "photos",
+  parts: [
+    {
+      id: "ufs3", en: "UFS-3 interface box (with HWK module)", ar: "صندوق الواجهة UFS-3 (مع وحدة HWK)",
+      fnEn: "Connects the computer (USB) to the phone through an adapter cable to flash software, unlock and repair phones. The HWK board adds extra security functions.",
+      fnAr: "يربط الكمبيوتر (USB) بالجوال عبر كيبل محوّل لتحميل البرامج وفك القفل وإصلاح الجوالات. ولوحة HWK تضيف وظائف أمان إضافية.",
+      meshes: [box([0.62, 0.22, 0.8], [0.15, 0.11, 0.55], "#2747a8", { metal: 0.4, rough: 0.35 }), ufsTop("/devices/ufs3-hwk/tex-ufs3.jpg", [0.62, 0.8], [0.15, 0.222, 0.55])],
+      explode: [0, 1.0, 0.3],
+    },
+    {
+      id: "cd", en: "HWK-3 software CD", ar: "قرص برنامج HWK-3",
+      fnEn: "Drivers and service software for the computer.",
+      fnAr: "تعريفات وبرامج الصيانة للكمبيوتر.",
+      meshes: [cyl(0.42, 0.02, [0.05, 0.01, -0.35], "#c8ccd2", "y", { metal: 0.7, rough: 0.2 }), ufsTop("/devices/ufs3-hwk/tex-cd.jpg", [0.86, 0.86], [0.05, 0.022, -0.35])],
+      explode: [0, 0.8, -0.6],
+    },
+    {
+      id: "usb", en: "USB cable", ar: "كيبل USB",
+      fnEn: "Connects the UFS-3 box to the computer.",
+      fnAr: "يوصل صندوق UFS-3 بالكمبيوتر.",
+      meshes: [torus(0.32, 0.025, [1.0, 0.03, -0.5], "#9aa79a", [Math.PI / 2, 0, 0]), torus(0.26, 0.025, [1.0, 0.06, -0.5], "#9aa79a", [Math.PI / 2, 0, 0])],
+      explode: [0.8, 0.6, -0.5],
+    },
+    {
+      id: "adapters", en: "Phone adapter cables", ar: "كيبلات محوّلة للجوالات",
+      fnEn: "Each cable fits the service connector of a particular phone model; the kit includes a bag of them (the box says 68 cables).",
+      fnAr: "كل كيبل يناسب منفذ الصيانة لموديل جوال معيّن، وفي العدة كيس منها (مكتوب على العلبة 68 كيبل).",
+      meshes: [
+        ...[[-0.55, 0.6], [1.0, 0.35], [0.75, 0.8]].flatMap(([x, z]) => [box([0.16, 0.05, 0.12], [x, 0.03, z - 0.3], "#16171b"), torus(0.2, 0.018, [x, 0.02, z], "#16171b", [Math.PI / 2, 0, 0])]),
+      ],
+      explode: [0.3, 0.7, 0.9],
+    },
+    {
+      id: "bag", en: "Bag of adapter cables", ar: "كيس الكيبلات المحوّلة",
+      fnEn: "The rest of the phone adapter cables, packed in a clear bag.",
+      fnAr: "باقي الكيبلات المحوّلة للجوالات، معبأة في كيس شفاف.",
+      meshes: [box([1.9, 0.3, 1.0], [-0.15, 0.15, -1.25], "#2a2c33"), ufsTop("/devices/ufs3-hwk/tex-bag.jpg", [1.9, 1.0], [-0.15, 0.302, -1.25])],
+      explode: [0, 0.6, -1.2],
+    },
+    {
+      id: "manual", en: "Feature sheet", ar: "ورقة المزايا",
+      fnEn: "Printed list of supported phone models and functions.",
+      fnAr: "ورقة مطبوعة بقائمة موديلات الجوالات المدعومة والوظائف.",
+      meshes: [ufsTop("/devices/ufs3-hwk/sheet-studio.jpg", [0.8, 1.12], [-0.95, 0.006, 0.25])],
+      explode: [-0.8, 0.5, 0.3],
+    },
+  ],
+};
+
 export const archetypes: Record<string, Archetype> = Object.fromEntries(
-  [powerSupply, oscilloscope, benchInstrument, trainingBoard, kl93063, ps1502d, sso603, gordak952a, tgr1040, ex4210r, mz6, ps1502a, fibreTx, bee421c, telephone, networkUnit, solderingStation, solderingGun, microscope, fan, airPurifier, motor, variac, lightbox, multimeter, kitCase].map((a) => [a.key, a]),
+  [powerSupply, oscilloscope, benchInstrument, trainingBoard, kl93063, ps1502d, sso603, gordak952a, tgr1040, ex4210r, mz6, ps1502a, fibreTx, bee421c, ufs3Hwk, telephone, networkUnit, solderingStation, solderingGun, microscope, fan, airPurifier, motor, variac, lightbox, multimeter, kitCase].map((a) => [a.key, a]),
 );
 
 export function getArchetype(key: string): Archetype | undefined {
