@@ -181,7 +181,16 @@
     "newTitle": "Newly added devices",
     "newIntro": "Devices added to the platform that were not in the original inventory list.",
     "newBadge": "New",
-    "newCount": "{n, plural, one {# device} other {# devices}}"
+    "newCount": "{n, plural, one {# device} other {# devices}}",
+    "zoomOpen": "Zoom",
+    "zoomIn": "Zoom in",
+    "zoomOut": "Zoom out",
+    "zoomReset": "Fit",
+    "download": "Download full-resolution photo",
+    "close": "Close",
+    "prev": "Previous photo",
+    "next": "Next photo",
+    "zoomHint": "Scroll or pinch to zoom, drag to move, double-click to zoom quickly"
   },
   "Viewer": {
     "title": "Interactive 3D viewer",
