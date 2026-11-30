@@ -1214,8 +1214,94 @@ const gordak952a: Archetype = {
   ],
 };
 
+/**
+ * TTi TGR1040 1 GHz synthesised RF signal generator — built from photos of the actual unit (front, top, rear).
+ * Nothing inside the case is modelled because it was not photographed.
+ */
+const TW = 2.4, TH = 1.31, TD = 3.6;
+const tgFront = (u: number, v: number, dz = 0): V3 => [(u - 0.5) * TW, (0.5 - v) * TH, TD / 2 + 0.03 + dz];
+const tgr1040: Archetype = {
+  key: "tgr1040", en: "TTi TGR1040 RF signal generator", ar: "مولد إشارات راديوية TTi TGR1040", size: 3.5, basis: "photos",
+  parts: [
+    {
+      id: "front-panel", en: "Front panel", ar: "اللوحة الأمامية",
+      fnEn: "Display, rotary control, function keys, numeric keypad, MOD IN and RF OUT connectors and the power switch.",
+      fnAr: "الشاشة والمقبض الدوار ومفاتيح الوظائف ولوحة الأرقام وموصلا MOD IN وRF OUT ومفتاح التشغيل.",
+      meshes: [box([TW, TH, 0.05], [0, 0, TD / 2], "#d8d8d2"), photo("/devices/tgr1040/tex-front.jpg", [TW, TH], [0, 0, TD / 2 + 0.026], [0, 0, 0])],
+      explode: [0, 0, 1.5],
+    },
+    {
+      id: "display", en: "LCD display", ar: "شاشة LCD",
+      fnEn: "Shows the frequency, output level and modulation settings.",
+      fnAr: "تعرض التردد ومستوى الخرج وإعدادات التضمين.",
+      meshes: [box([0.82, 0.25, 0.03], tgFront(0.397, 0.29, 0.015), "#9fb27a", { glass: true })],
+      explode: [-0.3, 0.4, 2.4], parent: "front-panel",
+    },
+    {
+      id: "rotary", en: "Rotary control and FIELD keys", ar: "المقبض الدوار ومفاتيح FIELD",
+      fnEn: "Turn to change the selected value step by step; the FIELD and arrow keys move between digits and fields.",
+      fnAr: "يُدار لتغيير القيمة المختارة خطوة بخطوة، وتتنقل مفاتيح FIELD والأسهم بين الأرقام والحقول.",
+      meshes: [cyl(0.19, 0.18, tgFront(0.848, 0.29, 0.09), "#c9cbcd", "z", { metal: 0.3 })],
+      explode: [0.5, 0.4, 2.5], parent: "front-panel",
+    },
+    {
+      id: "keypad", en: "Function keys and numeric keypad", ar: "مفاتيح الوظائف ولوحة الأرقام",
+      fnEn: "FREQ, LEVEL, STEP SIZE, MOD ON/OFF, PEAK DEV and units keys, with digits 0–9 to type values directly.",
+      fnAr: "مفاتيح FREQ وLEVEL وSTEP SIZE وMOD ON/OFF وPEAK DEV ووحدات القياس، مع الأرقام 0–9 لإدخال القيم مباشرة.",
+      meshes: [
+        ...[0.556, 0.611, 0.667, 0.723].flatMap((u) => [0.585, 0.68, 0.775, 0.87].map((v) => box([0.08, 0.06, 0.04], tgFront(u, v, 0.02), "#b8bbbe"))),
+        ...[0.17, 0.284, 0.37, 0.453].flatMap((u) => [0.59, 0.69].map((v) => box([0.09, 0.06, 0.04], tgFront(u, v, 0.02), "#b8bbbe"))),
+      ],
+      explode: [0, -0.3, 2.3], parent: "front-panel",
+    },
+    {
+      id: "connectors", en: "RF OUT (50 Ω) and MOD IN connectors", ar: "موصلا RF OUT (50 أوم) وMOD IN",
+      fnEn: "RF OUT delivers the generated radio-frequency signal (50 Ω, N-type); MOD IN accepts an external modulating signal (BNC).",
+      fnAr: "يعطي RF OUT الإشارة الراديوية المولّدة (50 أوم، موصل من نوع N)، ويستقبل MOD IN إشارة تضمين خارجية (BNC).",
+      meshes: [cyl(0.085, 0.16, tgFront(0.829, 0.86, 0.08), C.metal, "z", { metal: 0.9, rough: 0.2 }), cyl(0.065, 0.14, tgFront(0.361, 0.86, 0.07), C.metal, "z", { metal: 0.9, rough: 0.2 })],
+      explode: [0.6, -0.4, 2.3], parent: "front-panel",
+    },
+    {
+      id: "power", en: "Power switch", ar: "مفتاح التشغيل",
+      fnEn: "Switches the generator on and off.",
+      fnAr: "لتشغيل المولّد وإطفائه.",
+      meshes: [box([0.16, 0.14, 0.06], tgFront(0.15, 0.86, 0.03), C.black)],
+      explode: [-0.7, -0.3, 2.2], parent: "front-panel",
+    },
+    {
+      id: "case", en: "Metal case", ar: "الهيكل المعدني",
+      fnEn: "Dark grey textured metal cover that shields the RF circuits.",
+      fnAr: "غطاء معدني رمادي داكن محبب يحجب دوائر الترددات الراديوية.",
+      meshes: [
+        box([TW, 0.04, TD], [0, TH / 2 - 0.02, 0], "#4a5260", { rough: 0.85 }),
+        box([0.04, TH, TD], [-TW / 2 + 0.02, 0, 0], "#4a5260", { rough: 0.85 }),
+        box([0.04, TH, TD], [TW / 2 - 0.02, 0, 0], "#4a5260", { rough: 0.85 }),
+        photo("/devices/tgr1040/tex-top.jpg", [TW, TD], [0, TH / 2 + 0.002, 0], [-Math.PI / 2, 0, 0]),
+      ],
+      explode: [0, 1.4, 0],
+    },
+    {
+      id: "rear-panel", en: "Rear panel", ar: "اللوحة الخلفية",
+      fnEn: "Mains inlet with fuse (set for 230 V), GPIB and RS232 interfaces for remote control, earth bond point and the rating and serial labels.",
+      fnAr: "مدخل الكهرباء مع المصهر (مضبوط على 230 فولت)، ومنفذا GPIB وRS232 للتحكم عن بُعد، ونقطة التأريض، وملصقا البيانات والرقم التسلسلي.",
+      meshes: [box([TW, TH, 0.04], [0, 0, -TD / 2], "#a99a5a", { metal: 0.6 }), photo("/devices/tgr1040/tex-back.jpg", [TW, TH], [0, 0, -TD / 2 - 0.021], [0, Math.PI, 0])],
+      explode: [0, 0, -1.5],
+    },
+    {
+      id: "base", en: "Base and feet", ar: "القاعدة والأقدام",
+      fnEn: "Bottom of the case with feet.",
+      fnAr: "أسفل الهيكل مع الأقدام.",
+      meshes: [
+        box([TW - 0.05, 0.04, TD - 0.05], [0, -TH / 2 + 0.02, 0], "#3a414c"),
+        ...[[-1, 1], [1, 1], [-1, -1], [1, -1]].map(([x, z]) => cyl(0.1, 0.07, [x * (TW / 2 - 0.25), -TH / 2 - 0.035, z * (TD / 2 - 0.3)], C.black)),
+      ],
+      explode: [0, -1.2, 0],
+    },
+  ],
+};
+
 export const archetypes: Record<string, Archetype> = Object.fromEntries(
-  [powerSupply, oscilloscope, benchInstrument, trainingBoard, kl93063, ps1502d, sso603, gordak952a, telephone, networkUnit, solderingStation, solderingGun, microscope, fan, airPurifier, motor, variac, lightbox, multimeter, kitCase].map((a) => [a.key, a]),
+  [powerSupply, oscilloscope, benchInstrument, trainingBoard, kl93063, ps1502d, sso603, gordak952a, tgr1040, telephone, networkUnit, solderingStation, solderingGun, microscope, fan, airPurifier, motor, variac, lightbox, multimeter, kitCase].map((a) => [a.key, a]),
 );
 
 export function getArchetype(key: string): Archetype | undefined {

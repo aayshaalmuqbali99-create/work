@@ -215,6 +215,74 @@
           "height": 1239
         }
       ]
+    },
+    {
+      "id": "2026-11-30-tgr1040-photos-specs-3d",
+      "sourceKey": "inventory-v1:42",
+      "archetype": "tgr1040",
+      "brand": "TTi (Thurlby Thandar Instruments)",
+      "model": "TGR1040",
+      "nameEn": "TTi TGR1040 1 GHz Synthesised RF Signal Generator",
+      "nameAr": "مولد إشارات راديوية مركّب 1 جيجاهرتز TTi TGR1040",
+      "descEn": "A synthesised RF signal generator from Thurlby Thandar Instruments (TTi) covering up to 1 GHz, with an LCD display, rotary control and numeric keypad for entering frequency and level, modulation on/off and peak deviation, an external modulation input and a 50 Ω RF output. GPIB and RS232 interfaces on the rear allow remote control.",
+      "descAr": "مولد إشارات راديوية مركّب من شركة Thurlby Thandar Instruments (TTi) يصل حتى 1 جيجاهرتز، مزود بشاشة LCD ومقبض دوار ولوحة أرقام لإدخال التردد والمستوى، مع تشغيل/إيقاف التضمين وضبط الانحراف الأقصى، ومدخل تضمين خارجي، وخرج راديوي 50 أوم. ويتيح منفذا GPIB وRS232 في الخلف التحكم عن بُعد.",
+      "images": [
+        {
+          "url": "/devices/tgr1040/front-studio.jpg",
+          "width": 1552,
+          "height": 1244
+        },
+        {
+          "url": "/devices/tgr1040/top-studio.jpg",
+          "width": 1305,
+          "height": 1953
+        },
+        {
+          "url": "/devices/tgr1040/back-studio.jpg",
+          "width": 1584,
+          "height": 1089
+        }
+      ],
+      "specsAr": [
+        "العلامة التجارية: TTi — Thurlby Thandar Instruments",
+        "الموديل: TGR1040",
+        "النوع: مولد إشارات راديوية مركّب (Synthesised RF Signal Generator)",
+        "نطاق التردد: حتى 1 جيجاهرتز",
+        "الشاشة: شاشة LCD",
+        "التحكم: مقبض دوار، مفتاحا FIELD، لوحة أرقام 0–9",
+        "مفاتيح الوظائف: LOCAL، UTILITIES، FREQ، LEVEL، STEP SIZE، SELECT-MOD-ON/OFF، PEAK DEV، ESCAPE",
+        "وحدات الإدخال: dB(m)، mV/MHz، µV/kHz",
+        "خرج الإشارة: RF OUT بمعاوقة 50 أوم (موصل N) مع زر تشغيل/إيقاف الخرج",
+        "مدخل التضمين: MOD IN (موصل BNC)",
+        "التحكم عن بُعد: منفذا GPIB وRS232 ومؤشر REMOTE",
+        "جهد التشغيل: 110–120 أو 220–240 فولت متردد 50/60 هرتز — مضبوط على 230 فولت",
+        "المصهر: 5×20 مم — 500 مللي أمبير (T) لإعداد 115 فولت، 250 مللي أمبير (T) لإعداد 230 فولت",
+        "القدرة: 30 فولت أمبير كحد أقصى",
+        "يحتوي على بطارية ليثيوم",
+        "شهادة: CE",
+        "بلد الصنع: إنجلترا",
+        "الرقم التسلسلي: 195020"
+      ],
+      "specsEn": [
+        "Brand: TTi — Thurlby Thandar Instruments",
+        "Model: TGR1040",
+        "Type: synthesised RF signal generator",
+        "Frequency: up to 1 GHz",
+        "Display: LCD",
+        "Controls: rotary knob, FIELD keys, numeric keypad 0–9",
+        "Function keys: LOCAL, UTILITIES, FREQ, LEVEL, STEP SIZE, SELECT-MOD-ON/OFF, PEAK DEV, ESCAPE",
+        "Unit keys: dB(m), mV/MHz, µV/kHz",
+        "Output: RF OUT 50 Ω (N-type) with output on/off key",
+        "Modulation input: MOD IN (BNC)",
+        "Remote control: GPIB and RS232 interfaces, REMOTE indicator",
+        "Mains: 110–120 V or 220–240 V AC 50/60 Hz — set for 230 V",
+        "Fuse: 5×20 mm — 500 mA(T) for 115 V, 250 mA(T) for 230 V",
+        "Power: 30 VA max",
+        "Contains a lithium battery",
+        "Marking: CE",
+        "Made in: England",
+        "Serial number: 195020"
+      ]
     }
   ]
 }
