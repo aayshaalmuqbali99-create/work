@@ -227,6 +227,89 @@
         "Carrying: strap handle on top",
         "Marking: CE"
       ]
+    },
+    {
+      "sourceKey": "manual:mz6-charger",
+      "slug": "mz6-battery-charger-6v-12v",
+      "status": "PUBLISHED",
+      "category": "electrical",
+      "archetype": "mz6",
+      "brand": null,
+      "model": "MZ-6",
+      "nameEn": "MZ-6 Battery Charger 6 V / 12 V",
+      "nameAr": "شاحن بطاريات MZ-6 بجهد 6 / 12 فولت",
+      "descEn": "A lead-acid battery charger with a 6 V / 12 V selector, a charging ammeter (up to 8 A), red (+) and black (−) charging terminals, two AC (~) sockets, an indicator lamp and an overload cut-out button, in a red steel case with a carrying handle.",
+      "descAr": "شاحن لبطاريات الرصاص الحمضية مزود بمفتاح اختيار 6 / 12 فولت، ومقياس لتيار الشحن (حتى 8 أمبير)، وطرفي شحن أحمر (+) وأسود (−)، ومقبسين للتيار المتردد (~)، ولمبة مؤشر، وزر قاطع للحماية من الحمل الزائد، داخل هيكل فولاذي أحمر بمقبض للحمل.",
+      "usesEn": [
+        "Charging 6 V and 12 V lead-acid batteries",
+        "Demonstrating battery charging and how the charging current falls as the battery fills",
+        "Studying rectification (AC to DC) in a practical device",
+        "Teaching battery safety and correct polarity connection"
+      ],
+      "usesAr": [
+        "شحن بطاريات الرصاص الحمضية بجهد 6 و12 فولت",
+        "شرح عملية الشحن وكيف يقل تيار الشحن كلما امتلأت البطارية",
+        "دراسة تقويم التيار (من متردد إلى مستمر) في جهاز عملي",
+        "تعليم السلامة مع البطاريات والتوصيل الصحيح للأقطاب"
+      ],
+      "benefitsEn": [
+        "Students see the charging current directly on the meter",
+        "Simple, robust unit suitable for automotive and electrical workshops",
+        "Built-in overload protection"
+      ],
+      "benefitsAr": [
+        "يرى الطلاب تيار الشحن مباشرة على العداد",
+        "جهاز بسيط ومتين مناسب لورش السيارات والكهرباء",
+        "حماية مدمجة من الحمل الزائد"
+      ],
+      "quantity": 1,
+      "marketPriceOMR": null,
+      "images": [
+        {
+          "url": "/devices/mz6-charger/front-studio.jpg",
+          "width": 1541,
+          "height": 1018
+        },
+        {
+          "url": "/devices/mz6-charger/back-studio.jpg",
+          "width": 1642,
+          "height": 1306
+        }
+      ],
+      "specsAr": [
+        "الموديل: MZ-6 (مكتوب على اللوحة الأمامية بجانب شعار +S)",
+        "العلامة التجارية: غير مكتوبة بوضوح على الجهاز",
+        "النوع: شاحن بطاريات رصاص حمضية",
+        "جهد البطارية: 6 فولت أو 12 فولت (مفتاح اختيار)",
+        "البطارية المناسبة: رصاص حمضية بسعة 20 أمبير·ساعة كحد أدنى",
+        "التغذية: 220 فولت متردد ~ 50 هرتز (T25/E)",
+        "مقياس التيار: عداد تناظري بتدريج حتى 8 أمبير",
+        "أطراف الشحن: موجب (+) أحمر، سالب (−) أسود",
+        "مقابس إضافية: مقبسان أخضران للتيار المتردد (~)، ومقبس معدني دائري",
+        "الحماية: زر قاطع الحمل الزائد (Überlastungsschalter)، ومصهر خلفي T 0.63 A",
+        "الرموز على اللوحة: عزل مزدوج (الفئة II) ومقوّم (دايود)",
+        "تحذير: يُحمى من المطر",
+        "الكتابة على اللوحة: ألماني وفرنسي وإيطالي",
+        "الهيكل: فولاذ مطلي بالأحمر مع فتحات تهوية ومقبض حمل",
+        "ملصق الجرد: 150/19"
+      ],
+      "specsEn": [
+        "Model: MZ-6 (printed on the front panel next to the +S logo)",
+        "Brand: not clearly marked on the unit",
+        "Type: lead-acid battery charger",
+        "Battery voltage: 6 V or 12 V (selector switch)",
+        "Suitable battery: lead-acid, 20 Ah minimum",
+        "Mains: 220 V ~ 50 Hz (T25/E)",
+        "Ammeter: analogue meter scaled up to 8 A",
+        "Charging terminals: positive (+) red, negative (−) black",
+        "Other sockets: two green AC (~) sockets and a round metal socket",
+        "Protection: overload cut-out button (Überlastungsschalter) and rear fuse T 0.63 A",
+        "Panel symbols: double insulation (class II) and rectifier (diode)",
+        "Warning: protect from rain",
+        "Panel text: German, French and Italian",
+        "Case: red painted steel with ventilation slots and carrying handle",
+        "Inventory tag: 150/19"
+      ]
     }
   ]
 }

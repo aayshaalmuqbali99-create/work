@@ -1387,8 +1387,99 @@ const ex4210r: Archetype = {
   ],
 };
 
+/**
+ * MZ-6 6 V / 12 V battery charger — built from photos of the actual unit (front and rear).
+ * The case depth is estimated from the rear photo; nothing inside the case is modelled because it was not photographed.
+ */
+const MW = 2.4, MH = 1.28, MD = 1.95;
+const mzFront = (u: number, v: number, dz = 0): V3 => [(u - 0.5) * MW, (0.5 - v) * MH, MD / 2 + 0.03 + dz];
+const mz6: Archetype = {
+  key: "mz6", en: "MZ-6 6 V / 12 V battery charger", ar: "شاحن بطاريات MZ-6 بجهد 6 / 12 فولت", size: 2.6, basis: "photos",
+  parts: [
+    {
+      id: "front-panel", en: "Front panel", ar: "اللوحة الأمامية",
+      fnEn: "Ammeter, 6 V / 12 V selector, charging terminals, AC sockets, socket, indicator lamp and overload cut-out.",
+      fnAr: "مقياس التيار، ومفتاح اختيار 6 / 12 فولت، وأطراف الشحن، ومقابس التيار المتردد، والمقبس، ولمبة المؤشر، وقاطع الحماية من الحمل الزائد.",
+      meshes: [box([MW, MH, 0.05], [0, 0, MD / 2], C.black), photo("/devices/mz6-charger/tex-front.jpg", [MW, MH], [0, 0, MD / 2 + 0.026], [0, 0, 0])],
+      explode: [0, 0, 1.4],
+    },
+    {
+      id: "ammeter", en: "Charging ammeter (0–8 A)", ar: "مقياس تيار الشحن (0–8 أمبير)",
+      fnEn: "Moving-coil meter showing the charging current flowing into the battery.",
+      fnAr: "عداد بملف متحرك يبيّن تيار الشحن الداخل إلى البطارية.",
+      meshes: [box([0.62, 0.42, 0.04], mzFront(0.755, 0.42, 0.02), "#e8eef2", { glass: true })],
+      explode: [0.4, 0.4, 2.2], parent: "front-panel",
+    },
+    {
+      id: "selector", en: "6 V / 12 V battery voltage selector", ar: "مفتاح اختيار جهد البطارية 6 / 12 فولت",
+      fnEn: "Selects the battery voltage to be charged.",
+      fnAr: "يختار جهد البطارية المراد شحنها.",
+      meshes: [box([0.2, 0.2, 0.06], mzFront(0.535, 0.58, 0.03), "#f4f1e8")],
+      explode: [0, 0.1, 2.4], parent: "front-panel",
+    },
+    {
+      id: "terminals", en: "Charging terminals (+ red / − black)", ar: "أطراف الشحن (+ أحمر / − أسود)",
+      fnEn: "The battery is connected here: red to positive, black to negative.",
+      fnAr: "تُوصل البطارية هنا: الأحمر للموجب والأسود للسالب.",
+      meshes: [cyl(0.08, 0.22, mzFront(0.29, 0.74, 0.11), C.red, "z"), cyl(0.08, 0.22, mzFront(0.385, 0.74, 0.11), C.black, "z")],
+      explode: [-0.2, -0.4, 2.4], parent: "front-panel",
+    },
+    {
+      id: "ac-sockets", en: "AC (~) output sockets", ar: "مقابس الخرج المتردد (~)",
+      fnEn: "Two green sockets marked ~ (alternating current).",
+      fnAr: "مقبسان أخضران عليهما علامة ~ (تيار متردد).",
+      meshes: [cyl(0.05, 0.08, mzFront(0.255, 0.33, 0.04), "#1f9d4c", "z"), cyl(0.05, 0.08, mzFront(0.365, 0.33, 0.04), "#1f9d4c", "z")],
+      explode: [-0.3, 0.4, 2.2], parent: "front-panel",
+    },
+    {
+      id: "socket-lamp", en: "Socket and indicator lamp", ar: "المقبس ولمبة المؤشر",
+      fnEn: "Round metal socket on the left and a red indicator lamp above it.",
+      fnAr: "مقبس معدني دائري على اليسار، ولمبة مؤشر حمراء فوقه.",
+      meshes: [cyl(0.07, 0.1, mzFront(0.115, 0.69, 0.05), C.metal, "z", { metal: 0.8 }), box([0.16, 0.12, 0.04], mzFront(0.11, 0.33, 0.02), "#b3122a", { glass: true })],
+      explode: [-0.7, 0, 2.2], parent: "front-panel",
+    },
+    {
+      id: "overload", en: "Overload cut-out button", ar: "زر قاطع الحماية من الحمل الزائد",
+      fnEn: "Trips when the current is too high; press to reset.",
+      fnAr: "يفصل عند ارتفاع التيار أكثر من اللازم، ويُضغط لإعادة التشغيل.",
+      meshes: [cyl(0.035, 0.08, mzFront(0.745, 0.79, 0.04), C.red, "z")],
+      explode: [0.5, -0.4, 2.2], parent: "front-panel",
+    },
+    {
+      id: "case", en: "Red metal case with carrying handle", ar: "الهيكل المعدني الأحمر ومقبض الحمل",
+      fnEn: "Red painted steel case with ventilation slots and a black strap handle on top.",
+      fnAr: "هيكل فولاذي مطلي بالأحمر مع فتحات تهوية ومقبض شريطي أسود أعلاه.",
+      meshes: [
+        box([MW, 0.04, MD], [0, MH / 2 - 0.02, 0], "#c8452c"),
+        box([0.04, MH, MD], [-MW / 2 + 0.02, 0, 0], "#c8452c"),
+        box([0.04, MH, MD], [MW / 2 - 0.02, 0, 0], "#c8452c"),
+        box([0.3, 0.1, 0.2], [-0.55, MH / 2 + 0.05, 0], C.black),
+        box([0.3, 0.1, 0.2], [0.55, MH / 2 + 0.05, 0], C.black),
+        box([0.9, 0.035, 0.1], [0, MH / 2 + 0.2, 0], C.black),
+        box([0.3, 0.035, 0.1], [-0.52, MH / 2 + 0.13, 0], C.black, { rot: [0, 0, 0.45] }),
+        box([0.3, 0.035, 0.1], [0.52, MH / 2 + 0.13, 0], C.black, { rot: [0, 0, -0.45] }),
+      ],
+      explode: [0, 1.2, 0],
+    },
+    {
+      id: "rear-panel", en: "Rear panel", ar: "اللوحة الخلفية",
+      fnEn: "Ventilation slots, mains cable with strain relief and the T 0.63 A fuse holder.",
+      fnAr: "فتحات تهوية، وكيبل الكهرباء مع مثبّته، وحامل المصهر T 0.63 A.",
+      meshes: [box([MW, MH, 0.04], [0, 0, -MD / 2], C.black), photo("/devices/mz6-charger/tex-back.jpg", [MW, MH], [0, 0, -MD / 2 - 0.021], [0, Math.PI, 0])],
+      explode: [0, 0, -1.4],
+    },
+    {
+      id: "base", en: "Base", ar: "القاعدة",
+      fnEn: "Bottom of the case.",
+      fnAr: "أسفل الهيكل.",
+      meshes: [box([MW - 0.05, 0.04, MD - 0.05], [0, -MH / 2 + 0.02, 0], "#b33d27")],
+      explode: [0, -1.0, 0],
+    },
+  ],
+};
+
 export const archetypes: Record<string, Archetype> = Object.fromEntries(
-  [powerSupply, oscilloscope, benchInstrument, trainingBoard, kl93063, ps1502d, sso603, gordak952a, tgr1040, ex4210r, telephone, networkUnit, solderingStation, solderingGun, microscope, fan, airPurifier, motor, variac, lightbox, multimeter, kitCase].map((a) => [a.key, a]),
+  [powerSupply, oscilloscope, benchInstrument, trainingBoard, kl93063, ps1502d, sso603, gordak952a, tgr1040, ex4210r, mz6, telephone, networkUnit, solderingStation, solderingGun, microscope, fan, airPurifier, motor, variac, lightbox, multimeter, kitCase].map((a) => [a.key, a]),
 );
 
 export function getArchetype(key: string): Archetype | undefined {
