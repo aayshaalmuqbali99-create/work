@@ -1674,8 +1674,109 @@ const fibreTx: Archetype = {
   ],
 };
 
+/**
+ * FEEDBACK BEE 421C capacitors and inductors module — built from photos of the actual unit (panel, rear, side).
+ * Sloped case: heights are estimated from the rear and side photos; nothing inside the case is modelled.
+ */
+const BW = 3.0, BD = 1.99, BHR = 0.87, BHF = 0.35, BY0 = -BHR / 2;
+const BSLOPE = Math.atan((BHR - BHF) / BD), BLEN = Math.hypot(BD, BHR - BHF);
+const beeTop = (u: number, v: number, dy = 0): V3 => [(u - 0.5) * BW, BY0 + BHR + (BHF - BHR) * v + 0.02 + dy, (v - 0.5) * BD];
+const beeProfile: [number, number][] = [[-BD / 2, 0], [BD / 2, 0], [BD / 2, BHF], [-BD / 2, BHR]];
+const bee421c: Archetype = {
+  key: "bee421c", en: "FEEDBACK BEE 421C capacitors and inductors module", ar: "وحدة المكثفات والملفات FEEDBACK BEE 421C", size: 2.4, basis: "photos",
+  parts: [
+    {
+      id: "panel", en: "Circuit panel", ar: "لوحة الدائرة",
+      fnEn: "Sloped front panel with the printed circuit symbols and 4 mm sockets for every component.",
+      fnAr: "اللوحة المائلة وعليها رموز الدائرة المطبوعة ومقابس 4 مم لكل قطعة.",
+      meshes: [
+        box([BW, 0.03, BLEN], [0, BY0 + (BHR + BHF) / 2, 0], "#ece8d4", { rot: [BSLOPE, 0, 0] }),
+        photo("/devices/bee421c/tex-top.jpg", [BW, BLEN], [0, BY0 + (BHR + BHF) / 2 + 0.017, 0], [-Math.PI / 2 + BSLOPE, 0, 0]),
+      ],
+      explode: [0, 1.1, 0.3],
+    },
+    {
+      id: "resistors", en: "Resistors 1 kΩ and 10 kΩ", ar: "المقاومتان 1 كيلو أوم و10 كيلو أوم",
+      fnEn: "Fixed resistors used to build RC and RL circuits.",
+      fnAr: "مقاومات ثابتة تُستخدم لبناء دوائر RC وRL.",
+      meshes: [0.09, 0.2].flatMap((u) => [cyl(0.05, 0.1, beeTop(u, 0.53, 0.05), "#c9c5b6"), cyl(0.05, 0.1, beeTop(u, 0.77, 0.05), "#c9c5b6")]),
+      explode: [-0.6, 1.8, 0.4], parent: "panel",
+    },
+    {
+      id: "capacitors", en: "Capacitors 1 mF (electrolytic), 100 nF and 220 nF", ar: "المكثفات 1 ملي فاراد (كيميائي) و100 و220 نانو فاراد",
+      fnEn: "Store charge; used to study charging and discharging and the time constant.",
+      fnAr: "تخزّن الشحنة، وتُستخدم لدراسة الشحن والتفريغ وثابت الزمن.",
+      meshes: [0.31, 0.43, 0.55].flatMap((u, k) => [cyl(0.05, 0.1, beeTop(u, 0.53, 0.05), k === 0 ? C.red : "#c9c5b6"), cyl(0.05, 0.1, beeTop(u, 0.77, 0.05), "#c9c5b6")]),
+      explode: [0, 1.9, 0.5], parent: "panel",
+    },
+    {
+      id: "inductors", en: "Inductors 20 mH, 700 mH and 1 H", ar: "الملفات 20 ملي هنري و700 ملي هنري و1 هنري",
+      fnEn: "Iron-cored inductors used to study how current builds up and decays in an inductor.",
+      fnAr: "ملفات بقلب حديدي تُستخدم لدراسة كيف يرتفع التيار وينخفض في الملف.",
+      meshes: [0.66, 0.78, 0.9].flatMap((u) => [cyl(0.05, 0.1, beeTop(u, 0.53, 0.05), "#c9c5b6"), cyl(0.05, 0.1, beeTop(u, 0.77, 0.05), "#c9c5b6")]),
+      explode: [0.6, 1.8, 0.4], parent: "panel",
+    },
+    {
+      id: "common", en: "Common rail sockets", ar: "مقابس الخط المشترك (common)",
+      fnEn: "Four black sockets joined together as the common return of the circuits.",
+      fnAr: "أربعة مقابس سوداء موصولة ببعض كخط رجوع مشترك للدوائر.",
+      meshes: [0.25, 0.37, 0.6, 0.72].map((u) => cyl(0.05, 0.1, beeTop(u, 0.88, 0.05), C.black)),
+      explode: [0, 1.6, 0.9], parent: "panel",
+    },
+    {
+      id: "supply", en: "Variable DC supply (zero–max) and power lamp", ar: "مصدر الجهد المستمر المتغير (صفر–أقصى) ولمبة التشغيل",
+      fnEn: "Built-in adjustable DC source with a red output socket; the green lamp shows the module is powered.",
+      fnAr: "مصدر جهد مستمر قابل للضبط مدمج، مع مقبس خرج أحمر؛ واللمبة الخضراء تبيّن أن الوحدة تعمل.",
+      meshes: [cyl(0.11, 0.17, beeTop(0.15, 0.32, 0.085), C.black), cyl(0.05, 0.1, beeTop(0.27, 0.32, 0.05), C.red), cyl(0.04, 0.04, beeTop(0.16, 0.13, 0.02), "#2fae5a")],
+      explode: [-0.6, 1.9, -0.2], parent: "panel",
+    },
+    {
+      id: "switch", en: "Changeover switch", ar: "مفتاح التحويل",
+      fnEn: "Toggle switch that connects the common terminal to one of two sockets — used to charge then discharge a capacitor.",
+      fnAr: "مفتاح قلّاب يوصل الطرف المشترك بأحد مقبسين، ويُستخدم لشحن المكثف ثم تفريغه.",
+      meshes: [box([0.03, 0.14, 0.03], beeTop(0.49, 0.2, 0.07), C.metal, { metal: 0.8 }), ...[[0.41, 0.15], [0.56, 0.15], [0.47, 0.34]].map(([u, v]) => cyl(0.05, 0.1, beeTop(u, v, 0.05), "#c9c5b6"))],
+      explode: [0, 1.9, -0.4], parent: "panel",
+    },
+    {
+      id: "monitor", en: "Current monitor (100 Ω)", ar: "مراقب التيار (100 أوم)",
+      fnEn: "Source and load sockets across a 100 Ω sense resistor; the output gives a voltage proportional to the current, for viewing on an oscilloscope.",
+      fnAr: "مقبسا المصدر والحمل على مقاومة قياس 100 أوم، ويعطي الخرج جهداً يتناسب مع التيار لعرضه على راسم الإشارة.",
+      meshes: [cyl(0.05, 0.1, beeTop(0.63, 0.22, 0.05), "#e8c020"), cyl(0.05, 0.1, beeTop(0.63, 0.36, 0.05), "#e8c020"), cyl(0.05, 0.1, beeTop(0.88, 0.28, 0.05), "#e8c020"), box([0.32, 0.02, 0.26], beeTop(0.76, 0.28, 0.01), "#e4dfc8")],
+      explode: [0.6, 1.9, -0.3], parent: "panel",
+    },
+    {
+      id: "case", en: "Sloped case", ar: "الهيكل المائل",
+      fnEn: "Teal end cheeks and cream front of the sloped desk-top case.",
+      fnAr: "جانبا الهيكل باللون الأزرق المخضر، والواجهة الأمامية بلون كريمي، بشكل مائل يناسب الطاولة.",
+      meshes: [
+        { shape: { kind: "prism", pts: beeProfile, w: 0.05 }, pos: [-BW / 2 + 0.025, BY0, 0], color: "#1f7c84" },
+        { shape: { kind: "prism", pts: beeProfile, w: 0.05 }, pos: [BW / 2 - 0.025, BY0, 0], color: "#1f7c84" },
+        box([BW - 0.1, BHF, 0.03], [0, BY0 + BHF / 2, BD / 2 - 0.015], "#ece8d4"),
+      ],
+      explode: [0, 0, 0],
+    },
+    {
+      id: "rear-panel", en: "Rear panel: ±15 V supply input", ar: "اللوحة الخلفية: دخل التغذية ±15 فولت",
+      fnEn: "Sockets for +15 V (red), 0 V (black) and −15 V (blue) from an external supply; the module needs ±15 V at 40 mA.",
+      fnAr: "مقابس +15 فولت (أحمر) و0 فولت (أسود) و−15 فولت (أزرق) من مصدر خارجي؛ تحتاج الوحدة ±15 فولت بتيار 40 ملي أمبير.",
+      meshes: [box([BW - 0.1, BHR, 0.03], [0, BY0 + BHR / 2, -BD / 2 + 0.015], "#ece8d4"), photo("/devices/bee421c/tex-back.jpg", [BW, BHR], [0, BY0 + BHR / 2, -BD / 2 - 0.002], [0, Math.PI, 0])],
+      explode: [0, 0, -1.3],
+    },
+    {
+      id: "base", en: "Base and feet", ar: "القاعدة والأقدام",
+      fnEn: "Bottom plate with four feet.",
+      fnAr: "اللوح السفلي مع أربع أقدام.",
+      meshes: [
+        box([BW - 0.1, 0.03, BD - 0.05], [0, BY0 + 0.015, 0], "#d8d4c2"),
+        ...[[-1, 1], [1, 1], [-1, -1], [1, -1]].map(([x, z]) => cyl(0.08, 0.06, [x * (BW / 2 - 0.35), BY0 - 0.03, z * (BD / 2 - 0.25)], C.black)),
+      ],
+      explode: [0, -0.9, 0],
+    },
+  ],
+};
+
 export const archetypes: Record<string, Archetype> = Object.fromEntries(
-  [powerSupply, oscilloscope, benchInstrument, trainingBoard, kl93063, ps1502d, sso603, gordak952a, tgr1040, ex4210r, mz6, ps1502a, fibreTx, telephone, networkUnit, solderingStation, solderingGun, microscope, fan, airPurifier, motor, variac, lightbox, multimeter, kitCase].map((a) => [a.key, a]),
+  [powerSupply, oscilloscope, benchInstrument, trainingBoard, kl93063, ps1502d, sso603, gordak952a, tgr1040, ex4210r, mz6, ps1502a, fibreTx, bee421c, telephone, networkUnit, solderingStation, solderingGun, microscope, fan, airPurifier, motor, variac, lightbox, multimeter, kitCase].map((a) => [a.key, a]),
 );
 
 export function getArchetype(key: string): Archetype | undefined {

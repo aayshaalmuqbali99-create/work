@@ -6,7 +6,9 @@ export type Shape =
   | { kind: "torus"; r: number; tube: number; arc?: number }
   | { kind: "sphere"; r: number }
   /** Flat rectangle for real photos: faces up by default; set `rot` to face another way ([0,0,0] = front). */
-  | { kind: "plane"; size: [number, number] };
+  | { kind: "plane"; size: [number, number] }
+  /** Side profile (points as [z, y]) extruded across the width `w` along x — e.g. a sloped instrument case. */
+  | { kind: "prism"; pts: [number, number][]; w: number };
 
 export interface MeshSpec {
   shape: Shape;

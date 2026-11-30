@@ -84,6 +84,18 @@ function PartLabel({ text, selected, locale, position }: { text: string; selecte
 /* Illustrative models (built from simple shapes)                      */
 /* ------------------------------------------------------------------ */
 
+function PrismGeometry({ pts, w }: { pts: [number, number][]; w: number }) {
+  const geo = useMemo(() => {
+    const shape = new THREE.Shape(pts.map(([z, y]) => new THREE.Vector2(z, y)));
+    const g = new THREE.ExtrudeGeometry(shape, { depth: w, bevelEnabled: false });
+    g.translate(0, 0, -w / 2);
+    g.rotateY(-Math.PI / 2); // profile x -> world z, extrusion -> world x
+    return g;
+  }, [pts, w]);
+  useEffect(() => () => geo.dispose(), [geo]);
+  return <primitive object={geo} attach="geometry" />;
+}
+
 function Geometry({ m }: { m: MeshSpec }) {
   const s = m.shape;
   switch (s.kind) {
@@ -97,6 +109,8 @@ function Geometry({ m }: { m: MeshSpec }) {
       return <sphereGeometry args={[s.r, 32, 16]} />;
     case "plane":
       return <planeGeometry args={s.size} />;
+    case "prism":
+      return <PrismGeometry pts={s.pts} w={s.w} />;
   }
 }
 

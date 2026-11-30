@@ -377,6 +377,93 @@
         "Warning on unit: do not position eye directly against the LED opening",
         "Note: the workbook lists the brand as FEEDBACK; the unit is marked ELLMAX Electronics"
       ]
+    },
+    {
+      "id": "2026-11-30-bee421c-photos-specs-3d",
+      "sourceKey": "inventory-v1:23",
+      "slug": "feedback-bee-421c-capacitors-and-inductors-module",
+      "status": "PUBLISHED",
+      "category": "electronics",
+      "archetype": "bee421c",
+      "brand": "FEEDBACK",
+      "model": "BEE 421C",
+      "nameEn": "FEEDBACK BEE 421C Capacitors and Inductors Module",
+      "nameAr": "وحدة المكثفات والملفات FEEDBACK BEE 421C",
+      "descEn": "A teaching module for studying capacitors and inductors in DC circuits. The panel carries 1 kΩ and 10 kΩ resistors, 1 mF, 100 nF and 220 nF capacitors, 20 mH, 700 mH and 1 H inductors, a common rail, a changeover switch, a built-in variable DC supply and a 100 Ω current monitor whose output can be viewed on an oscilloscope. It is powered with ±15 V through the rear panel.",
+      "descAr": "وحدة تعليمية لدراسة المكثفات والملفات في دوائر التيار المستمر. على اللوحة مقاومتان 1 و10 كيلو أوم، ومكثفات 1 ملي فاراد و100 و220 نانو فاراد، وملفات 20 و700 ملي هنري و1 هنري، وخط مشترك، ومفتاح تحويل، ومصدر جهد مستمر متغير مدمج، ومراقب تيار 100 أوم يمكن عرض خرجه على راسم الإشارة. تُغذّى بجهد ±15 فولت من اللوحة الخلفية.",
+      "usesEn": [
+        "Charging and discharging a capacitor through a resistor (RC time constant)",
+        "Current growth and decay in an inductor (RL time constant)",
+        "Viewing current waveforms on an oscilloscope with the current monitor",
+        "Comparing different capacitor and inductor values"
+      ],
+      "usesAr": [
+        "شحن المكثف وتفريغه عبر مقاومة (ثابت الزمن RC)",
+        "ارتفاع التيار وانخفاضه في الملف (ثابت الزمن RL)",
+        "عرض شكل التيار على راسم الإشارة باستخدام مراقب التيار",
+        "المقارنة بين قيم مختلفة للمكثفات والملفات"
+      ],
+      "benefitsEn": [
+        "Circuits are built with plug-in leads, no soldering needed",
+        "Printed symbols make the circuit easy to follow",
+        "Safe low-voltage module for first-year electrical and electronics students"
+      ],
+      "benefitsAr": [
+        "تُبنى الدوائر بأسلاك توصيل دون حاجة للحام",
+        "الرموز المطبوعة تسهّل فهم الدائرة",
+        "وحدة آمنة بجهد منخفض لطلاب السنة الأولى في الكهرباء والإلكترونيات"
+      ],
+      "images": [
+        {
+          "url": "/devices/bee421c/top-studio.jpg",
+          "width": 1697,
+          "height": 1184
+        },
+        {
+          "url": "/devices/bee421c/side-studio.jpg",
+          "width": 1453,
+          "height": 1129
+        },
+        {
+          "url": "/devices/bee421c/back-studio.jpg",
+          "width": 2027,
+          "height": 795
+        }
+      ],
+      "specsAr": [
+        "الشركة المصنّعة: FEEDBACK",
+        "الموديل: BEE 421C — Capacitors and Inductors",
+        "المقاومات: 1 كيلو أوم (1K0)، و10 كيلو أوم",
+        "المكثفات: 1 ملي فاراد (كيميائي بقطبية + / −)، و100 نانو فاراد، و220 نانو فاراد",
+        "الملفات: 20 ملي هنري، و700 ملي هنري، و1 هنري (بقلب حديدي)",
+        "مصدر جهد مستمر متغير: مقبض من zero إلى max مع مقبس خرج أحمر",
+        "مراقب التيار: مقاومة 100 أوم بين source وload، مع مقبس output",
+        "مفتاح تحويل (changeover) بثلاثة مقابس",
+        "الخط المشترك: 4 مقابس سوداء (common)",
+        "لمبة POWER خضراء",
+        "التغذية المطلوبة: +15 فولت بتيار 40 ملي أمبير، و−15 فولت بتيار 40 ملي أمبير",
+        "دخل التغذية في الخلف: +15V (أحمر)، و0V (أسود)، و−15V (أزرق)",
+        "التوصيل: مقابس 4 مم",
+        "الهيكل: مائل، جانبان أزرق مخضر وواجهة كريمية، مع أقدام",
+        "ملاحظة: في الإكسل مكتوب EE421C، والمكتوب على الجهاز BEE 421C"
+      ],
+      "specsEn": [
+        "Manufacturer: FEEDBACK",
+        "Model: BEE 421C — Capacitors and Inductors",
+        "Resistors: 1 kΩ (1K0) and 10 kΩ",
+        "Capacitors: 1 mF (electrolytic, + / − marked), 100 nF and 220 nF",
+        "Inductors: 20 mH, 700 mH and 1 H (iron core)",
+        "Variable DC supply: zero–max knob with red output socket",
+        "Current monitor: 100 Ω between source and load, with output socket",
+        "Changeover switch with three sockets",
+        "Common rail: 4 black sockets",
+        "Green POWER lamp",
+        "Power requirement: +15 V at 40 mA and −15 V at 40 mA",
+        "Rear supply input: +15V (red), 0V (black), −15V (blue)",
+        "Connections: 4 mm sockets",
+        "Case: sloped, teal end cheeks and cream panel, with feet",
+        "Note: the workbook lists EE421C; the unit is marked BEE 421C"
+      ]
     }
   ]
 }
