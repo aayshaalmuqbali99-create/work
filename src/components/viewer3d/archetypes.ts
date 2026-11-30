@@ -1028,7 +1028,7 @@ const ps1502d: Archetype = {
 /**
  * FEEDBACK SSO603 sine square oscillator — built from photos of the actual unit (front, top and rear).
  * Controls sit where they appear on the front photo; the carrying handle doubles as a bench stand.
- * Nothing inside the case is modelled because it was not photographed. (Serial number blurred in photos.)
+ * Nothing inside the case is modelled because it was not photographed.
  */
 const SW = 3.4, SH = 1.1, SD = 2.27;
 const ssFront = (u: number, v: number, dz = 0): V3 => [(u - 0.5) * SW, (0.5 - v) * SH, SD / 2 + 0.03 + dz];
