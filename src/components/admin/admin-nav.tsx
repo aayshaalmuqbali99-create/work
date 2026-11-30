@@ -2,7 +2,7 @@
 
 import { useSearchParams } from "next/navigation";
 import { useTranslations } from "next-intl";
-import { ClipboardCheck, Cpu, History, Inbox, LayoutDashboard, Palette, UserCog, Users } from "lucide-react";
+import { ClipboardCheck, Cpu, History, Inbox, LayoutDashboard, Palette, Sparkles, UserCog, Users } from "lucide-react";
 import { Link, usePathname } from "@/i18n/navigation";
 import { cn } from "@/lib/utils";
 
@@ -10,6 +10,7 @@ const items = [
   { href: "/admin", key: "navDashboard", icon: LayoutDashboard, exact: true },
   { href: "/admin/devices", key: "navDevices", icon: Cpu },
   { href: "/admin/devices?status=REVIEW", key: "navReview", icon: ClipboardCheck },
+  { href: "/admin/new-devices", key: "navNewDevices", icon: Sparkles, adminOnly: true },
   { href: "/admin/requests", key: "navRequests", icon: Inbox },
   { href: "/admin/activity", key: "navActivity", icon: History },
   { href: "/admin/site", key: "navSite", icon: Palette, adminOnly: true },
