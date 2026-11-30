@@ -1025,8 +1025,113 @@ const ps1502d: Archetype = {
   ],
 };
 
+/**
+ * FEEDBACK SSO603 sine square oscillator — built from photos of the actual unit (front, top and rear).
+ * Controls sit where they appear on the front photo; the carrying handle doubles as a bench stand.
+ * Nothing inside the case is modelled because it was not photographed. (Serial number blurred in photos.)
+ */
+const SW = 3.4, SH = 1.1, SD = 2.27;
+const ssFront = (u: number, v: number, dz = 0): V3 => [(u - 0.5) * SW, (0.5 - v) * SH, SD / 2 + 0.03 + dz];
+const sso603: Archetype = {
+  key: "sso603", en: "FEEDBACK SSO603 sine square oscillator", ar: "مذبذب الموجة الجيبية والمربعة FEEDBACK SSO603", size: 3.4, basis: "photos",
+  parts: [
+    {
+      id: "front-panel", en: "Front panel", ar: "اللوحة الأمامية",
+      fnEn: "Holds the frequency range selector, the frequency dial, the amplitude control, the waveform buttons and the outputs.",
+      fnAr: "تحمل مفتاح نطاق التردد، وقرص التردد، ومقبض السعة، وأزرار شكل الموجة، والمخارج.",
+      meshes: [box([SW, SH, 0.06], [0, 0, SD / 2], "#1f6f73"), photo("/devices/sso603/tex-front.jpg", [SW, SH], [0, 0, SD / 2 + 0.031], [0, 0, 0])],
+      explode: [0, 0, 1.4],
+    },
+    {
+      id: "range-selector", en: "Frequency range selector", ar: "مفتاح نطاق التردد",
+      fnEn: "Chooses one of five ranges: 10–100 Hz, 100 Hz–1 kHz, 1–10 kHz, 10–100 kHz or 100 kHz–1 MHz.",
+      fnAr: "يختار أحد خمسة نطاقات: 10–100 هرتز، 100 هرتز–1 كيلوهرتز، 1–10 كيلوهرتز، 10–100 كيلوهرتز، أو 100 كيلوهرتز–1 ميجاهرتز.",
+      meshes: [cyl(0.12, 0.14, ssFront(0.295, 0.42, 0.07), C.black, "z")],
+      explode: [-0.4, 0.4, 2.3], parent: "front-panel",
+    },
+    {
+      id: "frequency-dial", en: "Frequency dial", ar: "قرص ضبط التردد",
+      fnEn: "Sets the frequency within the selected range; the scale is read against the arrow at the top.",
+      fnAr: "يضبط التردد داخل النطاق المختار، وتُقرأ القيمة من التدريج أمام السهم في الأعلى.",
+      meshes: [cyl(0.15, 0.16, ssFront(0.513, 0.6, 0.08), C.black, "z")],
+      explode: [0, 0.5, 2.5], parent: "front-panel",
+    },
+    {
+      id: "amplitude", en: "Output amplitude control (0–15 Vpk-pk)", ar: "مقبض سعة الخرج (0–15 فولت قمة لقمة)",
+      fnEn: "Sets the output level from 0 to 15 volts peak-to-peak.",
+      fnAr: "يضبط مستوى الخرج من 0 إلى 15 فولت قمة لقمة.",
+      meshes: [cyl(0.1, 0.14, ssFront(0.728, 0.44, 0.07), C.black, "z")],
+      explode: [0.4, 0.4, 2.3], parent: "front-panel",
+    },
+    {
+      id: "waveform-buttons", en: "Waveform buttons (sine / square / pulse / TTL)", ar: "أزرار شكل الموجة (جيبية / مربعة / نبضية / TTL)",
+      fnEn: "Push buttons that select the output waveform; the last one routes the signal to the TTL-only socket.",
+      fnAr: "أزرار تختار شكل موجة الخرج، وآخرها يوجّه الإشارة إلى مخرج TTL فقط.",
+      meshes: [0.672, 0.703, 0.738, 0.772].map((u) => box([0.06, 0.13, 0.08], ssFront(u, 0.75, 0.04), C.black)),
+      explode: [0.3, -0.4, 2.3], parent: "front-panel",
+    },
+    {
+      id: "outputs", en: "Output terminals (600 Ω and COM) and sockets", ar: "أطراف الخرج (600 أوم وCOM) والمقابس",
+      fnEn: "The signal is taken from the red 600 Ω terminal and COM (ground); OUTPUT SYNC and TTL-only sockets give auxiliary outputs.",
+      fnAr: "تؤخذ الإشارة من الطرف الأحمر (600 أوم) والطرف المشترك COM (الأرضي)؛ ويعطي مقبسا OUTPUT SYNC وTTL مخرجين إضافيين.",
+      meshes: [
+        cyl(0.055, 0.16, ssFront(0.91, 0.37, 0.08), C.red, "z"),
+        cyl(0.055, 0.16, ssFront(0.91, 0.57, 0.08), C.metal, "z", { metal: 0.8 }),
+        cyl(0.05, 0.06, ssFront(0.295, 0.78, 0.03), "#d8cfb0", "z"),
+        cyl(0.05, 0.06, ssFront(0.895, 0.78, 0.03), "#d8cfb0", "z"),
+      ],
+      explode: [0.8, 0, 2.2], parent: "front-panel",
+    },
+    {
+      id: "power", en: "Power switch and lamp", ar: "مفتاح التشغيل والمصباح",
+      fnEn: "Green push switch turns the oscillator on; the lamp above shows it is powered.",
+      fnAr: "يشغّل الزر الأخضر المذبذب، ويبين المصباح فوقه أن الجهاز يعمل.",
+      meshes: [box([0.1, 0.15, 0.08], ssFront(0.115, 0.76, 0.04), "#2e9e57"), cyl(0.04, 0.05, ssFront(0.115, 0.37, 0.02), "#0f5132", "z")],
+      explode: [-0.8, 0, 2.2], parent: "front-panel",
+    },
+    {
+      id: "case", en: "Case (top cover)", ar: "الهيكل (الغطاء العلوي)",
+      fnEn: "Textured teal metal case with the FEEDBACK badge on top.",
+      fnAr: "هيكل معدني فيروزي محبب، وعليه شعار FEEDBACK من الأعلى.",
+      meshes: [
+        box([SW, 0.05, SD], [0, SH / 2 - 0.025, 0], "#1f6f73", { rough: 0.8 }),
+        box([0.05, SH, SD], [-SW / 2 + 0.025, 0, 0], "#1f6f73", { rough: 0.8 }),
+        box([0.05, SH, SD], [SW / 2 - 0.025, 0, 0], "#1f6f73", { rough: 0.8 }),
+        photo("/devices/sso603/tex-top.jpg", [SW, SD], [0, SH / 2 + 0.002, 0], [-Math.PI / 2, 0, Math.PI]),
+      ],
+      explode: [0, 1.4, 0],
+    },
+    {
+      id: "rear-panel", en: "Rear panel", ar: "اللوحة الخلفية",
+      fnEn: "Carries the maker's label (made in England), the power cord, and a note that the internal voltage selector is set to 200–250 V.",
+      fnAr: "تحمل ملصق الشركة المصنّعة (صُنع في إنجلترا)، وسلك الكهرباء، وملاحظة بأن مفتاح الجهد الداخلي مضبوط على 200–250 فولت.",
+      meshes: [box([SW, SH, 0.04], [0, 0, -SD / 2], "#e6dfcb"), photo("/devices/sso603/tex-back.jpg", [SW, SH], [0, 0, -SD / 2 - 0.021], [0, Math.PI, 0])],
+      explode: [0, 0, -1.4],
+    },
+    {
+      id: "handle", en: "Carrying handle / stand", ar: "مقبض الحمل / الحامل",
+      fnEn: "Pivots at the sides; swung under the front it tilts the instrument up for easier reading on the bench.",
+      fnAr: "يدور من الجانبين؛ وعند وضعه تحت الواجهة يرفع الجهاز بزاوية لتسهيل القراءة على الطاولة.",
+      meshes: [
+        box([SW + 0.32, 0.09, 0.09], [0, -0.800, 1.885], C.black),
+        box([0.09, 0.09, 2.048], [-1.820, -0.400, 0.943], C.black, { rot: [0.401, 0, 0] }),
+        box([0.09, 0.09, 2.048], [1.820, -0.400, 0.943], C.black, { rot: [0.401, 0, 0] }),
+        cyl(0.12, 0.08, [-1.820, 0, 0], C.black, "x"), cyl(0.12, 0.08, [1.820, 0, 0], C.black, "x"),
+      ],
+      explode: [0, -0.9, 0.9],
+    },
+    {
+      id: "base", en: "Base", ar: "القاعدة",
+      fnEn: "Bottom of the case.",
+      fnAr: "أسفل الهيكل.",
+      meshes: [box([SW - 0.05, 0.04, SD - 0.05], [0, -SH / 2 + 0.02, 0], "#1a5c60")],
+      explode: [0, -1.3, -0.3],
+    },
+  ],
+};
+
 export const archetypes: Record<string, Archetype> = Object.fromEntries(
-  [powerSupply, oscilloscope, benchInstrument, trainingBoard, kl93063, ps1502d, telephone, networkUnit, solderingStation, solderingGun, microscope, fan, airPurifier, motor, variac, lightbox, multimeter, kitCase].map((a) => [a.key, a]),
+  [powerSupply, oscilloscope, benchInstrument, trainingBoard, kl93063, ps1502d, sso603, telephone, networkUnit, solderingStation, solderingGun, microscope, fan, airPurifier, motor, variac, lightbox, multimeter, kitCase].map((a) => [a.key, a]),
 );
 
 export function getArchetype(key: string): Archetype | undefined {

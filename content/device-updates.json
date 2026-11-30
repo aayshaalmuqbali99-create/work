@@ -63,6 +63,69 @@
       "id": "2026-11-30-ps-1502d-3d",
       "sourceKey": "inventory-v1:45",
       "archetype": "ps-1502d"
+    },
+    {
+      "id": "2026-11-30-sso603-photos-specs-3d",
+      "sourceKey": "inventory-v1:19",
+      "archetype": "sso603",
+      "brand": "FEEDBACK",
+      "model": "SSO603",
+      "nameEn": "FEEDBACK Sine Square Oscillator SSO603",
+      "nameAr": "مذبذب الموجة الجيبية والمربعة SSO603 من FEEDBACK",
+      "images": [
+        {
+          "url": "/devices/sso603/front.jpg",
+          "width": 1400,
+          "height": 1050
+        },
+        {
+          "url": "/devices/sso603/angle.jpg",
+          "width": 1050,
+          "height": 1400
+        },
+        {
+          "url": "/devices/sso603/top.jpg",
+          "width": 1400,
+          "height": 1050
+        },
+        {
+          "url": "/devices/sso603/back.jpg",
+          "width": 1400,
+          "height": 1050
+        }
+      ],
+      "specsAr": [
+        "العلامة التجارية: FEEDBACK",
+        "الموديل: SSO603",
+        "النوع: مذبذب موجة جيبية ومربعة (Sine Square Oscillator)",
+        "نطاقات التردد: 10–100 هرتز، 100 هرتز–1 كيلوهرتز، 1–10 كيلوهرتز، 10–100 كيلوهرتز، 100 كيلوهرتز–1 ميجاهرتز",
+        "ضبط التردد: مفتاح النطاق + قرص تردد مدرّج",
+        "أشكال الموجة: جيبية، مربعة، نبضية، ومخرج TTL فقط",
+        "سعة الخرج: قابلة للضبط من 0 إلى 15 فولت قمة لقمة (Vpk-pk)",
+        "معاوقة الخرج: 600 أوم",
+        "أطراف الخرج: طرف الخرج الأحمر والطرف المشترك COM (أرضي)",
+        "مخارج إضافية: OUTPUT SYNC ومخرج TTL",
+        "التشغيل: زر POWER أخضر مع مصباح بيان",
+        "التغذية: مفتاح جهد داخلي مضبوط من المصنع على 200–250 فولت",
+        "الحمل: مقبض يُستخدم أيضاً كحامل لإمالة الجهاز",
+        "بلد الصنع: إنجلترا"
+      ],
+      "specsEn": [
+        "Brand: FEEDBACK",
+        "Model: SSO603",
+        "Type: sine square oscillator",
+        "Frequency ranges: 10–100 Hz, 100 Hz–1 kHz, 1–10 kHz, 10–100 kHz, 100 kHz–1 MHz",
+        "Frequency control: range selector + calibrated dial",
+        "Waveforms: sine, square, pulse, and TTL-only output",
+        "Output amplitude: adjustable 0–15 V peak-to-peak",
+        "Output impedance: 600 Ω",
+        "Output terminals: red output and COM (ground)",
+        "Auxiliary outputs: OUTPUT SYNC and TTL",
+        "Power: green POWER switch with indicator lamp",
+        "Mains: internal voltage selector factory set to 200–250 V",
+        "Carrying: handle that also works as a tilt stand",
+        "Made in: England"
+      ]
     }
   ]
 }

@@ -148,7 +148,7 @@ async function main() {
     const dev = await db.device.findUnique({ where: { sourceKey: u.sourceKey } });
     if (!dev) continue;
     // Each field is optional: only what the update lists is changed.
-    const upd = u as { images?: { url: string; width: number; height: number }[]; brand?: string; model?: string; specsAr?: string[]; specsEn?: string[]; archetype?: string };
+    const upd = u as { images?: { url: string; width: number; height: number }[]; brand?: string; model?: string; nameEn?: string; nameAr?: string; specsAr?: string[]; specsEn?: string[]; archetype?: string };
     await db.$transaction([
       ...(upd.images
         ? [
@@ -161,6 +161,8 @@ async function main() {
         data: {
           ...(upd.brand !== undefined ? { brand: upd.brand } : {}),
           ...(upd.model !== undefined ? { model: upd.model } : {}),
+          ...(upd.nameEn ? { nameEn: upd.nameEn } : {}),
+          ...(upd.nameAr ? { nameAr: upd.nameAr } : {}),
           ...(upd.specsAr ? { specsAr: upd.specsAr } : {}),
           ...(upd.specsEn ? { specsEn: upd.specsEn } : {}),
           ...(upd.archetype ? { archetype: upd.archetype } : {}),
