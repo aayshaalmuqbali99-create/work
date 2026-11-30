@@ -522,7 +522,7 @@
     "specsHelp": "One per line as: Label: value",
     "navNewDevices": "New devices",
     "newDevicesTitle": "Recently added devices",
-    "newDevicesIntro": "Only you (admin) can see this page. It lists devices added outside the workbook and devices updated with real photos.",
+    "newDevicesIntro": "Only you (admin) can see this page. It lists devices that were not in the platform and were added later.",
     "addedOutside": "New devices (not in the workbook)",
     "updatedWithPhotos": "Devices updated with real photos",
     "photosCount": "{n} photos",

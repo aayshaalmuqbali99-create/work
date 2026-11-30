@@ -7,7 +7,7 @@ import { requirePageUser } from "@/features/admin/queries";
 import { archetypes } from "@/components/viewer3d/archetypes";
 import { Card, StatusBadge } from "@/components/admin/ui";
 
-/** Admin-only overview of devices added outside the workbook or updated with real photos. */
+/** Admin-only list of devices that were not in the platform before (added outside the workbook). */
 export default async function NewDevicesPage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
   setRequestLocale(locale);
@@ -15,10 +15,8 @@ export default async function NewDevicesPage({ params }: { params: Promise<{ loc
   if (me.role !== "ADMIN") redirect({ href: "/admin", locale: await getLocale() });
   const t = await getTranslations("Admin");
   const include = { images: { orderBy: { sortOrder: "asc" as const } } };
-  const [added, updated] = await Promise.all([
-    db.device.findMany({ where: { deletedAt: null, sourceItemNos: { isEmpty: true } }, include, orderBy: { createdAt: "desc" } }),
-    db.device.findMany({ where: { deletedAt: null, NOT: { sourceItemNos: { isEmpty: true } }, images: { some: { url: { startsWith: "/devices/" } } } }, include, orderBy: { updatedAt: "desc" } }),
-  ]);
+  // Only devices that were not in the platform before (added outside the workbook).
+  const added = await db.device.findMany({ where: { deletedAt: null, sourceItemNos: { isEmpty: true } }, include, orderBy: { createdAt: "desc" } });
   const fmt = new Intl.DateTimeFormat(locale === "ar" ? "ar-OM-u-nu-latn" : "en-GB", { dateStyle: "medium" });
 
   const List = ({ items }: { items: typeof added }) =>
@@ -59,7 +57,6 @@ export default async function NewDevicesPage({ params }: { params: Promise<{ loc
       <h1 className="text-2xl font-bold text-navy">{t("newDevicesTitle")}</h1>
       <p className="text-sm text-muted">{t("newDevicesIntro")}</p>
       <Card title={`${t("addedOutside")} (${added.length})`}><List items={added} /></Card>
-      <Card title={`${t("updatedWithPhotos")} (${updated.length})`}><List items={updated} /></Card>
     </div>
   );
 }
