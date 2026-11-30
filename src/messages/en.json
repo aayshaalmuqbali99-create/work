@@ -169,13 +169,14 @@
     "about": "About this device",
     "uses": "What it is used for",
     "benefits": "How it helps college students in the lab",
-    "photo": "Inventory photo",
+    "photo": "Device photos",
     "photoNote": "Photo from the inventory workbook (low resolution).",
     "explore3d": "Explore in 3D",
     "explore3dSub": "Rotate, zoom and take the device apart. Click any part to see its name and function.",
     "pricingNotesTitle": "About the prices",
     "related": "Other devices in this category",
-    "currency": "OMR"
+    "currency": "OMR",
+    "specs": "Specifications & details"
   },
   "Viewer": {
     "title": "Interactive 3D viewer",
@@ -515,7 +516,10 @@
     "heroSlidesHelp": "They rotate automatically at the top of the homepage. Use wide, high-resolution photos without text.",
     "addSlide": "Add photo",
     "removeSlide": "Remove",
-    "section_features": "Three highlights"
+    "section_features": "Three highlights",
+    "specsAr": "Specifications (Arabic)",
+    "specsEn": "Specifications (English)",
+    "specsHelp": "One per line as: Label: value"
   },
   "Access": {
     "title": "Private preview",

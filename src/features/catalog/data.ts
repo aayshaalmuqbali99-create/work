@@ -38,7 +38,7 @@ const SYNONYMS: Record<string, string> = {
 
 const include = {
   category: { select: { key: true } },
-  images: { orderBy: { sortOrder: "asc" }, take: 1 },
+  images: { orderBy: { sortOrder: "asc" } },
   models3d: { where: { status: "PUBLISHED", verified: true }, orderBy: { version: "desc" }, take: 1, select: { fileUrl: true, parts: true } },
 } satisfies Prisma.DeviceInclude;
 
@@ -61,10 +61,13 @@ function toDevice(r: Row): Device {
     usesAr: r.usesAr,
     benefitsEn: r.benefitsEn,
     benefitsAr: r.benefitsAr,
+    specsEn: r.specsEn,
+    specsAr: r.specsAr,
     quantity: r.quantity,
     condition: r.condition.toLowerCase() as Condition,
     indicativeNewUnitPriceOMR: r.marketPriceOMR == null ? null : Number(r.marketPriceOMR),
     photo: img ? { src: img.url, width: img.width, height: img.height } : null,
+    gallery: r.images.map((i) => ({ src: i.url, width: i.width, height: i.height })),
     model3d: r.models3d[0] ? { url: r.models3d[0].fileUrl, parts: r.models3d[0].parts as unknown as PartInfo[] } : null,
   };
 }
@@ -76,7 +79,7 @@ const loadPublished = unstable_cache(
     const rows = await db.device.findMany({ where: publishedWhere, include, orderBy: [{ sortOrder: "asc" }, { createdAt: "asc" }] });
     return rows.map(toDevice);
   },
-  ["catalog-published-v2"],
+  ["catalog-published-v3"],
   { tags: [CATALOG_TAG], revalidate: 3600 },
 );
 
@@ -90,6 +93,10 @@ export function localize(d: Device, locale: string): LocalizedDevice {
     desc: ar ? d.descAr : d.descEn,
     uses: ar ? d.usesAr : d.usesEn,
     benefits: ar ? d.benefitsAr : d.benefitsEn,
+    specs: (ar ? d.specsAr : d.specsEn).map((line) => {
+      const i = line.indexOf(":");
+      return i > 0 ? { label: line.slice(0, i).trim(), value: line.slice(i + 1).trim() } : { label: "", value: line.trim() };
+    }),
     searchText: [type?.en, type?.ar, d.archetype ? SYNONYMS[d.archetype] : ""].join(" "),
   };
 }

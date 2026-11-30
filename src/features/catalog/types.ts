@@ -19,11 +19,15 @@ export interface Device {
   usesAr: string[];
   benefitsEn: string[];
   benefitsAr: string[];
+  specsEn: string[];
+  specsAr: string[];
   quantity: number;
   condition: Condition;
   /** Estimated price of a comparable NEW unit — never a selling price. */
   indicativeNewUnitPriceOMR: number | null;
   photo: { src: string; width: number; height: number } | null;
+  /** All photos (first = main photo). */
+  gallery: { src: string; width: number; height: number }[];
   /** Published, verified real 3D model of this device (takes priority over the illustrative archetype). */
   model3d: { url: string; parts: PartInfo[] } | null;
 }
@@ -35,6 +39,8 @@ export interface LocalizedDevice extends Device {
   desc: string;
   uses: string[];
   benefits: string[];
+  /** Localised specification rows (label/value). */
+  specs: { label: string; value: string }[];
   /** Device-type names and synonyms used by search. */
   searchText: string;
 }

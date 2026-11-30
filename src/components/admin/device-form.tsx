@@ -25,6 +25,8 @@ export interface DeviceFormValues {
   usesAr: string[];
   benefitsEn: string[];
   benefitsAr: string[];
+  specsEn: string[];
+  specsAr: string[];
 }
 
 export function DeviceForm({
@@ -137,6 +139,12 @@ export function DeviceForm({
           </Field>
           <Field label={t("benefitsEn")} htmlFor="benefitsEn" help={t("onePerLine")} error={err("benefitsEn")}>
             <textarea id="benefitsEn" name="benefitsEn" rows={3} defaultValue={values.benefitsEn.join("\n")} dir="ltr" lang="en" className={inputCls} {...inv("benefitsEn")} />
+          </Field>
+          <Field label={t("specsAr")} htmlFor="specsAr" help={t("specsHelp")} error={err("specsAr")}>
+            <textarea id="specsAr" name="specsAr" rows={5} defaultValue={values.specsAr.join("\n")} dir="rtl" lang="ar" className={inputCls} {...inv("specsAr")} />
+          </Field>
+          <Field label={t("specsEn")} htmlFor="specsEn" help={t("specsHelp")} error={err("specsEn")}>
+            <textarea id="specsEn" name="specsEn" rows={5} defaultValue={values.specsEn.join("\n")} dir="ltr" lang="en" className={inputCls} {...inv("specsEn")} />
           </Field>
         </div>
       </Card>

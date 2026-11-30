@@ -36,6 +36,8 @@ export const deviceSchema = z.object({
   usesAr: lines,
   benefitsEn: lines,
   benefitsAr: lines,
+  specsEn: lines,
+  specsAr: lines,
 });
 
 export type DeviceInput = z.infer<typeof deviceSchema>;

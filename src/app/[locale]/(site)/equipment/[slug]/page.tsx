@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import { notFound } from "next/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Activity, ArrowLeft, CheckCircle2, Cpu, FlaskConical, GraduationCap, Info, Share2, ShoppingCart } from "lucide-react";
@@ -7,6 +6,7 @@ import { Link } from "@/i18n/navigation";
 import { formatOMR, getDevice, getDevices, pricingNotes } from "@/features/catalog/data";
 import { ViewerLoader } from "@/components/viewer3d/viewer-loader";
 import { DeviceCard } from "@/components/equipment/device-card";
+import { DeviceGallery } from "@/components/equipment/device-gallery";
 
 export const dynamic = "force-dynamic";
 
@@ -108,9 +108,9 @@ export default async function DevicePage({ params }: { params: Promise<{ locale:
         </div>
 
         <div className="mt-8 grid gap-5 2xl:grid-cols-[220px_minmax(0,1fr)]">
-          {d.photo && (
+          {d.gallery.length > 0 && (
             <figure className="flex min-w-0 flex-col items-center gap-3 rounded-2xl border border-white/10 bg-white/[0.04] p-4">
-              <Image src={d.photo.src} alt={d.name} width={d.photo.width} height={d.photo.height} className="max-h-56 w-auto rounded-lg object-contain shadow-lg" />
+              <DeviceGallery photos={d.gallery} alt={d.name} dark />
               <figcaption className="rounded-full border border-white/20 px-3 py-1 text-xs text-white/80">{t("photo")}</figcaption>
             </figure>
           )}
@@ -146,11 +146,19 @@ export default async function DevicePage({ params }: { params: Promise<{ locale:
           </section>)}
         </div>
         <aside className="space-y-4">
-          {d.photo && (<figure className="rounded-card border border-line bg-surface p-4">
-            <figcaption className="mb-3 text-sm font-semibold text-navy">{t("photo")}</figcaption>
-            <Image src={d.photo.src} alt={d.name} width={d.photo.width} height={d.photo.height} className="mx-auto max-h-56 w-auto rounded-md object-contain" />
-            <p className="mt-3 text-xs text-muted">{t("photoNote")}</p>
-          </figure>)}
+          {d.specs.length > 0 && (
+            <section className="rounded-card border border-line bg-surface">
+              <h2 className="border-b border-line p-3 text-sm font-semibold text-navy">{t("specs")}</h2>
+              <dl className="divide-y divide-line">
+                {d.specs.map((sp, k) => (
+                  <div key={k} className="flex justify-between gap-4 p-3 text-sm">
+                    <dt className="text-muted">{sp.label}</dt>
+                    <dd className="text-end font-medium text-navy">{sp.value}</dd>
+                  </div>
+                ))}
+              </dl>
+            </section>
+          )}
           <dl className="divide-y divide-line rounded-card border border-line bg-surface">
             {facts.map((f) => (
               <div key={f.label} className="flex justify-between gap-4 p-3 text-sm">

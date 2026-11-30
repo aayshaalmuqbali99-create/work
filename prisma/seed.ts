@@ -11,6 +11,7 @@ import { hash } from "@node-rs/argon2";
 import curated from "../src/data/equipment.json";
 import inventory from "../src/data/inventory-rows.json";
 import extra from "../content/extra-devices.json";
+import updates from "../content/device-updates.json";
 import { slugify } from "../src/lib/slug";
 
 const db = new PrismaClient();
@@ -141,7 +142,21 @@ async function main() {
     created++;
   }
 
-  // 4) first administrator
+  // 4) one-time updates of existing devices (photos / details provided later by the owner)
+  for (const u of updates.updates) {
+    if (await db.auditLog.findFirst({ where: { entity: "seed", entityId: u.id } })) continue;
+    const dev = await db.device.findUnique({ where: { sourceKey: u.sourceKey } });
+    if (!dev) continue;
+    await db.$transaction([
+      db.deviceImage.deleteMany({ where: { deviceId: dev.id } }),
+      db.deviceImage.createMany({ data: u.images.map((im, k) => ({ deviceId: dev.id, ...im, sortOrder: k })) }),
+      db.device.update({ where: { id: dev.id }, data: { brand: u.brand, model: u.model, specsAr: u.specsAr, specsEn: u.specsEn } }),
+      db.auditLog.create({ data: { action: "seed.update", entity: "seed", entityId: u.id, after: { device: dev.slug } } }),
+    ]);
+    console.log(`Applied update ${u.id} to ${dev.slug}`);
+  }
+
+  // 5) first administrator
   const admins = await db.user.count({ where: { role: "ADMIN" } });
   const { ADMIN_EMAIL, ADMIN_PASSWORD, ADMIN_NAME } = process.env;
   if (admins === 0) {

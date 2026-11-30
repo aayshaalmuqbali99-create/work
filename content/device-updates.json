@@ -1,0 +1,47 @@
+{
+  "_about": "One-time content updates for existing devices, applied by the seed during deploy. Each update runs once (recorded in the audit log under entity 'seed' with its id). Only information visible on the unit, its labels or provided by the owner.",
+  "updates": [
+    {
+      "id": "2026-11-30-ps-1502d-photos-specs",
+      "sourceKey": "inventory-v1:45",
+      "images": [
+        { "url": "/devices/ps-1502d/front.jpg", "width": 1050, "height": 1400 },
+        { "url": "/devices/ps-1502d/top.jpg", "width": 1050, "height": 1400 },
+        { "url": "/devices/ps-1502d/side.jpg", "width": 1400, "height": 1050 },
+        { "url": "/devices/ps-1502d/back.jpg", "width": 1050, "height": 1400 }
+      ],
+      "brand": "DAZHENG",
+      "model": "PS-1502D",
+      "specsAr": [
+        "العلامة التجارية: DAZHENG",
+        "الموديل: PS-1502D",
+        "النوع: مزود طاقة للتيار المستمر (DC Power Supply)",
+        "الشاشات: شاشتان رقميتان في الواجهة",
+        "ضبط الجهد: مقبضان — ضبط تقريبي (COARSE) وضبط دقيق (FINE)",
+        "المؤشرات: مؤشر الجهد الثابت (C.V.)",
+        "أطراف الخرج: موجب (+) أحمر، سالب (−) أسود، وطرف أرضي (GND)",
+        "جهد التغذية: قابل للاختيار 115 فولت (90–120 فولت) أو 230 فولت (100–250 فولت)",
+        "المصهر: 0.5 أمبير 250 فولت، مقاس 5×20 مم (في الخلف)",
+        "ترانزستور القدرة: MJ15003 مثبت على اللوحة الخلفية للتبريد",
+        "التبريد: فتحات تهوية جانبية",
+        "بلد الصنع: الصين",
+        "مفتاح التشغيل: زر POWER (تشغيل/إيقاف)"
+      ],
+      "specsEn": [
+        "Brand: DAZHENG",
+        "Model: PS-1502D",
+        "Type: DC power supply",
+        "Displays: two digital displays on the front",
+        "Voltage adjustment: two knobs — COARSE and FINE",
+        "Indicators: constant-voltage (C.V.) indicator",
+        "Output terminals: positive (+) red, negative (−) black, and GND",
+        "Mains input: selectable 115 V (90–120 V) or 230 V (100–250 V)",
+        "Fuse: 0.5 A 250 V, 5×20 mm (rear panel)",
+        "Power transistor: MJ15003 mounted on the rear panel for cooling",
+        "Cooling: side ventilation slots",
+        "Made in: China",
+        "Power switch: POWER push button (ON/OFF)"
+      ]
+    }
+  ]
+}

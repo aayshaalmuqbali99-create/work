@@ -52,7 +52,7 @@ export default async function EditDevicePage({ params }: { params: Promise<{ loc
             id: d.id, nameEn: d.nameEn, nameAr: d.nameAr, brand: d.brand ?? "", model: d.model ?? "", slug: d.slug,
             categoryKey: d.category?.key ?? "", archetype: d.archetype ?? "", condition: d.condition, quantity: d.quantity,
             marketPrice: d.marketPriceOMR == null ? "" : String(Number(d.marketPriceOMR)),
-            descEn: d.descEn, descAr: d.descAr, usesEn: d.usesEn, usesAr: d.usesAr, benefitsEn: d.benefitsEn, benefitsAr: d.benefitsAr,
+            descEn: d.descEn, descAr: d.descAr, usesEn: d.usesEn, usesAr: d.usesAr, benefitsEn: d.benefitsEn, benefitsAr: d.benefitsAr, specsEn: d.specsEn, specsAr: d.specsAr,
           }}
           {...opts}
         />

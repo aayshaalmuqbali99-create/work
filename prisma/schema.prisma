@@ -124,6 +124,9 @@ model Device {
   usesAr     String[]
   benefitsEn String[]
   benefitsAr String[]
+  /// Technical details, one "Label: value" per entry (only what is known from the unit, its label or documents).
+  specsEn    String[]        @default([])
+  specsAr    String[]        @default([])
   condition  DeviceCondition @default(UNVERIFIED)
   /// Current stock. Every change is recorded in InventoryTransaction.
   quantity   Int             @default(0)

@@ -13,7 +13,7 @@ import { CATALOG_TAG } from "@/features/catalog/data";
 import inventory from "@/data/inventory-rows.json";
 import { deviceSchema, fieldErrors, type FormState } from "./schemas";
 
-const FIELDS = ["nameEn", "nameAr", "brand", "model", "slug", "archetype", "condition", "quantity", "marketPriceOMR", "descEn", "descAr", "usesEn", "usesAr", "benefitsEn", "benefitsAr", "categoryId"] as const;
+const FIELDS = ["nameEn", "nameAr", "brand", "model", "slug", "archetype", "condition", "quantity", "marketPriceOMR", "descEn", "descAr", "usesEn", "usesAr", "benefitsEn", "benefitsAr", "specsEn", "specsAr", "categoryId"] as const;
 
 function readForm(form: FormData) {
   const get = (k: string) => (form.get(k) ?? "") as string;
@@ -23,6 +23,7 @@ function readForm(form: FormData) {
     quantity: get("quantity"), quantityReason: get("quantityReason"), marketPrice: get("marketPrice"),
     descEn: get("descEn"), descAr: get("descAr"), usesEn: get("usesEn"), usesAr: get("usesAr"),
     benefitsEn: get("benefitsEn"), benefitsAr: get("benefitsAr"),
+    specsEn: get("specsEn"), specsAr: get("specsAr"),
   });
 }
 
@@ -64,6 +65,7 @@ export async function saveDeviceAction(_prev: FormState, form: FormData): Promis
     archetype: v.archetype || null, condition: v.condition,
     marketPriceOMR: v.marketPrice == null ? null : new Prisma.Decimal(v.marketPrice),
     descEn: v.descEn, descAr: v.descAr, usesEn: v.usesEn, usesAr: v.usesAr, benefitsEn: v.benefitsEn, benefitsAr: v.benefitsAr,
+    specsEn: v.specsEn, specsAr: v.specsAr,
     categoryId: category?.id ?? null,
   };
 
