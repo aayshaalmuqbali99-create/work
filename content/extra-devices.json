@@ -13,15 +13,129 @@
       "nameAr": "وحدة تدريب مرسل FM طراز KL-93063 من K&H",
       "descEn": "A training module for the FM transmitter circuit. The front panel shows the full circuit diagram with test points: crystal oscillator, buffer/doubler, RF amplifier, audio input with modulation, reference oscillator and a frequency-tachometer meter, with an antenna (BNC) output and a built-in loudspeaker. The circuit board is visible through the clear acrylic case.",
       "descAr": "وحدة تدريبية لدائرة مرسل FM. تعرض اللوحة الأمامية مخطط الدائرة كاملاً مع نقاط الاختبار: المذبذب البلوري، ومرحلة العزل/المضاعفة، ومكبر الترددات الراديوية، ومدخل الصوت مع التضمين، والمذبذب المرجعي، ومؤشر قياس التردد، مع خرج للهوائي (BNC) وسماعة مدمجة. واللوحة الإلكترونية ظاهرة من خلال الصندوق الأكريليك الشفاف.",
-      "usesEn": ["Studying how an FM transmitter works stage by stage", "Measuring signals at test points with an oscilloscope", "Frequency modulation (FM) experiments with an audio input", "Adjusting transmitter frequency and modulation level"],
-      "usesAr": ["دراسة طريقة عمل مرسل FM مرحلة بمرحلة", "قياس الإشارات عند نقاط الاختبار براسم الإشارة", "تجارب التضمين الترددي (FM) باستخدام مدخل الصوت", "ضبط تردد المرسل ومستوى التضمين"],
-      "benefitsEn": ["Turns radio-communication theory into visible, measurable stages", "Clear acrylic case lets students see the real circuit behind the diagram", "Directly supports telecommunications and electronics courses"],
-      "benefitsAr": ["يحوّل نظرية الاتصالات اللاسلكية إلى مراحل مرئية وقابلة للقياس", "الصندوق الشفاف يتيح للطالب رؤية الدائرة الحقيقية خلف المخطط", "يدعم مباشرة مقررات الاتصالات والإلكترونيات"],
+      "usesEn": [
+        "Studying how an FM transmitter works stage by stage",
+        "Measuring signals at test points with an oscilloscope",
+        "Frequency modulation (FM) experiments with an audio input",
+        "Adjusting transmitter frequency and modulation level"
+      ],
+      "usesAr": [
+        "دراسة طريقة عمل مرسل FM مرحلة بمرحلة",
+        "قياس الإشارات عند نقاط الاختبار براسم الإشارة",
+        "تجارب التضمين الترددي (FM) باستخدام مدخل الصوت",
+        "ضبط تردد المرسل ومستوى التضمين"
+      ],
+      "benefitsEn": [
+        "Turns radio-communication theory into visible, measurable stages",
+        "Clear acrylic case lets students see the real circuit behind the diagram",
+        "Directly supports telecommunications and electronics courses"
+      ],
+      "benefitsAr": [
+        "يحوّل نظرية الاتصالات اللاسلكية إلى مراحل مرئية وقابلة للقياس",
+        "الصندوق الشفاف يتيح للطالب رؤية الدائرة الحقيقية خلف المخطط",
+        "يدعم مباشرة مقررات الاتصالات والإلكترونيات"
+      ],
       "quantity": 1,
       "marketPriceOMR": null,
       "images": [
-        { "url": "/devices/kl-93063/photo.jpg", "width": 900, "height": 825 },
-        { "url": "/devices/kl-93063/photo-inside.jpg", "width": 900, "height": 750 }
+        {
+          "url": "/devices/kl-93063/photo.jpg",
+          "width": 900,
+          "height": 825
+        },
+        {
+          "url": "/devices/kl-93063/photo-inside.jpg",
+          "width": 900,
+          "height": 750
+        }
+      ]
+    },
+    {
+      "sourceKey": "manual:gordak-952a",
+      "slug": "gordak-952a-smd-rework-soldering-station",
+      "status": "PUBLISHED",
+      "category": "soldering",
+      "archetype": "gordak-952a",
+      "brand": "GORDAK",
+      "model": "952-A",
+      "nameEn": "GORDAK 952-A SMD Rework Soldering Station",
+      "nameAr": "محطة لحام وإعادة عمل للقطع السطحية GORDAK 952-A",
+      "descEn": "An SMD rework station with a hot-air handpiece (adjustable AIR and HEATER) and a separate temperature control with a socket for a soldering iron. Used to remove and fit surface-mount components on circuit boards.",
+      "descAr": "محطة إعادة عمل للمكونات السطحية (SMD) مزودة بمسدس هواء ساخن قابل للضبط (الهواء والتسخين)، ومقبض حرارة منفصل مع مقبس لقلم اللحام. تُستخدم لفك المكونات السطحية وتركيبها على اللوحات الإلكترونية.",
+      "usesEn": [
+        "Removing and fitting surface-mount (SMD) components",
+        "Rework and repair of circuit boards",
+        "Heat-shrink tubing and small heating tasks",
+        "Soldering with a connected soldering iron"
+      ],
+      "usesAr": [
+        "فك المكونات السطحية (SMD) وتركيبها",
+        "إعادة العمل وإصلاح اللوحات الإلكترونية",
+        "تقليص الأنابيب الحرارية وأعمال التسخين الصغيرة",
+        "اللحام باستخدام قلم لحام موصول بالمحطة"
+      ],
+      "benefitsEn": [
+        "Teaches professional SMD repair techniques",
+        "Shows how air flow and heat together control a rework job",
+        "Directly useful for electronics maintenance courses"
+      ],
+      "benefitsAr": [
+        "يعلّم تقنيات احترافية لإصلاح المكونات السطحية",
+        "يوضح كيف يتحكم تدفق الهواء والحرارة معاً في عملية إعادة العمل",
+        "مفيد مباشرة لمقررات صيانة الإلكترونيات"
+      ],
+      "quantity": 1,
+      "marketPriceOMR": null,
+      "images": [
+        {
+          "url": "/devices/gordak-952a/front.jpg",
+          "width": 1400,
+          "height": 1050
+        },
+        {
+          "url": "/devices/gordak-952a/top.jpg",
+          "width": 1050,
+          "height": 1400
+        },
+        {
+          "url": "/devices/gordak-952a/back.jpg",
+          "width": 1050,
+          "height": 1400
+        }
+      ],
+      "specsAr": [
+        "العلامة التجارية: GORDAK (高迪)",
+        "الموديل على الواجهة: 952-A",
+        "الموديل على الملصق الخلفي: GORDAK 852",
+        "النوع: محطة لحام وإعادة عمل للقطع السطحية (SMD Rework Soldering Station)",
+        "التغذية: تيار متردد 220 فولت – 330 واط",
+        "المصهر: 3 أمبير (في الخلف)",
+        "الهواء الساخن: مقبض AIR (1–7) ومقبض HEATER (1–7) مع مصباحي بيان",
+        "قلم اللحام: مقبض حرارة مدرّج من 200 إلى ما فوق 450 °م مع مقبس خماسي الأطراف",
+        "التشغيل: مفتاحان قلّابان في الواجهة",
+        "الملحقات الظاهرة: مسدس هواء ساخن بفوهة معدنية وخرطوم",
+        "الحمل: مقبض معدني أعلى الجهاز",
+        "حماية: مكتوب على الواجهة ESD SAFE",
+        "القابس: ثلاثي الأطراف",
+        "الشركة المصنّعة: GORDAK Corporation — قوانغدونغ، الصين",
+        "ملصق علوي: شهادة مطابقة (合格证) برقم باركود L0186406-5"
+      ],
+      "specsEn": [
+        "Brand: GORDAK (高迪)",
+        "Model on front: 952-A",
+        "Model on rear label: GORDAK 852",
+        "Type: SMD rework soldering station",
+        "Power: AC 220 V – 330 W",
+        "Fuse: 3 A (rear)",
+        "Hot air: AIR (1–7) and HEATER (1–7) knobs with indicator lamps",
+        "Soldering iron: temperature knob graduated from 200 to over 450 °C, with 5-pin socket",
+        "Switches: two rocker switches on the front",
+        "Visible accessories: hot-air handpiece with metal nozzle and hose",
+        "Carrying: metal handle on top",
+        "Marking: ESD SAFE on the front panel",
+        "Plug: three-pin",
+        "Manufacturer: GORDAK Corporation — Guangdong, China",
+        "Top label: certificate of conformity (合格证), barcode L0186406-5"
       ]
     }
   ]

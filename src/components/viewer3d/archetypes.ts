@@ -1130,8 +1130,92 @@ const sso603: Archetype = {
   ],
 };
 
+/**
+ * GORDAK 952-A SMD rework soldering station — built from photos of the actual unit (front, top and rear).
+ * Nothing inside the case is modelled because it was not photographed.
+ */
+const GW = 2.6, GH = 1.52, GD = 2.72;
+const gdFront = (u: number, v: number, dz = 0): V3 => [(u - 0.5) * GW, (0.5 - v) * GH, GD / 2 + 0.03 + dz];
+const gordak952a: Archetype = {
+  key: "gordak-952a", en: "GORDAK 952-A SMD rework soldering station", ar: "محطة لحام وإعادة عمل GORDAK 952-A", size: 3.3, basis: "photos",
+  parts: [
+    {
+      id: "front-panel", en: "Front panel", ar: "اللوحة الأمامية",
+      fnEn: "Carries the power switches, the AIR and HEATER controls for the hot-air gun, and the temperature control with the soldering-iron socket.",
+      fnAr: "تحمل مفاتيح التشغيل، ومقبضي الهواء (AIR) والتسخين (HEATER) لمسدس الهواء الساخن، ومقبض الحرارة مع مقبس قلم اللحام.",
+      meshes: [box([GW, GH, 0.05], [0, 0, GD / 2], C.black), photo("/devices/gordak-952a/tex-front.jpg", [GW, GH], [0, 0, GD / 2 + 0.026], [0, 0, 0])],
+      explode: [0, 0, 1.4],
+    },
+    {
+      id: "switches", en: "Power switches", ar: "مفاتيح التشغيل",
+      fnEn: "Two rocker switches that switch the station on.",
+      fnAr: "مفتاحان قلّابان لتشغيل المحطة.",
+      meshes: [box([0.12, 0.26, 0.07], gdFront(0.455, 0.36, 0.035), C.black), box([0.12, 0.26, 0.07], gdFront(0.525, 0.36, 0.035), C.black)],
+      explode: [0, 0.5, 2.3], parent: "front-panel",
+    },
+    {
+      id: "air-heater", en: "AIR and HEATER controls (hot air)", ar: "مقبضا الهواء والتسخين (الهواء الساخن)",
+      fnEn: "AIR (1–7) sets the air flow and HEATER (1–7) the heat of the hot-air gun; each has an indicator lamp.",
+      fnAr: "يضبط مقبض AIR (1–7) كمية الهواء، ومقبض HEATER (1–7) حرارة مسدس الهواء الساخن، ولكل منهما مصباح بيان.",
+      meshes: [cyl(0.11, 0.14, gdFront(0.726, 0.3, 0.07), C.black, "z"), cyl(0.11, 0.14, gdFront(0.69, 0.73, 0.07), C.black, "z")],
+      explode: [0.6, 0, 2.3], parent: "front-panel",
+    },
+    {
+      id: "iron-control", en: "Soldering-iron temperature control and socket", ar: "مقبض حرارة قلم اللحام والمقبس",
+      fnEn: "Temperature knob graduated from 200 to over 450 °C, with a 5-pin socket for a soldering iron.",
+      fnAr: "مقبض حرارة مدرّج من 200 إلى ما فوق 450 درجة مئوية، مع مقبس خماسي الأطراف لقلم اللحام.",
+      meshes: [cyl(0.11, 0.14, gdFront(0.43, 0.73, 0.07), C.black, "z"), cyl(0.09, 0.08, gdFront(0.24, 0.73, 0.04), C.metal, "z", { metal: 0.85 })],
+      explode: [-0.4, -0.3, 2.3], parent: "front-panel",
+    },
+    {
+      id: "hot-air-gun", en: "Hot-air handpiece", ar: "مسدس الهواء الساخن",
+      fnEn: "Blows controlled hot air through its metal nozzle to remove and fit surface-mount components; connected by its hose at the front.",
+      fnAr: "ينفث هواءً ساخناً متحكماً به عبر فوهته المعدنية لفك المكونات السطحية وتركيبها، ويتصل بالمحطة عبر خرطومه من الأمام.",
+      meshes: [
+        cyl(0.05, 0.5, gdFront(0.06, 0.75, 0.25), C.black, "z"),
+        cyl(0.05, 1.4, [-GW / 2 + 0.06 - 0.7, -GH / 2 + 0.05, GD / 2 + 0.53], C.black, "x"),
+        cyl(0.14, 0.8, [-GW / 2 - 0.85, -GH / 2 + 0.14, GD / 2 + 0.95], C.black, "z"),
+        cyl(0.09, 0.32, [-GW / 2 - 0.85, -GH / 2 + 0.14, GD / 2 + 1.5], C.metal, "z", { metal: 0.9, rough: 0.2 }),
+      ],
+      explode: [-1.0, 0, 0.9],
+    },
+    {
+      id: "case", en: "Metal case with carrying handle", ar: "الهيكل المعدني ومقبض الحمل",
+      fnEn: "Protects the inside of the station; the handle on top is for carrying.",
+      fnAr: "يحمي الأجزاء الداخلية للمحطة، والمقبض العلوي للحمل.",
+      meshes: [
+        box([GW, 0.04, GD], [0, GH / 2 - 0.02, 0], C.black),
+        box([0.04, GH, GD], [-GW / 2 + 0.02, 0, 0], C.black),
+        box([0.04, GH, GD], [GW / 2 - 0.02, 0, 0], C.black),
+        photo("/devices/gordak-952a/tex-top.jpg", [GW, GD], [0, GH / 2 + 0.002, 0], [-Math.PI / 2, 0, Math.PI]),
+        box([0.08, 0.08, 1.3], [-0.12, GH / 2 + 0.32, -0.05], C.black),
+        box([0.08, 0.32, 0.08], [-0.12, GH / 2 + 0.16, 0.57], C.black),
+        box([0.08, 0.32, 0.08], [-0.12, GH / 2 + 0.16, -0.67], C.black),
+      ],
+      explode: [0, 1.4, 0],
+    },
+    {
+      id: "rear-panel", en: "Rear panel", ar: "اللوحة الخلفية",
+      fnEn: "Rating label (GORDAK 852, AC 220 V – 330 W, 3 A), fuse holder and power cord.",
+      fnAr: "ملصق البيانات (GORDAK 852، تيار متردد 220 فولت – 330 واط، 3 أمبير)، وحامل المصهر، وسلك الكهرباء.",
+      meshes: [box([GW, GH, 0.04], [0, 0, -GD / 2], C.black), photo("/devices/gordak-952a/tex-back.jpg", [GW, GH], [0, 0, -GD / 2 - 0.021], [0, Math.PI, 0])],
+      explode: [0, 0, -1.4],
+    },
+    {
+      id: "base", en: "Base and feet", ar: "القاعدة والأقدام",
+      fnEn: "Bottom of the case with feet.",
+      fnAr: "أسفل الهيكل مع الأقدام.",
+      meshes: [
+        box([GW - 0.05, 0.04, GD - 0.05], [0, -GH / 2 + 0.02, 0], "#151515"),
+        ...[[-1, 1], [1, 1], [-1, -1], [1, -1]].map(([x, z]) => cyl(0.1, 0.08, [x * (GW / 2 - 0.25), -GH / 2 - 0.04, z * (GD / 2 - 0.25)], C.black)),
+      ],
+      explode: [0, -1.2, 0],
+    },
+  ],
+};
+
 export const archetypes: Record<string, Archetype> = Object.fromEntries(
-  [powerSupply, oscilloscope, benchInstrument, trainingBoard, kl93063, ps1502d, sso603, telephone, networkUnit, solderingStation, solderingGun, microscope, fan, airPurifier, motor, variac, lightbox, multimeter, kitCase].map((a) => [a.key, a]),
+  [powerSupply, oscilloscope, benchInstrument, trainingBoard, kl93063, ps1502d, sso603, gordak952a, telephone, networkUnit, solderingStation, solderingGun, microscope, fan, airPurifier, motor, variac, lightbox, multimeter, kitCase].map((a) => [a.key, a]),
 );
 
 export function getArchetype(key: string): Archetype | undefined {
