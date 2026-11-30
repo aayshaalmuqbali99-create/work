@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import { useTranslations } from "next-intl";
 import { AnimatePresence, motion } from "motion/react";
-import { Bell, ChevronDown, Home, Info, LayoutGrid, LayoutDashboard, LogOut, Menu, PackageOpen, ShoppingCart, User, X, type LucideIcon } from "lucide-react";
+import { Bell, ChevronDown, Home, Info, Sparkles, LayoutGrid, LayoutDashboard, LogOut, Menu, PackageOpen, ShoppingCart, User, X, type LucideIcon } from "lucide-react";
 import { Link, usePathname } from "@/i18n/navigation";
 import { logoutAction } from "@/features/admin/auth-actions";
 import { Logo, type BrandProps } from "./logo";
@@ -14,6 +14,7 @@ import { cn } from "@/lib/utils";
 const ICONS: Record<(typeof primaryNav)[number]["key"], LucideIcon> = {
   home: Home,
   equipment: PackageOpen,
+  new: Sparkles,
   categories: LayoutGrid,
   request: ShoppingCart,
   about: Info,
@@ -46,7 +47,8 @@ export function SiteHeader({ brand, user = null }: { brand?: BrandProps; user?: 
     return () => document.removeEventListener("mousedown", close);
   }, [menu]);
 
-  const isActive = (href: string) => (href === "/" ? pathname === "/" : !href.includes("#") && pathname.startsWith(href));
+  const isActive = (href: string) =>
+    href === "/" ? pathname === "/" : href === "/equipment" ? pathname.startsWith(href) && !pathname.startsWith("/equipment/new") : !href.includes("#") && pathname.startsWith(href);
 
   return (
     <header className={cn("sticky top-0 z-40 border-b bg-surface/95 backdrop-blur-md transition-shadow duration-300", scrolled ? "border-line shadow-sm" : "border-transparent")}>

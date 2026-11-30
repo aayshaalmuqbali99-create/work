@@ -21,7 +21,8 @@
     "notifications": "الطلبات الجديدة",
     "controlPanel": "لوحة التحكم",
     "logout": "تسجيل الخروج",
-    "account": "الحساب"
+    "account": "الحساب",
+    "new": "الجديد"
   },
   "Language": {
     "label": "اللغة",

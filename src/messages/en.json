@@ -21,7 +21,8 @@
     "notifications": "New requests",
     "controlPanel": "Control panel",
     "logout": "Sign out",
-    "account": "Account"
+    "account": "Account",
+    "new": "New"
   },
   "Language": {
     "label": "Language",
