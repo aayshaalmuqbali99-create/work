@@ -39,14 +39,14 @@
       "marketPriceOMR": null,
       "images": [
         {
-          "url": "/devices/kl-93063/photo.jpg",
-          "width": 900,
-          "height": 825
+          "url": "/devices/kl-93063/photo-studio.jpg",
+          "width": 1392,
+          "height": 1212
         },
         {
-          "url": "/devices/kl-93063/photo-inside.jpg",
-          "width": 900,
-          "height": 750
+          "url": "/devices/kl-93063/photo-inside-studio.jpg",
+          "width": 1392,
+          "height": 1239
         }
       ]
     },
@@ -88,19 +88,19 @@
       "marketPriceOMR": null,
       "images": [
         {
-          "url": "/devices/gordak-952a/front.jpg",
-          "width": 1400,
-          "height": 1050
+          "url": "/devices/gordak-952a/front-studio.jpg",
+          "width": 2328,
+          "height": 1337
         },
         {
-          "url": "/devices/gordak-952a/top.jpg",
-          "width": 1050,
-          "height": 1400
+          "url": "/devices/gordak-952a/top-studio.jpg",
+          "width": 1621,
+          "height": 1861
         },
         {
-          "url": "/devices/gordak-952a/back.jpg",
-          "width": 1050,
-          "height": 1400
+          "url": "/devices/gordak-952a/back-studio.jpg",
+          "width": 1647,
+          "height": 1562
         }
       ],
       "specsAr": [

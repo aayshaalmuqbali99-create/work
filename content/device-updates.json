@@ -126,6 +126,95 @@
         "Carrying: handle that also works as a tilt stand",
         "Made in: England"
       ]
+    },
+    {
+      "id": "2026-11-30-ps-1502d-studio-photos",
+      "sourceKey": "inventory-v1:45",
+      "images": [
+        {
+          "url": "/devices/ps-1502d/front-studio.jpg",
+          "width": 1554,
+          "height": 1870
+        },
+        {
+          "url": "/devices/ps-1502d/top-studio.jpg",
+          "width": 1532,
+          "height": 1577
+        },
+        {
+          "url": "/devices/ps-1502d/side-studio.jpg",
+          "width": 1844,
+          "height": 1784
+        },
+        {
+          "url": "/devices/ps-1502d/back-studio.jpg",
+          "width": 1613,
+          "height": 2400
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-sso603-studio-photos",
+      "sourceKey": "inventory-v1:19",
+      "images": [
+        {
+          "url": "/devices/sso603/front-studio.jpg",
+          "width": 2260,
+          "height": 1007
+        },
+        {
+          "url": "/devices/sso603/angle-studio.jpg",
+          "width": 1620,
+          "height": 945
+        },
+        {
+          "url": "/devices/sso603/top-studio.jpg",
+          "width": 1739,
+          "height": 1655
+        },
+        {
+          "url": "/devices/sso603/back-studio.jpg",
+          "width": 2284,
+          "height": 1266
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-gordak-952a-studio-photos",
+      "sourceKey": "manual:gordak-952a",
+      "images": [
+        {
+          "url": "/devices/gordak-952a/front-studio.jpg",
+          "width": 2328,
+          "height": 1337
+        },
+        {
+          "url": "/devices/gordak-952a/top-studio.jpg",
+          "width": 1621,
+          "height": 1861
+        },
+        {
+          "url": "/devices/gordak-952a/back-studio.jpg",
+          "width": 1647,
+          "height": 1562
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-kl-93063-studio-photos",
+      "sourceKey": "manual:kl-93063",
+      "images": [
+        {
+          "url": "/devices/kl-93063/photo-studio.jpg",
+          "width": 1392,
+          "height": 1212
+        },
+        {
+          "url": "/devices/kl-93063/photo-inside-studio.jpg",
+          "width": 1392,
+          "height": 1239
+        }
+      ]
     }
   ]
 }
