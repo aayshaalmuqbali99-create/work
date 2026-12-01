@@ -556,6 +556,87 @@
         "Functions: change bandlocks and codec rates, reset counters and timers, charge battery, debug monitor",
         "Note: the workbook lists 'Assorted Data Communication / Interface Accessories and Cables'; its photo (Photo 14) shows this kit"
       ]
+    },
+    {
+      "id": "2026-12-01-tti-ap04-photos-specs-3d",
+      "sourceKey": "inventory-v1:14",
+      "slug": "tti-ap04-logic-analyser-clock-pod",
+      "status": "PUBLISHED",
+      "category": "electronics",
+      "archetype": "tti-ap04",
+      "brand": "TTi (Thurlby Thandar Instruments)",
+      "model": "AP04 (RS 218-419)",
+      "nameEn": "TTi AP04 High Speed Clock Pod for Logic Analyser (RS 218-419)",
+      "nameAr": "مجس الساعة عالي السرعة TTi AP04 لمحلل المنطق (RS 218-419)",
+      "descEn": "A high-speed clock pod for TTi logic analysers. It buffers the clock and qualifier signals with high input impedance and over-voltage protection and drives them to the analyser over a long ribbon cable. Inputs use a fixed TTL threshold (+1.4 V). Supplied with a colour-coded input lead and the TTi specification sheet.",
+      "descAr": "مجس ساعة عالي السرعة لأجهزة تحليل المنطق من TTi. يستقبل إشارات الساعة والتأهيل بممانعة دخل عالية وحماية من الجهد الزائد، وينقلها إلى المحلل عبر كيبل شريطي طويل. عتبة الدخل ثابتة على مستوى TTL (+1.4 فولت). يأتي معه سلك مداخل ملوّن وورقة مواصفات TTi.",
+      "usesEn": [
+        "Capturing clock signals of digital circuits with a logic analyser",
+        "Synchronous data capture together with AP03 data pods",
+        "Teaching timing analysis of digital and microprocessor systems"
+      ],
+      "usesAr": [
+        "التقاط إشارات الساعة في الدوائر الرقمية بمحلل المنطق",
+        "التقاط البيانات المتزامن مع مجسات البيانات AP03",
+        "تعليم تحليل التوقيت في الأنظمة الرقمية والمعالجات"
+      ],
+      "benefitsEn": [
+        "Protects the analyser inputs from over-voltage",
+        "Clear colour-coded leads make connections easy for students",
+        "Genuine accessory for TTi logic analysers"
+      ],
+      "benefitsAr": [
+        "يحمي مداخل المحلل من الجهد الزائد",
+        "الأسلاك الملوّنة توضّح التوصيل للطلاب",
+        "ملحق أصلي لمحللات المنطق من TTi"
+      ],
+      "images": [
+        {
+          "url": "/devices/tti-ap04/kit-studio.jpg",
+          "width": 2188,
+          "height": 2061
+        },
+        {
+          "url": "/devices/tti-ap04/label-studio.jpg",
+          "width": 1427,
+          "height": 2385
+        },
+        {
+          "url": "/devices/tti-ap04/label-sheet.jpg",
+          "width": 2576,
+          "height": 1932
+        }
+      ],
+      "specsAr": [
+        "الشركة المصنّعة: Thurlby-Thandar Instruments Ltd (TTi)، هنتنغدون، إنجلترا",
+        "الموديل: AP04 Clock Pod — رقم RS: 218-419",
+        "النوع: مجس ساعة عالي السرعة لمحلل المنطق",
+        "عتبة الدخل: TTL ثابتة (+1.4 فولت)",
+        "مدى الدخل: 0 إلى +5.5 فولت",
+        "أقصى جهد زائد: +10 فولت / −5 فولت",
+        "ممانعة الدخل: 100 كيلو أوم مع حوالي 6 بيكو فاراد (حسب ورقة المواصفات)",
+        "المداخل: CLK1 أبيض، CLK2 بنفسجي، CLK3 أخضر، CQ1 رمادي، CQ2 أزرق، CQ3 أصفر، GND أسود وبني، N/C برتقالي وأحمر",
+        "التوصيل: يركب في منفذ CLOCKS في المحلل (مع مجسات البيانات AP03، ولا يُستخدم مع AP03V)",
+        "الملحقات: كيبل شريطي طويل، وسلك مداخل ملوّن من 10 خطوط، وورقة المواصفات",
+        "الرقم التسلسلي: 187869 — رقم الملصق 37522-0160",
+        "بلد الصنع: إنجلترا",
+        "ملاحظة: في الإكسل مكتوب «TTi APCS218-419 Interface Modules»، والرقم 218-419 هو رقم RS للمجس"
+      ],
+      "specsEn": [
+        "Manufacturer: Thurlby-Thandar Instruments Ltd (TTi), Huntingdon, England",
+        "Model: AP04 Clock Pod — RS stock No. 218-419",
+        "Type: high-speed clock pod for logic analyser",
+        "Input threshold: fixed TTL (+1.4 V)",
+        "Input range: 0 to +5.5 V",
+        "Max overload: +10 V / −5 V",
+        "Input impedance: 100 kΩ with approx. 6 pF (per specification sheet)",
+        "Inputs: CLK1 white, CLK2 violet, CLK3 green, CQ1 grey, CQ2 blue, CQ3 yellow, GND black and brown, N/C orange and red",
+        "Connection: plugs into the CLOCKS connector of the analyser (use with AP03 data pods, not AP03V)",
+        "Accessories: long ribbon cable, 10-way colour-coded input lead, specification sheet",
+        "Serial number: 187869 — label No. 37522-0160",
+        "Made in: England",
+        "Note: the workbook lists 'TTi APCS218-419 Interface Modules'; 218-419 is the RS stock number of this pod"
+      ]
     }
   ]
 }

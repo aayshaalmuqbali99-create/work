@@ -1911,8 +1911,53 @@ const kl68007: Archetype = {
   ],
 };
 
+/**
+ * TTi AP04 clock pod (RS 218-419) — built from photos of the actual unit (both faces, cables).
+ * Thickness is estimated; nothing inside the case is modelled because it was not photographed.
+ */
+const APW = 1.0, APL = 2.4, APH = 0.42;
+const ap04: Archetype = {
+  key: "tti-ap04", en: "TTi AP04 logic analyser clock pod", ar: "مجس الساعة TTi AP04 لمحلل المنطق", size: 2.0, basis: "photos",
+  parts: [
+    {
+      id: "pod", en: "Pod case (AP04 label)", ar: "علبة المجس (ملصق AP04)",
+      fnEn: "Textured black metal case holding the high-speed input buffer circuit. The label shows the pin-out of the clock and qualifier inputs.",
+      fnAr: "علبة معدنية سوداء خشنة فيها دائرة تخزين مؤقت سريعة للمداخل، وعلى الملصق ترتيب أطراف مداخل الساعة والتأهيل.",
+      meshes: [
+        box([APW, APH, APL], [0, 0, 0], "#1b1c20", { rough: 0.85 }),
+        photo("/devices/tti-ap04/tex-top.jpg", [APW, APL], [0, APH / 2 + 0.002, 0], [-Math.PI / 2, 0, 0]),
+      ],
+      explode: [0, 0.6, 0],
+    },
+    {
+      id: "base", en: "Underside with serial label", ar: "الوجه السفلي وملصق الرقم التسلسلي",
+      fnEn: "Thurlby-Thandar Instruments label with the serial number, made in England.",
+      fnAr: "ملصق Thurlby-Thandar Instruments مع الرقم التسلسلي، صناعة إنجلترا.",
+      meshes: [photo("/devices/tti-ap04/tex-bottom.jpg", [APW, APL], [0, -APH / 2 - 0.002, 0], [Math.PI / 2, 0, Math.PI])],
+      explode: [0, -0.7, 0],
+    },
+    {
+      id: "ribbon", en: "Ribbon cable to the analyser", ar: "الكيبل الشريطي إلى محلل المنطق",
+      fnEn: "Long flat cable that plugs into the CLOCKS connector of the logic analyser.",
+      fnAr: "كيبل مسطح طويل يركب في منفذ CLOCKS في محلل المنطق.",
+      meshes: [box([0.5, 0.02, 1.6], [0, 0, -APL / 2 - 0.8], "#b9bcc0"), box([0.36, 0.12, 0.14], [0, 0, -APL / 2 - 1.65], C.black)],
+      explode: [0, 0, -0.8],
+    },
+    {
+      id: "leads", en: "Colour-coded input leads", ar: "أسلاك المداخل الملوّنة",
+      fnEn: "Ten-way rainbow lead: CLK1–CLK3 clock inputs, CQ1–CQ3 qualifiers and ground, each ending in a grabber socket.",
+      fnAr: "سلك ملوّن من عشرة خطوط: مداخل الساعة CLK1–CLK3، ومداخل التأهيل CQ1–CQ3، والأرضي، وكل خط ينتهي بمقبس صغير.",
+      meshes: [
+        box([0.32, 0.1, 0.14], [0, 0, APL / 2 + 0.1], C.black),
+        ...["#8b5a2b", "#e8411f", "#f08a1c", "#e8c020", "#2fae5a", "#1e5bd6", "#8a4fc8", "#9aa0a6", "#f2f2ee", "#16171b"].map((c, k) => box([0.03, 0.015, 1.3], [-0.15 + k * 0.033, 0, APL / 2 + 0.8], c)),
+      ],
+      explode: [0, 0, 0.9],
+    },
+  ],
+};
+
 export const archetypes: Record<string, Archetype> = Object.fromEntries(
-  [powerSupply, oscilloscope, benchInstrument, trainingBoard, kl93063, ps1502d, sso603, gordak952a, tgr1040, ex4210r, mz6, ps1502a, fibreTx, bee421c, ufs3Hwk, kl68007, telephone, networkUnit, solderingStation, solderingGun, microscope, fan, airPurifier, motor, variac, lightbox, multimeter, kitCase].map((a) => [a.key, a]),
+  [powerSupply, oscilloscope, benchInstrument, trainingBoard, kl93063, ps1502d, sso603, gordak952a, tgr1040, ex4210r, mz6, ps1502a, fibreTx, bee421c, ufs3Hwk, kl68007, ap04, telephone, networkUnit, solderingStation, solderingGun, microscope, fan, airPurifier, motor, variac, lightbox, multimeter, kitCase].map((a) => [a.key, a]),
 );
 
 export function getArchetype(key: string): Archetype | undefined {
