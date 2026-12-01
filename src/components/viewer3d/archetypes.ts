@@ -2137,8 +2137,59 @@ const kd2000: Archetype = {
   ],
 };
 
+/**
+ * Binocular stereo microscope with WF10X eyepieces — modelled from photos of the actual unit (side, rear, top).
+ * Proportions are estimated from the photos; the prisms and lenses inside were not photographed.
+ */
+const stereoWf10x: Archetype = {
+  key: "stereo-wf10x", en: "Binocular stereo microscope (WF10X)", ar: "مجهر ستيريو بعينيتين (WF10X)", size: 2.4, basis: "photos",
+  parts: [
+    {
+      id: "base", en: "Base with stage clips", ar: "القاعدة ومشابك العيّنة",
+      fnEn: "Heavy white metal base; two spring clips hold the sample in place.",
+      fnAr: "قاعدة معدنية بيضاء ثقيلة، ويثبّت مشبكان نابضيان العيّنة في مكانها.",
+      meshes: [box([1.6, 0.18, 2.1], [0, -1.3, 0], "#ece9df"), ...[-0.35, 0.35].map((x) => box([0.04, 0.02, 0.6], [x, -1.2, 0.35], C.metal, { metal: 0.9, rot: [0, x > 0 ? 0.4 : -0.4, 0] }))],
+      explode: [0, -0.7, 0],
+    },
+    {
+      id: "pillar", en: "Pillar and focus block", ar: "العمود ووحدة الضبط البؤري",
+      fnEn: "The microscope head slides on the chrome pillar; the two large knobs move it up and down to focus, and the star knob locks its height.",
+      fnAr: "يتحرك رأس المجهر على العمود الكروم، ويحرّكه المقبضان الكبيران لأعلى وأسفل للضبط البؤري، ويثبّت المقبض النجمي ارتفاعه.",
+      meshes: [
+        cyl(0.07, 1.6, [0, -0.4, -0.55], "#d7dade", "y", { metal: 0.95, rough: 0.15 }),
+        box([0.34, 0.75, 0.4], [0, -0.35, -0.55], "#ece9df"),
+        cyl(0.17, 0.1, [-0.32, -0.2, -0.55], C.black, "x"), cyl(0.17, 0.1, [0.32, -0.2, -0.55], C.black, "x"),
+        cyl(0.025, 0.55, [0, -0.2, -0.55], C.metal, "x", { metal: 0.9 }),
+        cyl(0.13, 0.08, [0, -0.25, -0.8], C.black, "z"),
+      ],
+      explode: [0, 0, -1.0],
+    },
+    {
+      id: "head", en: "Stereo head (prism housing)", ar: "رأس الستيريو (حاضنة المناشير)",
+      fnEn: "Holds two separate optical paths, one for each eye, giving a 3D view of the sample.",
+      fnAr: "يحمل مسارين بصريين منفصلين، واحد لكل عين، فيعطي صورة مجسّمة للعيّنة.",
+      meshes: [box([0.9, 0.5, 0.6], [0, 0.35, 0], "#e8e5da"), box([0.75, 0.1, 0.9], [0, 0.05, -0.15], "#ece9df")],
+      explode: [0, 0.6, 0.3],
+    },
+    {
+      id: "objectives", en: "Objective lens housings", ar: "حاضنة العدسات الشيئية",
+      fnEn: "Black housing under the head with the objective lenses that face the sample.",
+      fnAr: "الحاضنة السوداء تحت الرأس وفيها العدسات الشيئية المتجهة إلى العيّنة.",
+      meshes: [box([0.5, 0.55, 0.35], [0, -0.25, 0.1], "#202124")],
+      explode: [0, -0.2, 1.0], parent: "head",
+    },
+    {
+      id: "eyepieces", en: "WF10X eyepieces (pair)", ar: "العدستان العينيتان WF10X",
+      fnEn: "Wide-field 10× eyepieces; the left one has dioptre adjustment for each user's eyes.",
+      fnAr: "عدستان عينيتان واسعتا المجال بتكبير 10×، واليسرى قابلة لضبط الديوبتر حسب عين المستخدم.",
+      meshes: [-0.22, 0.22].flatMap((x) => [cyl(0.14, 0.6, [x, 0.9, -0.05], "#1d1e21", "y", { rot: [0, 0, x > 0 ? -0.18 : 0.18] }), cyl(0.16, 0.12, [x * 1.25, 1.25, -0.05], "#151618", "y", { rot: [0, 0, x > 0 ? -0.18 : 0.18] })]),
+      explode: [0, 1.3, 0],
+    },
+  ],
+};
+
 export const archetypes: Record<string, Archetype> = Object.fromEntries(
-  [powerSupply, oscilloscope, benchInstrument, trainingBoard, kl93063, ps1502d, sso603, gordak952a, tgr1040, ex4210r, mz6, ps1502a, fibreTx, bee421c, ufs3Hwk, kl68007, ap04, nokiaTestBox, dt9205, kd2000, telephone, networkUnit, solderingStation, solderingGun, microscope, fan, airPurifier, motor, variac, lightbox, multimeter, kitCase].map((a) => [a.key, a]),
+  [powerSupply, oscilloscope, benchInstrument, trainingBoard, kl93063, ps1502d, sso603, gordak952a, tgr1040, ex4210r, mz6, ps1502a, fibreTx, bee421c, ufs3Hwk, kl68007, ap04, nokiaTestBox, dt9205, kd2000, stereoWf10x, telephone, networkUnit, solderingStation, solderingGun, microscope, fan, airPurifier, motor, variac, lightbox, multimeter, kitCase].map((a) => [a.key, a]),
 );
 
 export function getArchetype(key: string): Archetype | undefined {
