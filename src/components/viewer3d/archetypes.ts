@@ -2078,8 +2078,67 @@ const dt9205: Archetype = {
   ],
 };
 
+/**
+ * KADA KD-2000 ultrasonic cleaner — built from photos of the actual unit (front, open tank, bottom).
+ * Sizes are estimated from the photos; the transducer and circuit inside were not photographed.
+ */
+const UL = 2.4, UW = 1.53, UH = 1.25;
+/** Stadium (rounded-end) solid: a box with two half-cylinder ends. */
+const stadium = (l: number, w: number, h: number, y: number, color: string, extra: Partial<MeshSpec> = {}): MeshSpec[] => [
+  box([l - w, h, w], [0, y, 0], color, extra),
+  cyl(w / 2, h, [-(l - w) / 2, y, 0], color, "y", extra),
+  cyl(w / 2, h, [(l - w) / 2, y, 0], color, "y", extra),
+];
+const kd2000: Archetype = {
+  key: "kada-kd2000", en: "KADA KD-2000 ultrasonic cleaner", ar: "جهاز التنظيف بالموجات فوق الصوتية KADA KD-2000", size: 2.2, basis: "photos",
+  parts: [
+    {
+      id: "body", en: "Housing with control panel", ar: "الهيكل ولوحة التحكم",
+      fnEn: "Cream plastic housing. The KDG panel has a two-digit display and 60 W and 35 W buttons to choose the cleaning power.",
+      fnAr: "هيكل بلاستيكي كريمي. على لوحة KDG شاشة رقمين وزرّا 60 واط و35 واط لاختيار قوة التنظيف.",
+      meshes: [
+        ...stadium(UL, UW, UH, 0, "#efe9dc"),
+        photo("/devices/kada-kd2000/tex-label.jpg", [0.62, 0.39], [0, -0.12, UW / 2 + 0.005], [0, 0, 0]),
+      ],
+      explode: [0, 0, 0],
+    },
+    {
+      id: "tank", en: "Stainless steel tank", ar: "الحوض من الستانلس ستيل",
+      fnEn: "Holds the water or cleaning liquid. The round area in the bottom is where the ultrasonic transducer is fixed underneath.",
+      fnAr: "يحمل الماء أو سائل التنظيف. الدائرة في قاع الحوض هي مكان تثبيت محوّل الموجات فوق الصوتية من تحت.",
+      meshes: [...stadium(UL - 0.14, UW - 0.14, 0.75, UH / 2 - 0.3, "#c7ccd2", { metal: 0.85, rough: 0.25 }), cyl(0.3, 0.02, [0, UH / 2 + 0.08, 0], "#aeb4ba", "y", { metal: 0.9 })],
+      explode: [0, 1.2, 0],
+    },
+    {
+      id: "transducer", en: "Ultrasonic transducer (under the tank)", ar: "محوّل الموجات فوق الصوتية (تحت الحوض)",
+      fnEn: "Vibrates at ultrasonic frequency; tiny bubbles form and collapse in the liquid (cavitation) and lift dirt off parts.",
+      fnAr: "يهتز بتردد فوق صوتي، فتتكوّن فقاعات صغيرة جداً في السائل وتنفجر (التكهف) وتزيل الأوساخ عن القطع.",
+      meshes: [cyl(0.28, 0.25, [0, UH / 2 - 0.82, 0], "#8d9298", "y", { metal: 0.7 })],
+      explode: [0, 0.4, 1.3], parent: "tank",
+    },
+    {
+      id: "lid", en: "Metal lid", ar: "الغطاء المعدني",
+      fnEn: "Covers the tank to keep liquid in and reduce noise.",
+      fnAr: "يغطي الحوض ليمنع تطاير السائل ويقلل الصوت.",
+      meshes: stadium(UL + 0.04, UW + 0.04, 0.06, UH / 2 + 0.03, "#b9bec4", { metal: 0.85, rough: 0.3 }),
+      explode: [0, 2.0, 0],
+    },
+    {
+      id: "base", en: "Base with vents, feet and power cord", ar: "القاعدة وفتحات التهوية والأرجل وكيبل الكهرباء",
+      fnEn: "Underside with ventilation openings, four rubber feet, the maker's label and the mains cord clamp.",
+      fnAr: "الجهة السفلية وفيها فتحات تهوية، وأربع أرجل مطاطية، وملصق الشركة، ومثبت كيبل الكهرباء.",
+      meshes: [
+        photo("/devices/kada-kd2000/tex-bottom.jpg", [UL - 0.5, UW - 0.1], [0, -UH / 2 - 0.003, 0], [Math.PI / 2, 0, 0]),
+        ...[[-1, 1], [1, 1], [-1, -1], [1, -1]].map(([x, z]) => cyl(0.1, 0.08, [x * (UL / 2 - 0.55), -UH / 2 - 0.04, z * (UW / 2 - 0.3)], C.black)),
+        torus(0.3, 0.025, [UL / 2 + 0.3, -UH / 2 + 0.05, 0.3], C.black, [Math.PI / 2, 0, 0]),
+      ],
+      explode: [0, -1.0, 0],
+    },
+  ],
+};
+
 export const archetypes: Record<string, Archetype> = Object.fromEntries(
-  [powerSupply, oscilloscope, benchInstrument, trainingBoard, kl93063, ps1502d, sso603, gordak952a, tgr1040, ex4210r, mz6, ps1502a, fibreTx, bee421c, ufs3Hwk, kl68007, ap04, nokiaTestBox, dt9205, telephone, networkUnit, solderingStation, solderingGun, microscope, fan, airPurifier, motor, variac, lightbox, multimeter, kitCase].map((a) => [a.key, a]),
+  [powerSupply, oscilloscope, benchInstrument, trainingBoard, kl93063, ps1502d, sso603, gordak952a, tgr1040, ex4210r, mz6, ps1502a, fibreTx, bee421c, ufs3Hwk, kl68007, ap04, nokiaTestBox, dt9205, kd2000, telephone, networkUnit, solderingStation, solderingGun, microscope, fan, airPurifier, motor, variac, lightbox, multimeter, kitCase].map((a) => [a.key, a]),
 );
 
 export function getArchetype(key: string): Archetype | undefined {

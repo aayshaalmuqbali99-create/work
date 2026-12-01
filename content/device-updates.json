@@ -723,6 +723,83 @@
         "Accessories: box, test leads, operation manual, yellow holster with stand",
         "CE marked"
       ]
+    },
+    {
+      "id": "2026-12-01-kada-kd2000-photos-specs-3d",
+      "sourceKey": "inventory-v1:1",
+      "slug": "kada-kd2000-ultrasonic-cleaner",
+      "status": "PUBLISHED",
+      "category": "laboratory",
+      "archetype": "kada-kd2000",
+      "brand": "KADA (卡達電器)",
+      "model": "KD-2000",
+      "nameEn": "KADA KD-2000 Mini Ultrasonic Cleaner",
+      "nameAr": "جهاز التنظيف بالموجات فوق الصوتية KADA KD-2000 (صغير)",
+      "descEn": "A small benchtop ultrasonic cleaner with a stainless steel tank and metal lid. Ultrasonic vibration creates tiny bubbles in the liquid that remove dirt, flux and grease from small parts such as circuit boards, phone boards, tools and jewellery. The KDG control panel has a two-digit display and two power buttons (60 W and 35 W). Supplied boxed with its manual.",
+      "descAr": "جهاز تنظيف صغير بالموجات فوق الصوتية بحوض من الستانلس ستيل وغطاء معدني. الاهتزاز فوق الصوتي يكوّن فقاعات صغيرة جداً في السائل تزيل الأوساخ وبقايا اللحام والدهون عن القطع الصغيرة مثل لوحات الدوائر ولوحات الجوالات والأدوات والمجوهرات. لوحة التحكم KDG فيها شاشة رقمين وزرّان للقوة (60 واط و35 واط). يأتي في علبته مع دليل الاستخدام.",
+      "usesEn": [
+        "Cleaning flux and dirt from circuit and phone boards after repair",
+        "Cleaning small tools and parts",
+        "Demonstrating ultrasonic cavitation"
+      ],
+      "usesAr": [
+        "تنظيف بقايا اللحام والأوساخ من لوحات الدوائر والجوالات بعد الصيانة",
+        "تنظيف الأدوات والقطع الصغيرة",
+        "شرح ظاهرة التكهف بالموجات فوق الصوتية"
+      ],
+      "benefitsEn": [
+        "Cleans places a brush cannot reach",
+        "Compact and easy for students to use",
+        "Useful in electronics and phone repair workshops"
+      ],
+      "benefitsAr": [
+        "ينظّف الأماكن التي لا تصل إليها الفرشاة",
+        "صغير وسهل الاستخدام للطلاب",
+        "مفيد في ورش الإلكترونيات وصيانة الجوالات"
+      ],
+      "images": [
+        {
+          "url": "/devices/kada-kd2000/kit-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/kada-kd2000/front-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/kada-kd2000/bottom-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        }
+      ],
+      "specsAr": [
+        "الشركة: 卡達電器 KADA — المصنع على الملصق: 卡达城电子厂",
+        "الموديل: KD-2000 微型 (صغير)",
+        "النوع: جهاز تنظيف بالموجات فوق الصوتية (ULTRASONIC CLEANER)",
+        "لوحة التحكم: KDG مع شاشة رقمين",
+        "أزرار القوة: 60 واط و35 واط",
+        "الحوض: ستانلس ستيل بيضاوي",
+        "الغطاء: معدني",
+        "الهيكل: بلاستيك كريمي مع فتحات تهوية سفلية وأربع أرجل مطاطية",
+        "التغذية: كيبل كهرباء بقابس ذي سنّين",
+        "الملحقات: العلبة، ودليل الاستخدام (صيني)",
+        "ملاحظة: في الإكسل مكتوب «Ultrasonic Cleaner, SUNRED 300A or similar» بدون صورة، وهذا الجهاز الموجود فعلياً KADA KD-2000"
+      ],
+      "specsEn": [
+        "Brand: 卡達電器 KADA — factory on label: 卡达城电子厂",
+        "Model: KD-2000 微型 (mini)",
+        "Type: ULTRASONIC CLEANER",
+        "Control panel: KDG with two-digit display",
+        "Power buttons: 60 W and 35 W",
+        "Tank: oval stainless steel",
+        "Lid: metal",
+        "Housing: cream plastic with vents underneath and four rubber feet",
+        "Power: mains cord with two-pin plug",
+        "Accessories: box and instruction manual (Chinese)",
+        "Note: the workbook lists 'Ultrasonic Cleaner, SUNRED 300A or similar' with no photo; the actual unit is a KADA KD-2000"
+      ]
     }
   ]
 }
