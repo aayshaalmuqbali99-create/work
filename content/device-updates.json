@@ -877,6 +877,92 @@
         "Accessories: box and 4 plastic support pillars",
         "Note: workbook item 54 'Digital Logic / Interface Circuit Training Boards'; its photo shows this board"
       ]
+    },
+    {
+      "id": "2026-12-01-scientech-st2132-photos-specs-3d",
+      "sourceKey": "inventory-v1:30",
+      "slug": "scientech-st2132-mobile-phone-trainer",
+      "archetype": "scientech-st2132",
+      "brand": "Scientech Technologies Pvt. Ltd.",
+      "model": "ST2132",
+      "nameEn": "Scientech ST2132 Mobile Phone Trainer",
+      "nameAr": "جهاز تدريب الجوال Scientech ST2132",
+      "descEn": "A mobile (GSM) phone trainer built around a real phone. The panel shows the phone's block diagram — antenna switch, filters, amplifiers, RF IC (Hagar), audio IC (COBBA), CCONT power IC, VCO, VCTCXO, CPU, flash and SRAM — with test points at every stage. A real LCD, keypad, battery & SIM holder, speaker, microphone and a user-interface board (buzzer, vibrator, LEDs) are mounted on the panel. Five banks of switched faults let the teacher insert faults for troubleshooting practice. Supplied in a black case with lid.",
+      "descAr": "جهاز تدريب على الجوال (GSM) مبني حول جوال حقيقي. تعرض اللوحة المخطط الصندوقي للجوال — مفتاح الهوائي، والمرشحات، والمكبرات، ودائرة الترددات الراديوية (Hagar)، ودائرة الصوت (COBBA)، ودائرة التغذية CCONT، والمذبذبات VCO وVCTCXO، والمعالج، والذاكرة Flash وSRAM — مع نقاط قياس في كل مرحلة. على اللوحة شاشة ولوحة مفاتيح حقيقيتان، وحامل البطارية والشريحة، وسماعة، وميكروفون، ولوحة واجهة المستخدم (صافرة، ومحرك اهتزاز، ولمبات). وفيه خمس مجموعات من مفاتيح الأعطال ليُدخل المدرّس أعطالاً للتدريب على تحديدها. يأتي في حقيبة سوداء بغطاء.",
+      "usesEn": [
+        "Studying how a GSM mobile phone works stage by stage",
+        "Measuring signals and voltages at test points",
+        "Fault finding with switched faults",
+        "Mobile phone repair courses"
+      ],
+      "usesAr": [
+        "دراسة طريقة عمل جوال GSM مرحلة بمرحلة",
+        "قياس الإشارات والجهود عند نقاط القياس",
+        "تحديد الأعطال باستخدام مفاتيح الأعطال",
+        "دورات صيانة الجوالات"
+      ],
+      "benefitsEn": [
+        "Real phone parts students can see and measure",
+        "Teacher-controlled faults for practical exams",
+        "Clear printed diagram links theory to hardware"
+      ],
+      "benefitsAr": [
+        "قطع جوال حقيقية يراها الطلاب ويقيسونها",
+        "أعطال يتحكم بها المدرّس للاختبارات العملية",
+        "المخطط المطبوع يربط النظري بالعملي"
+      ],
+      "images": [
+        {
+          "url": "/devices/scientech-st2132/top-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/scientech-st2132/label-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/scientech-st2132/bottom-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/scientech-st2132/lid-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        }
+      ],
+      "specsAr": [
+        "الشركة المصنّعة: Scientech Technologies Pvt. Ltd. — إندور، الهند (www.scientech.bz)",
+        "الموديل: ST2132 Mobile Phone Trainer",
+        "المراحل على اللوحة: Antenna Switch، وFilter، وAmplifier، وBalance Circuit، وPre-Amp and Buffer، وPower Amplifier، وDirectional Coupler",
+        "الدوائر: RF IC (Hagar)، وAudio IC (COBBA)، وPower Supply CCONT IC، وVCO، وVCTCXO، وCPU، وFlash Memory، وSRAM Memory، وClock Crystal",
+        "نقاط القياس: TP1 إلى TP41، ونقاط الشريحة TP23–TP28",
+        "واجهة الاستخدام: شاشة LCD، ولوحة مفاتيح، وسماعة، وميكروفون، ومنفذ Handsfree، وصافرة، ومحرك اهتزاز، ولمبات L1–L8، وVDR1 وVDR2",
+        "الأعطال: Switched Fault 1 إلى 5 (مفاتيح DIP)",
+        "التحكم: زر POWER (اضغط طويلاً للإيقاف)، وOn/Off Trigger، ومفتاح الشحن، ومفتاح MODE (AC / DC)",
+        "حامل البطارية والشريحة: Battery & SIM Assembly، وBattery Charging IC",
+        "التغذية: 230 فولت، 50 هرتز — المصهر: 2 أمبير",
+        "الرقم التسلسلي: S.no. 0809423",
+        "الحقيبة: حقيبة سوداء بغطاء",
+        "ملاحظة: في الإكسل مكتوب «Scientech ST152»، والمكتوب على الجهاز ST2132"
+      ],
+      "specsEn": [
+        "Manufacturer: Scientech Technologies Pvt. Ltd. — Indore, India (www.scientech.bz)",
+        "Model: ST2132 Mobile Phone Trainer",
+        "Stages on panel: Antenna Switch, Filter, Amplifier, Balance Circuit, Pre-Amp and Buffer, Power Amplifier, Directional Coupler",
+        "Circuits: RF IC (Hagar), Audio IC (COBBA), Power Supply CCONT IC, VCO, VCTCXO, CPU, Flash Memory, SRAM Memory, Clock Crystal",
+        "Test points: TP1 to TP41, SIM test points TP23–TP28",
+        "User interface: LCD, keypad, speaker, MIC, handsfree jack, buzzer, vibrator, LEDs L1–L8, VDR1 and VDR2",
+        "Faults: Switched Fault 1 to 5 (DIP switches)",
+        "Controls: POWER (press long to power off), On/Off trigger, charging switch, MODE (AC / DC)",
+        "Battery & SIM assembly and battery charging IC",
+        "Power: 230 V, 50 Hz — fuse: 2 A",
+        "Serial number: S.no. 0809423",
+        "Case: black carrying case with lid",
+        "Note: the workbook lists 'Scientech ST152'; the unit is marked ST2132"
+      ]
     }
   ]
 }

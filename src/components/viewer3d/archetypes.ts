@@ -2253,8 +2253,121 @@ const eds8806: Archetype = {
   ],
 };
 
+/**
+ * Scientech ST2132 mobile phone trainer — built from straightened photos of the actual unit (panel, side, bottom).
+ * Case height is estimated; the circuits inside were not photographed.
+ */
+const STW = 3.0, STD = 2.14, STH = 0.5;
+const stTop = (u: number, v: number, dy = 0): V3 => [(u - 0.5) * STW, STH / 2 + 0.02 + dy, (v - 0.5) * STD];
+const st2132: Archetype = {
+  key: "scientech-st2132", en: "Scientech ST2132 mobile phone trainer", ar: "جهاز تدريب الجوال Scientech ST2132", size: 2.4, basis: "photos",
+  parts: [
+    {
+      id: "panel", en: "Trainer panel with block diagram", ar: "لوحة التدريب مع المخطط الصندوقي",
+      fnEn: "Printed block diagram of a GSM phone (RF, audio, power, CPU and memory) with test points TP1–TP41 to measure signals at every stage.",
+      fnAr: "مخطط صندوقي مطبوع لجوال GSM (الترددات الراديوية، والصوت، والتغذية، والمعالج، والذاكرة) مع نقاط قياس TP1–TP41 لقياس الإشارات في كل مرحلة.",
+      meshes: [box([STW, 0.03, STD], [0, STH / 2 + 0.005, 0], "#151618"), photo("/devices/scientech-st2132/tex-top.jpg", [STW, STD], [0, STH / 2 + 0.022, 0], [-Math.PI / 2, 0, 0])],
+      explode: [0, 0.8, 0],
+    },
+    {
+      id: "display-keypad", en: "Phone LCD and keypad", ar: "شاشة الجوال ولوحة المفاتيح",
+      fnEn: "Real phone display and 18-key keypad wired to the trainer, so students use it like a working phone.",
+      fnAr: "شاشة جوال حقيقية ولوحة مفاتيح من 18 زراً موصولة بجهاز التدريب، فيستخدمها الطلاب مثل جوال يعمل.",
+      meshes: [box([0.32, 0.06, 0.4], stTop(0.53, 0.58, 0.03), "#9bb27a", { glass: true }), ...Array.from({ length: 15 }, (_, k) => cyl(0.03, 0.05, stTop(0.49 + (k % 3) * 0.04, 0.73 + Math.floor(k / 3) * 0.045, 0.025), "#c9484a"))],
+      explode: [0, 1.4, 0.2], parent: "panel",
+    },
+    {
+      id: "sim", en: "Battery & SIM assembly", ar: "حامل البطارية والشريحة",
+      fnEn: "Original phone battery and SIM card holder, with SIM test points TP23–TP28.",
+      fnAr: "حامل بطارية الجوال الأصلي والشريحة، مع نقاط قياس الشريحة TP23–TP28.",
+      meshes: [box([0.42, 0.08, 0.68], stTop(0.13, 0.72, 0.04), "#d8d8d4")],
+      explode: [-0.8, 1.2, 0.4], parent: "panel",
+    },
+    {
+      id: "ui", en: "User interface circuit under acrylic cover", ar: "دائرة واجهة المستخدم تحت الغطاء الشفاف",
+      fnEn: "Buzzer, vibrator, LEDs L1–L8, LDRs (VDR1, VDR2) and a pot, protected by a clear acrylic cover.",
+      fnAr: "صافرة، ومحرك اهتزاز، ولمبات L1–L8، ومقاومات ضوئية (VDR1 وVDR2)، ومقاومة متغيرة، تحت غطاء أكريليك شفاف.",
+      meshes: [box([0.78, 0.03, 0.6], stTop(0.82, 0.78, 0.2), "#dfe8ee", { glass: true }), box([0.76, 0.02, 0.58], stTop(0.82, 0.78, 0.06), "#1a1a1a"), ...[[-1, -1], [1, -1], [-1, 1], [1, 1]].map(([a, b]) => cyl(0.025, 0.2, stTop(0.82 + a * 0.12, 0.78 + b * 0.13, 0.1), C.metal, "y", { metal: 0.9 }))],
+      explode: [0.8, 1.6, 0.4], parent: "panel",
+    },
+    {
+      id: "faults", en: "Switched fault DIP switches (Fault 1–5)", ar: "مفاتيح الأعطال (Fault 1–5)",
+      fnEn: "The teacher can insert faults with these switches so students practise fault finding.",
+      fnAr: "يستطيع المدرّس إدخال أعطال بهذه المفاتيح ليتدرب الطلاب على تحديد الأعطال.",
+      meshes: [[0.3, 0.73], [0.39, 0.73], [0.43, 0.55], [0.63, 0.8], [0.95, 0.69]].map(([u, v]) => box([0.08, 0.04, 0.12], stTop(u, v, 0.02), "#2b6fd6")),
+      explode: [0, 1.0, 0.9], parent: "panel",
+    },
+    {
+      id: "power", en: "Power and charging controls", ar: "أزرار التشغيل والشحن",
+      fnEn: "Red POWER button (press long to switch off), On/Off trigger, charging switch and AC/DC mode switch.",
+      fnAr: "زر POWER الأحمر (اضغط طويلاً للإيقاف)، ومفتاح On/Off Trigger، ومفتاح الشحن، ومفتاح اختيار AC/DC.",
+      meshes: [cyl(0.06, 0.08, stTop(0.85, 0.05, 0.04), C.red), cyl(0.02, 0.04, stTop(0.8, 0.05, 0.02), C.red), box([0.03, 0.08, 0.03], stTop(0.92, 0.15, 0.04), C.metal, { metal: 0.8 })],
+      explode: [0.6, 1.1, -0.6], parent: "panel",
+    },
+    {
+      id: "case", en: "Case with label", ar: "الهيكل والملصق",
+      fnEn: "Black moulded case with the Scientech ST2132 label on the side.",
+      fnAr: "هيكل أسود مقولب وعلى جانبه ملصق Scientech ST2132.",
+      meshes: [box([STW, STH, STD], [0, 0, 0], "#202124", { rough: 0.8 })],
+      explode: [0, 0, 0],
+    },
+    {
+      id: "base", en: "Bottom with vents and rating label", ar: "القاعدة وفتحات التهوية وملصق البيانات",
+      fnEn: "Ventilation slots, rubber feet, serial number and the 230 V 50 Hz, 2 A fuse label.",
+      fnAr: "فتحات تهوية، وأرجل مطاطية، والرقم التسلسلي، وملصق 230 فولت 50 هرتز ومصهر 2 أمبير.",
+      meshes: [photo("/devices/scientech-st2132/tex-bottom.jpg", [STW, STD], [0, -STH / 2 - 0.003, 0], [Math.PI / 2, 0, Math.PI])],
+      explode: [0, -0.9, 0],
+    },
+  ],
+};
+
+/**
+ * FUKE FK9205X digital multimeter — built from the photo of the actual unit's front.
+ * The back was not photographed; thickness is estimated.
+ */
+const fk9205x: Archetype = {
+  key: "fuke-fk9205x", en: "FUKE FK9205X digital multimeter", ar: "جهاز القياس الرقمي FUKE FK9205X", size: 1.9, basis: "photos",
+  parts: [
+    {
+      id: "front", en: "Front panel", ar: "الواجهة الأمامية",
+      fnEn: "LCD, HOLD and POWER buttons, range dial, transistor and capacitance sockets and the four test lead sockets.",
+      fnAr: "الشاشة، وزرّا HOLD وPOWER، ومفتاح اختيار المدى، ومقبسا الترانزستور والسعة، ومقابس أسلاك القياس الأربعة.",
+      meshes: [box([1.07, 1.96, 0.04], [0, 0, 0.16], "#2a2b2e"), photo("/devices/fuke-fk9205x/tex-front.jpg", [1.07, 1.96], [0, 0, 0.182], [0, 0, 0])],
+      explode: [0, 0, 0.9],
+    },
+    {
+      id: "dial", en: "Range selector dial", ar: "مفتاح اختيار المدى",
+      fnEn: "Chooses DC/AC volts, DC/AC amps, ohms, capacitance, hFE and continuity / diode test.",
+      fnAr: "يختار الجهد والتيار المستمر والمتردد، والمقاومة، والسعة، وhFE، واختبار التوصيل والثنائي.",
+      meshes: [cyl(0.16, 0.06, [0, 0.06, 0.21], "#1a1a1a", "z")],
+      explode: [0, 0.2, 1.5], parent: "front",
+    },
+    {
+      id: "case", en: "Case with yellow holster", ar: "الهيكل مع الغطاء الأصفر",
+      fnEn: "Grey case inside a yellow protective holster.",
+      fnAr: "هيكل رمادي داخل غطاء واقٍ أصفر.",
+      meshes: [box([1.07, 1.96, 0.3], [0, 0, 0], "#f0aa1e", { rough: 0.8 })],
+      explode: [0, 0, 0],
+    },
+    {
+      id: "battery", en: "9 V battery (6F22)", ar: "بطارية 9 فولت (6F22)",
+      fnEn: "Supplied 9 V battery that powers the meter.",
+      fnAr: "بطارية 9 فولت المرفقة لتشغيل الجهاز.",
+      meshes: [box([0.26, 0.48, 0.17], [0, -0.4, -0.05], "#2347b0")],
+      explode: [0, -0.3, -1.0],
+    },
+    {
+      id: "leads", en: "Test leads (red / black)", ar: "أسلاك القياس (أحمر / أسود)",
+      fnEn: "Probe leads with 4 mm plugs.",
+      fnAr: "أسلاك قياس بأطراف 4 مم.",
+      meshes: [cyl(0.035, 0.9, [0.85, -0.2, 0], C.red, "y"), cyl(0.035, 0.9, [1.0, -0.2, 0], C.black, "y")],
+      explode: [0.6, 0, 0],
+    },
+  ],
+};
+
 export const archetypes: Record<string, Archetype> = Object.fromEntries(
-  [powerSupply, oscilloscope, benchInstrument, trainingBoard, kl93063, ps1502d, sso603, gordak952a, tgr1040, ex4210r, mz6, ps1502a, fibreTx, bee421c, ufs3Hwk, kl68007, ap04, nokiaTestBox, dt9205, kd2000, stereoWf10x, eds8806, telephone, networkUnit, solderingStation, solderingGun, microscope, fan, airPurifier, motor, variac, lightbox, multimeter, kitCase].map((a) => [a.key, a]),
+  [powerSupply, oscilloscope, benchInstrument, trainingBoard, kl93063, ps1502d, sso603, gordak952a, tgr1040, ex4210r, mz6, ps1502a, fibreTx, bee421c, ufs3Hwk, kl68007, ap04, nokiaTestBox, dt9205, kd2000, stereoWf10x, eds8806, st2132, fk9205x, telephone, networkUnit, solderingStation, solderingGun, microscope, fan, airPurifier, motor, variac, lightbox, multimeter, kitCase].map((a) => [a.key, a]),
 );
 
 export function getArchetype(key: string): Archetype | undefined {
