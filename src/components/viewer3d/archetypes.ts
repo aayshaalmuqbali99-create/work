@@ -2188,8 +2188,73 @@ const stereoWf10x: Archetype = {
   ],
 };
 
+/**
+ * MICROPORT EDS 8806 I/O training board — built from straightened photos of both sides of the actual board.
+ * Component heights are illustrative.
+ */
+const EW = 3.2, ED = 1.92;
+const edTop = (u: number, v: number, dy = 0): V3 => [(u - 0.5) * EW, 0.04 + dy, (v - 0.5) * ED];
+const eds8806: Archetype = {
+  key: "microport-eds8806", en: "MICROPORT EDS 8806 I/O training board", ar: "لوحة تدريب المداخل والمخارج MICROPORT EDS 8806", size: 2.2, basis: "photos",
+  parts: [
+    {
+      id: "pcb", en: "Printed circuit board", ar: "لوحة الدوائر المطبوعة",
+      fnEn: "Green board carrying the logic ICs; the copper tracks on the underside connect every component.",
+      fnAr: "اللوحة الخضراء التي تحمل الدوائر المتكاملة، والمسارات النحاسية في الوجه السفلي توصل كل القطع.",
+      meshes: [
+        box([EW, 0.05, ED], [0, 0, 0], "#1f6b3a"),
+        photo("/devices/microport-eds8806/tex-top.jpg", [EW, ED], [0, 0.027, 0], [-Math.PI / 2, 0, 0]),
+        photo("/devices/microport-eds8806/tex-bottom.jpg", [EW, ED], [0, -0.027, 0], [Math.PI / 2, 0, Math.PI]),
+      ],
+      explode: [0, 0, 0],
+    },
+    {
+      id: "connector", en: "Ribbon cable connector", ar: "منفذ الكيبل الشريطي",
+      fnEn: "Connects the board to the MICROPORT microcomputer trainer.",
+      fnAr: "يوصل اللوحة بجهاز تدريب الحاسب الدقيق MICROPORT.",
+      meshes: [box([0.12, 0.16, 1.5], [-EW / 2 + 0.02, 0.1, -0.08], "#cfd0cc")],
+      explode: [-0.8, 0.3, 0],
+    },
+    {
+      id: "leds", en: "LEDs LD1–LD8", ar: "اللمبات LD1–LD8",
+      fnEn: "Eight orange LEDs that show the state of an output port (one LED per bit).",
+      fnAr: "ثماني لمبات برتقالية تبيّن حالة منفذ الخرج (لمبة لكل بت).",
+      meshes: Array.from({ length: 8 }, (_, k) => cyl(0.03, 0.08, edTop(0.17 + k * 0.034, 0.21, 0.04), "#f2902a", "y", { emissive: "#7a3a00" })),
+      explode: [0, 0.8, -0.3],
+    },
+    {
+      id: "displays", en: "Two 7-segment displays and LED dot matrix", ar: "شاشتا الأرقام (7 مقاطع) ومصفوفة النقاط",
+      fnEn: "X1 and X2 show two digits; the DOM dot matrix shows patterns or characters.",
+      fnAr: "تعرض X1 وX2 رقمين، وتعرض مصفوفة النقاط DOM أشكالاً أو حروفاً.",
+      meshes: [box([0.22, 0.05, 0.3], edTop(0.71, 0.15, 0.03), "#2a0d0d"), box([0.22, 0.05, 0.3], edTop(0.79, 0.15, 0.03), "#2a0d0d"), box([0.26, 0.05, 0.26], edTop(0.89, 0.15, 0.03), "#b9b3ad")],
+      explode: [0.5, 0.9, -0.4],
+    },
+    {
+      id: "inputs", en: "Input switches: DIP switch, rotary switch and push buttons", ar: "مفاتيح الإدخال: مفتاح DIP والمفتاح الدوار والأزرار",
+      fnEn: "SW3 8-way DIP switch and SW4 rotary switch set input values; SW1 and SW2 are push buttons.",
+      fnAr: "مفتاح DIP ذو 8 مفاتيح (SW3) والمفتاح الدوار (SW4) لإدخال القيم، وSW1 وSW2 زرّا ضغط.",
+      meshes: [box([0.26, 0.05, 0.12], edTop(0.36, 0.64, 0.03), "#2b6fd6"), cyl(0.06, 0.05, edTop(0.49, 0.63, 0.03), C.black), box([0.08, 0.06, 0.08], edTop(0.865, 0.61, 0.03), C.black), box([0.08, 0.06, 0.08], edTop(0.865, 0.72, 0.03), C.black)],
+      explode: [0, 0.8, 0.5],
+    },
+    {
+      id: "ics", en: "Logic ICs (74LS04, 74HC08, 74HC74 and others)", ar: "الدوائر المنطقية (74LS04 و74HC08 و74HC74 وغيرها)",
+      fnEn: "TTL / CMOS chips that decode addresses, latch outputs and buffer inputs.",
+      fnAr: "شرائح TTL وCMOS تفك العناوين وتحفظ المخارج وتعزل المداخل.",
+      meshes: [[0.24, 0.47], [0.3, 0.47], [0.43, 0.47], [0.52, 0.47], [0.67, 0.47], [0.76, 0.47], [0.85, 0.47], [0.24, 0.79], [0.72, 0.73], [0.79, 0.73], [0.46, 0.17], [0.55, 0.17]].map(([u, v]) => box([0.13, 0.05, 0.36], edTop(u, v, 0.03), "#18191b")),
+      explode: [0, 1.3, 0],
+    },
+    {
+      id: "standoffs", en: "Plastic support pillars", ar: "الأعمدة البلاستيكية للتثبيت",
+      fnEn: "Four nylon standoffs that lift the board off the bench.",
+      fnAr: "أربعة أعمدة نايلون ترفع اللوحة عن الطاولة.",
+      meshes: [[-1, -1], [1, -1], [-1, 1], [1, 1]].map(([x, z]) => cyl(0.06, 0.3, [x * (EW / 2 - 0.08), -0.18, z * (ED / 2 - 0.08)], "#e8e1c8")),
+      explode: [0, -0.6, 0],
+    },
+  ],
+};
+
 export const archetypes: Record<string, Archetype> = Object.fromEntries(
-  [powerSupply, oscilloscope, benchInstrument, trainingBoard, kl93063, ps1502d, sso603, gordak952a, tgr1040, ex4210r, mz6, ps1502a, fibreTx, bee421c, ufs3Hwk, kl68007, ap04, nokiaTestBox, dt9205, kd2000, stereoWf10x, telephone, networkUnit, solderingStation, solderingGun, microscope, fan, airPurifier, motor, variac, lightbox, multimeter, kitCase].map((a) => [a.key, a]),
+  [powerSupply, oscilloscope, benchInstrument, trainingBoard, kl93063, ps1502d, sso603, gordak952a, tgr1040, ex4210r, mz6, ps1502a, fibreTx, bee421c, ufs3Hwk, kl68007, ap04, nokiaTestBox, dt9205, kd2000, stereoWf10x, eds8806, telephone, networkUnit, solderingStation, solderingGun, microscope, fan, airPurifier, motor, variac, lightbox, multimeter, kitCase].map((a) => [a.key, a]),
 );
 
 export function getArchetype(key: string): Archetype | undefined {

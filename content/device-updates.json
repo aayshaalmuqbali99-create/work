@@ -800,6 +800,83 @@
         "Accessories: box and instruction manual (Chinese)",
         "Note: the workbook lists 'Ultrasonic Cleaner, SUNRED 300A or similar' with no photo; the actual unit is a KADA KD-2000"
       ]
+    },
+    {
+      "id": "2026-12-01-microport-eds8806-photos-specs-3d",
+      "sourceKey": "inventory-v1:54",
+      "slug": "microport-eds-8806-io-training-board",
+      "status": "PUBLISHED",
+      "category": "electronics",
+      "archetype": "microport-eds8806",
+      "brand": "MICROPORT Computer Research Co., Ltd.",
+      "model": "EDS 8806",
+      "nameEn": "MICROPORT EDS 8806 Digital I/O Training Board",
+      "nameAr": "لوحة تدريب المداخل والمخارج الرقمية MICROPORT EDS 8806",
+      "descEn": "An add-on training board from MICROPORT for its microcomputer trainers. It connects through a ribbon-cable connector and gives students real inputs and outputs to program: eight LEDs, two 7-segment displays, an LED dot matrix, an 8-way DIP switch, a rotary switch and two push buttons, driven by 74-series TTL / CMOS logic. Supplied boxed with four plastic support pillars.",
+      "descAr": "لوحة تدريب إضافية من MICROPORT لأجهزة تدريب الحاسب الدقيق. تتصل عبر منفذ كيبل شريطي، وتعطي الطلاب مداخل ومخارج حقيقية يبرمجونها: ثماني لمبات، وشاشتا أرقام (7 مقاطع)، ومصفوفة نقاط، ومفتاح DIP بثمانية مفاتيح، ومفتاح دوار، وزرّا ضغط، وتعمل بدوائر منطقية من سلسلة 74 (TTL / CMOS). تأتي في علبتها مع أربعة أعمدة بلاستيكية للتثبيت.",
+      "usesEn": [
+        "Programming input and output ports of a microcomputer",
+        "Driving LEDs, 7-segment displays and a dot matrix from software",
+        "Reading switches and push buttons",
+        "Learning address decoding and logic interfacing"
+      ],
+      "usesAr": [
+        "برمجة منافذ الإدخال والإخراج في الحاسب الدقيق",
+        "تشغيل اللمبات وشاشات الأرقام ومصفوفة النقاط بالبرنامج",
+        "قراءة المفاتيح وأزرار الضغط",
+        "تعلّم فك العناوين وربط الدوائر المنطقية"
+      ],
+      "benefitsEn": [
+        "Students see their program's result immediately on LEDs and displays",
+        "All components are labelled on the board",
+        "Robust board for repeated lab use"
+      ],
+      "benefitsAr": [
+        "يرى الطلاب نتيجة برنامجهم مباشرة على اللمبات والشاشات",
+        "كل القطع مكتوب اسمها على اللوحة",
+        "لوحة متينة للاستخدام المتكرر في المختبر"
+      ],
+      "images": [
+        {
+          "url": "/devices/microport-eds8806/kit-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/microport-eds8806/top-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/microport-eds8806/bottom-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        }
+      ],
+      "specsAr": [
+        "الشركة: MICROPORT Computer Research Co., Ltd. (المصمم والمصنّع حسب العلبة)",
+        "الموديل: MICROPORT NO. EDS 8806 — رمز اللوحة L8-011",
+        "النوع: لوحة تدريب مداخل ومخارج رقمية لجهاز الحاسب الدقيق",
+        "المخارج: 8 لمبات برتقالية (LD1–LD8)، وشاشتا أرقام 7 مقاطع (X1 وX2)، ومصفوفة نقاط (DOM)",
+        "المداخل: مفتاح DIP بثمانية مفاتيح (SW3)، ومفتاح دوار (SW4)، وزرّا ضغط (SW1 وSW2)",
+        "الدوائر المتكاملة الظاهرة: SN74LS04N (عدد 2)، وToshiba 74HC08AP، وToshiba TC74HC74P، وغيرها (U1–U16)",
+        "إعدادات: وصلات JP1 وJP2، وحزم مقاومات RP1–RP4",
+        "التوصيل: منفذ كيبل شريطي على حافة اللوحة",
+        "الملحقات: العلبة، و4 أعمدة بلاستيكية للتثبيت",
+        "ملاحظة: في الإكسل البند 54 «Digital Logic / Interface Circuit Training Boards» وصورته نفس هذه اللوحة"
+      ],
+      "specsEn": [
+        "Maker: MICROPORT Computer Research Co., Ltd. (designer & manufacturer per box)",
+        "Model: MICROPORT NO. EDS 8806 — board code L8-011",
+        "Type: digital I/O training board for a microcomputer trainer",
+        "Outputs: 8 orange LEDs (LD1–LD8), two 7-segment displays (X1, X2), LED dot matrix (DOM)",
+        "Inputs: 8-way DIP switch (SW3), rotary switch (SW4), two push buttons (SW1, SW2)",
+        "ICs visible: SN74LS04N (×2), Toshiba 74HC08AP, Toshiba TC74HC74P and others (U1–U16)",
+        "Settings: jumpers JP1 and JP2, resistor packs RP1–RP4",
+        "Connection: ribbon-cable header on the board edge",
+        "Accessories: box and 4 plastic support pillars",
+        "Note: workbook item 54 'Digital Logic / Interface Circuit Training Boards'; its photo shows this board"
+      ]
     }
   ]
 }
