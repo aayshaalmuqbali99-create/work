@@ -489,6 +489,90 @@
         "Unit serial number: 025149",
         "Made in: Taiwan — Q.C. OK sticker"
       ]
+    },
+    {
+      "sourceKey": "manual:nokia6100-testbox",
+      "slug": "nokia-6100-mobile-phone-test-box",
+      "status": "PUBLISHED",
+      "category": "telecom",
+      "archetype": "nokia6100-testbox",
+      "brand": "凌凯电子 (Lingkai Electronics)",
+      "model": "NOKIA 6100 TEST BOX",
+      "nameEn": "NOKIA 6100 Mobile Phone Test Box (Griffin compatible)",
+      "nameAr": "لوحة اختبار وصيانة جوال نوكيا 6100 (متوافقة مع Griffin)",
+      "descEn": "A mobile phone repair test fixture for the NOKIA 6100. The phone is taken apart and its main board and LCD are placed on the test board, where they can be powered, tested and soldered easily. It has a built-in regulated, protected power circuit fed from DC 9–12 V, a SIM holder, test buttons and a 9-pin data port that connects to a Griffin service box for flashing, unlocking and changing the phone language. Supplied in its box with a power cable, a data cable and a Chinese instruction sheet.",
+      "descAr": "لوحة اختبار لصيانة جوال نوكيا 6100. يُفك الجوال وتوضع لوحته الرئيسية وشاشته على لوحة الاختبار، فيمكن تشغيلها واختبارها واللحام عليها بسهولة. فيها دائرة تغذية منظّمة ومحمية مدمجة تعمل على 9–12 فولت مستمر، وحامل شريحة SIM، وأزرار اختبار، ومنفذ بيانات 9 أطراف يتصل بصندوق الصيانة Griffin لتحميل البرامج وفك القفل وتغيير لغة الجوال. تأتي في علبتها مع كيبل تغذية وكيبل بيانات وورقة تعليمات صينية.",
+      "usesEn": [
+        "Practical mobile phone repair training",
+        "Testing a phone main board and LCD separately",
+        "Fault finding and soldering on a phone board safely",
+        "Flashing and unlocking with a Griffin service box"
+      ],
+      "usesAr": [
+        "تدريب عملي على صيانة الجوالات",
+        "اختبار اللوحة الرئيسية والشاشة كل وحدة على حدة",
+        "تحديد الأعطال واللحام على لوحة الجوال بأمان",
+        "تحميل البرامج وفك القفل مع صندوق الصيانة Griffin"
+      ],
+      "benefitsEn": [
+        "Students see the inside of a real phone and how its parts connect",
+        "Protected power supply avoids damaging the phone board",
+        "Works with the phone service kits in the lab"
+      ],
+      "benefitsAr": [
+        "يرى الطلاب داخل جوال حقيقي وكيف تتصل أجزاؤه",
+        "التغذية المحمية تمنع تلف لوحة الجوال",
+        "تتكامل مع عُدد صيانة الجوالات في المختبر"
+      ],
+      "quantity": 1,
+      "marketPriceOMR": null,
+      "images": [
+        {
+          "url": "/devices/nokia6100-testbox/kit-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/nokia6100-testbox/board-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/nokia6100-testbox/edge-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        }
+      ],
+      "specsAr": [
+        "النوع: لوحة اختبار جوال — MOBILE PHONE TEST BOX (CAN CONNECT TO GRIFFIN BOX)",
+        "الجوال المناسب: NOKIA 6100 (مكتوب على اللوحة والعلبة وورقة التعليمات)",
+        "الشركة على العلبة: 凌凯电子",
+        "سلسلة لوحات الاختبار على العلبة: NOKIA 6100، و6610/7210، و3650، و8210",
+        "أماكن على اللوحة: MAIN BOARD (اللوحة الرئيسية)، وLCD (الشاشة)، وSIM CARD",
+        "اللوحتان المحوّلتان: 23-80B و23-80C (NOKIA 6100)",
+        "التغذية: DC 9–12 فولت، مع دائرة تنظيم جهد وحماية مدمجة",
+        "منفذ البيانات: DB9 بأطراف GND وTX وRX وMBUS وVBAT — للتوصيل بصندوق Griffin",
+        "الأزرار: PHONE ON/OFF، وأماكن PHONE TX TEST وPHONE RX TEST",
+        "مؤشرات: لمبة POWER LED خضراء، ونقاط MIC",
+        "القاعدة: إطار ألمنيوم فضي",
+        "الملحقات: العلبة، وكيبل تغذية بأطراف موز (أحمر/أسود)، وكيبل أسود في كيس، وورقة تعليمات صينية (النسخة 3)",
+        "رقم الباركود على العلبة: 11992011"
+      ],
+      "specsEn": [
+        "Type: mobile phone test fixture — MOBILE PHONE TEST BOX (CAN CONNECT TO GRIFFIN BOX)",
+        "Phone: NOKIA 6100 (printed on the board, box and instruction sheet)",
+        "Maker on the box: 凌凯电子",
+        "Test box series on the box: NOKIA 6100, 6610/7210, 3650 and 8210",
+        "Board areas: MAIN BOARD, LCD and SIM CARD",
+        "Adapter boards: 23-80B and 23-80C (NOKIA 6100)",
+        "Power: DC 9–12 V with built-in regulated voltage protection circuit",
+        "Data port: DB9 with GND, TX, RX, MBUS and VBAT — connects to a Griffin box",
+        "Buttons: PHONE ON/OFF, positions for PHONE TX TEST and PHONE RX TEST",
+        "Indicators: green POWER LED, MIC contacts",
+        "Base: silver aluminium frame",
+        "Accessories: box, power cable with banana plugs (red/black), black cable in bag, Chinese instruction sheet (version 3)",
+        "Box barcode number: 11992011"
+      ]
     }
   ]
 }

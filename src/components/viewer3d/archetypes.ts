@@ -1956,8 +1956,69 @@ const ap04: Archetype = {
   ],
 };
 
+/**
+ * NOKIA 6100 mobile phone test box (Griffin) — built from photos of the actual unit (board top, edge, kit).
+ * Base thickness is estimated from the edge photo; nothing under the board is modelled.
+ */
+const NW = 2.6, ND = 2.47, NH = 0.22;
+const nkTop = (u: number, v: number, dy = 0): V3 => [(u - 0.5) * NW, NH / 2 + 0.02 + dy, (v - 0.5) * ND];
+const nokiaTestBox: Archetype = {
+  key: "nokia6100-testbox", en: "NOKIA 6100 mobile phone test box", ar: "لوحة اختبار جوال نوكيا 6100", size: 2.2, basis: "photos",
+  parts: [
+    {
+      id: "pcb", en: "Test board (PCB)", ar: "لوحة الاختبار (PCB)",
+      fnEn: "Green circuit board with marked places for the phone's MAIN BOARD and LCD, so the phone can be taken apart and tested in pieces.",
+      fnAr: "لوحة دوائر خضراء عليها أماكن محددة للوحة الجوال الرئيسية (MAIN BOARD) والشاشة (LCD)، لفك الجوال واختباره قطعة قطعة.",
+      meshes: [box([NW, 0.03, ND], [0, NH / 2 + 0.015, 0], "#1f6b3a"), photo("/devices/nokia6100-testbox/tex-board.jpg", [NW, ND], [0, NH / 2 + 0.032, 0], [-Math.PI / 2, 0, 0])],
+      explode: [0, 0.7, 0],
+    },
+    {
+      id: "adapters", en: "Adapter boards 23-80B and 23-80C", ar: "اللوحتان المحوّلتان 23-80B و23-80C",
+      fnEn: "Small plug-in boards with spring pins that press onto the phone's main board and LCD connections.",
+      fnAr: "لوحتان صغيرتان تركبان على اللوحة، فيهما دبابيس نابضية تضغط على نقاط اللوحة الرئيسية والشاشة في الجوال.",
+      meshes: [box([0.3, 0.05, 1.0], nkTop(0.075, 0.3, 0.12), "#2a7a46"), box([0.18, 0.14, 0.16], nkTop(0.075, 0.08, 0.06), C.black), box([0.4, 0.05, 1.05], nkTop(0.66, 0.32, 0.12), "#2a7a46"), box([0.22, 0.14, 0.16], nkTop(0.69, 0.1, 0.06), C.black)],
+      explode: [0, 1.4, 0],
+    },
+    {
+      id: "sim", en: "SIM card holder", ar: "حامل شريحة SIM",
+      fnEn: "Holds the SIM card so the phone board can register on the network during testing.",
+      fnAr: "يحمل الشريحة حتى تتصل لوحة الجوال بالشبكة أثناء الاختبار.",
+      meshes: [box([0.3, 0.05, 0.5], nkTop(0.5, 0.32, 0.025), "#141414")],
+      explode: [0, 1.1, -0.2], parent: "pcb",
+    },
+    {
+      id: "power", en: "Power circuit (DC 9–12 V, regulator, power LED)", ar: "دائرة التغذية (9–12 فولت مستمر، منظّم، لمبة التشغيل)",
+      fnEn: "DC 9–12 V input (cable with banana plugs), a voltage regulator with protection diodes and capacitor, and a green POWER LED.",
+      fnAr: "دخل 9–12 فولت مستمر (كيبل بأطراف موز)، ومنظّم جهد مع ثنائيات حماية ومكثف، ولمبة POWER خضراء.",
+      meshes: [box([0.2, 0.06, 0.2], nkTop(0.845, 0.79, 0.03), C.metal, { metal: 0.7 }), box([0.16, 0.14, 0.12], nkTop(0.87, 0.78, 0.07), C.black), cyl(0.05, 0.16, nkTop(0.86, 0.87, 0.06), C.black, "x"), cyl(0.025, 0.06, nkTop(0.84, 0.49, 0.03), "#2fae5a"), cyl(0.06, 0.3, [NW / 2 + 0.15, NH / 2 - 0.05, (0.2 - 0.5) * ND], C.black, "x")],
+      explode: [0.8, 1.0, 0.3], parent: "pcb",
+    },
+    {
+      id: "controls", en: "Test buttons and MIC contacts", ar: "أزرار الاختبار ونقاط الميكروفون",
+      fnEn: "PHONE ON/OFF button, positions for PHONE TX TEST and RX TEST switches, and MIC contacts with a spring clip.",
+      fnAr: "زر تشغيل وإطفاء الجوال، وأماكن مفاتيح اختبار الإرسال TX والاستقبال RX، ونقاط الميكروفون MIC مع مشبك نابضي.",
+      meshes: [box([0.1, 0.08, 0.1], nkTop(0.935, 0.33, 0.04), C.black), box([0.12, 0.08, 0.08], nkTop(0.81, 0.12, 0.04), C.metal, { metal: 0.8 })],
+      explode: [0.8, 1.0, -0.4], parent: "pcb",
+    },
+    {
+      id: "port", en: "Griffin data port (DB9)", ar: "منفذ البيانات Griffin (DB9)",
+      fnEn: "9-pin connector carrying GND, TX, RX, MBUS and VBAT to a Griffin service box for flashing, unlocking and changing language.",
+      fnAr: "منفذ 9 أطراف ينقل GND وTX وRX وMBUS وVBAT إلى صندوق الصيانة Griffin لتحميل البرامج وفك القفل وتغيير اللغة.",
+      meshes: [box([0.42, 0.14, 0.08], [(0.48 - 0.5) * NW, 0, -ND / 2 - 0.05], C.metal, { metal: 0.8 }), box([0.28, 0.08, 0.04], [(0.48 - 0.5) * NW, 0, -ND / 2 - 0.1], "#141414")],
+      explode: [0, 0, -0.8],
+    },
+    {
+      id: "base", en: "Aluminium base", ar: "القاعدة الألمنيوم",
+      fnEn: "Silver metal frame under the board, with feet.",
+      fnAr: "إطار معدني فضي تحت اللوحة، مع أقدام.",
+      meshes: [box([NW, NH, ND], [0, 0, 0], "#a9adb3", { metal: 0.6, rough: 0.4 }), ...[[-1, 1], [1, 1], [-1, -1], [1, -1]].map(([x, z]) => cyl(0.08, 0.05, [x * (NW / 2 - 0.25), -NH / 2 - 0.025, z * (ND / 2 - 0.25)], C.black))],
+      explode: [0, -0.7, 0],
+    },
+  ],
+};
+
 export const archetypes: Record<string, Archetype> = Object.fromEntries(
-  [powerSupply, oscilloscope, benchInstrument, trainingBoard, kl93063, ps1502d, sso603, gordak952a, tgr1040, ex4210r, mz6, ps1502a, fibreTx, bee421c, ufs3Hwk, kl68007, ap04, telephone, networkUnit, solderingStation, solderingGun, microscope, fan, airPurifier, motor, variac, lightbox, multimeter, kitCase].map((a) => [a.key, a]),
+  [powerSupply, oscilloscope, benchInstrument, trainingBoard, kl93063, ps1502d, sso603, gordak952a, tgr1040, ex4210r, mz6, ps1502a, fibreTx, bee421c, ufs3Hwk, kl68007, ap04, nokiaTestBox, telephone, networkUnit, solderingStation, solderingGun, microscope, fan, airPurifier, motor, variac, lightbox, multimeter, kitCase].map((a) => [a.key, a]),
 );
 
 export function getArchetype(key: string): Archetype | undefined {
