@@ -637,6 +637,92 @@
         "Made in: England",
         "Note: the workbook lists 'TTi APCS218-419 Interface Modules'; 218-419 is the RS stock number of this pod"
       ]
+    },
+    {
+      "id": "2026-12-01-fuke-dt9205-photos-specs-3d",
+      "sourceKey": "inventory-v1:69",
+      "archetype": "fuke-dt9205",
+      "brand": "FUKE",
+      "model": "DT9205",
+      "nameEn": "FUKE DT9205 Digital Multimeter (3½ digit)",
+      "nameAr": "جهاز القياس الرقمي (ملتيميتر) FUKE DT9205",
+      "descEn": "A 3½-digit handheld digital multimeter in a yellow protective holster. It measures DC and AC voltage, DC and AC current up to 20 A, resistance up to 2000 MΩ, capacitance, transistor gain (hFE) and has a continuity buzzer and diode test. Supplied boxed with test leads and an operation manual.",
+      "descAr": "جهاز قياس رقمي محمول بشاشة 3½ خانة داخل غطاء واقٍ أصفر. يقيس الجهد المستمر والمتردد، والتيار المستمر والمتردد حتى 20 أمبير، والمقاومة حتى 2000 ميغا أوم، والسعة، وكسب الترانزستور (hFE)، وفيه صافرة التوصيل واختبار الثنائي. يأتي في علبته مع أسلاك القياس ودليل التشغيل.",
+      "usesEn": [
+        "Measuring voltage, current and resistance in circuits",
+        "Checking capacitors, diodes and transistors",
+        "Continuity testing of wires and fuses",
+        "Basic electrical and electronics practicals"
+      ],
+      "usesAr": [
+        "قياس الجهد والتيار والمقاومة في الدوائر",
+        "فحص المكثفات والثنائيات والترانزستورات",
+        "اختبار التوصيل في الأسلاك والمصاهر",
+        "التجارب الأساسية في الكهرباء والإلكترونيات"
+      ],
+      "benefitsEn": [
+        "Essential tool every student needs",
+        "Many functions in one meter",
+        "Holster protects it in daily lab use"
+      ],
+      "benefitsAr": [
+        "أداة أساسية يحتاجها كل طالب",
+        "وظائف كثيرة في جهاز واحد",
+        "الغطاء الواقي يحميه في الاستخدام اليومي"
+      ],
+      "images": [
+        {
+          "url": "/devices/fuke-dt9205/kit-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/fuke-dt9205/front-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/fuke-dt9205/back-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        }
+      ],
+      "specsAr": [
+        "الشركة المصنّعة: FUKE — سلسلة FK92",
+        "الموديل: DT9205 DIGITAL MULTIMETER",
+        "الشاشة: LCD بدقة 3½ خانة",
+        "الجهد المستمر: 200 ملي فولت إلى 1000 فولت",
+        "الجهد المتردد: 200 ملي فولت إلى 750 فولت",
+        "التيار المستمر: 2 ملي أمبير إلى 20 أمبير",
+        "التيار المتردد: 20 ملي أمبير إلى 20 أمبير",
+        "المقاومة: 200 أوم إلى 2000 ميغا أوم",
+        "السعة: 2 نانو فاراد إلى 200 ميكرو فاراد (مقبس Cx)",
+        "اختبارات أخرى: hFE للترانزستور (NPN / PNP)، والثنائي، وصافرة التوصيل",
+        "المقابس: 20A (بدون مصهر)، وmA (بمصهر، 0.2 أمبير كحد أقصى)، وCOM، وVΩ",
+        "البطارية: 9 فولت 6F22 (NEDA 1604)",
+        "المصهر: 0.2 أمبير / 250 فولت سريع",
+        "الرقم التسلسلي: FK№ 2966599 — رقم الترخيص على الظهر: MC 粤制 03000159",
+        "الملحقات: العلبة، وأسلاك القياس، ودليل التشغيل، وغطاء واقٍ أصفر مع حامل",
+        "علامة CE"
+      ],
+      "specsEn": [
+        "Manufacturer: FUKE — FK92 series",
+        "Model: DT9205 DIGITAL MULTIMETER",
+        "Display: 3½ digit LCD",
+        "DC voltage: 200 mV to 1000 V",
+        "AC voltage: 200 mV to 750 V",
+        "DC current: 2 mA to 20 A",
+        "AC current: 20 mA to 20 A",
+        "Resistance: 200 Ω to 2000 MΩ",
+        "Capacitance: 2 nF to 200 µF (Cx socket)",
+        "Other tests: transistor hFE (NPN / PNP), diode and continuity buzzer",
+        "Sockets: 20A (unfused), mA (fused, 0.2 A max), COM, VΩ",
+        "Battery: 9 V 6F22 (NEDA 1604)",
+        "Fuse: 0.2 A / 250 V fast",
+        "Serial number: FK№ 2966599 — licence mark on back: MC 粤制 03000159",
+        "Accessories: box, test leads, operation manual, yellow holster with stand",
+        "CE marked"
+      ]
     }
   ]
 }

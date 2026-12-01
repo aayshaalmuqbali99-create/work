@@ -2017,8 +2017,69 @@ const nokiaTestBox: Archetype = {
   ],
 };
 
+/**
+ * FUKE DT9205 digital multimeter — built from photos of the actual unit (front, back).
+ * Thickness is estimated; nothing inside the case is modelled because it was not photographed.
+ */
+const MMW = 1.0, MMH = 2.13, MMT = 0.36;
+const mmFront = (u: number, v: number, dz = 0): V3 => [(u - 0.5) * MMW, (0.5 - v) * MMH, MMT / 2 + 0.01 + dz];
+const dt9205: Archetype = {
+  key: "fuke-dt9205", en: "FUKE DT9205 digital multimeter", ar: "جهاز القياس الرقمي FUKE DT9205", size: 1.9, basis: "photos",
+  parts: [
+    {
+      id: "front", en: "Front panel", ar: "الواجهة الأمامية",
+      fnEn: "LCD display, range dial, power button, capacitance and transistor (hFE) sockets and the test lead sockets.",
+      fnAr: "الشاشة، ومفتاح اختيار المدى، وزر التشغيل، ومقابس قياس السعة والترانزستور (hFE)، ومقابس أسلاك القياس.",
+      meshes: [box([MMW, MMH, 0.04], [0, 0, MMT / 2 - 0.02], "#2a2b2e"), photo("/devices/fuke-dt9205/tex-front.jpg", [MMW, MMH], [0, 0, MMT / 2 + 0.002], [0, 0, 0])],
+      explode: [0, 0, 0.9],
+    },
+    {
+      id: "display", en: "LCD display (3½ digit)", ar: "الشاشة LCD (3½ خانة)",
+      fnEn: "Shows the reading, up to 1999.",
+      fnAr: "تعرض القراءة حتى 1999.",
+      meshes: [box([0.56, 0.3, 0.03], mmFront(0.5, 0.19, 0.015), "#c9d2b8", { glass: true })],
+      explode: [0, 0.4, 1.4], parent: "front",
+    },
+    {
+      id: "dial", en: "Range selector dial", ar: "مفتاح اختيار المدى",
+      fnEn: "Selects the quantity and range: DC/AC volts, DC/AC amps, ohms, capacitance, hFE and continuity / diode test.",
+      fnAr: "يختار الكمية والمدى: الجهد المستمر والمتردد، والتيار المستمر والمتردد، والمقاومة، والسعة، وhFE، واختبار التوصيل والثنائي.",
+      meshes: [cyl(0.25, 0.08, mmFront(0.5, 0.56, 0.04), "#1a1a1a", "z"), box([0.48, 0.07, 0.05], mmFront(0.5, 0.56, 0.1), "#2b2b2b", { rot: [0, 0, -0.2] })],
+      explode: [0, 0, 1.6], parent: "front",
+    },
+    {
+      id: "sockets", en: "Test lead sockets (20A, mA, COM, VΩ)", ar: "مقابس أسلاك القياس (20A وmA وCOM وVΩ)",
+      fnEn: "COM for the black lead; VΩ, mA (fused, 0.2 A max) or 20A (unfused) for the red lead. Max DC 1000 V / AC 750 V.",
+      fnAr: "COM للسلك الأسود، وVΩ أو mA (بمصهر، 0.2 أمبير كحد أقصى) أو 20A (بدون مصهر) للسلك الأحمر. أقصى جهد 1000 فولت مستمر / 750 فولت متردد.",
+      meshes: [0.16, 0.39, 0.62, 0.85].map((u) => cyl(0.045, 0.05, mmFront(u, 0.935, 0.02), C.black, "z")),
+      explode: [0, -0.4, 1.3], parent: "front",
+    },
+    {
+      id: "case", en: "Case with yellow protective holster", ar: "الهيكل مع الغطاء الواقي الأصفر",
+      fnEn: "Yellow rubber holster protects the meter from knocks.",
+      fnAr: "غطاء مطاطي أصفر يحمي الجهاز من الصدمات.",
+      meshes: [box([MMW, MMH, MMT - 0.08], [0, 0, 0], "#f0aa1e", { rough: 0.8 })],
+      explode: [0, 0, 0],
+    },
+    {
+      id: "back", en: "Back with stand and battery / fuse cover", ar: "الظهر مع الحامل وغطاء البطارية والمصهر",
+      fnEn: "Fold-out stand, warning label (9 V 6F22 battery, 0.2 A / 250 V fuse) and serial label.",
+      fnAr: "حامل يُفتح لتثبيت الجهاز، وملصق تحذير (بطارية 9 فولت 6F22، ومصهر 0.2 أمبير / 250 فولت)، وملصق الرقم التسلسلي.",
+      meshes: [box([MMW, MMH, 0.04], [0, 0, -MMT / 2 + 0.02], "#f0aa1e"), photo("/devices/fuke-dt9205/tex-back.jpg", [MMW, MMH], [0, 0, -MMT / 2 - 0.002], [0, Math.PI, 0])],
+      explode: [0, 0, -0.9],
+    },
+    {
+      id: "leads", en: "Test leads (red / black)", ar: "أسلاك القياس (أحمر / أسود)",
+      fnEn: "Probe leads with 4 mm plugs and pointed tips.",
+      fnAr: "أسلاك قياس بأطراف 4 مم ورؤوس مدببة.",
+      meshes: [cyl(0.035, 0.9, [0.85, -0.2, 0], C.red, "y"), cyl(0.035, 0.9, [1.0, -0.2, 0], C.black, "y"), cyl(0.01, 0.2, [0.85, -0.75, 0], C.metal, "y", { metal: 0.9 }), cyl(0.01, 0.2, [1.0, -0.75, 0], C.metal, "y", { metal: 0.9 })],
+      explode: [0.6, 0, 0],
+    },
+  ],
+};
+
 export const archetypes: Record<string, Archetype> = Object.fromEntries(
-  [powerSupply, oscilloscope, benchInstrument, trainingBoard, kl93063, ps1502d, sso603, gordak952a, tgr1040, ex4210r, mz6, ps1502a, fibreTx, bee421c, ufs3Hwk, kl68007, ap04, nokiaTestBox, telephone, networkUnit, solderingStation, solderingGun, microscope, fan, airPurifier, motor, variac, lightbox, multimeter, kitCase].map((a) => [a.key, a]),
+  [powerSupply, oscilloscope, benchInstrument, trainingBoard, kl93063, ps1502d, sso603, gordak952a, tgr1040, ex4210r, mz6, ps1502a, fibreTx, bee421c, ufs3Hwk, kl68007, ap04, nokiaTestBox, dt9205, telephone, networkUnit, solderingStation, solderingGun, microscope, fan, airPurifier, motor, variac, lightbox, multimeter, kitCase].map((a) => [a.key, a]),
 );
 
 export function getArchetype(key: string): Archetype | undefined {
