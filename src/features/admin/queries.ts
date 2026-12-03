@@ -58,13 +58,24 @@ export async function getCategories() {
 
 export async function getDashboard() {
   await requirePageUser();
-  const [byStatus, publishedUnits, allUnits, unverified, recent] = await Promise.all([
+  const [byStatus, publishedUnits, allUnits, unverified, recent, all] = await Promise.all([
     db.device.groupBy({ by: ["status"], where: { deletedAt: null }, _count: true }),
     db.device.aggregate({ where: { status: "PUBLISHED", deletedAt: null }, _sum: { quantity: true } }),
     db.device.aggregate({ where: { deletedAt: null, status: { not: "ARCHIVED" } }, _sum: { quantity: true } }),
     db.device.count({ where: { status: "PUBLISHED", deletedAt: null, condition: "UNVERIFIED" } }),
     listActivity(8),
+    db.device.findMany({
+      where: { deletedAt: null, status: { not: "ARCHIVED" } },
+      select: { id: true, slug: true, nameAr: true, nameEn: true, quantity: true, sourceItemNos: true, images: { select: { url: true } } },
+    }),
   ]);
+  // "Photographed" = at least one photo taken of the actual unit (stored under /devices/), not only the workbook thumbnail.
+  const photographed = all.filter((d) => d.images.some((i) => i.url.startsWith("/devices/")));
+  const firstItem = (d: { sourceItemNos: number[] }) => (d.sourceItemNos.length ? Math.min(...d.sourceItemNos) : 9999);
+  const remaining = all
+    .filter((d) => !d.images.some((i) => i.url.startsWith("/devices/")))
+    .map((d) => ({ ...d, noPhoto: d.images.length === 0 }))
+    .sort((a, b) => firstItem(a) - firstItem(b));
   const count = (s: DeviceStatus) => byStatus.find((b) => b.status === s)?._count ?? 0;
   return {
     published: count("PUBLISHED"),
@@ -74,6 +85,9 @@ export async function getDashboard() {
     allUnits: allUnits._sum.quantity ?? 0,
     unverified,
     recent,
+    photographedCount: photographed.length,
+    totalDevices: all.length,
+    remaining,
   };
 }
 

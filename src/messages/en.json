@@ -545,7 +545,15 @@
     "addedOn": "Added on",
     "noneYet": "None.",
     "openNewPage": "Visitor page",
-    "exportExcel": "Download Excel"
+    "exportExcel": "Download Excel",
+    "progressTitle": "Devices still to photograph",
+    "progressDone": "{done} of {total} devices photographed",
+    "progressLeft": "{left} left",
+    "progressHelp": "These devices only have the workbook photo or no photo. Photograph them and send the photos to update their pages with studio photos, specs and a 3D model.",
+    "colItemNo": "Item No.",
+    "colPhoto": "Photo",
+    "photoNone": "No photo",
+    "photoWorkbook": "Workbook photo only"
   },
   "Access": {
     "title": "Private preview",

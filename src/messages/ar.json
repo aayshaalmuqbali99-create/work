@@ -545,7 +545,15 @@
     "addedOn": "أُضيف في",
     "noneYet": "لا يوجد.",
     "openNewPage": "صفحة العرض للزوار",
-    "exportExcel": "تنزيل Excel"
+    "exportExcel": "تنزيل Excel",
+    "progressTitle": "الأجهزة المتبقية للتصوير",
+    "progressDone": "تم تصوير {done} من {total} جهاز",
+    "progressLeft": "باقي {left} جهاز",
+    "progressHelp": "هذه الأجهزة ما زالت بصورة الإكسل فقط أو بدون صورة. صوّرها وأرسل الصور لتُحدَّث صفحاتها بصور الاستوديو والمواصفات والمجسم.",
+    "colItemNo": "رقم البند",
+    "colPhoto": "الصورة",
+    "photoNone": "بدون صورة",
+    "photoWorkbook": "صورة الإكسل فقط"
   },
   "Access": {
     "title": "معاينة خاصة",
