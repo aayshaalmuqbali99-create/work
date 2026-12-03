@@ -154,6 +154,19 @@ async function main() {
     const upd = u as { images?: { url: string; width: number; height: number }[]; brand?: string; model?: string; nameEn?: string; nameAr?: string; descEn?: string; descAr?: string; specsAr?: string[]; specsEn?: string[]; archetype?: string; slug?: string; status?: "PUBLISHED"; category?: string; usesEn?: string[]; usesAr?: string[]; benefitsEn?: string[]; benefitsAr?: string[]; condition?: "NEW" | "USED" | "UNVERIFIED" };
     const cat = upd.category ? await db.category.findUnique({ where: { key: upd.category } }) : null;
     // Optional merge: another workbook item turned out to be the same device (its quantity moves here, it is archived).
+    // Optional split: this device is part of another workbook item; its units move out of that item.
+    const link = (u as { linkToItem?: { sourceKey: string; units: number } }).linkToItem;
+    const owner = link ? await db.device.findUnique({ where: { sourceKey: link.sourceKey } }) : null;
+    if (link && owner && owner.id !== dev.id) {
+      const left = Math.max(0, owner.quantity - link.units);
+      await db.$transaction([
+        db.device.update({ where: { id: dev.id }, data: { sourceItemNos: [...new Set([...dev.sourceItemNos, ...owner.sourceItemNos])] } }),
+        db.device.update({ where: { id: owner.id }, data: { quantity: left } }),
+        db.inventoryTransaction.create({
+          data: { deviceId: owner.id, type: "CORRECTION", delta: left - owner.quantity, quantityAfter: left, reason: `${link.units} unit(s) listed separately as ${dev.slug} (same workbook item)` },
+        }),
+      ]);
+    }
     const mergeKey = (u as { mergeFrom?: string }).mergeFrom;
     const other = mergeKey ? await db.device.findUnique({ where: { sourceKey: mergeKey } }) : null;
     if (other && other.id !== dev.id && other.status !== "ARCHIVED") {

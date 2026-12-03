@@ -2795,6 +2795,36 @@
           "height": 1800
         }
       ]
+    },
+    {
+      "id": "2026-12-03-kl-68013-is-item-16",
+      "sourceKey": "manual:kl-68013",
+      "linkToItem": {
+        "sourceKey": "inventory-v1:16",
+        "units": 1
+      },
+      "specsAr": [
+        "الجهاز: KL-620 µPA SENCONS Microcomputer Sensing Control Equipment — ACCESSORIES BOX",
+        "الموديل: M/NO. KL-68013",
+        "أسلاك 0.65 مم–2 مم، 30 سم (KLG-0.65-2-30): أحمر ×1، وأسود ×1، وأصفر ×1، وأزرق ×1، وأبيض ×1",
+        "أسلاك 2 مم–2 مم، 30 سم (KLG-2-30): أحمر ×2، وأسود ×2، وأصفر ×2، وأزرق ×2، وأبيض ×2",
+        "مفتاح تقارب ×1 (لوحدة KL-64008)",
+        "مغناطيس ×1 (لوحدة KL-64001 أو KL-64002)",
+        "كيبل ألياف ضوئية ×1 لوحدة KL-64014، و×1 لوحدة KL-64005 (C2-M3)",
+        "الصندوق: بلاستيكي شفاف بأقسام، مع ورقة المحتويات",
+        "ملاحظة: من البند 16 في الإكسل «KL-300 Digital Logic Lab Accessories Boxes» (18 صندوقاً) — هذا الصندوق KL-68013 واحد منها، والباقي 17 صندوقاً KL-300"
+      ],
+      "specsEn": [
+        "Equipment: KL-620 µPA SENCONS Microcomputer Sensing Control Equipment — ACCESSORIES BOX",
+        "Model: M/NO. KL-68013",
+        "Leads 0.65 mm–2 mm, 30 cm (KLG-0.65-2-30): red ×1, black ×1, yellow ×1, blue ×1, white ×1",
+        "Leads 2 mm–2 mm, 30 cm (KLG-2-30): red ×2, black ×2, yellow ×2, blue ×2, white ×2",
+        "Proximity switch ×1 (for KL-64008)",
+        "Magnet ×1 (for KL-64001 or KL-64002)",
+        "Optical fibre cable ×1 for KL-64014 and ×1 for KL-64005 (C2-M3)",
+        "Box: clear compartment box with contents sheet",
+        "Note: part of workbook item 16 'KL-300 Digital Logic Lab Accessories Boxes' (18 boxes) — this KL-68013 box is one of them; the other 17 are KL-300"
+      ]
     }
   ]
 }
