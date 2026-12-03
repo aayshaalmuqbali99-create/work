@@ -7,7 +7,7 @@
  * Run: npm run db:seed
  */
 import { PrismaClient, Prisma } from "@prisma/client";
-import { hash } from "@node-rs/argon2";
+import { hash, verify } from "@node-rs/argon2";
 import curated from "../src/data/equipment.json";
 import inventory from "../src/data/inventory-rows.json";
 import extra from "../content/extra-devices.json";
@@ -207,6 +207,22 @@ async function main() {
       db.auditLog.create({ data: { action: "seed.update", entity: "seed", entityId: u.id, after: { device: dev.slug } } }),
     ]);
     console.log(`Applied update ${u.id} to ${dev.slug}`);
+  }
+
+  // 4b) optional password reset: set ADMIN_RESET_PASSWORD (12+ chars) in the host's env and redeploy.
+  //     The first administrator gets that password and all its sessions are signed out. Remove the variable afterwards.
+  const reset = process.env.ADMIN_RESET_PASSWORD;
+  if (reset) {
+    const admin = await db.user.findFirst({ where: { role: "ADMIN", active: true }, orderBy: { createdAt: "asc" } });
+    if (reset.length < 12) console.warn("ADMIN_RESET_PASSWORD ignored: use 12 or more characters.");
+    else if (admin && !(await verify(admin.passwordHash, reset).catch(() => false))) {
+      await db.$transaction([
+        db.user.update({ where: { id: admin.id }, data: { passwordHash: await hash(reset) } }),
+        db.session.deleteMany({ where: { userId: admin.id } }),
+        db.auditLog.create({ data: { action: "auth.password_reset", entity: "user", entityId: admin.id, after: { via: "ADMIN_RESET_PASSWORD" } } }),
+      ]);
+      console.log("Administrator password reset from ADMIN_RESET_PASSWORD.");
+    }
   }
 
   // 5) first administrator
