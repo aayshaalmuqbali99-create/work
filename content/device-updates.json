@@ -2374,6 +2374,75 @@
         "Note: the iron handpiece is not in the photos",
         "Note: workbook item 51 (quantity 1, indicative 45 OMR)"
       ]
+    },
+    {
+      "id": "2026-12-03-item-55-oneshot-2008",
+      "sourceKey": "inventory-v1:55",
+      "slug": "oneshot-2008-desoldering-gun",
+      "archetype": "oneshot-2008",
+      "brand": "ONE-SHOT / XYTRONIC",
+      "model": "2008",
+      "nameEn": "ONE-SHOT Model 2008 Hi-Speed Desoldering Gun (XYTRONIC)",
+      "nameAr": "مسدس فك اللحام السريع ONE-SHOT طراز 2008 (XYTRONIC)",
+      "descEn": "A hand-held desoldering gun: the heated hollow nozzle melts a solder joint and a built-in spring vacuum pump sucks the solder away when the trigger is pressed, so components can be removed from circuit boards. 220–240 V, 50 Hz, 60 W, temperature range 250–430 °C (500–800 °F). The solder tube with filter is removable for cleaning.",
+      "descAr": "مسدس يدوي لفك اللحام: يذيب الرأس المجوّف المسخّن نقطة اللحام، ومضخة شفط نابضية مدمجة تسحب القصدير عند الضغط على الزناد، فيمكن نزع القطع من لوحات الدوائر. 220–240 فولت، 50 هرتز، 60 واط، ومدى الحرارة 250–430 °م (500–800 °ف). أنبوب القصدير مع الفلتر قابل للفك للتنظيف.",
+      "usesEn": [
+        "Removing components from circuit boards",
+        "Repairing and reworking boards",
+        "Teaching correct desoldering"
+      ],
+      "usesAr": [
+        "نزع القطع من لوحات الدوائر",
+        "إصلاح اللوحات وإعادة العمل عليها",
+        "تعليم فك اللحام الصحيح"
+      ],
+      "benefitsEn": [
+        "One hand operation — heat and suction together",
+        "Protects pads compared with prying parts off"
+      ],
+      "benefitsAr": [
+        "يعمل بيد واحدة — حرارة وشفط معاً",
+        "يحمي نقاط اللحام مقارنة بنزع القطع بالقوة"
+      ],
+      "images": [
+        {
+          "url": "/devices/oneshot-2008/gun-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/oneshot-2008/label1-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/oneshot-2008/label2-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        }
+      ],
+      "specsAr": [
+        "الاسم: ONE-SHOT MODEL 2008 Hi-Speed DESOLDERING GUN",
+        "الشركة على الملصق الثاني: XYTRONIC — U.S. PATENTED",
+        "الدخل: 220–240 فولت، 50 هرتز",
+        "القدرة: 60 واط",
+        "مدى الحرارة: 250–430 °م (500–800 °ف)",
+        "الشفط: مضخة نابضية مدمجة تعمل بالزناد",
+        "أنبوب القصدير: قابل للفك مع فلتر (تحذير: ساخن)",
+        "القابس: أوروبي بسنّين مع تأريض",
+        "ملاحظة: البند 55 في الإكسل «Electric Soldering Guns / Heavy-Duty Soldering Tools» (الكمية 14، السعر التقديري 30 ر.ع) — صورته نفس هذا المسدس"
+      ],
+      "specsEn": [
+        "Name: ONE-SHOT MODEL 2008 Hi-Speed DESOLDERING GUN",
+        "Maker on second label: XYTRONIC — U.S. PATENTED",
+        "Input: 220–240 V, 50 Hz",
+        "Power: 60 W",
+        "Temperature range: 250–430 °C (500–800 °F)",
+        "Suction: built-in spring pump worked by the trigger",
+        "Solder tube: removable with filter (caution: hot)",
+        "Plug: European two-pin with earth",
+        "Note: workbook item 55 'Electric Soldering Guns / Heavy-Duty Soldering Tools' (quantity 14, indicative 30 OMR) — its photo shows this gun"
+      ]
     }
   ]
 }

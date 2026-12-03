@@ -2806,8 +2806,105 @@ const agilent54642a: Archetype = {
   ],
 };
 
+/**
+ * ONE-SHOT 2008 hi-speed desoldering gun (XYTRONIC) — built from photos of the actual tool.
+ */
+const oneShot2008: Archetype = {
+  key: "oneshot-2008", en: "ONE-SHOT 2008 desoldering gun", ar: "مسدس فك اللحام ONE-SHOT 2008", size: 1.8, basis: "photos",
+  parts: [
+    {
+      id: "gun", en: "Desoldering gun body", ar: "جسم مسدس فك اللحام",
+      fnEn: "Grey housing with the heater and a spring-loaded vacuum pump; pressing the trigger sucks molten solder through the hollow nozzle.",
+      fnAr: "هيكل رمادي فيه السخان ومضخة شفط نابضية؛ وعند الضغط على الزناد يُسحب القصدير الذائب عبر الرأس المجوّف.",
+      meshes: [box([2.4, 0.06, 2.8], [0, -0.03, 0], "#e4e6e8"), photo("/devices/oneshot-2008/tex-gun.png", [2.2, 2.16], [0, 0.02, 0], [-Math.PI / 2, 0, 0])],
+      explode: [0, 0.5, 0],
+    },
+    {
+      id: "nozzle", en: "Heated nozzle and solder chamber", ar: "الرأس المسخّن وحجرة القصدير",
+      fnEn: "Hollow heated tip (250–430 °C) and a removable tube with a filter that collects the solder.",
+      fnAr: "رأس مجوّف مسخّن (250–430 °م) وأنبوب قابل للفك فيه فلتر يجمع القصدير.",
+      meshes: [cyl(0.06, 0.6, [-0.75, 0.08, -0.55], C.metal, "x", { metal: 0.9 }), cyl(0.05, 0.55, [-0.75, 0.08, -0.4], "#d8d8d8", "x", { metal: 0.8 })],
+      explode: [-0.8, 0.8, -0.4],
+    },
+  ],
+};
+
+/**
+ * KL-68006 ultrasonic angle / distance measurement unit — built from photos of the actual unit.
+ */
+const kl68006: Archetype = {
+  key: "kl-68006", en: "KL-68006 ultrasonic angle / distance unit", ar: "وحدة قياس الزاوية والمسافة بالموجات فوق الصوتية KL-68006", size: 2.6, basis: "photos",
+  parts: [
+    {
+      id: "rail", en: "Aluminium rail with 0–32 cm scale", ar: "المجرى الألمنيوم بتدريج 0–32 سم",
+      fnEn: "The transmitter and receiver slide along the rail; the printed scale shows the distance between them.",
+      fnAr: "ينزلق المرسل والمستقبل على المجرى، ويبيّن التدريج المطبوع المسافة بينهما.",
+      meshes: [box([4.0, 0.15, 0.9], [0, 0.075, 0], "#c8ccd0", { metal: 0.6 }), photo("/devices/kl-68006/tex-rail.jpg", [4.0, 0.78], [0, 0.152, 0], [-Math.PI / 2, 0, 0])],
+      explode: [0, -0.6, 0],
+    },
+    {
+      id: "tx", en: "Ultrasonic transmitter (yellow knob)", ar: "المرسل بالموجات فوق الصوتية (المقبض الأصفر)",
+      fnEn: "Sends ultrasonic pulses; the knob adjusts it.",
+      fnAr: "يرسل نبضات فوق صوتية، ويضبطه المقبض.",
+      meshes: [cyl(0.34, 0.04, [1.15, 0.2, 0.08], "#2f8a4a"), cyl(0.15, 0.25, [1.15, 0.34, 0.12], "#e8c020"), cyl(0.1, 0.2, [1.55, 0.25, 0.12], C.metal, "x", { metal: 0.9 })],
+      explode: [0.6, 0.9, 0],
+    },
+    {
+      id: "rx", en: "Ultrasonic receiver (blue knob)", ar: "المستقبل بالموجات فوق الصوتية (المقبض الأزرق)",
+      fnEn: "Picks up the ultrasonic echo; the knob sets its gain.",
+      fnAr: "يلتقط صدى الموجات فوق الصوتية، ويضبط المقبض حساسيته.",
+      meshes: [cyl(0.34, 0.04, [-0.75, 0.2, 0.08], "#2f8a4a"), cyl(0.15, 0.25, [-0.75, 0.34, 0.12], "#2b5fc4"), cyl(0.1, 0.2, [-1.15, 0.25, 0.12], C.metal, "x", { metal: 0.9 })],
+      explode: [-0.6, 0.9, 0],
+    },
+    {
+      id: "leads", en: "Connecting leads", ar: "أسلاك التوصيل",
+      fnEn: "Red and black 2 mm leads to connect the sensors to the trainer.",
+      fnAr: "أسلاك حمراء وسوداء 2 مم لتوصيل الحساسات بجهاز التدريب.",
+      meshes: [torus(0.35, 0.02, [0, 0.03, -1.1], C.red, [Math.PI / 2, 0, 0]), torus(0.3, 0.02, [0.1, 0.05, -1.1], C.black, [Math.PI / 2, 0, 0])],
+      explode: [0, 0.4, -0.6],
+    },
+  ],
+};
+
+/**
+ * K&H CI-53001 DC servo PWM control module — built from photos of the actual module.
+ */
+const ci53001: Archetype = {
+  key: "kh-ci-53001", en: "K&H CI-53001 DC servo PWM control module", ar: "وحدة التحكم بمحرك سيرفو تيار مستمر بالـPWM من K&H CI-53001", size: 2.2, basis: "photos",
+  parts: [
+    {
+      id: "base", en: "Aluminium base", ar: "القاعدة الألمنيوم",
+      fnEn: "Black extruded aluminium frame with feet; serial label underneath.",
+      fnAr: "إطار ألمنيوم أسود مع أقدام؛ وتحته ملصق الرقم التسلسلي.",
+      meshes: [box([2.4, 0.2, 1.8], [0, 0.1, 0], "#1b1c1f")],
+      explode: [0, -0.6, 0],
+    },
+    {
+      id: "board", en: "Control board", ar: "لوحة التحكم",
+      fnEn: "PWM driver, amplifier and feedback circuits with seven adjustment pots (Vrpm, Vscale, Gain2, Gain1, Vofs, Vhl, Ving), PWM input, AMP IN/OUT sockets, +5 V, +12 V, −12 V and GND supply sockets, and a PC connector.",
+      fnAr: "دوائر مشغّل PWM والمكبر والتغذية الراجعة مع سبع مقاومات ضبط (Vrpm وVscale وGain2 وGain1 وVofs وVhl وVing)، ومدخل PWM، ومقابس AMP IN/OUT، ومقابس التغذية +5 و+12 و−12 فولت والأرضي، ومنفذ للكمبيوتر.",
+      meshes: [box([2.3, 0.03, 1.75], [0, 0.215, 0], "#e6e6e2"), photo("/devices/kh-ci-53001/tex-board.jpg", [2.3, 1.75], [0, 0.232, 0], [-Math.PI / 2, 0, 0])],
+      explode: [0, 0.4, 0],
+    },
+    {
+      id: "motor", en: "DC servo motor with tachometer", ar: "محرك السيرفو مع مقياس السرعة",
+      fnEn: "DC motor with a feedback sensor at the back; its shaft turns the pointer knob.",
+      fnAr: "محرك تيار مستمر في خلفه حساس تغذية راجعة، ويدير عموده مقبض المؤشر.",
+      meshes: [cyl(0.42, 1.3, [-0.1, 0.7, -0.15], "#b8a54a", "x", { metal: 0.7, rough: 0.35 }), cyl(0.38, 0.5, [0.75, 0.7, -0.15], "#1b1b1d", "x")],
+      explode: [0, 1.2, -0.2],
+    },
+    {
+      id: "dial", en: "Angle dial (0–360°) and pointer knob", ar: "قرص الزاوية (0–360°) ومقبض المؤشر",
+      fnEn: "Yellow dial graduated in degrees; the knob on the motor shaft shows the position.",
+      fnAr: "قرص أصفر مدرّج بالدرجات، ويبيّن المقبض على عمود المحرك الموضع.",
+      meshes: [box([0.05, 0.9, 0.95], [-0.82, 0.65, -0.15], "#d9a42a"), cyl(0.18, 0.3, [-1.0, 0.7, -0.15], "#f0d25a", "x")],
+      explode: [-1.0, 0.6, 0],
+    },
+  ],
+};
+
 export const archetypes: Record<string, Archetype> = Object.fromEntries(
-  [powerSupply, oscilloscope, benchInstrument, trainingBoard, kl93063, ps1502d, sso603, gordak952a, tgr1040, ex4210r, mz6, ps1502a, fibreTx, bee421c, ufs3Hwk, kl68007, ap04, nokiaTestBox, dt9205, kd2000, stereoWf10x, eds8806, st2132, fk9205x, zd99, sanyoStepper, dcMotorEncoder, wanfengKit, regavolt, jacIron, okWireWrap, phyweDigital, kehai950, agilent54642a, telephone, networkUnit, solderingStation, solderingGun, microscope, fan, airPurifier, motor, variac, lightbox, multimeter, kitCase].map((a) => [a.key, a]),
+  [powerSupply, oscilloscope, benchInstrument, trainingBoard, kl93063, ps1502d, sso603, gordak952a, tgr1040, ex4210r, mz6, ps1502a, fibreTx, bee421c, ufs3Hwk, kl68007, ap04, nokiaTestBox, dt9205, kd2000, stereoWf10x, eds8806, st2132, fk9205x, zd99, sanyoStepper, dcMotorEncoder, wanfengKit, regavolt, jacIron, okWireWrap, phyweDigital, kehai950, agilent54642a, oneShot2008, kl68006, ci53001, telephone, networkUnit, solderingStation, solderingGun, microscope, fan, airPurifier, motor, variac, lightbox, multimeter, kitCase].map((a) => [a.key, a]),
 );
 
 export function getArchetype(key: string): Archetype | undefined {

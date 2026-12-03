@@ -947,6 +947,154 @@
         "Handle: ribbed, doubles as a stand",
         "Visible condition: small crack at one bezel corner"
       ]
+    },
+    {
+      "sourceKey": "manual:kl-68006",
+      "slug": "kl-68006-ultrasonic-angle-distance-unit",
+      "status": "PUBLISHED",
+      "category": "automation",
+      "archetype": "kl-68006",
+      "brand": "King Instrument Electronics (K&H)",
+      "model": "KL-68006",
+      "nameEn": "KL-68006 Ultrasonic Angle / Distance Measurement Unit",
+      "nameAr": "وحدة قياس الزاوية والمسافة بالموجات فوق الصوتية KL-68006",
+      "descEn": "A sensor module from the KL-68000 sensor trainer series. An ultrasonic transmitter and receiver slide on an aluminium rail with a 0–32 cm scale, so students can measure distance and angle and study how ultrasonic sensors work. Supplied with red and black connecting leads.",
+      "descAr": "وحدة حساسات من سلسلة أجهزة تدريب الحساسات KL-68000. ينزلق مرسل ومستقبل بالموجات فوق الصوتية على مجرى ألمنيوم بتدريج 0–32 سم، فيقيس الطلاب المسافة والزاوية ويدرسون طريقة عمل حساسات الموجات فوق الصوتية. تأتي مع أسلاك توصيل حمراء وسوداء.",
+      "usesEn": [
+        "Measuring distance with ultrasonic echo",
+        "Studying beam angle and signal strength",
+        "Sensor and instrumentation labs"
+      ],
+      "usesAr": [
+        "قياس المسافة بصدى الموجات فوق الصوتية",
+        "دراسة زاوية الحزمة وقوة الإشارة",
+        "مختبرات الحساسات والقياس"
+      ],
+      "benefitsEn": [
+        "Printed scale lets students check their measurements",
+        "Part of a complete sensor trainer series"
+      ],
+      "benefitsAr": [
+        "التدريج المطبوع يسمح للطلاب بالتحقق من قياساتهم",
+        "جزء من سلسلة تدريب كاملة على الحساسات"
+      ],
+      "quantity": 1,
+      "marketPriceOMR": null,
+      "images": [
+        {
+          "url": "/devices/kl-68006/top-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/kl-68006/label-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        }
+      ],
+      "specsAr": [
+        "الشركة: King Instrument Electronics Co., Ltd. (شعار KI)",
+        "الموديل: KL-68006 ANGLE/DISTANCE",
+        "الحساسات: مرسل TRANSCEIVER (مقبض أصفر) ومستقبل RECEIVER (مقبض أزرق) بالموجات فوق الصوتية",
+        "المجرى: ألمنيوم مع تدريج 0–32 سم",
+        "التوصيل: مقابس 2 مم حمراء وسوداء على كل حساس",
+        "الملحقات: أسلاك توصيل حمراء وسوداء",
+        "الرقم التسلسلي: 025140 — ملصق Q.C OK",
+        "بلد الصنع: تايوان"
+      ],
+      "specsEn": [
+        "Maker: King Instrument Electronics Co., Ltd. (KI logo)",
+        "Model: KL-68006 ANGLE/DISTANCE",
+        "Sensors: ultrasonic TRANSCEIVER (yellow knob) and RECEIVER (blue knob)",
+        "Rail: aluminium with 0–32 cm scale",
+        "Connections: red and black 2 mm sockets on each sensor",
+        "Accessories: red and black connecting leads",
+        "Serial number: 025140 — Q.C OK sticker",
+        "Made in: Taiwan R.O.C."
+      ]
+    },
+    {
+      "sourceKey": "manual:kh-ci-53001",
+      "slug": "kh-ci-53001-dc-servo-pwm-control-module",
+      "status": "PUBLISHED",
+      "category": "automation",
+      "archetype": "kh-ci-53001",
+      "brand": "K&H MFG. Co., Ltd.",
+      "model": "CI-53001",
+      "nameEn": "K&H CI-53001 DC Servo PWM Control Module",
+      "nameAr": "وحدة التحكم بمحرك سيرفو تيار مستمر بالـPWM من K&H CI-53001",
+      "descEn": "A training module for closed-loop speed and position control of a DC servo motor using PWM. A DC motor with feedback turns a pointer over a 0–360° dial; seven trimmers set gains, offset and scaling, and the board has PWM input, amplifier in/out, ±12 V and +5 V supply sockets and a ribbon connector for a PC. Supplied boxed with its user's manual, ribbon cable and patch leads.",
+      "descAr": "وحدة تدريبية للتحكم بالحلقة المغلقة في سرعة وموضع محرك سيرفو تيار مستمر باستخدام PWM. يدير محرك تيار مستمر مع تغذية راجعة مؤشراً على قرص مدرّج 0–360°؛ وسبع مقاومات ضبط للكسب والإزاحة والمقياس، وفي اللوحة مدخل PWM، ومقابس المكبر، ومقابس التغذية ±12 و+5 فولت، ومنفذ كيبل شريطي للكمبيوتر. تأتي في علبتها مع دليل المستخدم والكيبل الشريطي وأسلاك التوصيل.",
+      "usesEn": [
+        "PWM speed control of a DC motor",
+        "Closed-loop position control",
+        "Tuning controller gains"
+      ],
+      "usesAr": [
+        "التحكم بسرعة محرك تيار مستمر بالـPWM",
+        "التحكم بالموضع بالحلقة المغلقة",
+        "ضبط كسب وحدة التحكم"
+      ],
+      "benefitsEn": [
+        "Students see the effect of each gain on the dial",
+        "Complete kit with manual and leads"
+      ],
+      "benefitsAr": [
+        "يرى الطلاب أثر كل كسب على القرص",
+        "طقم كامل مع الدليل والأسلاك"
+      ],
+      "quantity": 1,
+      "marketPriceOMR": null,
+      "images": [
+        {
+          "url": "/devices/kh-ci-53001/kit-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/kh-ci-53001/side-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/kh-ci-53001/dial-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/kh-ci-53001/bottom-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        }
+      ],
+      "specsAr": [
+        "الشركة: K&H MFG. CO., LTD. (شعار KI)",
+        "الموديل: CI-53001 DC SERVO PWM CONTROL",
+        "المحرك: سيرفو تيار مستمر مع حساس تغذية راجعة في الخلف",
+        "القرص: مدرّج 0–360° مع مقبض مؤشر",
+        "مقاومات الضبط: Vrpm وVscale وGain2 وGain1 وVofs وVhl وVing",
+        "المقابس: PWM INPUT، وAMP IN، وAMP OUT، و+5V و+12V و−12V وGND",
+        "التوصيل بالكمبيوتر: منفذ JP4A (PC) بكيبل شريطي",
+        "الدوائر الظاهرة: JRC 4151D، ومقرنات ضوئية PC817، ومفتاح DIP",
+        "الملحقات: دليل المستخدم، وكيبل شريطي، وأسلاك توصيل ملوّنة، وأسلاك قفز حمراء، والعلبة",
+        "الرقم التسلسلي: 886950",
+        "بلد الصنع: تايوان",
+        "ملاحظة: من نفس سلسلة البند 27 في الإكسل (CI-53004)، والعلبة عليها أرقام السلسلة 52001 و53001–53009"
+      ],
+      "specsEn": [
+        "Maker: K&H MFG. CO., LTD. (KI logo)",
+        "Model: CI-53001 DC SERVO PWM CONTROL",
+        "Motor: DC servo with rear feedback sensor",
+        "Dial: 0–360° with pointer knob",
+        "Trimmers: Vrpm, Vscale, Gain2, Gain1, Vofs, Vhl, Ving",
+        "Sockets: PWM INPUT, AMP IN, AMP OUT, +5V, +12V, −12V, GND",
+        "PC link: JP4A (PC) header with ribbon cable",
+        "Visible parts: JRC 4151D, PC817 opto-couplers, DIP switch",
+        "Accessories: user's manual, ribbon cable, coloured patch leads, red jumper wires, box",
+        "Serial number: 886950",
+        "Made in: Taiwan",
+        "Note: same series as workbook item 27 (CI-53004); the box lists series numbers 52001 and 53001–53009"
+      ]
     }
   ]
 }
