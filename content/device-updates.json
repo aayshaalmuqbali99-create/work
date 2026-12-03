@@ -2698,6 +2698,103 @@
         "Note: two units photographed — cream panel and yellow panel",
         "Note: workbook item 43 'FEEDBACK Detector Module 295C' (quantity 30, indicative 45 OMR)"
       ]
+    },
+    {
+      "id": "2026-12-03-item-37-kanda-pld",
+      "sourceKey": "inventory-v1:37",
+      "archetype": "kanda-pld",
+      "brand": "Kanda Systems (Kanda.com)",
+      "model": "PLD Starter Kit",
+      "nameEn": "Kanda PLD Starter Kit (Trainer + Programmer)",
+      "nameAr": "حقيبة بداية PLD من Kanda (لوحة تدريب + مبرمجة)",
+      "descEn": "A complete kit to learn programmable logic devices (PLDs). It contains the yellow PLD Trainer by Kanda with eight input switches, eight LEDs, a 7-segment display, Clock and OE buttons and a socketed Atmel ATF16V8 PLD; the Kanda PLD Programmer board with ZIF socket that connects to the PC printer port; a DB25 ribbon cable; and the PLD StarterKit software CD with book, all in a storage case.",
+      "descAr": "طقم كامل لتعلّم الشرائح المنطقية القابلة للبرمجة (PLD). يحتوي على لوحة التدريب الصفراء PLD Trainer من Kanda وفيها ثمانية مفاتيح إدخال، وثماني لمبات، وشاشة أرقام، وزرا Clock وOE، وشريحة Atmel ATF16V8 على مقبس؛ ولوحة المبرمجة Kanda PLD Programmer مع مقبس ZIF وتتصل بمنفذ الطابعة في الكمبيوتر؛ وكيبل شريطي DB25؛ وقرص برنامج PLD StarterKit مع الكتاب، كلها في علبة حفظ.",
+      "images": [
+        {
+          "url": "/devices/kanda-pld/kit-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/kanda-pld/kit.jpg",
+          "width": 1512,
+          "height": 2016
+        }
+      ],
+      "specsAr": [
+        "الشركة: Kanda Systems — www.kanda-systems.com",
+        "الطقم: PLD Starter Kit",
+        "لوحة التدريب: PLD Trainer by Kanda (©1997) — الرقم التسلسلي SN:073879",
+        "شريحة التدريب: Atmel ATF16V8B-10PC على مقبس",
+        "المداخل: 8 مفاتيح (Bit 0–Bit 7)، وزرا Clock وOE",
+        "المخارج: 8 لمبات حمراء، وشاشة أرقام 7 مقاطع، ومفتاح LIGHTS / DISPLAY",
+        "المبرمجة: Kanda PLD Programmer — الرقم التسلسلي SN:075820، مع مقبس ZIF ولمبات Low Sup وPin 1",
+        "التوصيل: منفذ الطابعة المتوازي (DB25) بكيبل شريطي",
+        "التغذية: مقبس تيار مستمر مع منظّم جهد (علامة CE)",
+        "البرنامج: قرص PLD StarterKit With Book",
+        "العلبة: علبة بلاستيكية للحفظ",
+        "ملاحظة: البند 37 في الإكسل «Kanda PLD Starter Kits» (الكمية 8، السعر التقديري 90 ر.ع)"
+      ],
+      "specsEn": [
+        "Maker: Kanda Systems — www.kanda-systems.com",
+        "Kit: PLD Starter Kit",
+        "Trainer: PLD Trainer by Kanda (©1997) — SN:073879",
+        "Device: Atmel ATF16V8B-10PC in a socket",
+        "Inputs: 8 switches (Bit 0–Bit 7), Clock and OE buttons",
+        "Outputs: 8 red LEDs, 7-segment display, LIGHTS / DISPLAY switch",
+        "Programmer: Kanda PLD Programmer — SN:075820, ZIF socket, Low Sup and Pin 1 LEDs",
+        "Connection: parallel printer port (DB25) ribbon cable",
+        "Power: DC jack with regulator (CE marked)",
+        "Software: PLD StarterKit With Book CD",
+        "Case: plastic storage case",
+        "Note: workbook item 37 'Kanda PLD Starter Kits' (quantity 8, indicative 90 OMR)"
+      ]
+    },
+    {
+      "id": "2026-12-03-item-29-more-photos",
+      "sourceKey": "inventory-v1:29",
+      "images": [
+        {
+          "url": "/devices/kh-cic500-dsp/board3-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/kh-cic500-dsp/board5-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/kh-cic500-dsp/board-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/kh-cic500-dsp/kit-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/kh-cic500-dsp/accessories-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/kh-cic500-dsp/manual1-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/kh-cic500-dsp/manual2-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/kh-cic500-dsp/sheet-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        }
+      ]
     }
   ]
 }

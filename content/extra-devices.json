@@ -1168,6 +1168,325 @@
         "Case: white lid with yellow panel, clear base",
         "Note: this unit appears in the photo of workbook item 35 (crystal units)"
       ]
+    },
+    {
+      "status": "PUBLISHED",
+      "quantity": 1,
+      "marketPriceOMR": null,
+      "sourceKey": "manual:logic-probe",
+      "slug": "logic-probe-50mhz",
+      "category": "electronics",
+      "archetype": "logic-probe",
+      "brand": null,
+      "model": "Logic Probe 50 MHz",
+      "condition": "NEW",
+      "nameEn": "Logic Probe 50 MHz (TTL / CMOS)",
+      "nameAr": "مجس المنطق 50 ميغاهرتز (TTL / CMOS)",
+      "descEn": "A hand-held logic probe for testing digital circuits. Touch the tip to a point and its LEDs show logic Hi, Lo, pulse or high impedance; it detects pulses as short as 10 ns at up to 50 MHz, with a pulse latch and TTL/CMOS selection. Powered from the circuit through red and black clips on a coiled lead. New in its box.",
+      "descAr": "مجس منطق يدوي لفحص الدوائر الرقمية. تلمس الرأس بنقطة فتبيّن اللمبات الحالة المنطقية عالي أو منخفض أو نبضة أو ممانعة عالية؛ ويكشف نبضات قصيرة حتى 10 نانوثانية وبتردد حتى 50 ميغاهرتز، مع مزلاج النبضة واختيار TTL أو CMOS. يأخذ تغذيته من الدائرة بمشبكين أحمر وأسود على سلك حلزوني. جديد في علبته.",
+      "usesEn": [
+        "Checking logic levels in digital circuits",
+        "Detecting clock pulses and short glitches",
+        "Fault finding on TTL and CMOS boards"
+      ],
+      "usesAr": [
+        "فحص المستويات المنطقية في الدوائر الرقمية",
+        "كشف نبضات الساعة والنبضات القصيرة",
+        "تحديد الأعطال في لوحات TTL وCMOS"
+      ],
+      "benefitsEn": [
+        "Fast, simple tool every digital lab needs",
+        "Pulse latch catches events too fast to see"
+      ],
+      "benefitsAr": [
+        "أداة سريعة وبسيطة يحتاجها كل مختبر رقمي",
+        "مزلاج النبضة يلتقط الأحداث السريعة جداً"
+      ],
+      "images": [
+        {
+          "url": "/devices/logic-probe/open-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/logic-probe/box-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        }
+      ],
+      "specsAr": [
+        "النوع: LOGIC PROBE / 50MHz",
+        "الاستجابة الترددية: 50 ميغاهرتز",
+        "أقصر نبضة يكشفها: 10 نانوثانية",
+        "اللمبات: V+ (أحمر)، وV− (برتقالي)، وLEVEL (أخضر)، وPULSE (أصفر)",
+        "تعرض: Hi وLo والنبضة والممانعة العالية وV+ وV−",
+        "المفاتيح: CMOS / TTL، وLATCH لتثبيت النبضة",
+        "التغذية: من الدائرة المختبرة بسلك حلزوني ومشبكين أحمر وأسود",
+        "الحالة: جديد في العلبة",
+        "العلامة التجارية: غير مكتوبة على المجس أو العلبة"
+      ],
+      "specsEn": [
+        "Type: LOGIC PROBE / 50MHz",
+        "Frequency response: 50 MHz",
+        "Shortest pulse detected: 10 ns",
+        "LEDs: V+ (red), V− (orange), LEVEL (green), PULSE (yellow)",
+        "Displays: logic Hi, Lo, pulse, high impedance, V+ and V−",
+        "Switches: CMOS / TTL, LATCH (pulse latch)",
+        "Power: from the circuit under test via coiled lead with red and black clips",
+        "Condition: new in box",
+        "Brand: not marked on probe or box"
+      ]
+    },
+    {
+      "status": "PUBLISHED",
+      "quantity": 1,
+      "marketPriceOMR": null,
+      "sourceKey": "manual:screwdriver-set",
+      "slug": "precision-screwdriver-set",
+      "category": "soldering",
+      "archetype": "screwdriver-set",
+      "brand": null,
+      "model": null,
+      "nameEn": "Precision Screwdriver Set (7 drivers + 2 opening tools)",
+      "nameAr": "طقم مفكات دقيقة (7 مفكات + أداتا فتح)",
+      "descEn": "A precision screwdriver set for electronics and mobile phone repair in a wooden box with clear lid: seven screwdrivers with yellow/black soft grips and swivel caps (Phillips, flat and Torx tips; markings include CR-V and T5 × 50) and two orange plastic opening tools, in a moulded tray.",
+      "descAr": "طقم مفكات دقيقة لصيانة الإلكترونيات والجوالات في صندوق خشبي بغطاء شفاف: سبعة مفكات بمقابض لينة صفراء وسوداء ورؤوس دوّارة (فيليبس، ومسطح، وتوركس؛ ومن الكتابة عليها CR-V وT5 × 50)، وأداتا فتح بلاستيكيتان برتقاليتان، في صينية مقولبة.",
+      "usesEn": [
+        "Opening phones, laptops and small devices",
+        "Assembling and repairing electronic equipment"
+      ],
+      "usesAr": [
+        "فتح الجوالات والحواسيب المحمولة والأجهزة الصغيرة",
+        "تجميع الأجهزة الإلكترونية وصيانتها"
+      ],
+      "benefitsEn": [
+        "Complete set for the repair bench",
+        "Plastic tools open cases without scratches"
+      ],
+      "benefitsAr": [
+        "طقم كامل لطاولة الصيانة",
+        "الأدوات البلاستيكية تفتح الأغطية بدون خدش"
+      ],
+      "images": [
+        {
+          "url": "/devices/screwdriver-set/tray-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        }
+      ],
+      "specsAr": [
+        "المحتويات: 7 مفكات دقيقة، وأداتا فتح بلاستيكيتان برتقاليتان",
+        "الرؤوس: فيليبس (+)، ومسطح (−)، وتوركس (نجمة)",
+        "الكتابة على المفكات: CR-V، وT5 × 50، وSuper-?Neo (غير واضحة كاملة)",
+        "المقابض: لينة صفراء وسوداء مع غطاء دوّار",
+        "الصندوق: خشبي بغطاء شفاف وصينية رمادية مقولبة",
+        "العلامة التجارية: غير واضحة بالكامل في الصورة"
+      ],
+      "specsEn": [
+        "Contents: 7 precision screwdrivers, 2 orange plastic opening tools",
+        "Tips: Phillips (+), flat (−) and Torx (star)",
+        "Markings on drivers: CR-V, T5 × 50, 'Super-…' (not fully readable)",
+        "Handles: yellow/black soft grip with swivel cap",
+        "Box: wooden with clear lid and grey moulded tray",
+        "Brand: not fully readable in the photo"
+      ]
+    },
+    {
+      "status": "PUBLISHED",
+      "quantity": 1,
+      "marketPriceOMR": null,
+      "sourceKey": "manual:fb-296f",
+      "slug": "feedback-pulse-code-modulation-296f",
+      "category": "telecom",
+      "archetype": "fb-296f",
+      "brand": "FEEDBACK",
+      "model": "296F",
+      "nameEn": "FEEDBACK Pulse Code Modulation Module 296F",
+      "nameAr": "وحدة التعديل النبضي المشفّر (PCM) FEEDBACK 296F",
+      "descEn": "A FEEDBACK teaching module that shows pulse code modulation end to end. The encoder half has a fast/slow clock, counter, ramp, comparator, latch and shift register with LEDs for every bit and a 3-bit / 4-bit switch; the decoder half has a sync detector with INHIBIT SYNC button, clock, divide-by-8/9 counter, shift register, latch and a resistor-ladder D/A converter with analogue output. A noise input lets students see the effect of noise on the PCM link.",
+      "descAr": "وحدة تعليمية من FEEDBACK توضح التعديل النبضي المشفّر من البداية للنهاية. في نصف المشفّر ساعة سريعة/بطيئة، وعداد، وإشارة منحدرة، ومقارن، ومزلاج، وسجل إزاحة مع لمبات لكل بت، ومفتاح 3 بت / 4 بت؛ وفي نصف فك التشفير كاشف تزامن مع زر INHIBIT SYNC، وساعة، وعداد يقسم على 8/9، وسجل إزاحة، ومزلاج، ومحوّل رقمي/تناظري بسلم مقاومات مع مخرج تناظري. ومدخل الضوضاء يسمح للطلاب برؤية أثر الضوضاء على وصلة PCM.",
+      "usesEn": [
+        "Analogue-to-digital conversion and PCM encoding",
+        "Serial transmission and frame synchronisation",
+        "Effect of noise and bit count on signal quality"
+      ],
+      "usesAr": [
+        "التحويل من تناظري إلى رقمي والتشفير PCM",
+        "الإرسال التسلسلي ومزامنة الإطار",
+        "أثر الضوضاء وعدد البتات على جودة الإشارة"
+      ],
+      "benefitsEn": [
+        "LEDs show every bit as it is coded",
+        "Encoder and decoder on one panel"
+      ],
+      "benefitsAr": [
+        "اللمبات تبيّن كل بت أثناء التشفير",
+        "المشفّر وفك التشفير على لوحة واحدة"
+      ],
+      "images": [
+        {
+          "url": "/devices/fb-296f/top-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        }
+      ],
+      "specsAr": [
+        "الشركة: FEEDBACK",
+        "الموديل: PULSE CODE MODULATION 296F",
+        "المشفّر (ENCODER): ساعة FAST/SLOW، وعداد 8-4-2-1، ومقارن، ومزلاج، وسجل إزاحة، ومفتاح 3 BIT / 4 BIT",
+        "المخارج: SYNC PULSE OUTPUT، وMULTIPLEX CLOCK OUTPUT، وRAMP OUTPUT، وPCM OUTPUT",
+        "المداخل: ANALOGUE INPUT، وNOISE INPUT، وPCM INPUT",
+        "فك التشفير (DECODER): SYNC DETECTOR مع زر INHIBIT SYNC، وساعة، وعداد DIV BY 8 / DIV BY 9، وسجل إزاحة، ومزلاج، ومخرج ANALOGUE OUTPUT",
+        "اللمبات: لمبة لكل بت في العداد والمزلاج وسجل الإزاحة، ولمبة PCM",
+        "التوصيل: مقابس 2 مم، وموصل حافة",
+        "الهيكل: أزرق مخضر مع لوحة صفراء"
+      ],
+      "specsEn": [
+        "Maker: FEEDBACK",
+        "Model: PULSE CODE MODULATION 296F",
+        "ENCODER: FAST/SLOW clock, 8-4-2-1 counter, comparator, latch, shift register, 3 BIT / 4 BIT switch",
+        "Outputs: SYNC PULSE OUTPUT, MULTIPLEX CLOCK OUTPUT, RAMP OUTPUT, PCM OUTPUT",
+        "Inputs: ANALOGUE INPUT, NOISE INPUT, PCM INPUT",
+        "DECODER: SYNC DETECTOR with INHIBIT SYNC button, clock, DIV BY 8 / DIV BY 9 counter, shift register, latch, ANALOGUE OUTPUT",
+        "LEDs: one per bit on counter, latch and shift register, plus PCM LED",
+        "Connections: 2 mm sockets, edge connector",
+        "Case: teal with yellow panel"
+      ]
+    },
+    {
+      "status": "PUBLISHED",
+      "quantity": 1,
+      "marketPriceOMR": null,
+      "sourceKey": "manual:fb-295d",
+      "slug": "feedback-balanced-modulator-module-295d",
+      "category": "telecom",
+      "archetype": "fb-295d",
+      "brand": "FEEDBACK",
+      "model": "295D",
+      "nameEn": "FEEDBACK Balanced Modulator Module 295D",
+      "nameAr": "وحدة المعدّل المتوازن FEEDBACK 295D",
+      "descEn": "A FEEDBACK plug-in module with a balanced modulator built around the MC1496P IC. Signals go to inputs (a) and (b) and the product appears at output (c); two BALANCE knobs null the carrier so students can produce double-sideband suppressed-carrier (DSB-SC) signals. Panel also offers +1 V and VAR DC ÷ 4. From the same 295 series as the Detector 295C.",
+      "descAr": "وحدة تركيب من FEEDBACK فيها معدّل متوازن مبني على الشريحة MC1496P. تدخل الإشارتان من المدخلين (a) و(b) ويخرج حاصل ضربهما من المخرج (c)؛ ومقبضا BALANCE يلغيان الحامل ليُنتج الطلاب إشارة النطاق الجانبي المزدوج بحامل مكبوت (DSB-SC). وفي اللوحة أيضاً +1 فولت وVAR DC ÷ 4. من نفس سلسلة 295 مثل وحدة الكاشف 295C.",
+      "usesEn": [
+        "Generating DSB-SC signals",
+        "Studying mixers and frequency translation",
+        "SSB transmitter experiments"
+      ],
+      "usesAr": [
+        "توليد إشارات DSB-SC",
+        "دراسة الخالطات وتحويل التردد",
+        "تجارب مرسلات SSB"
+      ],
+      "benefitsEn": [
+        "Real modulator IC students can see inside",
+        "Works with the other 295 modules"
+      ],
+      "benefitsAr": [
+        "شريحة معدّل حقيقية يراها الطلاب من الداخل",
+        "تعمل مع باقي وحدات سلسلة 295"
+      ],
+      "images": [
+        {
+          "url": "/devices/fb-295d/top-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/fb-295d/angle-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/fb-295d/pcb-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        }
+      ],
+      "specsAr": [
+        "الشركة: FEEDBACK",
+        "الموديل: MODULE 295 D — BALANCED MODULATOR",
+        "اللوحة: 2-295-7432A ISS.5",
+        "الشريحة: MC1496P (معدّل متوازن)، وترانزستوران TR1 وTR2",
+        "مقاومات الضبط: BALANCE (a) وBALANCE (b) — Colvern 1106/11S 10K وColvern 1106/9S 1K",
+        "المداخل: INPUTS (a) و(b)، والمخرج (c)",
+        "عناصر على اللوحة: R1 وR2 وR7 = 10 كيلو أوم، وC1 = 220 نانو فاراد",
+        "نقاط أخرى: +1V، وVAR DC ÷ 4، والأرضي",
+        "التوصيل: مقابس 2 مم، وموصل حافة بعشرة أطراف",
+        "الهيكل: صينية زرقاء مخضرة بأرجل"
+      ],
+      "specsEn": [
+        "Maker: FEEDBACK",
+        "Model: MODULE 295 D — BALANCED MODULATOR",
+        "Board: 2-295-7432A ISS.5",
+        "ICs: MC1496P balanced modulator, transistors TR1 and TR2",
+        "Trimmers: BALANCE (a) and BALANCE (b) — Colvern 1106/11S 10K and Colvern 1106/9S 1K",
+        "Inputs (a) and (b), output (c)",
+        "Panel parts: R1, R2, R7 = 10 kΩ, C1 = 220 nF",
+        "Other: +1V, VAR DC ÷ 4, ground",
+        "Connections: 2 mm sockets, 10-way edge connector",
+        "Case: teal tray with legs"
+      ]
+    },
+    {
+      "status": "PUBLISHED",
+      "quantity": 1,
+      "marketPriceOMR": null,
+      "sourceKey": "manual:kl-68013",
+      "slug": "kl-68013-sencons-accessories-box",
+      "category": "automation",
+      "archetype": "kl-68013",
+      "brand": "King Instrument Electronics (K&H)",
+      "model": "KL-68013",
+      "nameEn": "KL-68013 Accessories Box for KL-620 µPA SENCONS Trainer",
+      "nameAr": "صندوق ملحقات KL-68013 لجهاز KL-620 µPA SENCONS",
+      "descEn": "The accessories box for the KL-620 µPA SENCONS microcomputer sensing control equipment. It holds colour-coded connecting leads, a proximity switch, a magnet and optical fibre cables used with the KL-64000 sensor modules, with its contents sheet.",
+      "descAr": "صندوق الملحقات لجهاز KL-620 µPA SENCONS للتحكم والاستشعار بالحاسب الدقيق. يحتوي على أسلاك توصيل ملوّنة، ومفتاح تقارب، ومغناطيس، وكيبلات ألياف ضوئية تُستخدم مع وحدات الحساسات KL-64000، مع ورقة المحتويات.",
+      "usesEn": [
+        "Wiring sensor experiments on the KL-620 trainer"
+      ],
+      "usesAr": [
+        "توصيل تجارب الحساسات على جهاز KL-620"
+      ],
+      "benefitsEn": [
+        "Complete set of leads and parts listed on the sheet"
+      ],
+      "benefitsAr": [
+        "طقم كامل من الأسلاك والقطع مذكورة في الورقة"
+      ],
+      "images": [
+        {
+          "url": "/devices/kl-68013/open-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/kl-68013/leaflet-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        }
+      ],
+      "specsAr": [
+        "الجهاز: KL-620 µPA SENCONS Microcomputer Sensing Control Equipment — ACCESSORIES BOX",
+        "الموديل: M/NO. KL-68013",
+        "أسلاك 0.65 مم–2 مم، 30 سم (KLG-0.65-2-30): أحمر ×1، وأسود ×1، وأصفر ×1، وأزرق ×1، وأبيض ×1",
+        "أسلاك 2 مم–2 مم، 30 سم (KLG-2-30): أحمر ×2، وأسود ×2، وأصفر ×2، وأزرق ×2، وأبيض ×2",
+        "مفتاح تقارب ×1 (لوحدة KL-64008)",
+        "مغناطيس ×1 (لوحدة KL-64001 أو KL-64002)",
+        "كيبل ألياف ضوئية ×1 لوحدة KL-64014، و×1 لوحدة KL-64005 (C2-M3)",
+        "الصندوق: بلاستيكي شفاف بأقسام، مع ورقة المحتويات",
+        "ملاحظة: يشبه صندوق البند 16 في الإكسل (KL-300)، لكن الملصق مختلف"
+      ],
+      "specsEn": [
+        "Equipment: KL-620 µPA SENCONS Microcomputer Sensing Control Equipment — ACCESSORIES BOX",
+        "Model: M/NO. KL-68013",
+        "Leads 0.65 mm–2 mm, 30 cm (KLG-0.65-2-30): red ×1, black ×1, yellow ×1, blue ×1, white ×1",
+        "Leads 2 mm–2 mm, 30 cm (KLG-2-30): red ×2, black ×2, yellow ×2, blue ×2, white ×2",
+        "Proximity switch ×1 (for KL-64008)",
+        "Magnet ×1 (for KL-64001 or KL-64002)",
+        "Optical fibre cable ×1 for KL-64014 and ×1 for KL-64005 (C2-M3)",
+        "Box: clear compartment box with contents sheet",
+        "Note: similar box to workbook item 16 (KL-300) but a different label"
+      ]
     }
   ]
 }

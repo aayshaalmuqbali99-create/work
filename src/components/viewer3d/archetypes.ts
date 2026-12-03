@@ -3049,8 +3049,77 @@ const fb295c: Archetype = {
   ],
 };
 
+/** Kanda PLD Starter Kit — built from the photo of the actual kit (case, trainer, programmer, CD). */
+const kandaPld: Archetype = {
+  key: "kanda-pld", en: "Kanda PLD Starter Kit", ar: "حقيبة بداية PLD من Kanda", size: 2.6, basis: "photos",
+  parts: [
+    { id: "case", en: "Storage case", ar: "علبة الحفظ", fnEn: "Clear plastic case with the kit sleeve.", fnAr: "علبة بلاستيكية شفافة عليها غلاف الطقم.",
+      meshes: [box([1.5, 0.45, 1.95], [0, 0.23, -1.3], "#e9e4d4"), photo("/devices/kanda-pld/tex-case.jpg", [1.45, 1.88], [0, 0.462, -1.3], [-Math.PI / 2, 0, 0])], explode: [0, 0.3, -0.8] },
+    { id: "trainer", en: "PLD Trainer board (ATF16V8)", ar: "لوحة تدريب PLD (ATF16V8)", fnEn: "Yellow trainer with 8 input switches, 8 LEDs, a 7-segment display, clock and OE buttons, and a socketed Atmel ATF16V8 PLD.", fnAr: "لوحة صفراء فيها 8 مفاتيح إدخال، و8 لمبات، وشاشة أرقام، وزرا Clock وOE، وشريحة PLD من نوع Atmel ATF16V8.",
+      meshes: [box([0.95, 0.04, 1.37], [-0.05, 0.02, 0.9], "#e9c62a"), photo("/devices/kanda-pld/tex-trainer.jpg", [0.95, 1.37], [-0.05, 0.042, 0.9], [-Math.PI / 2, 0, 0])], explode: [0, 0.7, 0.2] },
+    { id: "programmer", en: "Kanda PLD Programmer", ar: "مبرمجة Kanda PLD", fnEn: "Programmer board with ZIF socket and parallel-port header; it writes the PLD from the PC.", fnAr: "لوحة المبرمجة مع مقبس ZIF ومنفذ الطابعة المتوازي؛ تكتب برنامج الشريحة من الكمبيوتر.",
+      meshes: [box([0.98, 0.04, 1.38], [1.0, 0.02, 0.9], "#1b1b1d"), photo("/devices/kanda-pld/tex-programmer.jpg", [0.98, 1.38], [1.0, 0.042, 0.9], [-Math.PI / 2, 0, 0])], explode: [0.4, 0.9, 0.2] },
+    { id: "cd", en: "Software CD with book", ar: "قرص البرنامج مع الكتاب", fnEn: "PLD Starter Kit software and e-book.", fnAr: "برنامج حقيبة PLD والكتاب.",
+      meshes: [box([1.4, 0.06, 1.4], [-1.25, 0.03, 0.9], "#2a2b2f"), photo("/devices/kanda-pld/tex-cd.jpg", [1.4, 1.4], [-1.25, 0.062, 0.9], [-Math.PI / 2, 0, 0])], explode: [-0.6, 0.5, 0.3] },
+    { id: "cable", en: "Parallel (DB25) ribbon cable", ar: "الكيبل الشريطي المتوازي (DB25)", fnEn: "Connects the programmer to the PC printer port.", fnAr: "يوصل المبرمجة بمنفذ الطابعة في الكمبيوتر.",
+      meshes: [box([0.25, 0.12, 0.6], [0.95, 0.1, -0.6], "#c9cbcf", { metal: 0.6 }), box([0.8, 0.02, 0.4], [1.45, 0.03, -0.55], "#e05a9a")], explode: [0.8, 0.2, -0.4] },
+  ],
+};
+
+/** 50 MHz logic probe — built from the photo of the actual probe. */
+const logicProbe: Archetype = {
+  key: "logic-probe", en: "Logic probe 50 MHz", ar: "مجس المنطق 50 ميغاهرتز", size: 2.0, basis: "photos",
+  parts: [
+    { id: "probe", en: "Probe with leads and box", ar: "المجس مع الأسلاك والعلبة", fnEn: "Grey pen with V+/V− power LEDs, CMOS/TTL and LATCH switches and LEVEL/PULSE LEDs; red and black clips take power from the circuit.", fnAr: "قلم رمادي فيه لمبتا V+ وV−، ومفتاحا CMOS/TTL وLATCH، ولمبتا LEVEL وPULSE؛ ويأخذ التغذية من الدائرة بمشبكين أحمر وأسود.",
+      meshes: [box([2.0, 0.05, 2.45], [0, -0.03, 0], "#eef0f2"), photo("/devices/logic-probe/tex-probe.png", [2.0, 2.45], [0, 0.01, 0], [-Math.PI / 2, 0, 0])], explode: [0, 0.6, 0] },
+  ],
+};
+
+/** Precision screwdriver set — built from the photo of the actual set. */
+const screwdriverSet: Archetype = {
+  key: "screwdriver-set", en: "Precision screwdriver set", ar: "طقم مفكات دقيقة", size: 2.2, basis: "photos",
+  parts: [
+    { id: "box", en: "Wooden box", ar: "الصندوق الخشبي", fnEn: "Wooden case with a clear lid.", fnAr: "صندوق خشبي بغطاء شفاف.",
+      meshes: [box([2.9, 0.3, 2.0], [0, 0.15, 0], "#b98a55")], explode: [0, -0.5, 0] },
+    { id: "tray", en: "7 screwdrivers and 2 opening tools", ar: "7 مفكات وأداتا فتح", fnEn: "Seven precision screwdrivers (Phillips, flat and Torx, e.g. T5 × 50) with soft grips, and two orange plastic opening tools, in a moulded tray.", fnAr: "سبعة مفكات دقيقة (فيليبس، ومسطح، وتوركس مثل T5 × 50) بمقابض لينة، وأداتا فتح بلاستيكيتان برتقاليتان، في صينية مقولبة.",
+      meshes: [photo("/devices/screwdriver-set/tex-tray.png", [2.75, 1.84], [0, 0.31, 0], [-Math.PI / 2, 0, 0])], explode: [0, 0.8, 0] },
+  ],
+};
+
+/** FEEDBACK Pulse Code Modulation 296F — built from photos of the actual module. */
+const fb296f: Archetype = {
+  key: "fb-296f", en: "FEEDBACK Pulse Code Modulation 296F", ar: "وحدة التعديل النبضي المشفّر FEEDBACK 296F", size: 2.4, basis: "photos",
+  parts: [
+    { id: "panel", en: "Encoder / decoder panel", ar: "لوحة المشفّر وفك التشفير", fnEn: "Block diagram with clock (fast/slow), counter, comparator, latch, shift register, 3/4-bit switch, sync detector, and LEDs showing each bit.", fnAr: "مخطط فيه الساعة (سريع/بطيء)، والعداد، والمقارن، والمزلاج، وسجل الإزاحة، ومفتاح 3/4 بت، وكاشف التزامن، ولمبات تبيّن كل بت.",
+      meshes: [box([1.75, 0.04, 2.5], [0, 0.62, 0], "#e9cf6a"), photo("/devices/fb-296f/tex-panel.jpg", [1.75, 2.5], [0, 0.642, 0], [-Math.PI / 2, 0, 0])], explode: [0, 0.8, 0] },
+    { id: "case", en: "Teal case with edge connector", ar: "الهيكل الأزرق المخضر وموصل الحافة", fnEn: "Moulded case; the edge connector plugs into the FEEDBACK trainer.", fnAr: "هيكل مقولب، ويركب موصل الحافة في جهاز تدريب FEEDBACK.",
+      meshes: [box([1.85, 0.6, 2.6], [0, 0.3, 0], "#1f6f7a", { rough: 0.6 }), box([0.7, 0.1, 0.1], [0, 0.55, -1.33], "#ece6d0")], explode: [0, 0, 0] },
+  ],
+};
+
+const fb295d: Archetype = {
+  key: "fb-295d", en: "FEEDBACK Balanced Modulator Module 295D", ar: "وحدة المعدّل المتوازن FEEDBACK 295D", size: 2.0, basis: "photos",
+  parts: [
+    { id: "panel", en: "Circuit panel", ar: "لوحة الدائرة", fnEn: "Balanced modulator block with inputs (a) and (b), output (c), R1/R2/R7 10 kΩ, C1 220 nF, +1 V and VAR DC ÷ 4, and two balance knobs.", fnAr: "كتلة المعدّل المتوازن مع المدخلين (a) و(b) والمخرج (c)، والمقاومات R1 وR2 وR7 بقيمة 10 كيلو أوم، والمكثف C1 بقيمة 220 نانو فاراد، و+1 فولت وVAR DC ÷ 4، ومقبضي توازن.",
+      meshes: [box([2.4, 0.04, 1.75], [0, 0.62, 0], "#efe7cf"), photo("/devices/fb-295d/tex-top.jpg", [2.4, 1.7], [0, 0.642, 0], [-Math.PI / 2, 0, 0]), cyl(0.13, 0.22, [0.05, 0.75, -0.3], "#1b1b1d", "y"), cyl(0.13, 0.22, [0.05, 0.75, 0.3], "#1b1b1d", "y")], explode: [0, 0.8, 0] },
+    { id: "pcb", en: "Circuit board (MC1496P)", ar: "لوحة الدوائر (MC1496P)", fnEn: "Board 2-295-7432A ISS.5 with an MC1496P balanced modulator IC, two transistors and two Colvern potentiometers.", fnAr: "اللوحة 2-295-7432A ISS.5 وفيها شريحة المعدّل المتوازن MC1496P، وترانزستوران، ومقاومتان متغيرتان من Colvern.",
+      meshes: [box([2.2, 0.03, 1.6], [0, 0.45, 0], "#bcc79a"), cyl(0.2, 0.12, [0.1, 0.52, -0.3], "#1b1b1d", "y"), cyl(0.2, 0.12, [0.1, 0.52, 0.4], "#1b1b1d", "y")], explode: [0, 0.3, 0], parent: "panel" },
+    { id: "case", en: "Teal case with edge connector", ar: "الهيكل الأزرق المخضر وموصل الحافة", fnEn: "Tray-shaped case with legs and a 10-way edge connector.", fnAr: "هيكل على شكل صينية بأرجل وموصل حافة بعشرة أطراف.",
+      meshes: [box([2.5, 0.55, 1.85], [0, 0.32, 0], "#1f6f7a", { rough: 0.6 }), box([0.8, 0.12, 0.1], [0, 0.35, -0.96], "#ece6d0")], explode: [0, 0, 0] },
+  ],
+};
+
+/** KL-68013 accessories box for the KL-620 µPA SENCONS trainer — built from the photo of the actual box. */
+const kl68013: Archetype = {
+  key: "kl-68013", en: "KL-68013 accessories box", ar: "صندوق ملحقات KL-68013", size: 2.0, basis: "photos",
+  parts: [
+    { id: "box", en: "Clear storage box with contents", ar: "الصندوق الشفاف ومحتوياته", fnEn: "Compartment box with patch leads, proximity switch, magnet and fibre cable, plus the contents sheet.", fnAr: "صندوق بأقسام فيه أسلاك التوصيل، ومفتاح التقارب، والمغناطيس، وكيبل الألياف، وورقة المحتويات.",
+      meshes: [box([1.6, 0.2, 2.3], [0, 0.1, 0], "#e6e9ec", { glass: true }), photo("/devices/kl-68013/tex-box.png", [1.6, 2.3], [0, 0.205, 0], [-Math.PI / 2, 0, 0])], explode: [0, 0.6, 0] },
+  ],
+};
+
 export const archetypes: Record<string, Archetype> = Object.fromEntries(
-  [powerSupply, oscilloscope, benchInstrument, trainingBoard, kl93063, ps1502d, sso603, gordak952a, tgr1040, ex4210r, mz6, ps1502a, fibreTx, bee421c, ufs3Hwk, kl68007, ap04, nokiaTestBox, dt9205, kd2000, stereoWf10x, eds8806, st2132, fk9205x, zd99, sanyoStepper, dcMotorEncoder, wanfengKit, regavolt, jacIron, okWireWrap, phyweDigital, kehai950, agilent54642a, oneShot2008, kl68006, ci53001, cic500, fbAudio, fb295j, fb295h, fb295c, telephone, networkUnit, solderingStation, solderingGun, microscope, fan, airPurifier, motor, variac, lightbox, multimeter, kitCase].map((a) => [a.key, a]),
+  [powerSupply, oscilloscope, benchInstrument, trainingBoard, kl93063, ps1502d, sso603, gordak952a, tgr1040, ex4210r, mz6, ps1502a, fibreTx, bee421c, ufs3Hwk, kl68007, ap04, nokiaTestBox, dt9205, kd2000, stereoWf10x, eds8806, st2132, fk9205x, zd99, sanyoStepper, dcMotorEncoder, wanfengKit, regavolt, jacIron, okWireWrap, phyweDigital, kehai950, agilent54642a, oneShot2008, kl68006, ci53001, cic500, fbAudio, fb295j, fb295h, fb295c, kandaPld, logicProbe, screwdriverSet, fb296f, fb295d, kl68013, telephone, networkUnit, solderingStation, solderingGun, microscope, fan, airPurifier, motor, variac, lightbox, multimeter, kitCase].map((a) => [a.key, a]),
 );
 
 export function getArchetype(key: string): Archetype | undefined {
