@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Download } from "lucide-react";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { EquipmentBrowser } from "@/components/equipment/equipment-browser";
 import { categoryKeys, getDevices, getStats } from "@/features/catalog/data";
@@ -29,9 +30,15 @@ export default async function EquipmentPage({
 
   return (
     <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
-      <header className="mb-8 ls-enter">
-        <h1 className="text-h2 font-bold tracking-tight text-navy">{t("title")}</h1>
-        <p className="mt-2 text-muted">{t("subtitle")}</p>
+      <header className="mb-8 flex flex-wrap items-end justify-between gap-4 ls-enter">
+        <div>
+          <h1 className="text-h2 font-bold tracking-tight text-navy">{t("title")}</h1>
+          <p className="mt-2 text-muted">{t("subtitle")}</p>
+        </div>
+        <a href="/api/export" download className="inline-flex items-center gap-2 rounded-xl border border-line bg-surface px-4 py-2.5 text-sm font-medium text-navy shadow-sm hover:border-teal">
+          <Download className="size-4" aria-hidden="true" />
+          {t("downloadExcel")}
+        </a>
       </header>
       <EquipmentBrowser devices={await getDevices(locale)} categories={categories} initialCategory={initialCategory} initialQuery={sp.q ?? ""} />
     </div>

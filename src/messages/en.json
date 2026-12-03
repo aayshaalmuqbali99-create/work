@@ -190,7 +190,8 @@
     "close": "Close",
     "prev": "Previous photo",
     "next": "Next photo",
-    "zoomHint": "Scroll or pinch to zoom, drag to move, double-click to zoom quickly"
+    "zoomHint": "Scroll or pinch to zoom, drag to move, double-click to zoom quickly",
+    "downloadExcel": "Download Excel"
   },
   "Viewer": {
     "title": "Interactive 3D viewer",
