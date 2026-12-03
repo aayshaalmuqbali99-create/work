@@ -12,6 +12,7 @@ import curated from "../src/data/equipment.json";
 import inventory from "../src/data/inventory-rows.json";
 import extra from "../content/extra-devices.json";
 import updates from "../content/device-updates.json";
+import adminReset from "../content/admin-reset.json";
 import { slugify } from "../src/lib/slug";
 
 const db = new PrismaClient();
@@ -222,6 +223,19 @@ async function main() {
         db.auditLog.create({ data: { action: "auth.password_reset", entity: "user", entityId: admin.id, after: { via: "ADMIN_RESET_PASSWORD" } } }),
       ]);
       console.log("Administrator password reset from ADMIN_RESET_PASSWORD.");
+    }
+  }
+
+  // 4c) one-time administrator password reset shipped with the code (only an Argon2 hash is stored).
+  if (adminReset.passwordHash && !(await db.auditLog.findFirst({ where: { entity: "seed", entityId: adminReset.id } }))) {
+    const admin = await db.user.findFirst({ where: { role: "ADMIN", active: true }, orderBy: { createdAt: "asc" } });
+    if (admin) {
+      await db.$transaction([
+        db.user.update({ where: { id: admin.id }, data: { passwordHash: adminReset.passwordHash } }),
+        db.session.deleteMany({ where: { userId: admin.id } }),
+        db.auditLog.create({ data: { action: "auth.password_reset", entity: "seed", entityId: adminReset.id, after: { user: admin.id } } }),
+      ]);
+      console.log("Administrator password reset (one-time).");
     }
   }
 
