@@ -2537,6 +2537,167 @@
         "Accessories: Manual I, Manual II, DSP-stand alone OPERATION MANUAL sheet, 7.5 V adapter, RS232 cable, DB25 parallel cable, sound cable, headset with microphone",
         "Note: workbook item 29 'DSP / Microprocessor Training and Development Boards' (quantity 4, indicative 180 OMR) — its photo shows this board"
       ]
+    },
+    {
+      "id": "2026-12-03-item-32-fb-audio",
+      "sourceKey": "inventory-v1:32",
+      "archetype": "fb-audio",
+      "brand": "FEEDBACK",
+      "model": "Audio Unit (with Double Sideband modules)",
+      "nameEn": "FEEDBACK Audio Unit / Double Sideband Training Modules",
+      "nameAr": "وحدة الصوت FEEDBACK / وحدات تدريب النطاق الجانبي المزدوج",
+      "descEn": "FEEDBACK communications training modules. The Audio Unit is a small teal box with a loudspeaker behind a cream panel and four 4 mm sockets to feed it, used to listen to demodulated signals in modulation experiments. The workbook item also covers the double sideband (DSB) modules seen in its photo.",
+      "descAr": "وحدات تدريب اتصالات من FEEDBACK. وحدة الصوت علبة صغيرة زرقاء مخضرة فيها سماعة خلف لوحة كريمية، مع أربعة مقابس 4 مم لتغذيتها، وتُستخدم لسماع الإشارات بعد كشفها في تجارب التعديل. والبند في الإكسل يشمل أيضاً وحدات النطاق الجانبي المزدوج (DSB) الظاهرة في صورته.",
+      "images": [
+        {
+          "url": "/devices/fb-audio/top-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/fb-audio/back-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/inventory-photos/photo_31.jpg",
+          "width": 110,
+          "height": 145
+        }
+      ],
+      "specsAr": [
+        "الشركة: FEEDBACK (شعار FB)",
+        "الوحدة المصوّرة: AUDIO UNIT",
+        "المكونات: سماعة خلف اللوحة مع 7 فتحات صوت",
+        "المقابس: 4 مقابس 4 مم (2 سوداء و2 ذهبية) موصولة بالسماعة",
+        "الهيكل: علبة زرقاء مخضرة مقولبة مع لوحة أمامية كريمية مثبتة بأربعة براغي، وغطاء خلفي ببرغي",
+        "ملاحظة: البند 32 في الإكسل «FEEDBACK Double Sideband / Audio Unit Training Modules» (الكمية 40، السعر التقديري 70 ر.ع) — صورته فيها وحدة الصوت مع وحدة DSB صفراء؛ وحدات DSB لم تُصوَّر بعد"
+      ],
+      "specsEn": [
+        "Maker: FEEDBACK (FB logo)",
+        "Photographed unit: AUDIO UNIT",
+        "Parts: loudspeaker behind the panel with 7 sound holes",
+        "Sockets: 4 × 4 mm (2 black, 2 gold) wired to the speaker",
+        "Case: moulded teal box, cream front panel held by four screws, screwed back cover",
+        "Note: workbook item 32 'FEEDBACK Double Sideband / Audio Unit Training Modules' (quantity 40, indicative 70 OMR) — its photo shows the audio unit with a yellow DSB module; the DSB modules are not photographed yet"
+      ]
+    },
+    {
+      "id": "2026-12-03-item-35-fb-295j",
+      "sourceKey": "inventory-v1:35",
+      "archetype": "fb-295j",
+      "brand": "FEEDBACK",
+      "model": "295J",
+      "nameEn": "FEEDBACK Crystal Unit Module 295J (465.15 kHz)",
+      "nameAr": "وحدة البلورة FEEDBACK 295J (465.15 كيلوهرتز)",
+      "descEn": "A FEEDBACK plug-in module carrying a 465.15 kHz quartz crystal in parallel with a 3.5–15 pF variable capacitor, used as a crystal filter or oscillator element in receiver (IF) experiments. White lid with printed circuit diagram, clear base showing the crystal and trimmer, and a round connector at one end.",
+      "descAr": "وحدة تركيب من FEEDBACK فيها بلورة كوارتز 465.15 كيلوهرتز موصولة على التوازي مع مكثف متغير 3.5–15 بيكو فاراد، وتُستخدم كمرشح بلوري أو عنصر مذبذب في تجارب المستقبلات (التردد المتوسط). الغطاء أبيض عليه رسم الدائرة، والقاعدة شفافة تُظهر البلورة والمكثف، وموصل دائري في أحد الطرفين.",
+      "images": [
+        {
+          "url": "/devices/fb-295j/top-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/fb-295j/bottom-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/fb-295j/side-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/fb-295j/end-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        }
+      ],
+      "specsAr": [
+        "الشركة: FEEDBACK",
+        "الموديل: CRYSTAL UNIT MODULE 295J",
+        "البلورة: 465.15 كيلوهرتز (صناعة إنجلترا، في حاضنة زجاجية)",
+        "المكثف المتغير: 3.5 إلى 15 بيكو فاراد، بمقبض على اللوحة",
+        "التوصيل: موصل دائري في الطرف، ومقبس 2 مم على الجانب",
+        "الهيكل: غطاء أبيض مع رسم الدائرة، وقاعدة شفافة",
+        "ملاحظة: البند 35 في الإكسل «FEEDBACK 465 kHz Crystal Unit Modules» (الكمية 46، السعر التقديري 35 ر.ع)"
+      ],
+      "specsEn": [
+        "Maker: FEEDBACK",
+        "Model: CRYSTAL UNIT MODULE 295J",
+        "Crystal: 465.15 kHz (made in England, glass holder)",
+        "Trimmer: 3.5 to 15 pF variable capacitor, knob on the panel",
+        "Connections: round end connector and a 2 mm side socket",
+        "Case: white lid with circuit diagram, clear base",
+        "Note: workbook item 35 'FEEDBACK 465 kHz Crystal Unit Modules' (quantity 46, indicative 35 OMR)"
+      ]
+    },
+    {
+      "id": "2026-12-03-item-43-fb-295c",
+      "sourceKey": "inventory-v1:43",
+      "archetype": "fb-295c",
+      "brand": "FEEDBACK",
+      "model": "295C",
+      "nameEn": "FEEDBACK Detector Module 295C",
+      "nameAr": "وحدة الكاشف FEEDBACK 295C",
+      "descEn": "A FEEDBACK AM detector module. The panel shows a germanium-diode detector network (D1–D3, R1–R5, C1–C7) with 4 mm sockets so students build envelope and other detectors, plus a DC amplifier (×20 max) with −5 V delay, an AC audio amplifier (×10), a VAR DC point and a link for −12 V output offset. Inside are two µA741 op-amps; a 10-way edge connector plugs into the trainer. Two units photographed (cream and yellow panels).",
+      "descAr": "وحدة كاشف AM من FEEDBACK. على اللوحة شبكة كاشف بثنائيات الجرمانيوم (D1–D3 وR1–R5 وC1–C7) مع مقابس 4 مم ليبني الطلاب كاشف الغلاف وغيره، ومكبر تيار مستمر (حتى ×20) مع تأخير −5 فولت، ومكبر صوت متردد (×10)، ونقطة VAR DC، ووصلة لإزاحة الخرج −12 فولت. في الداخل مكبرا عمليات µA741، وموصل حافة بعشرة أطراف يركب في جهاز التدريب. صُوّرت وحدتان (بلوحة كريمية وصفراء).",
+      "images": [
+        {
+          "url": "/devices/fb-295c/top-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/fb-295c/top2-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/fb-295c/pcb2-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/fb-295c/pcb-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/fb-295c/side-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        }
+      ],
+      "specsAr": [
+        "الشركة: FEEDBACK",
+        "الموديل: DETECTOR MODULE 295C — لوحة 2-295-7433A ISS.5",
+        "الثنائيات: D1 وD2 وD3 جرمانيوم (Ge)",
+        "المقاومات: R1 وR2 وR5 = 100 كيلو أوم، وR3 = 4.7 كيلو أوم، وR4 = 100 كيلو أوم متغيرة",
+        "المكثفات: C1 = 1nF، وC2 = 1nF، وC3 = 5nF، وC4 = 20nF، وC5 = 4.7µF، وC6 = 220nF، وC7 = 220nF",
+        "المكبرات: DC AMP حتى ×20 مع −5V DELAY، وAUDIO AMP ac ×10",
+        "أخرى: VAR DC، ووصلة link for −12V output offset",
+        "الشرائح: مكبرا عمليات µA741 (AA وAB) وترانزستور TR1",
+        "التوصيل: مقابس 4 مم، وموصل حافة بعشرة أطراف",
+        "الهيكل: صينية زرقاء مخضرة بأرجل",
+        "ملاحظة: صُوّرت وحدتان — لوحة كريمية ولوحة صفراء",
+        "ملاحظة: البند 43 في الإكسل «FEEDBACK Detector Module 295C» (الكمية 30، السعر التقديري 45 ر.ع)"
+      ],
+      "specsEn": [
+        "Maker: FEEDBACK",
+        "Model: DETECTOR MODULE 295C — board 2-295-7433A ISS.5",
+        "Diodes: D1, D2, D3 germanium (Ge)",
+        "Resistors: R1, R2, R5 = 100 kΩ, R3 = 4.7 kΩ, R4 = 100 kΩ pot",
+        "Capacitors: C1 1 nF, C2 1 nF, C3 5 nF, C4 20 nF, C5 4.7 µF, C6 220 nF, C7 220 nF",
+        "Amplifiers: DC AMP up to ×20 with −5 V DELAY, AUDIO AMP ac ×10",
+        "Other: VAR DC, link for −12 V output offset",
+        "ICs: two µA741 op-amps (AA, AB), transistor TR1",
+        "Connections: 4 mm sockets, 10-way edge connector",
+        "Case: teal tray with legs",
+        "Note: two units photographed — cream panel and yellow panel",
+        "Note: workbook item 43 'FEEDBACK Detector Module 295C' (quantity 30, indicative 45 OMR)"
+      ]
     }
   ]
 }

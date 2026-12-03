@@ -1095,6 +1095,79 @@
         "Made in: Taiwan",
         "Note: same series as workbook item 27 (CI-53004); the box lists series numbers 52001 and 53001–53009"
       ]
+    },
+    {
+      "sourceKey": "manual:fb-295h",
+      "slug": "feedback-tuned-circuit-module-295h",
+      "status": "PUBLISHED",
+      "category": "telecom",
+      "archetype": "fb-295h",
+      "brand": "FEEDBACK",
+      "model": "295H",
+      "nameEn": "FEEDBACK Tuned Circuit Module 295H (400–540 kHz)",
+      "nameAr": "وحدة الدائرة المضبوطة FEEDBACK 295H (400–540 كيلوهرتز)",
+      "descEn": "A FEEDBACK plug-in module with an IF transformer (primary 4T + 4T, secondary 29T + 29T with centre taps) tuned by a twin 410 pF variable capacitor plus 800 pF, with a dial marked 400–540 kHz. Used to study resonance, selectivity and IF stages of AM receivers. Clear base shows the coil and capacitor; three 2 mm sockets on the side and a round connector at the end.",
+      "descAr": "وحدة تركيب من FEEDBACK فيها محوّل تردد متوسط (ابتدائي 4+4 لفات، وثانوي 29+29 لفة بنقاط وسطية) يُضبط بمكثف متغير مزدوج 410 بيكو فاراد مع 800 بيكو فاراد، ومقبض مدرّج من 400 إلى 540 كيلوهرتز. تُستخدم لدراسة الرنين والانتقائية ومراحل التردد المتوسط في مستقبلات AM. القاعدة شفافة تُظهر الملف والمكثف، وعلى الجانب ثلاثة مقابس 2 مم، وموصل دائري في الطرف.",
+      "usesEn": [
+        "Resonance and selectivity experiments",
+        "AM receiver IF stage practicals"
+      ],
+      "usesAr": [
+        "تجارب الرنين والانتقائية",
+        "تجارب مرحلة التردد المتوسط في مستقبلات AM"
+      ],
+      "benefitsEn": [
+        "Clear base shows the real coil and capacitor"
+      ],
+      "benefitsAr": [
+        "القاعدة الشفافة تُظهر الملف والمكثف الحقيقيين"
+      ],
+      "quantity": 1,
+      "marketPriceOMR": null,
+      "images": [
+        {
+          "url": "/devices/fb-295h/top-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/fb-295h/bottom-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/fb-295h/side-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/fb-295h/end-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        }
+      ],
+      "specsAr": [
+        "الشركة: FEEDBACK",
+        "الموديل: TUNED CIRCUIT MODULE 295H",
+        "المحوّل: ابتدائي PRI 4T + 4T، وثانوي SEC 29T + 29T، مع نقاط وسطية (ct)",
+        "المكثفات: مكثف متغير مزدوج 410 بيكو فاراد + 410 بيكو فاراد، و800 بيكو فاراد",
+        "التدريج: 400 إلى 540 كيلوهرتز",
+        "المخارج: hi وct وlo",
+        "التوصيل: 3 مقابس 2 مم على الجانب، وموصل دائري في الطرف (Made in England)",
+        "الهيكل: غطاء أبيض مع لوحة صفراء، وقاعدة شفافة",
+        "ملاحظة: تظهر هذه الوحدة في صورة البند 35 في الإكسل (وحدات البلورة)"
+      ],
+      "specsEn": [
+        "Maker: FEEDBACK",
+        "Model: TUNED CIRCUIT MODULE 295H",
+        "Transformer: PRI 4T + 4T, SEC 29T + 29T with centre taps (ct)",
+        "Capacitors: twin 410 pF + 410 pF variable, and 800 pF",
+        "Dial: 400 to 540 kHz",
+        "Terminals: hi, ct, lo",
+        "Connections: 3 × 2 mm side sockets, round end connector (made in England)",
+        "Case: white lid with yellow panel, clear base",
+        "Note: this unit appears in the photo of workbook item 35 (crystal units)"
+      ]
     }
   ]
 }

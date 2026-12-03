@@ -2948,8 +2948,109 @@ const cic500: Archetype = {
   ],
 };
 
+/**
+ * FEEDBACK plug-in modules (Audio Unit, Crystal Unit 295J, Tuned Circuit 295H, Detector 295C) — built from photos of the actual units.
+ */
+const fbAudio: Archetype = {
+  key: "fb-audio", en: "FEEDBACK Audio Unit", ar: "وحدة الصوت FEEDBACK", size: 1.5, basis: "photos",
+  parts: [
+    {
+      id: "panel", en: "Front panel with speaker", ar: "اللوحة الأمامية مع السماعة",
+      fnEn: "Cream panel with the speaker symbol, sound holes and four 4 mm sockets (two black, two gold) to feed the speaker.",
+      fnAr: "لوحة كريمية عليها رمز السماعة وفتحات الصوت وأربعة مقابس 4 مم (اثنان أسودان واثنان ذهبيان) لتغذية السماعة.",
+      meshes: [box([1.62, 0.04, 1.62], [0, 0.82, 0], "#efe7cf"), photo("/devices/fb-audio/tex-top.jpg", [1.62, 1.6], [0, 0.842, 0], [-Math.PI / 2, 0, 0])],
+      explode: [0, 0.8, 0],
+    },
+    {
+      id: "speaker", en: "Loudspeaker", ar: "السماعة",
+      fnEn: "Small loudspeaker behind the panel that plays the audio signal.",
+      fnAr: "سماعة صغيرة خلف اللوحة تُصدر الإشارة الصوتية.",
+      meshes: [cyl(0.32, 0.12, [0.15, 0.68, 0], "#2a2b2f", "y"), cyl(0.12, 0.12, [0.15, 0.58, 0], C.metal, "y", { metal: 0.8 })],
+      explode: [0, 0.4, 0], parent: "panel",
+    },
+    {
+      id: "case", en: "Teal case", ar: "الهيكل الأزرق المخضر",
+      fnEn: "Moulded teal box; the back has a screw-on cover.",
+      fnAr: "علبة مقولبة بلون أزرق مخضر، وفي الخلف غطاء مثبت ببرغي.",
+      meshes: [box([1.7, 0.8, 1.7], [0, 0.4, 0], "#1f6f7a", { rough: 0.6 })],
+      explode: [0, 0, 0],
+    },
+  ],
+};
+
+const fbBoxModule = (key: string, en: string, ar: string, tex: string, inner: PartSpec): Archetype => ({
+  key, en, ar, size: 2.0, basis: "photos",
+  parts: [
+    {
+      id: "lid", en: "Panel with circuit diagram", ar: "اللوحة مع رسم الدائرة",
+      fnEn: "White lid with the printed circuit diagram and the tuning knob.",
+      fnAr: "الغطاء الأبيض مع رسم الدائرة المطبوع ومقبض الضبط.",
+      meshes: [box([1.05, 0.5, 2.0], [0, 0.55, 0], "#eceae4"), photo(tex, [1.0, 1.87], [0, 0.802, 0], [-Math.PI / 2, 0, 0]), cyl(0.1, 0.16, [0, 0.88, 0.45], "#1b1b1d", "y")],
+      explode: [0, 0.9, 0],
+    },
+    {
+      id: "base", en: "Clear base", ar: "القاعدة الشفافة",
+      fnEn: "Transparent bottom so students can see the parts inside.",
+      fnAr: "قاعدة شفافة ليرى الطلاب القطع من الداخل.",
+      meshes: [box([1.05, 0.3, 2.0], [0, 0.15, 0], "#e8e2c8", { glass: true })],
+      explode: [0, -0.6, 0],
+    },
+    {
+      id: "connector", en: "Round connector", ar: "الموصل الدائري",
+      fnEn: "Plugs the module into the FEEDBACK trainer.",
+      fnAr: "يركّب الوحدة في جهاز تدريب FEEDBACK.",
+      meshes: [cyl(0.26, 0.2, [0, 0.45, 1.1], "#6e7075", "z", { metal: 0.5 }), cyl(0.26, 0.03, [0, 0.45, 1.21], "#2a1d17", "z")],
+      explode: [0, 0, 0.7],
+    },
+    inner,
+  ],
+});
+
+const fb295j = fbBoxModule("fb-295j", "FEEDBACK Crystal Unit Module 295J", "وحدة البلورة FEEDBACK 295J", "/devices/fb-295j/tex-top.jpg", {
+  id: "crystal", en: "465.15 kHz crystal and 3.5–15 pF trimmer", ar: "البلورة 465.15 كيلوهرتز والمكثف المتغير 3.5–15 بيكو فاراد",
+  fnEn: "Quartz crystal in a glass holder, with a variable capacitor that pulls its frequency slightly.",
+  fnAr: "بلورة كوارتز في حاضنة زجاجية، مع مكثف متغير يضبط ترددها قليلاً.",
+  meshes: [cyl(0.12, 0.45, [0, 0.25, -0.35], "#e8c020", "z"), cyl(0.16, 0.08, [0, 0.12, 0.35], "#eee8d6", "y")],
+  explode: [0.9, 0, 0],
+});
+
+const fb295h = fbBoxModule("fb-295h", "FEEDBACK Tuned Circuit Module 295H", "وحدة الدائرة المضبوطة FEEDBACK 295H", "/devices/fb-295h/tex-top.jpg", {
+  id: "lc", en: "IF transformer coil and tuning capacitor", ar: "ملف المحوّل والمكثف المتغير",
+  fnEn: "Coil with primary (4+4 turns) and secondary (29+29 turns) windings, and a twin 410 pF variable capacitor tuned 400–540 kHz.",
+  fnAr: "ملف بلفات ابتدائية (4+4) وثانوية (29+29)، ومكثف متغير مزدوج 410 بيكو فاراد يُضبط من 400 إلى 540 كيلوهرتز.",
+  meshes: [cyl(0.2, 0.3, [0, 0.2, -0.5], "#efe2c0", "y"), box([0.35, 0.2, 0.35], [0, 0.16, 0.3], "#bfc3c7", { metal: 0.7 })],
+  explode: [0.9, 0, 0],
+});
+
+const fb295c: Archetype = {
+  key: "fb-295c", en: "FEEDBACK Detector Module 295C", ar: "وحدة الكاشف FEEDBACK 295C", size: 2.0, basis: "photos",
+  parts: [
+    {
+      id: "panel", en: "Circuit panel", ar: "لوحة الدائرة",
+      fnEn: "Printed diode detector circuit with 4 mm sockets, DC AMP (×20 max) and AUDIO AMP (×10) controls, −5 V delay and VAR DC.",
+      fnAr: "دائرة كاشف بالثنائيات مطبوعة مع مقابس 4 مم، ومقبضا DC AMP (حتى ×20) وAUDIO AMP (×10)، وتأخير −5 فولت وVAR DC.",
+      meshes: [box([2.4, 0.04, 1.85], [0, 0.62, 0], "#efe7cf"), photo("/devices/fb-295c/tex-top.jpg", [2.4, 1.24], [0, 0.642, 0], [-Math.PI / 2, 0, 0]), cyl(0.13, 0.22, [0.55, 0.75, -0.3], "#1b1b1d", "y"), cyl(0.13, 0.22, [0.2, 0.75, 0.25], "#1b1b1d", "y")],
+      explode: [0, 0.8, 0],
+    },
+    {
+      id: "pcb", en: "Circuit board", ar: "لوحة الدوائر",
+      fnEn: "Underside board with two µA741 op-amps, transistor, diodes, capacitors and the two potentiometers.",
+      fnAr: "اللوحة الداخلية وفيها مكبرا عمليات µA741، وترانزستور، وثنائيات، ومكثفات، والمقاومتان المتغيرتان.",
+      meshes: [box([2.2, 0.03, 1.7], [0, 0.45, 0], "#bcc79a"), box([0.18, 0.06, 0.12], [-0.6, 0.49, -0.4], "#1b1b1d"), box([0.18, 0.06, 0.12], [-0.2, 0.49, -0.1], "#1b1b1d")],
+      explode: [0, 0.3, 0], parent: "panel",
+    },
+    {
+      id: "case", en: "Teal case with edge connector", ar: "الهيكل الأزرق المخضر مع موصل الحافة",
+      fnEn: "Tray-shaped case with legs; the edge connector at the back plugs into the trainer.",
+      fnAr: "هيكل على شكل صينية بأرجل، وموصل الحافة في الخلف يركب في جهاز التدريب.",
+      meshes: [box([2.5, 0.55, 1.9], [0, 0.32, 0], "#1f6f7a", { rough: 0.6 }), box([0.8, 0.12, 0.1], [0, 0.35, -0.98], "#ece6d0")],
+      explode: [0, 0, 0],
+    },
+  ],
+};
+
 export const archetypes: Record<string, Archetype> = Object.fromEntries(
-  [powerSupply, oscilloscope, benchInstrument, trainingBoard, kl93063, ps1502d, sso603, gordak952a, tgr1040, ex4210r, mz6, ps1502a, fibreTx, bee421c, ufs3Hwk, kl68007, ap04, nokiaTestBox, dt9205, kd2000, stereoWf10x, eds8806, st2132, fk9205x, zd99, sanyoStepper, dcMotorEncoder, wanfengKit, regavolt, jacIron, okWireWrap, phyweDigital, kehai950, agilent54642a, oneShot2008, kl68006, ci53001, cic500, telephone, networkUnit, solderingStation, solderingGun, microscope, fan, airPurifier, motor, variac, lightbox, multimeter, kitCase].map((a) => [a.key, a]),
+  [powerSupply, oscilloscope, benchInstrument, trainingBoard, kl93063, ps1502d, sso603, gordak952a, tgr1040, ex4210r, mz6, ps1502a, fibreTx, bee421c, ufs3Hwk, kl68007, ap04, nokiaTestBox, dt9205, kd2000, stereoWf10x, eds8806, st2132, fk9205x, zd99, sanyoStepper, dcMotorEncoder, wanfengKit, regavolt, jacIron, okWireWrap, phyweDigital, kehai950, agilent54642a, oneShot2008, kl68006, ci53001, cic500, fbAudio, fb295j, fb295h, fb295c, telephone, networkUnit, solderingStation, solderingGun, microscope, fan, airPurifier, motor, variac, lightbox, multimeter, kitCase].map((a) => [a.key, a]),
 );
 
 export function getArchetype(key: string): Archetype | undefined {
