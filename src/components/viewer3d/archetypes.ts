@@ -2903,8 +2903,53 @@ const ci53001: Archetype = {
   ],
 };
 
+/**
+ * K&H CIC-500 DSP development and experiment system — built from photos of the actual kit.
+ * Board sits on a cream motherboard; plug-in boards are separate parts.
+ */
+const cic500: Archetype = {
+  key: "kh-cic500-dsp", en: "K&H CIC-500 DSP development system", ar: "نظام تطوير وتجارب DSP من K&H CIC-500", size: 2.8, basis: "photos",
+  parts: [
+    {
+      id: "mother", en: "Motherboard", ar: "اللوحة الأم",
+      fnEn: "Cream base board with 4-digit 7-segment display, key matrix, LEDs, DIP switch, audio jacks, RS232 port and the 7.5 V DC input.",
+      fnAr: "اللوحة الأساسية الكريمية وفيها شاشة أرقام من 4 خانات، ومصفوفة أزرار، ولمبات، ومفتاح DIP، ومقابس الصوت، ومنفذ RS232، ومدخل التغذية 7.5 فولت.",
+      meshes: [box([3.3, 0.08, 2.2], [0, 0.04, 0], "#e6e2d6"), photo("/devices/kh-cic500-dsp/tex-board.jpg", [3.3, 2.2], [0, 0.082, 0], [-Math.PI / 2, 0, 0])],
+      explode: [0, -0.5, 0],
+    },
+    {
+      id: "cpld", en: "CPLD download board (Altera FLEX)", ar: "لوحة تحميل CPLD (Altera FLEX)",
+      fnEn: "Plug-in board with an Altera FLEX EPF8282 programmable logic chip and an Atmel AT89C2051 microcontroller.",
+      fnAr: "لوحة تركيب فيها شريحة منطق قابلة للبرمجة Altera FLEX EPF8282 ومتحكم دقيق Atmel AT89C2051.",
+      meshes: [box([1.2, 0.04, 1.4], [-0.95, 0.2, -0.1], "#2f7a3e"), box([0.4, 0.06, 0.4], [-0.95, 0.25, -0.1], "#1b1b1d")],
+      explode: [-0.5, 1.0, 0],
+    },
+    {
+      id: "dsp", en: "DSP download board (TI TMS320C542)", ar: "لوحة تحميل DSP (TI TMS320C542)",
+      fnEn: "DSP542D board with a Texas Instruments TMS320C542 digital signal processor, audio codec, Lattice GAL and a parallel port for the PC.",
+      fnAr: "لوحة DSP542D فيها معالج إشارات رقمية Texas Instruments TMS320C542، ومحوّل صوت، وشريحة Lattice GAL، ومنفذ متوازي للكمبيوتر.",
+      meshes: [box([0.8, 0.04, 2.0], [0.15, 0.2, 0], "#3a8a48"), box([0.3, 0.06, 0.3], [0.15, 0.25, 0], "#1b1b1d"), box([0.25, 0.15, 0.6], [0.15, 0.28, -0.8], "#c9c9c4", { metal: 0.6 })],
+      explode: [0.2, 1.3, 0],
+    },
+    {
+      id: "manuals", en: "Manuals (I and II) and stand-alone sheet", ar: "الدليلان (I وII) وورقة التشغيل المستقل",
+      fnEn: "Two experiment manuals and the DSP stand-alone operation sheet.",
+      fnAr: "دليلا التجارب وورقة تشغيل DSP المستقل.",
+      meshes: [box([1.2, 0.18, 1.6], [2.5, 0.09, 0], "#f1ead3"), photo("/devices/kh-cic500-dsp/tex-manual.jpg", [1.2, 1.6], [2.5, 0.182, 0], [-Math.PI / 2, 0, 0])],
+      explode: [0.8, 0.4, 0],
+    },
+    {
+      id: "accessories", en: "Power adapter and cables", ar: "محوّل الكهرباء والكيبلات",
+      fnEn: "7.5 V DC adapter, RS232 and parallel (DB25) cables, sound cable and headset with microphone.",
+      fnAr: "محوّل 7.5 فولت مستمر، وكيبلا RS232 والمتوازي (DB25)، وكيبل الصوت، وسماعة رأس بميكروفون.",
+      meshes: [box([0.5, 0.35, 0.4], [-2.4, 0.18, -0.6], "#1d1e22"), torus(0.4, 0.04, [-2.4, 0.04, 0.5], "#d8d8d2", [Math.PI / 2, 0, 0])],
+      explode: [-0.8, 0.4, 0],
+    },
+  ],
+};
+
 export const archetypes: Record<string, Archetype> = Object.fromEntries(
-  [powerSupply, oscilloscope, benchInstrument, trainingBoard, kl93063, ps1502d, sso603, gordak952a, tgr1040, ex4210r, mz6, ps1502a, fibreTx, bee421c, ufs3Hwk, kl68007, ap04, nokiaTestBox, dt9205, kd2000, stereoWf10x, eds8806, st2132, fk9205x, zd99, sanyoStepper, dcMotorEncoder, wanfengKit, regavolt, jacIron, okWireWrap, phyweDigital, kehai950, agilent54642a, oneShot2008, kl68006, ci53001, telephone, networkUnit, solderingStation, solderingGun, microscope, fan, airPurifier, motor, variac, lightbox, multimeter, kitCase].map((a) => [a.key, a]),
+  [powerSupply, oscilloscope, benchInstrument, trainingBoard, kl93063, ps1502d, sso603, gordak952a, tgr1040, ex4210r, mz6, ps1502a, fibreTx, bee421c, ufs3Hwk, kl68007, ap04, nokiaTestBox, dt9205, kd2000, stereoWf10x, eds8806, st2132, fk9205x, zd99, sanyoStepper, dcMotorEncoder, wanfengKit, regavolt, jacIron, okWireWrap, phyweDigital, kehai950, agilent54642a, oneShot2008, kl68006, ci53001, cic500, telephone, networkUnit, solderingStation, solderingGun, microscope, fan, airPurifier, motor, variac, lightbox, multimeter, kitCase].map((a) => [a.key, a]),
 );
 
 export function getArchetype(key: string): Archetype | undefined {

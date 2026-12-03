@@ -2443,6 +2443,100 @@
         "Plug: European two-pin with earth",
         "Note: workbook item 55 'Electric Soldering Guns / Heavy-Duty Soldering Tools' (quantity 14, indicative 30 OMR) — its photo shows this gun"
       ]
+    },
+    {
+      "id": "2026-12-03-item-29-kh-cic500",
+      "sourceKey": "inventory-v1:29",
+      "slug": "kh-cic-500-dsp-development-experiment-system",
+      "archetype": "kh-cic500-dsp",
+      "brand": "K&H MFG. Co., Ltd.",
+      "model": "CIC-500 Series",
+      "nameEn": "K&H CIC-500 DSP Development and Experiment System",
+      "nameAr": "نظام تطوير وتجارب معالجة الإشارات الرقمية (DSP) من K&H CIC-500",
+      "descEn": "A complete DSP teaching system from K&H (Taiwan). A motherboard with a 4-digit 7-segment display, key matrix, LEDs, DIP switch, audio jacks and RS232 port carries two plug-in boards: a DSP download board (DSP542D) with a Texas Instruments TMS320C542 digital signal processor, and a CPLD download board with an Altera FLEX EPF8282 and an Atmel AT89C2051. It works linked to a PC or stand-alone from a programmed PROM, with built-in tests for peripherals, waveform generation, echo and companding. Supplied with Manual I and II, the stand-alone operation sheet, a 7.5 V adapter, RS232 and parallel cables, a sound cable and a headset with microphone.",
+      "descAr": "نظام تعليمي متكامل لمعالجة الإشارات الرقمية من K&H (تايوان). على اللوحة الأم شاشة أرقام من 4 خانات، ومصفوفة أزرار، ولمبات، ومفتاح DIP، ومقابس صوت، ومنفذ RS232، وتركب عليها لوحتان: لوحة تحميل DSP (DSP542D) فيها معالج إشارات رقمية Texas Instruments TMS320C542، ولوحة تحميل CPLD فيها Altera FLEX EPF8282 وAtmel AT89C2051. يعمل موصولاً بالكمبيوتر أو مستقلاً من ذاكرة PROM مبرمجة، وفيه اختبارات جاهزة للطرفيات وتوليد الموجات والصدى والضغط والتمديد (Compander). يأتي مع الدليلين I وII، وورقة التشغيل المستقل، ومحوّل 7.5 فولت، وكيبلي RS232 والمتوازي، وكيبل صوت، وسماعة رأس بميكروفون.",
+      "usesEn": [
+        "Programming a real DSP (TMS320C54x)",
+        "Audio experiments: echo, waveform generation, companding",
+        "Programmable logic (CPLD) design",
+        "Microcontroller and peripheral interfacing"
+      ],
+      "usesAr": [
+        "برمجة معالج إشارات رقمية حقيقي (TMS320C54x)",
+        "تجارب الصوت: الصدى وتوليد الموجات والضغط والتمديد",
+        "تصميم المنطق القابل للبرمجة (CPLD)",
+        "ربط المتحكمات الدقيقة والطرفيات"
+      ],
+      "benefitsEn": [
+        "Complete kit with manuals and accessories",
+        "Students hear the result of their DSP code through the headset",
+        "Works with or without a PC"
+      ],
+      "benefitsAr": [
+        "طقم كامل مع الأدلة والملحقات",
+        "يسمع الطلاب نتيجة برنامج DSP عبر السماعة",
+        "يعمل مع الكمبيوتر أو بدونه"
+      ],
+      "images": [
+        {
+          "url": "/devices/kh-cic500-dsp/board-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/kh-cic500-dsp/kit-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/kh-cic500-dsp/accessories-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/kh-cic500-dsp/manual1-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/kh-cic500-dsp/manual2-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/kh-cic500-dsp/sheet-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        }
+      ],
+      "specsAr": [
+        "الشركة: K&H MFG. CO., LTD. — تايبيه، تايوان (ISO 9002)",
+        "النظام: CIC-500 Series DSP DEVELOPMENT AND EXPERIMENT SYSTEM",
+        "لوحة DSP: DSP542D مع معالج Texas Instruments TMS320C542 (PGE1-40)",
+        "لوحة CPLD: Altera FLEX EPF8282ALC84-4، ومتحكم Atmel AT89C2051-24PI",
+        "شرائح أخرى: Lattice GAL22V10، وMN74HC257، ومحوّل صوت (Codec)",
+        "اللوحة الأم: شاشة 4 خانات 7 مقاطع، ومصفوفة أزرار 4×4، و8 لمبات، ومفتاح DIP بثمانية مفاتيح",
+        "المنافذ: RS232 (DB9)، ومتوازي (DB25) للطباعة/الكمبيوتر، وAUX-IN، وSPEAKER",
+        "التغذية: 7.5 فولت مستمر (محوّل مرفق)",
+        "أوضاع التشغيل: موصول بالكمبيوتر، أو مستقل (Stand-alone) من PROM",
+        "الاختبارات الجاهزة: Peripheral Setting (9000H)، وWaveform Generator (9400H)، وECHO (9800H)، وCompander (9C00H)",
+        "الملحقات: دليل I، ودليل II، وورقة DSP-stand alone OPERATION MANUAL، ومحوّل 7.5 فولت، وكيبل RS232، وكيبل متوازي DB25، وكيبل صوت، وسماعة رأس بميكروفون",
+        "ملاحظة: البند 29 في الإكسل «DSP / Microprocessor Training and Development Boards» (الكمية 4، السعر التقديري 180 ر.ع) — صورته نفس هذه اللوحة"
+      ],
+      "specsEn": [
+        "Maker: K&H MFG. CO., LTD. — Taipei, Taiwan (ISO 9002)",
+        "System: CIC-500 Series DSP DEVELOPMENT AND EXPERIMENT SYSTEM",
+        "DSP board: DSP542D with Texas Instruments TMS320C542 (PGE1-40)",
+        "CPLD board: Altera FLEX EPF8282ALC84-4 and Atmel AT89C2051-24PI",
+        "Other ICs: Lattice GAL22V10, MN74HC257, audio codec",
+        "Motherboard: 4-digit 7-segment display, 4×4 key matrix, 8 LEDs, 8-way DIP switch",
+        "Ports: RS232 (DB9), parallel (DB25) print/PC, AUX-IN, SPEAKER",
+        "Power: 7.5 V DC (adapter supplied)",
+        "Modes: linked to a PC, or stand-alone from PROM",
+        "Built-in tests: Peripheral Setting (9000H), Waveform Generator (9400H), ECHO (9800H), Compander (9C00H)",
+        "Accessories: Manual I, Manual II, DSP-stand alone OPERATION MANUAL sheet, 7.5 V adapter, RS232 cable, DB25 parallel cable, sound cable, headset with microphone",
+        "Note: workbook item 29 'DSP / Microprocessor Training and Development Boards' (quantity 4, indicative 180 OMR) — its photo shows this board"
+      ]
     }
   ]
 }
