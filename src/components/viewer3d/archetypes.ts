@@ -2691,7 +2691,7 @@ const phyweDigital: Archetype = {
       id: "case", en: "Case with power switch", ar: "الهيكل ومفتاح التشغيل",
       fnEn: "Light-grey plastic case; the power switch and the 220 V / 50 Hz / 14 VA rating are on the side.",
       fnAr: "هيكل بلاستيكي رمادي فاتح؛ ومفتاح التشغيل وبيانات 220 فولت / 50 هرتز / 14 VA على الجانب.",
-      meshes: [box([3.2, 0.5, 2.2], [0, 0.25, 0], "#d6d4cc")],
+      meshes: [box([3.2, 0.5, 2.2], [0, 0.25, 0], "#d6d4cc"), photo("/devices/phywe-digitaltrainer/tex-side.jpg", [2.2, 0.5], [1.603, 0.25, 0], [0, Math.PI / 2, 0])],
       explode: [0, -0.7, 0],
     },
     {
@@ -2749,7 +2749,7 @@ const kehai950: Archetype = {
       id: "case", en: "Case with transformer", ar: "الهيكل والمحوّل",
       fnEn: "Black case with cooling fins; inside is the transformer and controller (not photographed).",
       fnAr: "هيكل أسود بزعانف تبريد؛ وفي الداخل المحوّل ووحدة التحكم (لم يُصوَّرا).",
-      meshes: [box([1.5, 0.95, 2.0], [0, 0.48, 0], "#2a2b2f")],
+      meshes: [box([1.5, 0.95, 2.0], [0, 0.48, 0], "#2a2b2f"), photo("/devices/kehai-950/tex-top.jpg", [1.5, 2.0], [0, 0.958, 0], [-Math.PI / 2, 0, 0]), photo("/devices/kehai-950/tex-side.jpg", [2.0, 0.95], [0.753, 0.48, 0], [0, Math.PI / 2, 0]), photo("/devices/kehai-950/tex-side.jpg", [2.0, 0.95], [-0.753, 0.48, 0], [0, -Math.PI / 2, 0])],
       explode: [0, 0, 0],
     },
     {
@@ -2793,7 +2793,7 @@ const agilent54642a: Archetype = {
       id: "case", en: "Case", ar: "الهيكل",
       fnEn: "Grey plastic case with ventilation slots and feet.",
       fnAr: "هيكل بلاستيكي رمادي مع فتحات تهوية وأقدام.",
-      meshes: [box([2.9, 1.55, 1.8], [0, 0.78, 0], "#d9d9d4")],
+      meshes: [box([2.9, 1.55, 1.8], [0, 0.78, 0], "#d9d9d4"), photo("/devices/agilent-54642a/tex-top.jpg", [2.9, 1.8], [0, 1.558, 0], [-Math.PI / 2, 0, 0]), photo("/devices/agilent-54642a/tex-bottom.jpg", [2.9, 1.8], [0, 0.002, 0], [Math.PI / 2, 0, 0])],
       explode: [0, 0, 0],
     },
     {

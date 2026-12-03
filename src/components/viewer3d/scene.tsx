@@ -6,6 +6,7 @@ import { ContactShadows, Html, OrbitControls, useGLTF, useTexture } from "@react
 import * as THREE from "three";
 import type { Archetype, MeshSpec, PartInfo, PartSpec, V3 } from "./types";
 import { getTexture } from "./textures";
+import { RoundedBoxGeometry } from "three/examples/jsm/geometries/RoundedBoxGeometry.js";
 
 export type ViewPreset = "front" | "rear" | "top" | "side" | "iso";
 
@@ -96,17 +97,27 @@ function PrismGeometry({ pts, w }: { pts: [number, number][]; w: number }) {
   return <primitive object={geo} attach="geometry" />;
 }
 
+/** Box with slightly rounded edges (real cases are never knife-sharp); radius scales with the smallest side. */
+function RoundedBox({ size }: { size: [number, number, number] }) {
+  const geo = useMemo(() => {
+    const r = Math.min(Math.min(...size) * 0.12, 0.06);
+    return r < 0.004 ? new THREE.BoxGeometry(...size) : new RoundedBoxGeometry(size[0], size[1], size[2], 3, r);
+  }, [size]);
+  useEffect(() => () => geo.dispose(), [geo]);
+  return <primitive object={geo} attach="geometry" />;
+}
+
 function Geometry({ m }: { m: MeshSpec }) {
   const s = m.shape;
   switch (s.kind) {
     case "box":
-      return <boxGeometry args={s.size} />;
+      return <RoundedBox size={s.size} />;
     case "cyl":
-      return <cylinderGeometry args={[s.rTop ?? s.r, s.r, s.h, s.seg ?? 32]} />;
+      return <cylinderGeometry args={[s.rTop ?? s.r, s.r, s.h, s.seg ?? 64]} />;
     case "torus":
-      return <torusGeometry args={[s.r, s.tube, 16, 48, s.arc ?? Math.PI * 2]} />;
+      return <torusGeometry args={[s.r, s.tube, 24, 96, s.arc ?? Math.PI * 2]} />;
     case "sphere":
-      return <sphereGeometry args={[s.r, 32, 16]} />;
+      return <sphereGeometry args={[s.r, 48, 24]} />;
     case "plane":
       return <planeGeometry args={s.size} />;
     case "prism":
@@ -118,15 +129,17 @@ function Geometry({ m }: { m: MeshSpec }) {
 function PhotoMaterial({ url, emissive, emissiveIntensity, dimmed }: { url: string; emissive: string; emissiveIntensity: number; dimmed: boolean }) {
   const map = useTexture(url);
   map.colorSpace = THREE.SRGBColorSpace;
-  map.anisotropy = 8;
+  map.anisotropy = 16;
+  map.generateMipmaps = true;
+  map.minFilter = THREE.LinearMipmapLinearFilter;
   // Cut-out photos (PNG with transparency): hide the transparent pixels so only the object shows.
   const cutout = url.toLowerCase().endsWith(".png");
   return (
     <meshStandardMaterial
       key={dimmed ? "dim" : "solid"}
       map={map}
-      color="#d4d4d4"
-      roughness={0.9}
+      color="#f2f2f2"
+      roughness={0.8}
       metalness={0}
       toneMapped={false}
       emissive={emissive}
@@ -441,9 +454,10 @@ export function EquipmentScene({ model, state, onSelect, reducedMotion, dark = f
       gl={{ antialias: true, preserveDrawingBuffer: true }}
     >
       <color attach="background" args={[dark ? "#0e2236" : "#eef3f4"]} />
-      <hemisphereLight args={["#ffffff", dark ? "#4d6680" : "#b9c7cc", dark ? 1.35 : 1.1]} />
-      <directionalLight position={[5, 8, 6]} intensity={1.6} castShadow shadow-mapSize={[1024, 1024]} />
-      <directionalLight position={[-6, 3, -4]} intensity={0.5} />
+      <hemisphereLight args={["#ffffff", dark ? "#4d6680" : "#b9c7cc", dark ? 1.25 : 1.0]} />
+      <directionalLight position={[5, 8, 6]} intensity={1.7} castShadow shadow-mapSize={[2048, 2048]} shadow-bias={-0.0004} shadow-normalBias={0.02} />
+      <directionalLight position={[-6, 3, -4]} intensity={0.55} />
+      <directionalLight position={[0, 2, 8]} intensity={0.35} />
       <SceneCtx.Provider value={ctx}>
         {model.type === "illustrative" ? (
           <Suspense fallback={<Loading />}>
@@ -460,7 +474,7 @@ export function EquipmentScene({ model, state, onSelect, reducedMotion, dark = f
         )}
         <Rig size={size} state={state} reducedMotion={reducedMotion} />
       </SceneCtx.Provider>
-      <ContactShadows position={[0, -size * 0.62, 0]} opacity={dark ? 0.6 : 0.35} scale={size * 4} blur={2.4} far={4} />
+      <ContactShadows position={[0, -size * 0.62, 0]} opacity={dark ? 0.6 : 0.38} scale={size * 4} blur={2.8} far={4} resolution={1024} />
       <OrbitControls makeDefault enableDamping dampingFactor={0.08} minDistance={size * 0.6} maxDistance={size * 5} autoRotate={state.autoRotate && !reducedMotion} autoRotateSpeed={1.4} enableZoom={interactive} enablePan={interactive} />
     </Canvas>
   );
