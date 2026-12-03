@@ -155,17 +155,21 @@ async function main() {
     // Optional merge: another workbook item turned out to be the same device (its quantity moves here, it is archived).
     const mergeKey = (u as { mergeFrom?: string }).mergeFrom;
     const other = mergeKey ? await db.device.findUnique({ where: { sourceKey: mergeKey } }) : null;
-    if (other && other.id !== dev.id) {
-      const qty = dev.quantity + other.quantity;
+    if (other && other.id !== dev.id && other.status !== "ARCHIVED") {
+      // keepQuantity: the other device was a duplicate entry of units already counted here.
+      const keep = (u as { keepQuantity?: boolean }).keepQuantity === true;
+      const qty = keep ? dev.quantity : dev.quantity + other.quantity;
       await db.$transaction([
         db.device.update({
           where: { id: dev.id },
           data: { quantity: qty, sourceItemNos: [...new Set([...dev.sourceItemNos, ...other.sourceItemNos])].sort((a, b) => a - b) },
         }),
-        db.inventoryTransaction.create({
-          data: { deviceId: dev.id, type: "CORRECTION", delta: other.quantity, quantityAfter: qty, reason: `Merged workbook item(s) ${other.sourceItemNos.join(", ")} (same device)` },
-        }),
-        db.device.update({ where: { id: other.id }, data: { status: "ARCHIVED" } }),
+        ...(keep
+          ? []
+          : [db.inventoryTransaction.create({
+              data: { deviceId: dev.id, type: "CORRECTION", delta: other.quantity, quantityAfter: qty, reason: `Merged workbook item(s) ${other.sourceItemNos.join(", ")} (same device)` },
+            })]),
+        db.device.update({ where: { id: other.id }, data: { status: "ARCHIVED", slug: `${other.slug}-merged-${other.id.slice(-6)}` } }),
         db.inventoryTransaction.create({
           data: { deviceId: other.id, type: "CORRECTION", delta: -other.quantity, quantityAfter: 0, reason: `Merged into ${dev.slug} (same device)` },
         }),

@@ -1754,6 +1754,92 @@
         "Accessories: box and instruction manual (Chinese)",
         "Note: combines two workbook items: item 1 'Ultrasonic Cleaner, SUNRED 300A or similar' (1) and item 68 'Air Purifier Units' (7) — item 68's workbook photo shows the same KADA KD-2000 box, so these are ultrasonic cleaners, not air purifiers"
       ]
+    },
+    {
+      "id": "2026-12-03-item-73-is-fuke-fk9205x",
+      "sourceKey": "inventory-v1:73",
+      "mergeFrom": "manual:fuke-fk9205x",
+      "keepQuantity": true,
+      "slug": "fuke-fk9205x-digital-multimeter",
+      "status": "PUBLISHED",
+      "category": "electronics",
+      "archetype": "fuke-fk9205x",
+      "brand": "FUKE",
+      "model": "FK9205X",
+      "nameEn": "FUKE FK9205X Digital Multimeter (3½ digit)",
+      "nameAr": "جهاز القياس الرقمي (ملتيميتر) FUKE FK9205X",
+      "descEn": "A new, sealed 3½-digit handheld digital multimeter in a yellow holster, with HOLD and POWER buttons. It measures DC and AC voltage, DC and AC current up to 20 A, resistance up to 2000 MΩ, capacitance and transistor gain (hFE), and has continuity and diode test. Supplied boxed with test leads, a 9 V battery and an operation manual.",
+      "descAr": "جهاز قياس رقمي محمول جديد ومغلف بشاشة 3½ خانة داخل غطاء أصفر، مع زرّي HOLD وPOWER. يقيس الجهد المستمر والمتردد، والتيار المستمر والمتردد حتى 20 أمبير، والمقاومة حتى 2000 ميغا أوم، والسعة، وكسب الترانزستور (hFE)، وفيه اختبار التوصيل والثنائي. يأتي في علبته مع أسلاك القياس وبطارية 9 فولت ودليل التشغيل.",
+      "usesEn": [
+        "Measuring voltage, current and resistance",
+        "Checking capacitors, diodes and transistors",
+        "Holding a reading on the display with HOLD",
+        "Basic electrical and electronics practicals"
+      ],
+      "usesAr": [
+        "قياس الجهد والتيار والمقاومة",
+        "فحص المكثفات والثنائيات والترانزستورات",
+        "تثبيت القراءة على الشاشة بزر HOLD",
+        "التجارب الأساسية في الكهرباء والإلكترونيات"
+      ],
+      "benefitsEn": [
+        "New in box, ready to use",
+        "HOLD button makes reading easier for students",
+        "Many functions in one meter"
+      ],
+      "benefitsAr": [
+        "جديد في علبته وجاهز للاستخدام",
+        "زر HOLD يسهّل القراءة على الطلاب",
+        "وظائف كثيرة في جهاز واحد"
+      ],
+      "images": [
+        {
+          "url": "/devices/fuke-fk9205x/kit-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/fuke-fk9205x/front-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        }
+      ],
+      "specsAr": [
+        "الشركة: FUKE",
+        "الموديل: FK9205X",
+        "الشاشة: LCD بدقة 3½ خانة (3 1/2 DIGIT)",
+        "الأزرار: HOLD وPOWER",
+        "الجهد المستمر: 200 ملي فولت إلى 1000 فولت",
+        "الجهد المتردد: 200 ملي فولت إلى 750 فولت",
+        "التيار المستمر: 2 ملي أمبير إلى 20 أمبير",
+        "التيار المتردد: 20 ملي أمبير إلى 20 أمبير",
+        "المقاومة: 200 أوم إلى 2000 ميغا أوم",
+        "السعة: 2 نانو فاراد إلى 200 ميكرو فاراد (مقبس Cx)",
+        "اختبارات أخرى: hFE (NPN / PNP)، والثنائي، والتوصيل",
+        "المقابس: 20A، وmA، وCOM، وVΩ",
+        "محتويات العلبة: الجهاز، وأسلاك القياس، وبطارية GY 9 فولت 6F22، ودليل التشغيل",
+        "الحالة: جديد ومغلف بالنايلون",
+        "رقم الترخيص على الواجهة: MC 03000159",
+        "ملاحظة: هذا هو البند 73 في الإكسل «Analogue Multimeters» (الكمية 2، السعر التقديري 25 ر.ع) — صورة الإكسل هي نفس علبة FUKE FK9205X، والجهاز رقمي وليس تناظرياً"
+      ],
+      "specsEn": [
+        "Brand: FUKE",
+        "Model: FK9205X",
+        "Display: 3½ digit LCD",
+        "Buttons: HOLD and POWER",
+        "DC voltage: 200 mV to 1000 V",
+        "AC voltage: 200 mV to 750 V",
+        "DC current: 2 mA to 20 A",
+        "AC current: 20 mA to 20 A",
+        "Resistance: 200 Ω to 2000 MΩ",
+        "Capacitance: 2 nF to 200 µF (Cx socket)",
+        "Other tests: hFE (NPN / PNP), diode and continuity",
+        "Sockets: 20A, mA, COM, VΩ",
+        "Box contents: meter, test lead set, GY 9 V 6F22 battery, operation manual",
+        "Condition: new, still shrink-wrapped",
+        "Licence mark on front: MC 03000159",
+        "Note: this is workbook item 73 'Analogue Multimeters' (quantity 2, indicative price 25 OMR) — the workbook photo shows the same FUKE FK9205X box; the meter is digital, not analogue"
+      ]
     }
   ]
 }
