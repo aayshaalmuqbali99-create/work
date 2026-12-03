@@ -22,7 +22,8 @@
     "controlPanel": "Control panel",
     "logout": "Sign out",
     "account": "Account",
-    "new": "New"
+    "new": "New",
+    "admin": "Control panel"
   },
   "Language": {
     "label": "Language",

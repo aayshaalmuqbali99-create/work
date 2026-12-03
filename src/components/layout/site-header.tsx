@@ -18,6 +18,7 @@ const ICONS: Record<(typeof primaryNav)[number]["key"], LucideIcon> = {
   categories: LayoutGrid,
   request: ShoppingCart,
   about: Info,
+  admin: LayoutDashboard,
 };
 
 export type HeaderUser = { name: string; newRequests: number } | null;
@@ -140,11 +141,6 @@ export function SiteHeader({ brand, user = null }: { brand?: BrandProps; user?: 
                   </li>
                 );
               })}
-              {user && (
-                <li>
-                  <Link href="/admin" className="flex items-center gap-3 rounded-xl px-3 py-2.5 font-medium text-ink hover:bg-canvas"><LayoutDashboard className="size-5" />{t("controlPanel")}</Link>
-                </li>
-              )}
               <li className="px-3 pt-2 sm:hidden"><LanguageSwitcher /></li>
             </ul>
           </motion.nav>
