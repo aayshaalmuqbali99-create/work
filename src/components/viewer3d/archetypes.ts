@@ -2414,8 +2414,91 @@ const zd99: Archetype = {
   ],
 };
 
+/**
+ * SANYO DENKI Step-Syn stepping motor 103-775-0140 — built from photos of the actual unit (flange and rear label).
+ * Body length is estimated; the rotor and windings inside were not photographed.
+ */
+const sanyoStepper: Archetype = {
+  key: "sanyo-stepper", en: "SANYO DENKI Step-Syn stepping motor", ar: "محرك خطوي SANYO DENKI Step-Syn", size: 1.6, basis: "photos",
+  parts: [
+    {
+      id: "flange", en: "Mounting flange with gear", ar: "شفة التثبيت مع الترس",
+      fnEn: "Square metal flange with four mounting holes; a small gear on the shaft drives the load.",
+      fnAr: "شفة معدنية مربعة فيها أربع فتحات تثبيت، وترس صغير على العمود يحرك الحمل.",
+      meshes: [box([1.15, 1.15, 0.08], [0, 0, 0.45], "#9b9a93", { metal: 0.6 }), photo("/devices/sanyo-stepper/tex-front.jpg", [1.15, 1.15], [0, 0, 0.492], [0, 0, 0])],
+      explode: [0, 0, 0.8],
+    },
+    {
+      id: "gear", en: "Output gear", ar: "ترس الخرج",
+      fnEn: "Moves in exact steps of 1.8° (200 steps per revolution).",
+      fnAr: "يتحرك بخطوات دقيقة مقدارها 1.8 درجة (200 خطوة في الدورة).",
+      meshes: [cyl(0.17, 0.15, [0, 0, 0.6], "#6b4a2e", "z"), cyl(0.04, 0.2, [0, 0, 0.7], C.metal, "z", { metal: 0.9 })],
+      explode: [0, 0, 1.4], parent: "flange",
+    },
+    {
+      id: "body", en: "Motor body (stator windings)", ar: "جسم المحرك (ملفات الثابت)",
+      fnEn: "Round steel housing with the windings that are switched in sequence to turn the rotor one step at a time.",
+      fnAr: "هيكل فولاذي دائري فيه الملفات التي تُشغَّل بالتتابع لتدوير الدوّار خطوة بخطوة.",
+      meshes: [cyl(0.55, 0.8, [0, 0, 0], "#a8a79f", "z", { metal: 0.6, rough: 0.5 })],
+      explode: [0, 0, 0],
+    },
+    {
+      id: "label", en: "Rear label", ar: "الملصق الخلفي",
+      fnEn: "Step-Syn type 103-775-0140, DC 2.25 V, 1.5 A, 1.8°/step, SANYO DENKI, made in Japan.",
+      fnAr: "Step-Syn نوع 103-775-0140، 2.25 فولت مستمر، 1.5 أمبير، 1.8 درجة لكل خطوة، SANYO DENKI، صناعة اليابان.",
+      meshes: [photo("/devices/sanyo-stepper/tex-label.jpg", [1.0, 0.88], [0, 0, -0.402], [0, Math.PI, 0])],
+      explode: [0, 0, -0.8],
+    },
+    {
+      id: "cable", en: "Lead wires and connector", ar: "أسلاك التوصيل والموصل",
+      fnEn: "Coil wires in a black sleeve ending in a 6-way connector for the driver board.",
+      fnAr: "أسلاك الملفات داخل غلاف أسود تنتهي بموصل 6 أطراف للوحة التشغيل.",
+      meshes: [torus(0.35, 0.04, [0, 0.75, -0.3], C.black, [0, 0, 0]), box([0.35, 0.1, 0.12], [0.45, 1.05, -0.3], "#efe6d2")],
+      explode: [0, 0.8, -0.4],
+    },
+  ],
+};
+
+/**
+ * DC motor with encoder (precision drive motor) — built from the photo of the actual unit.
+ * The label is worn and the inside was not photographed; sizes are estimated.
+ */
+const dcMotorEncoder: Archetype = {
+  key: "dc-motor-encoder", en: "DC motor with encoder", ar: "محرك تيار مستمر مع مُرمِّز (Encoder)", size: 1.8, basis: "photos",
+  parts: [
+    {
+      id: "body", en: "Motor body", ar: "جسم المحرك",
+      fnEn: "Brass-coloured steel housing of the DC motor.",
+      fnAr: "هيكل المحرك الفولاذي بلون نحاسي.",
+      meshes: [cyl(0.45, 1.5, [0, 0, 0], "#b8a54a", "y", { metal: 0.7, rough: 0.35 }), cyl(0.46, 0.08, [0, -0.78, 0], "#3a3a3a", "y"), cyl(0.46, 0.08, [0, 0.78, 0], "#3a3a3a", "y")],
+      explode: [0, 0, 0],
+    },
+    {
+      id: "encoder", en: "Encoder cap", ar: "غطاء المُرمِّز",
+      fnEn: "Black cap housing the encoder that sends pulses as the shaft turns, so speed and position can be measured.",
+      fnAr: "غطاء أسود فيه المُرمِّز الذي يرسل نبضات مع دوران العمود، فيمكن قياس السرعة والموضع.",
+      meshes: [cyl(0.4, 0.3, [0, 0.97, 0], "#1b1b1d", "y"), box([0.2, 0.25, 0.15], [0.42, 0.95, 0], "#1b1b1d")],
+      explode: [0, 0.8, 0],
+    },
+    {
+      id: "shaft", en: "Output shaft", ar: "عمود الخرج",
+      fnEn: "Steel shaft that drives the load.",
+      fnAr: "عمود فولاذي يحرك الحمل.",
+      meshes: [cyl(0.07, 0.5, [0, -1.05, 0], C.metal, "y", { metal: 0.9, rough: 0.2 })],
+      explode: [0, -0.7, 0],
+    },
+    {
+      id: "wires", en: "Power and encoder wires with ferrite", ar: "أسلاك التغذية والمُرمِّز مع حلقة الفرّيت",
+      fnEn: "Red/black motor wires with a ferrite core against interference, and coloured encoder wires with small connectors.",
+      fnAr: "سلكا المحرك الأحمر والأسود مع حلقة فرّيت ضد التشويش، وأسلاك المُرمِّز الملوّنة بموصلات صغيرة.",
+      meshes: [cyl(0.12, 0.35, [-0.85, -0.3, 0], "#1b1b1d", "y"), torus(0.3, 0.02, [-0.6, 0.1, 0], C.red, [Math.PI / 2, 0, 0]), box([0.15, 0.08, 0.1], [-0.9, 0.3, 0], "#efe6d2"), box([0.12, 0.08, 0.1], [0.1, -1.3, 0.2], "#efe6d2")],
+      explode: [-0.8, 0, 0],
+    },
+  ],
+};
+
 export const archetypes: Record<string, Archetype> = Object.fromEntries(
-  [powerSupply, oscilloscope, benchInstrument, trainingBoard, kl93063, ps1502d, sso603, gordak952a, tgr1040, ex4210r, mz6, ps1502a, fibreTx, bee421c, ufs3Hwk, kl68007, ap04, nokiaTestBox, dt9205, kd2000, stereoWf10x, eds8806, st2132, fk9205x, zd99, telephone, networkUnit, solderingStation, solderingGun, microscope, fan, airPurifier, motor, variac, lightbox, multimeter, kitCase].map((a) => [a.key, a]),
+  [powerSupply, oscilloscope, benchInstrument, trainingBoard, kl93063, ps1502d, sso603, gordak952a, tgr1040, ex4210r, mz6, ps1502a, fibreTx, bee421c, ufs3Hwk, kl68007, ap04, nokiaTestBox, dt9205, kd2000, stereoWf10x, eds8806, st2132, fk9205x, zd99, sanyoStepper, dcMotorEncoder, telephone, networkUnit, solderingStation, solderingGun, microscope, fan, airPurifier, motor, variac, lightbox, multimeter, kitCase].map((a) => [a.key, a]),
 );
 
 export function getArchetype(key: string): Archetype | undefined {

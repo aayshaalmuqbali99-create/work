@@ -485,6 +485,64 @@
         "Accessories: box, power cable with banana plugs (red/black), black cable in bag, Chinese instruction sheet (version 3)",
         "Box barcode number: 11992011"
       ]
+    },
+    {
+      "sourceKey": "manual:dc-motor-encoder",
+      "slug": "dc-motor-with-encoder",
+      "status": "PUBLISHED",
+      "category": "automation",
+      "archetype": "dc-motor-encoder",
+      "brand": null,
+      "model": null,
+      "nameEn": "DC Motor with Encoder (Precision Drive Motor)",
+      "nameAr": "محرك تيار مستمر مع مُرمِّز (محرك دقيق)",
+      "descEn": "A DC motor with an encoder mounted at the rear, so its speed and position can be measured and controlled. It has red/black motor leads with a ferrite core, coloured encoder wires with small connectors, and a steel output shaft. Supplied in the same motor-control training kit box as the stepping motor (the box shows a DC motor, a stepper motor and a driver board). The motor label is worn and only partly readable.",
+      "descAr": "محرك تيار مستمر مركّب في خلفه مُرمِّز (Encoder)، فيمكن قياس سرعته وموضعه والتحكم بهما. فيه سلكا المحرك الأحمر والأسود مع حلقة فرّيت، وأسلاك المُرمِّز الملوّنة بموصلات صغيرة، وعمود خرج فولاذي. يأتي في نفس علبة حقيبة التدريب على التحكم بالمحركات مثل المحرك الخطوي (على العلبة صورة محرك تيار مستمر ومحرك خطوي ولوحة تشغيل). ملصق المحرك متآكل ولا يُقرأ إلا جزئياً.",
+      "usesEn": [
+        "Speed control of a DC motor (PWM)",
+        "Reading encoder pulses to measure speed and position",
+        "Closed-loop (PID) control experiments"
+      ],
+      "usesAr": [
+        "التحكم بسرعة محرك التيار المستمر (PWM)",
+        "قراءة نبضات المُرمِّز لقياس السرعة والموضع",
+        "تجارب التحكم بالحلقة المغلقة (PID)"
+      ],
+      "benefitsEn": [
+        "Shows feedback control in practice",
+        "Pairs with the stepping motor to compare motor types"
+      ],
+      "benefitsAr": [
+        "يوضح التحكم بالتغذية الراجعة عملياً",
+        "يُستخدم مع المحرك الخطوي للمقارنة بين أنواع المحركات"
+      ],
+      "quantity": 1,
+      "marketPriceOMR": null,
+      "images": [
+        {
+          "url": "/devices/dc-motor-encoder/kit-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        }
+      ],
+      "specsAr": [
+        "النوع: محرك تيار مستمر مع مُرمِّز في الخلف",
+        "الأسلاك: أحمر وأسود للمحرك مع حلقة فرّيت، وأسلاك ملوّنة للمُرمِّز بموصلات صغيرة",
+        "العمود: فولاذي",
+        "الهيكل: فولاذي بلون نحاسي",
+        "الملصق: متآكل؛ الشركة والقيم غير مقروءة بوضوح",
+        "العلبة: نفس علبة حقيبة التدريب على التحكم بالمحركات",
+        "ملاحظة: قد يكون من البند 20 في الإكسل «Stepper Motors / Precision Drive Motors»"
+      ],
+      "specsEn": [
+        "Type: DC motor with rear-mounted encoder",
+        "Wires: red and black motor leads with ferrite core; coloured encoder wires with small connectors",
+        "Shaft: steel",
+        "Housing: brass-coloured steel",
+        "Label: worn; maker and ratings not clearly readable",
+        "Box: same motor-control training kit box",
+        "Note: may belong to workbook item 20 'Stepper Motors / Precision Drive Motors'"
+      ]
     }
   ]
 }

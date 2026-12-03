@@ -2095,6 +2095,76 @@
       "id": "2026-12-03-item-74-condition-new",
       "sourceKey": "inventory-v1:74",
       "condition": "NEW"
+    },
+    {
+      "id": "2026-12-03-item-20-sanyo-stepper",
+      "sourceKey": "inventory-v1:20",
+      "slug": "sanyo-denki-step-syn-stepping-motor",
+      "archetype": "sanyo-stepper",
+      "brand": "SANYO DENKI",
+      "model": "Step-Syn 103-775-0140",
+      "nameEn": "SANYO DENKI Step-Syn Stepping Motor 103-775-0140",
+      "nameAr": "محرك خطوي SANYO DENKI Step-Syn طراز 103-775-0140",
+      "descEn": "A hybrid stepping motor made in Japan, rated DC 2.25 V, 1.5 A, 1.8° per step (200 steps per revolution), with a square mounting flange, a small output gear and a 6-way lead connector. Supplied in a box from a motor-control training kit (the box shows a stepper motor, a DC motor and a driver board).",
+      "descAr": "محرك خطوي هجين صناعة اليابان، مقنن على 2.25 فولت مستمر و1.5 أمبير و1.8 درجة لكل خطوة (200 خطوة في الدورة)، مع شفة تثبيت مربعة وترس خرج صغير وموصل أسلاك 6 أطراف. يأتي في علبة من حقيبة تدريب على التحكم بالمحركات (على العلبة صورة محرك خطوي ومحرك تيار مستمر ولوحة تشغيل).",
+      "usesEn": [
+        "Learning how stepper motors move in exact steps",
+        "Programming step sequences from a microcontroller or PLC",
+        "Building positioning systems (printers, CNC, robots)"
+      ],
+      "usesAr": [
+        "تعلّم كيف تتحرك المحركات الخطوية بخطوات دقيقة",
+        "برمجة تتابع الخطوات من متحكم دقيق أو PLC",
+        "بناء أنظمة تحديد الموضع (الطابعات، وCNC، والروبوتات)"
+      ],
+      "benefitsEn": [
+        "Precise motion without feedback sensors",
+        "Real industrial motor for practical labs"
+      ],
+      "benefitsAr": [
+        "حركة دقيقة بدون حساسات تغذية راجعة",
+        "محرك صناعي حقيقي للمختبرات العملية"
+      ],
+      "images": [
+        {
+          "url": "/devices/sanyo-stepper/label-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/sanyo-stepper/front-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        }
+      ],
+      "specsAr": [
+        "الشركة: SANYO DENKI CO., LTD.",
+        "الاسم: Step-Syn STEPPING MOTOR",
+        "النوع: 103-775-0140",
+        "الجهد: 2.25 فولت مستمر",
+        "التيار: 1.5 أمبير",
+        "زاوية الخطوة: 1.8 درجة لكل خطوة",
+        "رقم الدفعة: LOT No. 89718",
+        "بلد الصنع: اليابان",
+        "التثبيت: شفة مربعة بأربع فتحات، وترس على العمود",
+        "التوصيل: أسلاك في غلاف أسود مع موصل 6 أطراف",
+        "العلبة: من حقيبة تدريب على التحكم بالمحركات",
+        "ملاحظة: البند 20 في الإكسل «Stepper Motors / Precision Drive Motors» (الكمية 6، السعر التقديري 30 ر.ع) — يشمل النوعين: المحركات الخطوية ومحركات التيار المستمر الدقيقة"
+      ],
+      "specsEn": [
+        "Maker: SANYO DENKI CO., LTD.",
+        "Name: Step-Syn STEPPING MOTOR",
+        "Type: 103-775-0140",
+        "Voltage: DC 2.25 V",
+        "Current: 1.5 A",
+        "Step angle: 1.8° per step",
+        "Lot No.: 89718",
+        "Made in: Japan",
+        "Mounting: square flange with four holes, gear on the shaft",
+        "Connection: leads in black sleeve with 6-way connector",
+        "Box: from a motor-control training kit",
+        "Note: workbook item 20 'Stepper Motors / Precision Drive Motors' (quantity 6, indicative 30 OMR) — covers both types: stepper motors and precision DC drive motors"
+      ]
     }
   ]
 }
