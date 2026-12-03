@@ -2241,6 +2241,74 @@
         "Made in: England",
         "Note: workbook item 24 (quantity 5, indicative 70 OMR)"
       ]
+    },
+    {
+      "id": "2026-12-03-wanfeng-box-photo",
+      "sourceKey": "manual:wanfeng-kit",
+      "images": [
+        {
+          "url": "/devices/wanfeng-kit/kit-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/wanfeng-kit/box-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/wanfeng-kit/contents-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/wanfeng-kit/leaflet-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        }
+      ],
+      "specsAr": [
+        "الشركة: WAN FENG (万丰牌)",
+        "الطقم: منصة صيانة احترافية (C) — 专业维修平台 (C) 组合套装",
+        "الاستخدام: صيانة الجوالات وأجهزة النداء (BB/BP)، للمحترفين والمبتدئين",
+        "المحتويات (حسب القائمة على العلبة):",
+        "• لوحة عمل كبيرة ثابتة ×1",
+        "• قواعد تثبيت مغناطيسية قوية ×3",
+        "• كماشة فتح خاصة لجوالات Siemens ×1",
+        "• أدوات فتح متعددة الاستخدام ×2",
+        "• شريط سحب القصدير ×1 علبة (WAN FENG CP2015، عرض 2.1 مم، طول 1.5 م)",
+        "• سلك توصيل خاص ×1",
+        "• مشابك تثبيت ×2",
+        "• مكشطة خاصة ×1",
+        "• معجون لحام ×1 علبة (焊得寶 Han De BAO، 10 غ)",
+        "• سلك تأريض ×1",
+        "المزايا (من النشرة): فك وإعادة لحام شرائح BGA، وتقليل زمن تسخين القطع، وكشف أعطال اللوحات، وحماية الطاولة من مسدس الهواء الساخن، ومضاد للكهرباء الساكنة",
+        "الحالة: جديد، اللوحة ما زالت مغلفة",
+        "العلبة: «万丰 手机BP机硬件 万用维修平台 (C)» — منصة صيانة عامة لأجهزة الجوال والنداء (C)، «特大桌面 多用套装» (سطح عمل كبير جداً، طقم متعدد الاستخدام)، «最新 防滑 耐温 设计» (تصميم حديث مانع للانزلاق ومقاوم للحرارة)",
+        "الجهة المصنّعة على العلبة: 广州市文丰通讯五金厂 بإشراف 广州市新讯公司 (غوانزو، الصين)",
+        "المزايا الخمس على العلبة: تصميم بسيط وسهل؛ تثبيت اللوحة أفقياً أو جانبياً واختبار الوجهين؛ حوامل مغناطيسية مزدوجة؛ صفائح معدنية مزدوجة تمنع تسخين الطاولة؛ وتأريض يمنع تلف شرائح BGA وIC بالكهرباء الساكنة"
+      ],
+      "specsEn": [
+        "Brand: WAN FENG (万丰牌)",
+        "Set: professional repair platform (C) combination set",
+        "Use: repair of mobile phones and pagers, for professionals and beginners",
+        "Contents (per the list in the box):",
+        "• Large stable work board ×1",
+        "• Strong magnetic holders ×3",
+        "• Siemens phone opening pliers ×1",
+        "• Multi-purpose opening tools ×2",
+        "• Solder wick ×1 box (WAN FENG CP2015, 2.1 mm wide, 1.5 m)",
+        "• Special connecting wire ×1",
+        "• Fixing clamps ×2",
+        "• Special scraper ×1",
+        "• Solder paste ×1 tin (焊得寶 Han De BAO, 10 g)",
+        "• Ground wire ×1",
+        "Features (leaflet): BGA IC removal and re-soldering, shorter heating of parts, board fault finding, protects the bench from hot-air guns, anti-static",
+        "Condition: new, board still wrapped",
+        "Box: '万丰 手机BP机硬件 万用维修平台 (C)' — universal repair platform for mobile phones and pagers (C); '特大桌面 多用套装' (extra-large work surface, multi-use set); '最新 防滑 耐温 设计' (new anti-slip, heat-resistant design)",
+        "Maker on box: 广州市文丰通讯五金厂, supervised by 广州市新讯公司 (Guangzhou, China)",
+        "Five features on box: simple design; board held flat or on its side, both sides testable; double magnetic holders; double metal sheets stop the bench heating; grounding prevents static damage to BGA and IC chips"
+      ]
     }
   ]
 }
