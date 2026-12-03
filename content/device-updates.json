@@ -963,6 +963,766 @@
         "Case: black carrying case with lid",
         "Note: the workbook lists 'Scientech ST152'; the unit is marked ST2132"
       ]
+    },
+    {
+      "id": "2026-12-03-publish-review-item-4",
+      "sourceKey": "inventory-v1:4",
+      "status": "PUBLISHED",
+      "category": "telecom",
+      "archetype": "bench-instrument",
+      "nameAr": "جهاز تدريب الموجات الدقيقة FEEDBACK MWT 530",
+      "descEn": "Microwave trainer for studying microwave signals, waveguides and antennas.",
+      "descAr": "جهاز تدريب لدراسة إشارات الموجات الدقيقة (الميكروويف) والدلائل الموجية والهوائيات.",
+      "usesEn": [
+        "Microwave transmission experiments",
+        "Waveguide and antenna measurements"
+      ],
+      "usesAr": [
+        "تجارب إرسال الموجات الدقيقة",
+        "قياسات الدلائل الموجية والهوائيات"
+      ],
+      "benefitsEn": [
+        "Hands-on practice for students"
+      ],
+      "benefitsAr": [
+        "تدريب عملي للطلاب"
+      ],
+      "specsAr": [
+        "الوصف في الإكسل: FEEDBACK Microwave Trainer MWT 530",
+        "رقم البند في الإكسل: 4",
+        "الكمية في الإكسل: 1",
+        "ملاحظة: الصورة من ملف الإكسل وغير واضحة؛ تُحدَّث بعد تصوير الجهاز",
+        "المواصفات التفصيلية تُضاف بعد تصوير الجهاز وملصقاته"
+      ],
+      "specsEn": [
+        "Workbook description: FEEDBACK Microwave Trainer MWT 530",
+        "Workbook item: 4",
+        "Workbook quantity: 1",
+        "Note: Photo from the workbook, not clear; to be updated after photographing the unit",
+        "Detailed specifications will be added after photographing the unit and its labels"
+      ]
+    },
+    {
+      "id": "2026-12-03-publish-review-item-6",
+      "sourceKey": "inventory-v1:6",
+      "status": "PUBLISHED",
+      "category": "automation",
+      "archetype": "training-board",
+      "nameAr": "وحدة تدريب على التحكم الإلكتروني ومراقبة الإنذار",
+      "descEn": "Training unit for electronic control and alarm monitoring circuits.",
+      "descAr": "وحدة تدريبية على دوائر التحكم الإلكتروني ومراقبة أنظمة الإنذار.",
+      "usesEn": [
+        "Alarm and monitoring circuit practicals",
+        "Sensors and control logic"
+      ],
+      "usesAr": [
+        "تجارب دوائر الإنذار والمراقبة",
+        "الحساسات ومنطق التحكم"
+      ],
+      "benefitsEn": [
+        "Hands-on practice for students"
+      ],
+      "benefitsAr": [
+        "تدريب عملي للطلاب"
+      ],
+      "specsAr": [
+        "الوصف في الإكسل: Electronic Control / Alarm Monitoring Training Unit",
+        "رقم البند في الإكسل: 6",
+        "الكمية في الإكسل: 1",
+        "ملاحظة: الصورة من ملف الإكسل وغير واضحة؛ تُحدَّث بعد تصوير الجهاز",
+        "المواصفات التفصيلية تُضاف بعد تصوير الجهاز وملصقاته"
+      ],
+      "specsEn": [
+        "Workbook description: Electronic Control / Alarm Monitoring Training Unit",
+        "Workbook item: 6",
+        "Workbook quantity: 1",
+        "Note: Photo from the workbook, not clear; to be updated after photographing the unit",
+        "Detailed specifications will be added after photographing the unit and its labels"
+      ]
+    },
+    {
+      "id": "2026-12-03-publish-review-item-18",
+      "sourceKey": "inventory-v1:18",
+      "status": "PUBLISHED",
+      "category": "telecom",
+      "archetype": "kit-case",
+      "nameAr": "حقائب تجارب البصريات والألياف الضوئية",
+      "descEn": "Laboratory kits for optics and fibre-optic experiments.",
+      "descAr": "حقائب مختبرية لتجارب البصريات والألياف الضوئية.",
+      "usesEn": [
+        "Fibre-optic link experiments",
+        "Basic optics practicals"
+      ],
+      "usesAr": [
+        "تجارب وصلات الألياف الضوئية",
+        "تجارب البصريات الأساسية"
+      ],
+      "benefitsEn": [
+        "Hands-on practice for students"
+      ],
+      "benefitsAr": [
+        "تدريب عملي للطلاب"
+      ],
+      "specsAr": [
+        "الوصف في الإكسل: Laboratory Optical / Fibre-Optic Experiment Trainer Kits",
+        "رقم البند في الإكسل: 18",
+        "الكمية في الإكسل: 5",
+        "ملاحظة: الصورة من ملف الإكسل وغير واضحة؛ تُحدَّث بعد تصوير الجهاز",
+        "المواصفات التفصيلية تُضاف بعد تصوير الجهاز وملصقاته"
+      ],
+      "specsEn": [
+        "Workbook description: Laboratory Optical / Fibre-Optic Experiment Trainer Kits",
+        "Workbook item: 18",
+        "Workbook quantity: 5",
+        "Note: Photo from the workbook, not clear; to be updated after photographing the unit",
+        "Detailed specifications will be added after photographing the unit and its labels"
+      ]
+    },
+    {
+      "id": "2026-12-03-publish-review-item-25",
+      "sourceKey": "inventory-v1:25",
+      "status": "PUBLISHED",
+      "category": "electronics",
+      "archetype": "kit-case",
+      "nameAr": "مشابك اختبار الدوائر المتكاملة",
+      "descEn": "Clips that fit over IC packages to connect test leads to their pins.",
+      "descAr": "مشابك تُركّب على الدوائر المتكاملة لتوصيل أسلاك القياس بأطرافها.",
+      "usesEn": [
+        "Probing IC pins safely",
+        "Connecting logic analysers and meters"
+      ],
+      "usesAr": [
+        "قياس أطراف الدوائر المتكاملة بأمان",
+        "توصيل محللات المنطق وأجهزة القياس"
+      ],
+      "benefitsEn": [
+        "Hands-on practice for students"
+      ],
+      "benefitsAr": [
+        "تدريب عملي للطلاب"
+      ],
+      "specsAr": [
+        "الوصف في الإكسل: IC Test Clips / Electronic Testing Device Clips",
+        "رقم البند في الإكسل: 25",
+        "الكمية في الإكسل: 11",
+        "ملاحظة: الصورة من ملف الإكسل وغير واضحة؛ تُحدَّث بعد تصوير الجهاز",
+        "المواصفات التفصيلية تُضاف بعد تصوير الجهاز وملصقاته"
+      ],
+      "specsEn": [
+        "Workbook description: IC Test Clips / Electronic Testing Device Clips",
+        "Workbook item: 25",
+        "Workbook quantity: 11",
+        "Note: Photo from the workbook, not clear; to be updated after photographing the unit",
+        "Detailed specifications will be added after photographing the unit and its labels"
+      ]
+    },
+    {
+      "id": "2026-12-03-publish-review-item-28",
+      "sourceKey": "inventory-v1:28",
+      "status": "PUBLISHED",
+      "category": "telecom",
+      "archetype": "bench-instrument",
+      "nameAr": "أجهزة اختبار محمولة للترددات الراديوية والاتصالات",
+      "descEn": "Portable test equipment for RF and communications measurements.",
+      "descAr": "أجهزة اختبار محمولة لقياسات الترددات الراديوية والاتصالات.",
+      "usesEn": [
+        "RF signal measurements",
+        "Field testing of communication links"
+      ],
+      "usesAr": [
+        "قياس إشارات الترددات الراديوية",
+        "اختبار وصلات الاتصالات ميدانياً"
+      ],
+      "benefitsEn": [
+        "Hands-on practice for students"
+      ],
+      "benefitsAr": [
+        "تدريب عملي للطلاب"
+      ],
+      "specsAr": [
+        "الوصف في الإكسل: Portable RF / Communications Test Equipment",
+        "رقم البند في الإكسل: 28",
+        "الكمية في الإكسل: 2",
+        "ملاحظة: الصورة من ملف الإكسل وغير واضحة؛ تُحدَّث بعد تصوير الجهاز",
+        "المواصفات التفصيلية تُضاف بعد تصوير الجهاز وملصقاته"
+      ],
+      "specsEn": [
+        "Workbook description: Portable RF / Communications Test Equipment",
+        "Workbook item: 28",
+        "Workbook quantity: 2",
+        "Note: Photo from the workbook, not clear; to be updated after photographing the unit",
+        "Detailed specifications will be added after photographing the unit and its labels"
+      ]
+    },
+    {
+      "id": "2026-12-03-publish-review-item-29",
+      "sourceKey": "inventory-v1:29",
+      "status": "PUBLISHED",
+      "category": "electronics",
+      "archetype": "training-board",
+      "nameAr": "لوحات تدريب وتطوير على المعالجات الدقيقة ومعالجة الإشارات الرقمية (DSP)",
+      "descEn": "Training and development boards for DSP and microprocessor programming.",
+      "descAr": "لوحات تدريب وتطوير لبرمجة المعالجات الدقيقة ومعالجة الإشارات الرقمية (DSP).",
+      "usesEn": [
+        "Microprocessor and DSP programming",
+        "Embedded systems practicals"
+      ],
+      "usesAr": [
+        "برمجة المعالجات الدقيقة وDSP",
+        "تجارب الأنظمة المدمجة"
+      ],
+      "benefitsEn": [
+        "Hands-on practice for students"
+      ],
+      "benefitsAr": [
+        "تدريب عملي للطلاب"
+      ],
+      "specsAr": [
+        "الوصف في الإكسل: DSP / Microprocessor Training and Development Boards",
+        "رقم البند في الإكسل: 29",
+        "الكمية في الإكسل: 4",
+        "ملاحظة: الصورة من ملف الإكسل وغير واضحة؛ تُحدَّث بعد تصوير الجهاز",
+        "المواصفات التفصيلية تُضاف بعد تصوير الجهاز وملصقاته"
+      ],
+      "specsEn": [
+        "Workbook description: DSP / Microprocessor Training and Development Boards",
+        "Workbook item: 29",
+        "Workbook quantity: 4",
+        "Note: Photo from the workbook, not clear; to be updated after photographing the unit",
+        "Detailed specifications will be added after photographing the unit and its labels"
+      ]
+    },
+    {
+      "id": "2026-12-03-publish-review-item-32",
+      "sourceKey": "inventory-v1:32",
+      "status": "PUBLISHED",
+      "category": "telecom",
+      "archetype": "training-board",
+      "nameAr": "وحدات تدريب FEEDBACK للتعديل ثنائي النطاق الجانبي (DSB) والصوت",
+      "descEn": "FEEDBACK training modules for double sideband modulation and audio circuits.",
+      "descAr": "وحدات تدريب FEEDBACK على التعديل ثنائي النطاق الجانبي (DSB) ودوائر الصوت.",
+      "usesEn": [
+        "Amplitude modulation experiments",
+        "Audio signal practicals"
+      ],
+      "usesAr": [
+        "تجارب تعديل السعة",
+        "تجارب إشارات الصوت"
+      ],
+      "benefitsEn": [
+        "Hands-on practice for students"
+      ],
+      "benefitsAr": [
+        "تدريب عملي للطلاب"
+      ],
+      "specsAr": [
+        "الوصف في الإكسل: FEEDBACK Double Sideband / Audio Unit Training Modules",
+        "رقم البند في الإكسل: 32",
+        "الكمية في الإكسل: 40",
+        "ملاحظة: الصورة من ملف الإكسل وغير واضحة؛ تُحدَّث بعد تصوير الجهاز",
+        "المواصفات التفصيلية تُضاف بعد تصوير الجهاز وملصقاته"
+      ],
+      "specsEn": [
+        "Workbook description: FEEDBACK Double Sideband / Audio Unit Training Modules",
+        "Workbook item: 32",
+        "Workbook quantity: 40",
+        "Note: Photo from the workbook, not clear; to be updated after photographing the unit",
+        "Detailed specifications will be added after photographing the unit and its labels"
+      ]
+    },
+    {
+      "id": "2026-12-03-publish-review-item-34",
+      "sourceKey": "inventory-v1:34",
+      "status": "PUBLISHED",
+      "category": "telecom",
+      "archetype": "training-board",
+      "nameAr": "وحدات تدريب FEEDBACK للنطاق الجانبي المفرد (SSB) 2960",
+      "descEn": "FEEDBACK 2960 training modules for single sideband (SSB) communication.",
+      "descAr": "وحدات تدريب FEEDBACK 2960 على اتصالات النطاق الجانبي المفرد (SSB).",
+      "usesEn": [
+        "SSB modulation and demodulation",
+        "Radio communication practicals"
+      ],
+      "usesAr": [
+        "تعديل وكشف SSB",
+        "تجارب الاتصالات الراديوية"
+      ],
+      "benefitsEn": [
+        "Hands-on practice for students"
+      ],
+      "benefitsAr": [
+        "تدريب عملي للطلاب"
+      ],
+      "specsAr": [
+        "الوصف في الإكسل: FEEDBACK Single Sideband 2960 Training Modules",
+        "رقم البند في الإكسل: 34",
+        "الكمية في الإكسل: 18",
+        "ملاحظة: الصورة من ملف الإكسل وغير واضحة؛ تُحدَّث بعد تصوير الجهاز",
+        "المواصفات التفصيلية تُضاف بعد تصوير الجهاز وملصقاته"
+      ],
+      "specsEn": [
+        "Workbook description: FEEDBACK Single Sideband 2960 Training Modules",
+        "Workbook item: 34",
+        "Workbook quantity: 18",
+        "Note: Photo from the workbook, not clear; to be updated after photographing the unit",
+        "Detailed specifications will be added after photographing the unit and its labels"
+      ]
+    },
+    {
+      "id": "2026-12-03-publish-review-item-35",
+      "sourceKey": "inventory-v1:35",
+      "status": "PUBLISHED",
+      "category": "telecom",
+      "archetype": "training-board",
+      "nameAr": "وحدات FEEDBACK للبلورة 465 كيلوهرتز",
+      "descEn": "FEEDBACK crystal unit modules at 465 kHz, used in receiver and filter experiments.",
+      "descAr": "وحدات FEEDBACK ببلورة 465 كيلوهرتز تُستخدم في تجارب المستقبلات والمرشحات.",
+      "usesEn": [
+        "Crystal oscillator and filter experiments",
+        "IF stage practicals in receivers"
+      ],
+      "usesAr": [
+        "تجارب المذبذب والمرشح البلوري",
+        "تجارب مرحلة التردد المتوسط في المستقبلات"
+      ],
+      "benefitsEn": [
+        "Hands-on practice for students"
+      ],
+      "benefitsAr": [
+        "تدريب عملي للطلاب"
+      ],
+      "specsAr": [
+        "الوصف في الإكسل: FEEDBACK 465 kHz Crystal Unit Modules",
+        "رقم البند في الإكسل: 35",
+        "الكمية في الإكسل: 46",
+        "ملاحظة: الصورة من ملف الإكسل وغير واضحة؛ تُحدَّث بعد تصوير الجهاز",
+        "المواصفات التفصيلية تُضاف بعد تصوير الجهاز وملصقاته"
+      ],
+      "specsEn": [
+        "Workbook description: FEEDBACK 465 kHz Crystal Unit Modules",
+        "Workbook item: 35",
+        "Workbook quantity: 46",
+        "Note: Photo from the workbook, not clear; to be updated after photographing the unit",
+        "Detailed specifications will be added after photographing the unit and its labels"
+      ]
+    },
+    {
+      "id": "2026-12-03-publish-review-item-53",
+      "sourceKey": "inventory-v1:53",
+      "status": "PUBLISHED",
+      "category": "telecom",
+      "archetype": "telephone",
+      "nameAr": "حقيبة تدريب الهاتف TT-03",
+      "descEn": "Telephone trainer kit TT-03 for studying telephone circuits.",
+      "descAr": "حقيبة تدريب الهاتف TT-03 لدراسة دوائر الهاتف.",
+      "usesEn": [
+        "Telephone circuit practicals",
+        "Ringing, dialling and speech circuits"
+      ],
+      "usesAr": [
+        "تجارب دوائر الهاتف",
+        "دوائر الرنين والطلب والصوت"
+      ],
+      "benefitsEn": [
+        "Hands-on practice for students"
+      ],
+      "benefitsAr": [
+        "تدريب عملي للطلاب"
+      ],
+      "specsAr": [
+        "الوصف في الإكسل: Telephone Trainer Kit TT-03",
+        "رقم البند في الإكسل: 53",
+        "الكمية في الإكسل: 1",
+        "ملاحظة: الصورة من ملف الإكسل وغير واضحة؛ تُحدَّث بعد تصوير الجهاز",
+        "المواصفات التفصيلية تُضاف بعد تصوير الجهاز وملصقاته"
+      ],
+      "specsEn": [
+        "Workbook description: Telephone Trainer Kit TT-03",
+        "Workbook item: 53",
+        "Workbook quantity: 1",
+        "Note: Photo from the workbook, not clear; to be updated after photographing the unit",
+        "Detailed specifications will be added after photographing the unit and its labels"
+      ]
+    },
+    {
+      "id": "2026-12-03-publish-review-item-56",
+      "sourceKey": "inventory-v1:56",
+      "status": "PUBLISHED",
+      "category": "electronics",
+      "archetype": "kit-case",
+      "nameAr": "حقائب أدوات القياس والمعايرة الإلكترونية",
+      "descEn": "Kits of tools for electronic measurement and alignment.",
+      "descAr": "حقائب أدوات للقياس والمعايرة (الضبط) الإلكترونية.",
+      "usesEn": [
+        "Aligning and adjusting electronic circuits",
+        "Workshop measurement tasks"
+      ],
+      "usesAr": [
+        "معايرة وضبط الدوائر الإلكترونية",
+        "أعمال القياس في الورشة"
+      ],
+      "benefitsEn": [
+        "Hands-on practice for students"
+      ],
+      "benefitsAr": [
+        "تدريب عملي للطلاب"
+      ],
+      "specsAr": [
+        "الوصف في الإكسل: Electronic Measurement / Alignment Tool Kits",
+        "رقم البند في الإكسل: 56",
+        "الكمية في الإكسل: 4",
+        "ملاحظة: الصورة من ملف الإكسل وغير واضحة؛ تُحدَّث بعد تصوير الجهاز",
+        "المواصفات التفصيلية تُضاف بعد تصوير الجهاز وملصقاته"
+      ],
+      "specsEn": [
+        "Workbook description: Electronic Measurement / Alignment Tool Kits",
+        "Workbook item: 56",
+        "Workbook quantity: 4",
+        "Note: Photo from the workbook, not clear; to be updated after photographing the unit",
+        "Detailed specifications will be added after photographing the unit and its labels"
+      ]
+    },
+    {
+      "id": "2026-12-03-publish-review-item-61",
+      "sourceKey": "inventory-v1:61",
+      "status": "PUBLISHED",
+      "category": "telecom",
+      "archetype": "bench-instrument",
+      "nameAr": "مولد الضوضاء البيضاء ووحدة المرشحات Wandel & Goltermann RS-25",
+      "descEn": "Wandel & Goltermann RS-25 white noise generator / filter unit for telecom line testing.",
+      "descAr": "مولد ضوضاء بيضاء ووحدة مرشحات Wandel & Goltermann RS-25 لاختبار خطوط الاتصالات.",
+      "usesEn": [
+        "Noise loading tests on transmission systems",
+        "Filter and channel measurements"
+      ],
+      "usesAr": [
+        "اختبارات تحميل الضوضاء على أنظمة الإرسال",
+        "قياسات المرشحات والقنوات"
+      ],
+      "benefitsEn": [
+        "Hands-on practice for students"
+      ],
+      "benefitsAr": [
+        "تدريب عملي للطلاب"
+      ],
+      "specsAr": [
+        "الوصف في الإكسل: Wandel & Goltermann RS-25 White Noise Generator / Filter Unit",
+        "رقم البند في الإكسل: 61",
+        "الكمية في الإكسل: 1",
+        "ملاحظة: الصورة من ملف الإكسل وغير واضحة؛ تُحدَّث بعد تصوير الجهاز",
+        "المواصفات التفصيلية تُضاف بعد تصوير الجهاز وملصقاته"
+      ],
+      "specsEn": [
+        "Workbook description: Wandel & Goltermann RS-25 White Noise Generator / Filter Unit",
+        "Workbook item: 61",
+        "Workbook quantity: 1",
+        "Note: Photo from the workbook, not clear; to be updated after photographing the unit",
+        "Detailed specifications will be added after photographing the unit and its labels"
+      ]
+    },
+    {
+      "id": "2026-12-03-publish-review-item-63",
+      "sourceKey": "inventory-v1:63",
+      "status": "PUBLISHED",
+      "category": "telecom",
+      "archetype": "bench-instrument",
+      "nameAr": "نظام مولد الضوضاء البيضاء والمرشحات Wandel & Goltermann",
+      "descEn": "Wandel & Goltermann white noise generator / filter system for telecom measurements.",
+      "descAr": "نظام مولد ضوضاء بيضاء ومرشحات من Wandel & Goltermann لقياسات الاتصالات.",
+      "usesEn": [
+        "Noise loading tests",
+        "Telecom channel measurements"
+      ],
+      "usesAr": [
+        "اختبارات تحميل الضوضاء",
+        "قياسات قنوات الاتصالات"
+      ],
+      "benefitsEn": [
+        "Hands-on practice for students"
+      ],
+      "benefitsAr": [
+        "تدريب عملي للطلاب"
+      ],
+      "specsAr": [
+        "الوصف في الإكسل: Wandel & Goltermann White Noise Generator / Filter System",
+        "رقم البند في الإكسل: 63",
+        "الكمية في الإكسل: 1",
+        "ملاحظة: لا توجد صورة للجهاز بعد",
+        "المواصفات التفصيلية تُضاف بعد تصوير الجهاز وملصقاته"
+      ],
+      "specsEn": [
+        "Workbook description: Wandel & Goltermann White Noise Generator / Filter System",
+        "Workbook item: 63",
+        "Workbook quantity: 1",
+        "Note: No photo of the unit yet",
+        "Detailed specifications will be added after photographing the unit and its labels"
+      ]
+    },
+    {
+      "id": "2026-12-03-publish-review-item-64",
+      "sourceKey": "inventory-v1:64",
+      "status": "PUBLISHED",
+      "category": "telecom",
+      "archetype": "telephone",
+      "nameAr": "هواتف Avaya الرقمية",
+      "descEn": "Avaya digital desk telephone sets.",
+      "descAr": "هواتف مكتبية رقمية من Avaya.",
+      "usesEn": [
+        "Digital telephony and PBX practicals",
+        "Telephone system training"
+      ],
+      "usesAr": [
+        "تجارب الاتصالات الرقمية والمقاسم",
+        "التدريب على أنظمة الهاتف"
+      ],
+      "benefitsEn": [
+        "Hands-on practice for students"
+      ],
+      "benefitsAr": [
+        "تدريب عملي للطلاب"
+      ],
+      "specsAr": [
+        "الوصف في الإكسل: Avaya Digital Telephone Sets",
+        "رقم البند في الإكسل: 64",
+        "الكمية في الإكسل: 4",
+        "ملاحظة: الصورة من ملف الإكسل وغير واضحة؛ تُحدَّث بعد تصوير الجهاز",
+        "المواصفات التفصيلية تُضاف بعد تصوير الجهاز وملصقاته"
+      ],
+      "specsEn": [
+        "Workbook description: Avaya Digital Telephone Sets",
+        "Workbook item: 64",
+        "Workbook quantity: 4",
+        "Note: Photo from the workbook, not clear; to be updated after photographing the unit",
+        "Detailed specifications will be added after photographing the unit and its labels"
+      ]
+    },
+    {
+      "id": "2026-12-03-publish-review-item-67",
+      "sourceKey": "inventory-v1:67",
+      "status": "PUBLISHED",
+      "category": "electronics",
+      "archetype": "training-board",
+      "nameAr": "حقائب تطوير وتدريب على المتحكمات الدقيقة",
+      "descEn": "Microcontroller development and training kits (MICROPORT boxes in the workbook photo).",
+      "descAr": "حقائب تطوير وتدريب على المتحكمات الدقيقة (تظهر علب MICROPORT في صورة الإكسل).",
+      "usesEn": [
+        "Microcontroller programming",
+        "Interfacing inputs and outputs"
+      ],
+      "usesAr": [
+        "برمجة المتحكمات الدقيقة",
+        "ربط المداخل والمخارج"
+      ],
+      "benefitsEn": [
+        "Hands-on practice for students"
+      ],
+      "benefitsAr": [
+        "تدريب عملي للطلاب"
+      ],
+      "specsAr": [
+        "الوصف في الإكسل: Microcontroller Development / Training Kits",
+        "رقم البند في الإكسل: 67",
+        "الكمية في الإكسل: 8",
+        "ملاحظة: الصورة من ملف الإكسل وغير واضحة؛ تُحدَّث بعد تصوير الجهاز",
+        "المواصفات التفصيلية تُضاف بعد تصوير الجهاز وملصقاته"
+      ],
+      "specsEn": [
+        "Workbook description: Microcontroller Development / Training Kits",
+        "Workbook item: 67",
+        "Workbook quantity: 8",
+        "Note: Photo from the workbook, not clear; to be updated after photographing the unit",
+        "Detailed specifications will be added after photographing the unit and its labels"
+      ]
+    },
+    {
+      "id": "2026-12-03-publish-review-item-72",
+      "sourceKey": "inventory-v1:72",
+      "status": "PUBLISHED",
+      "category": "electrical",
+      "archetype": "bench-instrument",
+      "nameAr": "لوحة تحكم لعدّاد تفريغ البطاريات",
+      "descEn": "Control panel unit for battery discharge metering.",
+      "descAr": "وحدة لوحة تحكم لقياس تفريغ البطاريات.",
+      "usesEn": [
+        "Battery capacity and discharge tests",
+        "Power systems practicals"
+      ],
+      "usesAr": [
+        "اختبارات سعة البطاريات وتفريغها",
+        "تجارب أنظمة القدرة"
+      ],
+      "benefitsEn": [
+        "Hands-on practice for students"
+      ],
+      "benefitsAr": [
+        "تدريب عملي للطلاب"
+      ],
+      "specsAr": [
+        "الوصف في الإكسل: Battery Discharge Meter Control Panel Unit",
+        "رقم البند في الإكسل: 72",
+        "الكمية في الإكسل: 1",
+        "ملاحظة: الصورة من ملف الإكسل وغير واضحة؛ تُحدَّث بعد تصوير الجهاز",
+        "المواصفات التفصيلية تُضاف بعد تصوير الجهاز وملصقاته"
+      ],
+      "specsEn": [
+        "Workbook description: Battery Discharge Meter Control Panel Unit",
+        "Workbook item: 72",
+        "Workbook quantity: 1",
+        "Note: Photo from the workbook, not clear; to be updated after photographing the unit",
+        "Detailed specifications will be added after photographing the unit and its labels"
+      ]
+    },
+    {
+      "id": "2026-12-03-publish-review-item-75",
+      "sourceKey": "inventory-v1:75",
+      "status": "PUBLISHED",
+      "category": "electronics",
+      "archetype": "training-board",
+      "nameAr": "وحدات FEEDBACK لتدريب تشكيلات الدوائر الإلكترونية",
+      "descEn": "FEEDBACK training modules for electronic circuit configurations.",
+      "descAr": "وحدات تدريب FEEDBACK على تشكيلات الدوائر الإلكترونية.",
+      "usesEn": [
+        "Building and testing basic circuits",
+        "Amplifier and transistor configurations"
+      ],
+      "usesAr": [
+        "بناء الدوائر الأساسية واختبارها",
+        "تشكيلات المكبرات والترانزستورات"
+      ],
+      "benefitsEn": [
+        "Hands-on practice for students"
+      ],
+      "benefitsAr": [
+        "تدريب عملي للطلاب"
+      ],
+      "specsAr": [
+        "الوصف في الإكسل: FEEDBACK Electronic Circuits Configuration Training Modules",
+        "رقم البند في الإكسل: 75",
+        "الكمية في الإكسل: 8",
+        "ملاحظة: الصورة من ملف الإكسل وغير واضحة؛ تُحدَّث بعد تصوير الجهاز",
+        "المواصفات التفصيلية تُضاف بعد تصوير الجهاز وملصقاته"
+      ],
+      "specsEn": [
+        "Workbook description: FEEDBACK Electronic Circuits Configuration Training Modules",
+        "Workbook item: 75",
+        "Workbook quantity: 8",
+        "Note: Photo from the workbook, not clear; to be updated after photographing the unit",
+        "Detailed specifications will be added after photographing the unit and its labels"
+      ]
+    },
+    {
+      "id": "2026-12-03-publish-review-item-76",
+      "sourceKey": "inventory-v1:76",
+      "status": "PUBLISHED",
+      "category": "telecom",
+      "archetype": "bench-instrument",
+      "nameAr": "جهاز لحام الألياف الضوئية Fujikura (Fusion Splicer)",
+      "descEn": "Fujikura fusion splicer for joining optical fibres by fusing them with an electric arc.",
+      "descAr": "جهاز Fujikura للحام الألياف الضوئية بصهر طرفي الليف بقوس كهربائي.",
+      "usesEn": [
+        "Splicing optical fibres",
+        "Fibre network installation training"
+      ],
+      "usesAr": [
+        "لحام الألياف الضوئية",
+        "التدريب على تمديد شبكات الألياف"
+      ],
+      "benefitsEn": [
+        "Hands-on practice for students"
+      ],
+      "benefitsAr": [
+        "تدريب عملي للطلاب"
+      ],
+      "specsAr": [
+        "الوصف في الإكسل: Fujikura Fusion Splicer",
+        "رقم البند في الإكسل: 76",
+        "الكمية في الإكسل: 1",
+        "ملاحظة: الصورة من ملف الإكسل وغير واضحة؛ تُحدَّث بعد تصوير الجهاز",
+        "المواصفات التفصيلية تُضاف بعد تصوير الجهاز وملصقاته"
+      ],
+      "specsEn": [
+        "Workbook description: Fujikura Fusion Splicer",
+        "Workbook item: 76",
+        "Workbook quantity: 1",
+        "Note: Photo from the workbook, not clear; to be updated after photographing the unit",
+        "Detailed specifications will be added after photographing the unit and its labels"
+      ]
+    },
+    {
+      "id": "2026-12-03-publish-review-item-79",
+      "sourceKey": "inventory-v1:79",
+      "status": "PUBLISHED",
+      "category": "electronics",
+      "archetype": "training-board",
+      "nameAr": "وحدات FEEDBACK لتشكيلات الدوائر الإلكترونية",
+      "descEn": "FEEDBACK electronic circuit configuration modules.",
+      "descAr": "وحدات FEEDBACK لتشكيلات الدوائر الإلكترونية.",
+      "usesEn": [
+        "Circuit configuration practicals",
+        "Basic electronics experiments"
+      ],
+      "usesAr": [
+        "تجارب تشكيلات الدوائر",
+        "تجارب الإلكترونيات الأساسية"
+      ],
+      "benefitsEn": [
+        "Hands-on practice for students"
+      ],
+      "benefitsAr": [
+        "تدريب عملي للطلاب"
+      ],
+      "specsAr": [
+        "الوصف في الإكسل: FEEDBACK Electronic Circuit Configuration Modules",
+        "رقم البند في الإكسل: 79",
+        "الكمية في الإكسل: 5",
+        "ملاحظة: لا توجد صورة للجهاز بعد",
+        "المواصفات التفصيلية تُضاف بعد تصوير الجهاز وملصقاته"
+      ],
+      "specsEn": [
+        "Workbook description: FEEDBACK Electronic Circuit Configuration Modules",
+        "Workbook item: 79",
+        "Workbook quantity: 5",
+        "Note: No photo of the unit yet",
+        "Detailed specifications will be added after photographing the unit and its labels"
+      ]
+    },
+    {
+      "id": "2026-12-03-publish-review-item-81",
+      "sourceKey": "inventory-v1:81",
+      "status": "PUBLISHED",
+      "category": "telecom",
+      "archetype": "bench-instrument",
+      "nameAr": "وحدة اختبار واجهة الخطوط والاتصالات",
+      "descEn": "Test module for telecommunications line interfaces.",
+      "descAr": "وحدة اختبار لواجهات خطوط الاتصالات.",
+      "usesEn": [
+        "Line interface testing",
+        "Telecom maintenance training"
+      ],
+      "usesAr": [
+        "اختبار واجهات الخطوط",
+        "التدريب على صيانة الاتصالات"
+      ],
+      "benefitsEn": [
+        "Hands-on practice for students"
+      ],
+      "benefitsAr": [
+        "تدريب عملي للطلاب"
+      ],
+      "specsAr": [
+        "الوصف في الإكسل: Telecommunications / Line Interface Test Module",
+        "رقم البند في الإكسل: 81",
+        "الكمية في الإكسل: 1",
+        "ملاحظة: الصورة من ملف الإكسل وغير واضحة؛ تُحدَّث بعد تصوير الجهاز",
+        "المواصفات التفصيلية تُضاف بعد تصوير الجهاز وملصقاته"
+      ],
+      "specsEn": [
+        "Workbook description: Telecommunications / Line Interface Test Module",
+        "Workbook item: 81",
+        "Workbook quantity: 1",
+        "Note: Photo from the workbook, not clear; to be updated after photographing the unit",
+        "Detailed specifications will be added after photographing the unit and its labels"
+      ]
     }
   ]
 }
