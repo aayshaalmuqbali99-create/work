@@ -132,7 +132,7 @@ async function main() {
         benefitsAr: d.benefitsAr,
         specsEn: (d as { specsEn?: string[] }).specsEn ?? [],
         specsAr: (d as { specsAr?: string[] }).specsAr ?? [],
-        condition: "UNVERIFIED",
+        condition: ((d as { condition?: "NEW" | "USED" }).condition ?? "UNVERIFIED"),
         quantity: d.quantity,
         marketPriceOMR: d.marketPriceOMR == null ? null : new Prisma.Decimal(d.marketPriceOMR),
         sourceItemNos: [],

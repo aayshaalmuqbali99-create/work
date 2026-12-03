@@ -2497,8 +2497,106 @@ const dcMotorEncoder: Archetype = {
   ],
 };
 
+/**
+ * WAN FENG professional repair platform (C) kit — built from photos of the actual kit (tray and work board).
+ * Box height is estimated.
+ */
+const wanfengKit: Archetype = {
+  key: "wanfeng-kit", en: "WAN FENG mobile phone repair platform kit", ar: "عدة منصة صيانة الجوالات WAN FENG", size: 2.4, basis: "photos",
+  parts: [
+    {
+      id: "tray", en: "Tool tray", ar: "صينية الأدوات",
+      fnEn: "Holds the tools: magnetic holders, opening pliers, two pry tools, solder wick, solder paste, clamps, scraper and ground wire.",
+      fnAr: "تحمل الأدوات: القواعد المغناطيسية، وكماشة الفتح، وأداتي الفتح، وشريط سحب القصدير، ومعجون اللحام، والمشابك، والمكشطة، وسلك التأريض.",
+      meshes: [box([2.4, 0.3, 1.65], [0, 0.15, -0.95], "#8bc34a"), photo("/devices/wanfeng-kit/tex-tray.jpg", [2.3, 1.58], [0, 0.302, -0.95], [-Math.PI / 2, 0, 0])],
+      explode: [0, 0.4, -0.6],
+    },
+    {
+      id: "board", en: "Large anti-static work board", ar: "لوحة العمل الكبيرة المضادة للكهرباء الساكنة",
+      fnEn: "Steel work board with slots; magnetic holders lock the phone board in place during soldering and BGA rework.",
+      fnAr: "لوحة عمل فولاذية فيها فتحات؛ تثبّت القواعد المغناطيسية لوحة الجوال أثناء اللحام وإعادة لحام شرائح BGA.",
+      meshes: [box([2.25, 0.05, 1.7], [0, 0.025, 0.95], "#2c3038", { metal: 0.6 }), photo("/devices/wanfeng-kit/tex-board.jpg", [2.25, 1.7], [0, 0.052, 0.95], [-Math.PI / 2, 0, 0])],
+      explode: [0, 0, 0.8],
+    },
+    {
+      id: "magnets", en: "Magnetic holders (3)", ar: "القواعد المغناطيسية (3)",
+      fnEn: "Strong magnetic blocks that clamp the circuit board on the work board.",
+      fnAr: "قطع مغناطيسية قوية تثبّت لوحة الدائرة على لوحة العمل.",
+      meshes: [[-0.6, 0.6], [0, 0.6], [0.6, 0.6]].map(([x, z]) => box([0.4, 0.12, 0.12], [x, 0.11, z + 0.95], C.metal, { metal: 0.85 })),
+      explode: [0, 0.9, 0.8], parent: "board",
+    },
+  ],
+};
+
+/**
+ * Claude Lyons Regavolt variable transformer (Berco division) — built from photos of the actual unit.
+ */
+const regavolt: Archetype = {
+  key: "regavolt", en: "Regavolt variable AC transformer", ar: "محوّل الجهد المتردد المتغير Regavolt", size: 2.0, basis: "photos",
+  parts: [
+    {
+      id: "case", en: "Steel case with front panel", ar: "الهيكل الفولاذي واللوحة الأمامية",
+      fnEn: "Green steel case; the front has the output sockets L (brown), N (blue), E (green), the OUTPUT switch and the MAINS ON lamp.",
+      fnAr: "هيكل فولاذي أخضر؛ وفي الواجهة مقابس الخرج L (بني) وN (أزرق) وE (أخضر)، ومفتاح OUTPUT، ولمبة MAINS ON.",
+      meshes: [box([1.2, 1.3, 1.5], [0, 0.65, 0], "#c9cf9e", { rough: 0.8 }), photo("/devices/regavolt/tex-front.jpg", [1.2, 1.3], [0, 0.65, 0.752], [0, 0, 0])],
+      explode: [0, 0, 0],
+    },
+    {
+      id: "dial", en: "Voltage dial and knob (0–260 V)", ar: "قرص الجهد والمقبض (0–260 فولت)",
+      fnEn: "Turning the knob moves a carbon brush along the toroidal winding, giving a smoothly adjustable AC output from 0 to about 260 V.",
+      fnAr: "تدوير المقبض يحرك فرشاة كربون على الملف الحلقي، فيعطي جهداً متردداً متغيراً بسلاسة من 0 إلى حوالي 260 فولت.",
+      meshes: [photo("/devices/regavolt/tex-top.jpg", [1.15, 1.15], [0, 1.302, 0], [-Math.PI / 2, 0, 0]), cyl(0.33, 0.28, [0, 1.44, 0], "#1b1b1d")],
+      explode: [0, 0.9, 0],
+    },
+    {
+      id: "winding", en: "Toroidal winding (inside)", ar: "الملف الحلقي (من الداخل)",
+      fnEn: "Copper winding on a ring core — the auto-transformer itself (illustrative; the inside was not photographed).",
+      fnAr: "ملف نحاسي على قلب حلقي — وهو المحوّل الذاتي نفسه (توضيحي؛ الداخل لم يُصوَّر).",
+      meshes: [torus(0.38, 0.14, [0, 0.75, 0], C.copper, [Math.PI / 2, 0, 0], { metal: 0.6 })],
+      explode: [1.3, 0.3, 0],
+    },
+    {
+      id: "cable", en: "Mains cable with UK plug", ar: "كيبل الكهرباء مع قابس بريطاني",
+      fnEn: "Three-core mains lead with a 13 A UK plug.",
+      fnAr: "كيبل كهرباء ثلاثي الأسلاك مع قابس بريطاني 13 أمبير.",
+      meshes: [torus(0.4, 0.04, [-1.1, 0.04, 0.3], C.black, [Math.PI / 2, 0, 0]), box([0.25, 0.2, 0.3], [-1.5, 0.1, 0.7], "#f2f2ee")],
+      explode: [-0.6, 0, 0],
+    },
+  ],
+};
+
+/**
+ * JAC (Jacinth) soldering iron in its pack — built from the photo of the actual pack.
+ */
+const jacIron: Archetype = {
+  key: "jac-iron", en: "JAC soldering iron", ar: "كاوية لحام JAC", size: 2.2, basis: "photos",
+  parts: [
+    {
+      id: "pack", en: "Blister pack", ar: "العبوة",
+      fnEn: "Original card and clear plastic pack ('Selected professional tool').",
+      fnAr: "العبوة الأصلية من الكرتون والبلاستيك الشفاف («أداة احترافية مختارة»).",
+      meshes: [box([3.3, 0.8, 0.06], [0, 0, -0.1], "#f1ede2"), photo("/devices/jac-iron/tex-pack.jpg", [3.3, 0.8], [0, 0, -0.068], [0, 0, 0])],
+      explode: [0, 0, -0.6],
+    },
+    {
+      id: "handle", en: "Blue handle", ar: "المقبض الأزرق",
+      fnEn: "Insulated grip with finger guard; the cable is a 3-wire grounded lead.",
+      fnAr: "مقبض معزول مع واقي الأصابع؛ والكيبل ثلاثي الأسلاك مؤرض.",
+      meshes: [cyl(0.11, 1.2, [0.65, 0.12, 0.1], "#2b54b8", "x"), cyl(0.17, 0.08, [0.03, 0.12, 0.1], "#2b54b8", "x")],
+      explode: [0.4, 0.4, 0.5],
+    },
+    {
+      id: "barrel", en: "Heater barrel and tip", ar: "أنبوب السخان والرأس",
+      fnEn: "Stainless steel barrel with a long-life ceramic heater and an iron-plated tip.",
+      fnAr: "أنبوب من الستانلس ستيل فيه سخان سيراميك طويل العمر ورأس مطلي بالحديد.",
+      meshes: [cyl(0.06, 0.9, [-0.45, 0.12, 0.1], C.metal, "x", { metal: 0.9 }), cyl(0.02, 0.35, [-1.05, 0.12, 0.1], "#cfcfcf", "x", { metal: 0.9 })],
+      explode: [-0.5, 0.4, 0.5],
+    },
+  ],
+};
+
 export const archetypes: Record<string, Archetype> = Object.fromEntries(
-  [powerSupply, oscilloscope, benchInstrument, trainingBoard, kl93063, ps1502d, sso603, gordak952a, tgr1040, ex4210r, mz6, ps1502a, fibreTx, bee421c, ufs3Hwk, kl68007, ap04, nokiaTestBox, dt9205, kd2000, stereoWf10x, eds8806, st2132, fk9205x, zd99, sanyoStepper, dcMotorEncoder, telephone, networkUnit, solderingStation, solderingGun, microscope, fan, airPurifier, motor, variac, lightbox, multimeter, kitCase].map((a) => [a.key, a]),
+  [powerSupply, oscilloscope, benchInstrument, trainingBoard, kl93063, ps1502d, sso603, gordak952a, tgr1040, ex4210r, mz6, ps1502a, fibreTx, bee421c, ufs3Hwk, kl68007, ap04, nokiaTestBox, dt9205, kd2000, stereoWf10x, eds8806, st2132, fk9205x, zd99, sanyoStepper, dcMotorEncoder, wanfengKit, regavolt, jacIron, telephone, networkUnit, solderingStation, solderingGun, microscope, fan, airPurifier, motor, variac, lightbox, multimeter, kitCase].map((a) => [a.key, a]),
 );
 
 export function getArchetype(key: string): Archetype | undefined {

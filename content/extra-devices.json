@@ -543,6 +543,167 @@
         "Box: same motor-control training kit box",
         "Note: may belong to workbook item 20 'Stepper Motors / Precision Drive Motors'"
       ]
+    },
+    {
+      "sourceKey": "manual:wanfeng-kit",
+      "slug": "wanfeng-mobile-phone-repair-platform-kit",
+      "status": "PUBLISHED",
+      "category": "soldering",
+      "archetype": "wanfeng-kit",
+      "brand": "WAN FENG (万丰)",
+      "model": "Professional repair platform (C)",
+      "nameEn": "WAN FENG Mobile Phone Repair Platform Kit (C)",
+      "nameAr": "عدة منصة صيانة الجوالات WAN FENG (C)",
+      "descEn": "A complete mobile phone repair kit from WAN FENG: a large anti-static work board with slots and magnetic holders that clamp the phone board firmly while soldering, desoldering and reworking BGA chips, shields and filters, plus the hand tools needed. Suitable for professionals and beginners. New, still wrapped, with its leaflet.",
+      "descAr": "عدة كاملة لصيانة الجوالات من WAN FENG: لوحة عمل كبيرة مضادة للكهرباء الساكنة فيها فتحات وقواعد مغناطيسية تثبّت لوحة الجوال جيداً أثناء اللحام وفك اللحام وإعادة لحام شرائح BGA والأغطية والمرشحات، مع أدوات اليد اللازمة. تناسب المحترفين والمبتدئين. جديدة ولا تزال مغلفة، مع النشرة.",
+      "usesEn": [
+        "Holding phone boards steady for soldering and BGA rework",
+        "Opening phone cases safely",
+        "Practical mobile phone repair training"
+      ],
+      "usesAr": [
+        "تثبيت لوحات الجوال أثناء اللحام وإعادة لحام BGA",
+        "فتح أغطية الجوالات بأمان",
+        "التدريب العملي على صيانة الجوالات"
+      ],
+      "benefitsEn": [
+        "Protects boards and the bench from hot-air damage",
+        "Anti-static work surface",
+        "All tools in one box"
+      ],
+      "benefitsAr": [
+        "يحمي اللوحات والطاولة من حرارة مسدس الهواء",
+        "سطح عمل مضاد للكهرباء الساكنة",
+        "كل الأدوات في علبة واحدة"
+      ],
+      "quantity": 1,
+      "marketPriceOMR": null,
+      "condition": "NEW",
+      "images": [
+        {
+          "url": "/devices/wanfeng-kit/kit-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/wanfeng-kit/contents-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/wanfeng-kit/leaflet-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        }
+      ],
+      "specsAr": [
+        "الشركة: WAN FENG (万丰牌)",
+        "الطقم: منصة صيانة احترافية (C) — 专业维修平台 (C) 组合套装",
+        "الاستخدام: صيانة الجوالات وأجهزة النداء (BB/BP)، للمحترفين والمبتدئين",
+        "المحتويات (حسب القائمة على العلبة):",
+        "• لوحة عمل كبيرة ثابتة ×1",
+        "• قواعد تثبيت مغناطيسية قوية ×3",
+        "• كماشة فتح خاصة لجوالات Siemens ×1",
+        "• أدوات فتح متعددة الاستخدام ×2",
+        "• شريط سحب القصدير ×1 علبة (WAN FENG CP2015، عرض 2.1 مم، طول 1.5 م)",
+        "• سلك توصيل خاص ×1",
+        "• مشابك تثبيت ×2",
+        "• مكشطة خاصة ×1",
+        "• معجون لحام ×1 علبة (焊得寶 Han De BAO، 10 غ)",
+        "• سلك تأريض ×1",
+        "المزايا (من النشرة): فك وإعادة لحام شرائح BGA، وتقليل زمن تسخين القطع، وكشف أعطال اللوحات، وحماية الطاولة من مسدس الهواء الساخن، ومضاد للكهرباء الساكنة",
+        "الحالة: جديد، اللوحة ما زالت مغلفة"
+      ],
+      "specsEn": [
+        "Brand: WAN FENG (万丰牌)",
+        "Set: professional repair platform (C) combination set",
+        "Use: repair of mobile phones and pagers, for professionals and beginners",
+        "Contents (per the list in the box):",
+        "• Large stable work board ×1",
+        "• Strong magnetic holders ×3",
+        "• Siemens phone opening pliers ×1",
+        "• Multi-purpose opening tools ×2",
+        "• Solder wick ×1 box (WAN FENG CP2015, 2.1 mm wide, 1.5 m)",
+        "• Special connecting wire ×1",
+        "• Fixing clamps ×2",
+        "• Special scraper ×1",
+        "• Solder paste ×1 tin (焊得寶 Han De BAO, 10 g)",
+        "• Ground wire ×1",
+        "Features (leaflet): BGA IC removal and re-soldering, shorter heating of parts, board fault finding, protects the bench from hot-air guns, anti-static",
+        "Condition: new, board still wrapped"
+      ]
+    },
+    {
+      "sourceKey": "manual:jac-iron",
+      "slug": "jac-soldering-iron",
+      "status": "PUBLISHED",
+      "category": "soldering",
+      "archetype": "jac-iron",
+      "brand": "JAC (Jacinth)",
+      "model": null,
+      "nameEn": "JAC Soldering Iron (Professional, 3-wire grounded)",
+      "nameAr": "كاوية لحام JAC (احترافية، مؤرضة بثلاثة أسلاك)",
+      "descEn": "A professional pencil soldering iron from JAC (Jacinth), new in its original pack. It has a 3-wire grounded lead, a stainless steel barrel, an iron-plated long-life tip and a ceramic heater, with a blue insulated handle. The pack explains wattage choice and correct soldering steps.",
+      "descAr": "كاوية لحام احترافية من JAC (Jacinth)، جديدة في عبوتها الأصلية. فيها كيبل مؤرض بثلاثة أسلاك، وأنبوب من الستانلس ستيل، ورأس طويل العمر مطلي بالحديد، وسخان سيراميك، ومقبض أزرق معزول. وعلى العبوة شرح لاختيار القدرة وخطوات اللحام الصحيحة.",
+      "usesEn": [
+        "Soldering components on circuit boards",
+        "Light electrical work and wiring",
+        "Teaching basic soldering technique"
+      ],
+      "usesAr": [
+        "لحام القطع على لوحات الدوائر",
+        "الأعمال الكهربائية الخفيفة والتوصيلات",
+        "تعليم أساسيات اللحام"
+      ],
+      "benefitsEn": [
+        "Grounded design protects sensitive parts",
+        "Long-life tip",
+        "Instructions printed on the pack"
+      ],
+      "benefitsAr": [
+        "التأريض يحمي القطع الحساسة",
+        "رأس طويل العمر",
+        "التعليمات مطبوعة على العبوة"
+      ],
+      "quantity": 1,
+      "marketPriceOMR": null,
+      "condition": "NEW",
+      "images": [
+        {
+          "url": "/devices/jac-iron/front-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/jac-iron/back-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        }
+      ],
+      "specsAr": [
+        "العلامة التجارية: JAC — JACINTH",
+        "النوع: كاوية لحام — SOLDERING IRON (Selected Professional Tool)",
+        "الكيبل: ثلاثي الأسلاك مؤرض",
+        "الرأس: مطلي بالحديد طويل العمر",
+        "الأنبوب: ستانلس ستيل",
+        "السخان: سيراميك طويل العمر",
+        "القدرة: غير ظاهرة بوضوح في الصور",
+        "دليل القدرة على العبوة: 20–40 واط للوحات والدوائر والترانزستورات، و60–80 واط للقطع الكهربائية والمفاتيح والمحولات، وأكثر من 100 واط للقطع الكبيرة",
+        "أشكال الرؤوس المذكورة: A وB وBC وC وD وSB وSC",
+        "الحالة: جديدة في العبوة"
+      ],
+      "specsEn": [
+        "Brand: JAC — JACINTH",
+        "Type: SOLDERING IRON (Selected Professional Tool)",
+        "Lead: 3-wire grounded",
+        "Tip: iron-plated long-life",
+        "Barrel: stainless steel",
+        "Heater: long-lasting ceramic",
+        "Wattage: not clearly visible in the photos",
+        "Wattage guide on pack: 20–40 W for PC boards, ICs, transistors; 60–80 W for electric parts, switches, transformers; above 100 W for large heat capacity",
+        "Tip shapes listed: A, B, BC, C, D, SB, SC",
+        "Condition: new in pack"
+      ]
     }
   ]
 }

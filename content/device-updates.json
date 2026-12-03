@@ -2165,6 +2165,82 @@
         "Box: from a motor-control training kit",
         "Note: workbook item 20 'Stepper Motors / Precision Drive Motors' (quantity 6, indicative 30 OMR) — covers both types: stepper motors and precision DC drive motors"
       ]
+    },
+    {
+      "id": "2026-12-03-item-24-regavolt-photos-specs-3d",
+      "sourceKey": "inventory-v1:24",
+      "archetype": "regavolt",
+      "brand": "Claude Lyons Controls Ltd (Regavolt, Berco division)",
+      "model": "Regavolt",
+      "nameEn": "Regavolt Variable AC Transformer (Variac) 0–260 V",
+      "nameAr": "محوّل الجهد المتردد المتغير Regavolt (فارياك) 0–260 فولت",
+      "descEn": "A bench variable auto-transformer (variac) made in England by Claude Lyons Controls. A large knob over a 0–260 V dial sets the AC output voltage smoothly; the output is available on L (brown), N (blue) and E (green) safety terminals with an OUTPUT switch and a MAINS ON lamp. Fed by a mains cable with a UK plug; supplied with its carton.",
+      "descAr": "محوّل ذاتي متغير (فارياك) للطاولة صناعة إنجلترا من شركة Claude Lyons Controls. مقبض كبير فوق قرص مدرّج من 0 إلى 260 فولت يضبط جهد الخرج المتردد بسلاسة، ويخرج الجهد من أطراف أمان L (بني) وN (أزرق) وE (أخضر) مع مفتاح OUTPUT ولمبة MAINS ON. يتغذى بكيبل كهرباء بقابس بريطاني، ويأتي مع كرتونه.",
+      "usesEn": [
+        "Supplying an adjustable AC voltage for experiments",
+        "Testing equipment at low or high mains voltage",
+        "Speed control of universal motors and dimming of lamps",
+        "Studying transformers"
+      ],
+      "usesAr": [
+        "توفير جهد متردد قابل للضبط للتجارب",
+        "اختبار الأجهزة على جهد كهرباء منخفض أو مرتفع",
+        "التحكم بسرعة المحركات العامة وخفت الإضاءة",
+        "دراسة المحوّلات"
+      ],
+      "benefitsEn": [
+        "Smooth voltage control from zero",
+        "Robust British-made lab equipment",
+        "Colour-coded safety terminals"
+      ],
+      "benefitsAr": [
+        "تحكم سلس بالجهد من الصفر",
+        "جهاز مختبري متين صناعة بريطانية",
+        "أطراف أمان ملوّنة"
+      ],
+      "images": [
+        {
+          "url": "/devices/regavolt/front-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/regavolt/top-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/regavolt/bottom-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        }
+      ],
+      "specsAr": [
+        "الشركة: CLAUDE LYONS CONTROLS LTD — شعار BERCO Division",
+        "الاسم: Regavolt® TRANSFORMER",
+        "النوع: محوّل ذاتي متغير (فارياك)",
+        "تدريج القرص: من 0 إلى 260 فولت",
+        "أطراف الخرج: L بني، وN أزرق، وE أخضر",
+        "المفتاح: OUTPUT (0 / I)، ولمبة MAINS ON",
+        "التغذية: كيبل كهرباء بقابس بريطاني",
+        "تحذير: لا تنزع الأغطية أو المقبض قبل فصل الكهرباء",
+        "ملصق TESTED على المقبض، وعلامة BEAB/CL مع الرقم 6711 أسفل الجهاز",
+        "بلد الصنع: إنجلترا",
+        "ملاحظة: البند 24 في الإكسل (الكمية 5، السعر التقديري 70 ر.ع)"
+      ],
+      "specsEn": [
+        "Maker: CLAUDE LYONS CONTROLS LTD — BERCO Division logo",
+        "Name: Regavolt® TRANSFORMER",
+        "Type: variable auto-transformer (variac)",
+        "Dial: 0 to 260 V",
+        "Output terminals: L brown, N blue, E green",
+        "Switch: OUTPUT (0 / I), MAINS ON lamp",
+        "Supply: mains cable with UK plug",
+        "Warning: do not remove covers or knob without first disconnecting the mains supply",
+        "TESTED sticker on knob; mark with number 6711 under the unit",
+        "Made in: England",
+        "Note: workbook item 24 (quantity 5, indicative 70 OMR)"
+      ]
     }
   ]
 }
