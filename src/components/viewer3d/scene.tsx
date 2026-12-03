@@ -119,6 +119,8 @@ function PhotoMaterial({ url, emissive, emissiveIntensity, dimmed }: { url: stri
   const map = useTexture(url);
   map.colorSpace = THREE.SRGBColorSpace;
   map.anisotropy = 8;
+  // Cut-out photos (PNG with transparency): hide the transparent pixels so only the object shows.
+  const cutout = url.toLowerCase().endsWith(".png");
   return (
     <meshStandardMaterial
       key={dimmed ? "dim" : "solid"}
@@ -132,6 +134,8 @@ function PhotoMaterial({ url, emissive, emissiveIntensity, dimmed }: { url: stri
       transparent={dimmed}
       opacity={dimmed ? 0.15 : 1}
       depthWrite={!dimmed}
+      alphaTest={cutout ? 0.5 : 0}
+      side={cutout ? THREE.DoubleSide : THREE.FrontSide}
     />
   );
 }
