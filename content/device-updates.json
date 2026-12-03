@@ -1723,6 +1723,37 @@
         "Note: Photo from the workbook, not clear; to be updated after photographing the unit",
         "Detailed specifications will be added after photographing the unit and its labels"
       ]
+    },
+    {
+      "id": "2026-12-03-merge-item-68-into-kd2000",
+      "sourceKey": "inventory-v1:1",
+      "mergeFrom": "inventory-v1:68",
+      "specsAr": [
+        "الشركة: 卡達電器 KADA — المصنع على الملصق: 卡达城电子厂",
+        "الموديل: KD-2000 微型 (صغير)",
+        "النوع: جهاز تنظيف بالموجات فوق الصوتية (ULTRASONIC CLEANER)",
+        "لوحة التحكم: KDG مع شاشة رقمين",
+        "أزرار القوة: 60 واط و35 واط",
+        "الحوض: ستانلس ستيل بيضاوي",
+        "الغطاء: معدني",
+        "الهيكل: بلاستيك كريمي مع فتحات تهوية سفلية وأربع أرجل مطاطية",
+        "التغذية: كيبل كهرباء بقابس ذي سنّين",
+        "الملحقات: العلبة، ودليل الاستخدام (صيني)",
+        "ملاحظة: يجمع بندين من الإكسل: البند 1 «Ultrasonic Cleaner, SUNRED 300A or similar» (1)، والبند 68 «Air Purifier Units» (7) — صورة البند 68 في الإكسل هي نفس علبة KADA KD-2000، فهي أجهزة تنظيف بالموجات وليست منقيات هواء"
+      ],
+      "specsEn": [
+        "Brand: 卡達電器 KADA — factory on label: 卡达城电子厂",
+        "Model: KD-2000 微型 (mini)",
+        "Type: ULTRASONIC CLEANER",
+        "Control panel: KDG with two-digit display",
+        "Power buttons: 60 W and 35 W",
+        "Tank: oval stainless steel",
+        "Lid: metal",
+        "Housing: cream plastic with vents underneath and four rubber feet",
+        "Power: mains cord with two-pin plug",
+        "Accessories: box and instruction manual (Chinese)",
+        "Note: combines two workbook items: item 1 'Ultrasonic Cleaner, SUNRED 300A or similar' (1) and item 68 'Air Purifier Units' (7) — item 68's workbook photo shows the same KADA KD-2000 box, so these are ultrasonic cleaners, not air purifiers"
+      ]
     }
   ]
 }

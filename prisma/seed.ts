@@ -152,6 +152,26 @@ async function main() {
     // Each field is optional: only what the update lists is changed.
     const upd = u as { images?: { url: string; width: number; height: number }[]; brand?: string; model?: string; nameEn?: string; nameAr?: string; descEn?: string; descAr?: string; specsAr?: string[]; specsEn?: string[]; archetype?: string; slug?: string; status?: "PUBLISHED"; category?: string; usesEn?: string[]; usesAr?: string[]; benefitsEn?: string[]; benefitsAr?: string[] };
     const cat = upd.category ? await db.category.findUnique({ where: { key: upd.category } }) : null;
+    // Optional merge: another workbook item turned out to be the same device (its quantity moves here, it is archived).
+    const mergeKey = (u as { mergeFrom?: string }).mergeFrom;
+    const other = mergeKey ? await db.device.findUnique({ where: { sourceKey: mergeKey } }) : null;
+    if (other && other.id !== dev.id) {
+      const qty = dev.quantity + other.quantity;
+      await db.$transaction([
+        db.device.update({
+          where: { id: dev.id },
+          data: { quantity: qty, sourceItemNos: [...new Set([...dev.sourceItemNos, ...other.sourceItemNos])].sort((a, b) => a - b) },
+        }),
+        db.inventoryTransaction.create({
+          data: { deviceId: dev.id, type: "CORRECTION", delta: other.quantity, quantityAfter: qty, reason: `Merged workbook item(s) ${other.sourceItemNos.join(", ")} (same device)` },
+        }),
+        db.device.update({ where: { id: other.id }, data: { status: "ARCHIVED" } }),
+        db.inventoryTransaction.create({
+          data: { deviceId: other.id, type: "CORRECTION", delta: -other.quantity, quantityAfter: 0, reason: `Merged into ${dev.slug} (same device)` },
+        }),
+        db.device.update({ where: { id: other.id }, data: { quantity: 0 } }),
+      ]);
+    }
     await db.$transaction([
       ...(upd.images
         ? [
