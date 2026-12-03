@@ -1487,6 +1487,364 @@
         "Box: clear compartment box with contents sheet",
         "Note: part of workbook item 16 'KL-300 Digital Logic Lab Accessories Boxes' (18 boxes) — this KL-68013 box is one of them; the other 17 are KL-300"
       ]
+    },
+    {
+      "status": "PUBLISHED",
+      "quantity": 1,
+      "marketPriceOMR": null,
+      "sourceKey": "manual:bee422a",
+      "slug": "feedback-bee-422a-semiconductor-diodes",
+      "category": "electronics",
+      "archetype": "bee422a",
+      "brand": "FEEDBACK",
+      "model": "BEE 422A",
+      "nameEn": "FEEDBACK BEE 422A Semiconductor Diodes Module",
+      "nameAr": "وحدة أشباه الموصلات (الثنائيات) FEEDBACK BEE 422A",
+      "descEn": "A FEEDBACK teaching module for diode experiments. The panel carries germanium and silicon diodes (each with a heater to study temperature effects), 10 V and 12 V Zener diodes, a bridge rectifier (50 V a.c. max), 470 µF, 100 µF, 22 µF and 1 µF capacitors, 180 Ω, 10 kΩ, 100 Ω and 1 Ω resistors, a six-position switched resistance, and d.c. supplies: +30 V and a variable 0–20 V / 0–4 V output. It needs ±15 V, fed through the rear panel. Made in England.",
+      "descAr": "وحدة تعليمية من FEEDBACK لتجارب الثنائيات. على اللوحة ثنائيا جرمانيوم وسيليكون (لكل منهما سخان لدراسة أثر الحرارة)، وثنائيا زينر 10 و12 فولت، وقنطرة تقويم (50 فولت متردد كحد أقصى)، ومكثفات 470 و100 و22 و1 ميكروفاراد، ومقاومات 180 أوم و10 كيلو أوم و100 أوم و1 أوم، ومقاومة متدرجة بست مواضع، ومصادر جهد مستمر: +30 فولت وخرج متغير 0–20 فولت / 0–4 فولت. تحتاج ±15 فولت من اللوحة الخلفية. صناعة إنجلترا.",
+      "usesEn": [
+        "Diode I–V characteristics (germanium vs silicon)",
+        "Effect of temperature on diodes",
+        "Zener voltage regulation",
+        "Full-wave bridge rectification and smoothing"
+      ],
+      "usesAr": [
+        "منحنى الجهد والتيار للثنائيات (جرمانيوم مقابل سيليكون)",
+        "أثر الحرارة على الثنائيات",
+        "تنظيم الجهد بثنائي زينر",
+        "التقويم الكامل بالقنطرة والتنعيم"
+      ],
+      "benefitsEn": [
+        "All parts on one panel with printed symbols",
+        "Built-in supplies — no extra equipment"
+      ],
+      "benefitsAr": [
+        "كل القطع على لوحة واحدة برموز مطبوعة",
+        "مصادر جهد مدمجة دون حاجة لأجهزة إضافية"
+      ],
+      "images": [
+        {
+          "url": "/devices/bee422a/top-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/bee422a/rear-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        }
+      ],
+      "specsAr": [
+        "الشركة: FEEDBACK — صناعة إنجلترا",
+        "الموديل: SEMICONDUCTOR DIODES BEE 422A",
+        "الثنائيات: جرمانيوم وسيليكون (مع سخانات HEATER)، وزينر 10 فولت وزينر 12 فولت",
+        "قنطرة التقويم: BRIDGE RECTIFIER، بحد أقصى 50 فولت متردد",
+        "المكثفات: 470µF، و100µF، و22µF (كيميائية)، و1µF",
+        "المقاومات: 180R، و10K، و100R، و1R0",
+        "مقاومة متدرجة: SWITCHED RESISTANCE (off، 1–6) بين a وcommon وb",
+        "مصادر مستمرة: +30V و0V، وvar d.c. بمدى 0–20V أو 0–4V",
+        "التغذية: +15 فولت عند 200 ملي أمبير، و−15 فولت عند 170 ملي أمبير — من اللوحة الخلفية",
+        "تحذير على الخلف: POWER SUPPLY OUTPUT MUST BE ISOLATED FROM GROUND",
+        "الرقم التسلسلي: 422/6/11",
+        "لمبة POWER، ومقابس 4 مم",
+        "ملاحظة: من نفس سلسلة BEE مثل وحدة المكثفات والملفات BEE 421C (البند 23)"
+      ],
+      "specsEn": [
+        "Maker: FEEDBACK — made in England",
+        "Model: SEMICONDUCTOR DIODES BEE 422A",
+        "Diodes: germanium and silicon (with HEATER), Zener 10 V and Zener 12 V",
+        "BRIDGE RECTIFIER, 50 V a.c. max",
+        "Capacitors: 470 µF, 100 µF, 22 µF (electrolytic), 1 µF",
+        "Resistors: 180R, 10K, 100R, 1R0",
+        "SWITCHED RESISTANCE (off, 1–6) between a, common and b",
+        "d.c. supplies: +30V and 0V, var d.c. 0–20V or 0–4V",
+        "Power: +15 V at 200 mA and −15 V at 170 mA via rear panel",
+        "Rear warning: POWER SUPPLY OUTPUT MUST BE ISOLATED FROM GROUND",
+        "Serial No.: 422/6/11",
+        "POWER lamp, 4 mm sockets",
+        "Note: same BEE series as the BEE 421C capacitors and inductors module (item 23)"
+      ]
+    },
+    {
+      "status": "PUBLISHED",
+      "quantity": 1,
+      "marketPriceOMR": null,
+      "sourceKey": "manual:gpt-charger",
+      "slug": "gpt-payphone-12v-8-way-battery-charger",
+      "category": "electrical",
+      "archetype": "gpt-charger",
+      "brand": "GPT Payphone Systems (made by Switched Mode Ltd)",
+      "model": "617/7/20652/000 — SM3970",
+      "nameEn": "GPT Payphone Systems 12 V 8-Way Battery Charger (SM3970)",
+      "nameAr": "شاحن بطاريات 12 فولت بثمانية مخارج GPT Payphone Systems (SM3970)",
+      "descEn": "A bench charger that charges up to eight 12 V lead-acid batteries at once. Each output has a two-pin battery connector and TRICKLE, NORMAL, HIGH and ALARM indicator lamps. Mains 110/230 V a.c. (selectable tap), 150 VA, with IEC mains inlet, fuse, on/off switch and power lamp. Made in the United Kingdom by Switched Mode Ltd for GPT payphone systems.",
+      "descAr": "شاحن طاولة يشحن حتى ثماني بطاريات رصاص حمضية 12 فولت في نفس الوقت. لكل مخرج موصل بطارية بطرفين ولمبات TRICKLE وNORMAL وHIGH وALARM. التغذية 110 / 230 فولت متردد (بتحويلة قابلة للاختيار)، 150 VA، مع مدخل كهرباء IEC ومصهر ومفتاح تشغيل ولمبة. صناعة المملكة المتحدة من Switched Mode Ltd لأنظمة الهواتف العمومية GPT.",
+      "usesEn": [
+        "Charging several 12 V lead-acid batteries together",
+        "Studying charge stages (trickle, normal, high)",
+        "Battery maintenance workshops"
+      ],
+      "usesAr": [
+        "شحن عدة بطاريات رصاص حمضية 12 فولت معاً",
+        "دراسة مراحل الشحن (تنقيط، عادي، عالي)",
+        "ورش صيانة البطاريات"
+      ],
+      "benefitsEn": [
+        "Eight independent outputs with status lamps"
+      ],
+      "benefitsAr": [
+        "ثمانية مخارج مستقلة مع لمبات الحالة"
+      ],
+      "images": [
+        {
+          "url": "/devices/gpt-charger/front-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/gpt-charger/back-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        }
+      ],
+      "specsAr": [
+        "الشركة: GPT — PAYPHONE SYSTEMS",
+        "رقم القطعة: PART NUMBER 617/7/20652/000",
+        "النوع: 12 VOLT BATTERY CHARGER — 8 مخارج",
+        "المؤشرات لكل مخرج: TRICKLE (أخضر)، وNORMAL (أصفر)، وHIGH (أحمر)، وALARM (أحمر)",
+        "موصل البطارية: PIN 1 = موجب، PIN 2 = سالب — لبطاريات رصاص حمضية 12 فولت فقط",
+        "التغذية: 110 / 230 فولت متردد، 1.3 / 0.7 أمبير، 50/60 هرتز، 150 VA",
+        "المصهر: (20 × 5 مم) 110/125V = 1.6A T، و200/250V = 1A T",
+        "التحكم: مدخل كهرباء IEC، ومصهر، ومفتاح ON/OFF، ولمبة POWER ON",
+        "الصانع: Switched Mode Ltd، RG7 4PE — موديل الصانع SM3970، صناعة المملكة المتحدة",
+        "الرقم التسلسلي: 59539 (مكتوب بخط اليد، غير واضح تماماً)",
+        "علامة CE، والجهاز يجب أن يكون مؤرضاً",
+        "الحالة الظاهرة: آثار طلاء أبيض على الظهر"
+      ],
+      "specsEn": [
+        "Maker: GPT — PAYPHONE SYSTEMS",
+        "Part number: 617/7/20652/000",
+        "Type: 12 VOLT BATTERY CHARGER — 8 outputs",
+        "Lamps per output: TRICKLE (green), NORMAL (yellow), HIGH (red), ALARM (red)",
+        "Battery connector: PIN 1 = positive, PIN 2 = negative — 12 V lead-acid only",
+        "Mains: 110 / 230 V a.c., 1.3 / 0.7 A, 50/60 Hz, 150 VA",
+        "Fuse (20 × 5 mm): 110/125 V = 1.6 A T, 200/250 V = 1 A T",
+        "Controls: IEC mains inlet, fuse, ON/OFF switch, POWER ON lamp",
+        "Made by Switched Mode Ltd, RG7 4PE — maker's model SM3970, made in the UK",
+        "Serial number: 59539 (handwritten, not fully clear)",
+        "CE marked; unit must be earthed",
+        "Visible condition: white paint marks on the back"
+      ]
+    },
+    {
+      "status": "PUBLISHED",
+      "quantity": 1,
+      "marketPriceOMR": null,
+      "sourceKey": "manual:kl-68002",
+      "slug": "kl-68002-pressure-gauge-module",
+      "category": "automation",
+      "archetype": "kl-68002",
+      "brand": "King Instrument Electronics (K&H)",
+      "model": "KL-68002",
+      "nameEn": "KL-68002 Pressure Gauge Module (Sensor Trainer)",
+      "nameAr": "وحدة قياس الضغط KL-68002 (جهاز تدريب الحساسات)",
+      "descEn": "A sensor-trainer module from the KL-68000 series for studying pressure measurement. An Eiko President EK-8000 air pump (HI/MID/LO) feeds air through a flow-adjust clamp to a mechanical pressure gauge (0–50 kPa / 0–5000 mmAq) and an electronic pressure sensor whose signal is available at the SIGNAL OUTPUT socket. AC 220 V.",
+      "descAr": "وحدة من سلسلة أجهزة تدريب الحساسات KL-68000 لدراسة قياس الضغط. تدفع مضخة هواء Eiko President EK-8000 (عالي/متوسط/منخفض) الهواء عبر منظم التدفق إلى عداد ضغط ميكانيكي (0–50 كيلو باسكال / 0–5000 مم ماء) وحساس ضغط إلكتروني تخرج إشارته من مقبس SIGNAL OUTPUT. تعمل على 220 فولت.",
+      "usesEn": [
+        "Calibrating a pressure sensor against a gauge",
+        "Reading sensor output with a meter or controller",
+        "Pneumatics and instrumentation labs"
+      ],
+      "usesAr": [
+        "معايرة حساس الضغط مقارنة بالعداد",
+        "قراءة خرج الحساس بجهاز قياس أو وحدة تحكم",
+        "مختبرات الهوائيات والقياسات"
+      ],
+      "benefitsEn": [
+        "Gauge and sensor side by side for direct comparison"
+      ],
+      "benefitsAr": [
+        "العداد والحساس جنباً إلى جنب للمقارنة المباشرة"
+      ],
+      "images": [
+        {
+          "url": "/devices/kl-68002/top-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/kl-68002/bottom-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        }
+      ],
+      "specsAr": [
+        "الشركة: King Instrument Electronics Co., Ltd. (شعار KI)",
+        "الموديل: KL-68002 PRESSURE GAUGE",
+        "المضخة: Eiko President aquarium air pump EK-8000 بمفتاح HI / MID / LO",
+        "العداد: 0–50 كيلو باسكال، و0–5000 مم ماء (mmAq)",
+        "التحكم بالتدفق: FLOW ADJUST",
+        "الحساس: حساس ضغط مع مقبس SIGNAL OUTPUT (DIN)",
+        "التغذية: AC 220V بكيبل IEC",
+        "الرقم التسلسلي: 025117 — ملصق Q.C OK",
+        "بلد الصنع: تايوان",
+        "ملاحظة: من نفس سلسلة KL-68005 (البند 9) وKL-68006 وKL-68007"
+      ],
+      "specsEn": [
+        "Maker: King Instrument Electronics Co., Ltd. (KI logo)",
+        "Model: KL-68002 PRESSURE GAUGE",
+        "Pump: Eiko President aquarium air pump EK-8000, HI / MID / LO switch",
+        "Gauge: 0–50 kPa and 0–5000 mmAq",
+        "FLOW ADJUST clamp",
+        "Sensor: pressure sensor with SIGNAL OUTPUT (DIN) socket",
+        "Power: AC 220V via IEC lead",
+        "Serial number: 025117 — Q.C OK",
+        "Made in: Taiwan R.O.C.",
+        "Note: same series as KL-68005 (item 9), KL-68006 and KL-68007"
+      ]
+    },
+    {
+      "status": "PUBLISHED",
+      "quantity": 1,
+      "marketPriceOMR": null,
+      "sourceKey": "manual:kenwood-tk80",
+      "slug": "kenwood-tk80-hf-ssb-radiotelephone-kps10a",
+      "category": "telecom",
+      "archetype": "kenwood-tk80",
+      "brand": "Kenwood",
+      "model": "TK-80 + KPS-10A",
+      "nameEn": "Kenwood TK-80 HF SSB Radiotelephone with KPS-10A DC Power Supply",
+      "nameAr": "جهاز الاتصال اللاسلكي Kenwood TK-80 (HF SSB) مع مزود الطاقة KPS-10A",
+      "descEn": "A Kenwood HF single-sideband radiotelephone (TK-80) with its matching KPS-10A DC power supply and hand microphone. The TK-80 has an LCD, AT TUNE, SCAN, MENU, MODE and DATA keys, squelch, volume, large tuning and clarifier controls and a built-in speaker; the rear has the ANT (SO-239) connector, an antenna-tuner socket and the DC power input. Made in Japan.",
+      "descAr": "جهاز اتصال لاسلكي من Kenwood بنظام النطاق الجانبي المفرد على الموجات القصيرة (TK-80) مع مزود الطاقة المناسب له KPS-10A وميكروفون يدوي. في TK-80 شاشة، وأزرار AT TUNE وSCAN وMENU وMODE وDATA، ومقابض الكتم والصوت، ومقبض توليف كبير، ومقبض التصحيح، وسماعة مدمجة؛ وفي الخلف منفذ الهوائي (SO-239)، ومقبس موالف الهوائي، ودخل التغذية. صناعة اليابان.",
+      "usesEn": [
+        "Long-distance HF voice communication",
+        "Teaching SSB transmission and reception",
+        "Radio and telecom labs"
+      ],
+      "usesAr": [
+        "الاتصال الصوتي بعيد المدى على الموجات القصيرة",
+        "تعليم إرسال واستقبال SSB",
+        "مختبرات الراديو والاتصالات"
+      ],
+      "benefitsEn": [
+        "Complete station: radio, supply and microphone"
+      ],
+      "benefitsAr": [
+        "محطة كاملة: الجهاز والمزود والميكروفون"
+      ],
+      "images": [
+        {
+          "url": "/devices/kenwood-tk80/front-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/kenwood-tk80/stack-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/kenwood-tk80/rear-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        }
+      ],
+      "specsAr": [
+        "الشركة: KENWOOD",
+        "الجهاز: HF SSB RADIOTELEPHONE TK-80",
+        "الأزرار: POWER، وAT TUNE، وSCAN، وMENU، وMODE، وDATA",
+        "المقابض: SQUELCH، وVOLUME، ومقبض التوليف، وCLARIFIER",
+        "المداخل الأمامية: MIC (موصل معدني)، وPHONES",
+        "الخلف: منفذ الهوائي ANT (SO-239)، ومقبس الموالف AT، ودخل التغذية DC، وطرف GND",
+        "الرقم التسلسلي: 31200013 — صناعة اليابان",
+        "مزود الطاقة: KENWOOD DC POWER SUPPLY KPS-10A — مع مشتت حرارة ومصهر 250V T12.5A (حسب الملصق)",
+        "الملحقات: ميكروفون يدوي بسلك حلزوني، وكيبل تغذية أحمر وأسود",
+        "ملاحظة: البند 13 في الإكسل أجهزة اتصال Barrett — مختلفة عن هذا الجهاز"
+      ],
+      "specsEn": [
+        "Maker: KENWOOD",
+        "Unit: HF SSB RADIOTELEPHONE TK-80",
+        "Keys: POWER, AT TUNE, SCAN, MENU, MODE, DATA",
+        "Knobs: SQUELCH, VOLUME, tuning dial, CLARIFIER",
+        "Front: MIC (metal connector), PHONES",
+        "Rear: ANT (SO-239), AT tuner socket, DC input, GND terminal",
+        "Serial number: 31200013 — made in Japan",
+        "Power supply: KENWOOD DC POWER SUPPLY KPS-10A — heat sink and fuse 250V T12.5A (per label)",
+        "Accessories: hand microphone on coiled cord, red/black DC cable",
+        "Note: workbook item 13 is Barrett radios — a different unit"
+      ]
+    },
+    {
+      "status": "PUBLISHED",
+      "quantity": 1,
+      "marketPriceOMR": null,
+      "sourceKey": "manual:kh-ci-23001",
+      "slug": "kh-ci-23001-keyboard-display-module",
+      "category": "electronics",
+      "archetype": "kh-ci-23001",
+      "brand": "King Instrument Electronics (K&H)",
+      "model": "CI-23001",
+      "nameEn": "K&H CI-23001 Keyboard / Display Module",
+      "nameAr": "وحدة لوحة المفاتيح والعرض K&H CI-23001",
+      "descEn": "An I/O module for K&H microcomputer trainers. It has an 8-digit multiplexed 7-segment display, 16 logic-indicator LEDs, an 8-way logic-level DIP switch, two pulsers, a 4×4 scanned keyboard, a programmable input/output (PIO) chip, a counter/timer (CTC) chip, clock outputs, uncommitted pins and a DB25 data/address/control connector. Made in Taiwan.",
+      "descAr": "وحدة مداخل ومخارج لأجهزة تدريب الحاسب الدقيق من K&H. فيها شاشة أرقام مضاعفة من 8 خانات، و16 لمبة منطقية، ومفتاح DIP لمستويات منطقية بثمانية مفاتيح، ونابضان، ولوحة مفاتيح 4×4 بالمسح، وشريحة إدخال/إخراج قابلة للبرمجة (PIO)، وشريحة عداد/مؤقت (CTC)، ومخارج ساعة، وأطراف حرة، ومنفذ DB25 للبيانات والعناوين والتحكم. صناعة تايوان.",
+      "usesEn": [
+        "Programming keyboard scanning and multiplexed displays",
+        "Using PIO and counter/timer chips",
+        "Microprocessor interfacing labs"
+      ],
+      "usesAr": [
+        "برمجة مسح لوحة المفاتيح والشاشات المضاعفة",
+        "استخدام شرائح PIO والعداد/المؤقت",
+        "مختبرات ربط المعالجات الدقيقة"
+      ],
+      "benefitsEn": [
+        "Many I/O devices on one labelled panel"
+      ],
+      "benefitsAr": [
+        "أجهزة إدخال وإخراج كثيرة على لوحة واحدة مكتوب عليها"
+      ],
+      "images": [
+        {
+          "url": "/devices/kh-ci-23001/top-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/kh-ci-23001/bottom-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        }
+      ],
+      "specsAr": [
+        "الشركة: King Instrument Electronics Co., Ltd. (شعار KI)",
+        "الموديل: CI-23001 Keyboard/Display Module",
+        "العرض: MULTIPLEXED DISPLAY — 8 خانات 7 مقاطع (DIS 0–7، SEGA–SEGDP)",
+        "LOGIC INDICATOR: 16 لمبة (L0–L15)",
+        "LOGIC LEVEL: مفتاح DIP بثمانية مفاتيح (LS0–LS7)",
+        "PULSER: نابضان (1 و2)",
+        "SCANNED KEYBOARD: لوحة مفاتيح 4×4",
+        "الشرائح: PROGRAMMABLE INPUT/OUTPUT (PIO)، وCOUNTER TIMER CHIP (CTC) بثلاث قنوات",
+        "أخرى: CLOCK (CLK1–CLK4)، وUNCOMMITTED PINS، ولمبة POWER، ومقبس DIN",
+        "التوصيل: DATA / ADDRESS CONTROL بموصل DB25",
+        "الرقم التسلسلي: 023552 — ملصق Q.C OK",
+        "بلد الصنع: تايوان"
+      ],
+      "specsEn": [
+        "Maker: King Instrument Electronics Co., Ltd. (KI logo)",
+        "Model: CI-23001 Keyboard/Display Module",
+        "MULTIPLEXED DISPLAY: 8-digit 7-segment (DIS 0–7, SEGA–SEGDP)",
+        "LOGIC INDICATOR: 16 LEDs (L0–L15)",
+        "LOGIC LEVEL: 8-way DIP switch (LS0–LS7)",
+        "PULSER: two pulsers (1 and 2)",
+        "SCANNED KEYBOARD: 4×4 keypad",
+        "Chips: PROGRAMMABLE INPUT/OUTPUT (PIO), COUNTER TIMER CHIP (CTC), 3 channels",
+        "Other: CLOCK (CLK1–CLK4), UNCOMMITTED PINS, POWER LED, DIN socket",
+        "Connection: DATA / ADDRESS CONTROL via DB25",
+        "Serial number: 023552 — Q.C OK",
+        "Made in: Taiwan R.O.C."
+      ]
     }
   ]
 }

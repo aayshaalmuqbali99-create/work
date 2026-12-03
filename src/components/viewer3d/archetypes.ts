@@ -3118,8 +3118,71 @@ const kl68013: Archetype = {
   ],
 };
 
+/** FEEDBACK BEE 422A Semiconductor Diodes — built from photos of the actual unit. */
+const bee422a: Archetype = {
+  key: "bee422a", en: "FEEDBACK BEE 422A Semiconductor Diodes", ar: "وحدة أشباه الموصلات (الثنائيات) FEEDBACK BEE 422A", size: 2.6, basis: "photos",
+  parts: [
+    { id: "panel", en: "Experiment panel", ar: "لوحة التجارب", fnEn: "Germanium and silicon diodes with heaters, 10 V and 12 V Zeners, bridge rectifier, capacitors, resistors, switched resistance and a variable d.c. supply, all on 4 mm sockets.", fnAr: "ثنائيا جرمانيوم وسيليكون مع سخانات، وثنائيا زينر 10 و12 فولت، وقنطرة تقويم، ومكثفات، ومقاومات، ومقاومة متدرجة، ومصدر جهد مستمر متغير، كلها على مقابس 4 مم.",
+      meshes: [box([3.2, 0.04, 1.7], [0, 0.62, 0], "#ece4cc"), photo("/devices/bee422a/tex-top.jpg", [3.2, 1.7], [0, 0.642, 0], [-Math.PI / 2, 0, 0]), cyl(0.12, 0.25, [-0.95, 0.77, -0.35], "#1b1b1d", "y")], explode: [0, 0.8, 0] },
+    { id: "case", en: "Case with rear supply sockets", ar: "الهيكل ومقابس التغذية الخلفية", fnEn: "Teal-edged steel case; the rear has +15 V, 0 V and −15 V input sockets and the serial label.", fnAr: "هيكل فولاذي بحواف زرقاء مخضرة؛ وفي الخلف مقابس دخل +15 و0 و−15 فولت وملصق الرقم التسلسلي.",
+      meshes: [box([3.3, 0.6, 1.8], [0, 0.3, 0], "#e9e3cf"), box([3.32, 0.62, 0.04], [0, 0.31, 0.9], "#1f6f7a"), ...[[0.25, "#c8282c"], [0.4, "#1b1b1d"], [0.55, "#2b5fc4"]].map(([z, c]) => cyl(0.05, 0.06, [-1.3 + (z as number) * 0, 0.2 + (z as number) * 0.4 - 0.1, -0.92], c as string, "z"))], explode: [0, 0, 0] },
+  ],
+};
+
+/** GPT Payphone Systems 12 V eight-way battery charger (Switched Mode SM3970). */
+const gptCharger: Archetype = {
+  key: "gpt-charger", en: "GPT 12 V 8-way battery charger", ar: "شاحن بطاريات 12 فولت بثمانية مخارج GPT", size: 2.4, basis: "photos",
+  parts: [
+    { id: "panel", en: "Sloped control panel", ar: "اللوحة الأمامية المائلة", fnEn: "Eight battery connectors, each with TRICKLE, NORMAL, HIGH and ALARM lamps.", fnAr: "ثمانية موصلات بطاريات، لكل منها لمبات TRICKLE وNORMAL وHIGH وALARM.",
+      meshes: [box([3.0, 1.1, 0.04], [0, 0.4, 0.57], "#1d1e22"), photo("/devices/gpt-charger/tex-front.jpg", [3.0, 1.1], [0, 0.4, 0.592], [0, 0, 0])], explode: [0, 0.6, 0.6] },
+    { id: "case", en: "Steel case with handle", ar: "الهيكل الفولاذي مع المقبض", fnEn: "Black steel case with carrying handle, mains inlet, fuse, on/off switch and power lamp.", fnAr: "هيكل فولاذي أسود مع مقبض حمل، ومدخل كهرباء، ومصهر، ومفتاح تشغيل، ولمبة تشغيل.",
+      meshes: [box([3.1, 1.2, 1.6], [0, 0.4, -0.25], "#202125"), box([1.2, 0.12, 0.25], [0, 1.1, -0.6], "#2a2b2f")], explode: [0, 0, -0.4] },
+  ],
+};
+
+/** KL-68002 pressure gauge module (King Instrument). */
+const kl68002: Archetype = {
+  key: "kl-68002", en: "KL-68002 pressure gauge module", ar: "وحدة قياس الضغط KL-68002", size: 2.2, basis: "photos",
+  parts: [
+    { id: "panel", en: "Panel with pump, gauge and sensor", ar: "اللوحة مع المضخة والعداد والحساس", fnEn: "Eiko President EK-8000 air pump (HI/MID/LO), 0–50 kPa (0–5000 mmAq) gauge, flow adjust clamp, pressure sensor and SIGNAL OUTPUT socket.", fnAr: "مضخة هواء Eiko President EK-8000 (عالي/متوسط/منخفض)، وعداد ضغط 0–50 كيلو باسكال (0–5000 مم ماء)، ومنظم التدفق، وحساس الضغط، ومقبس خرج الإشارة.",
+      meshes: [box([1.6, 0.04, 2.15], [0, 0.42, 0], "#b9bbb9"), photo("/devices/kl-68002/tex-top.jpg", [1.6, 2.15], [0, 0.442, 0], [-Math.PI / 2, 0, 0])], explode: [0, 0.8, 0] },
+    { id: "pump", en: "Air pump", ar: "مضخة الهواء", fnEn: "Supplies air pressure to the gauge and sensor.", fnAr: "تولّد ضغط الهواء للعداد والحساس.",
+      meshes: [box([0.75, 0.35, 1.05], [0.25, 0.62, -0.35], "#efe8d2")], explode: [0, 1.2, -0.2], parent: "panel" },
+    { id: "gauge", en: "Pressure gauge", ar: "عداد الضغط", fnEn: "Dial in kPa and mmAq.", fnAr: "قرص مدرّج بالكيلو باسكال والمليمتر ماء.",
+      meshes: [cyl(0.34, 0.12, [-0.3, 0.5, 0.6], "#f4f4f2", "y")], explode: [-0.3, 1.0, 0.4], parent: "panel" },
+    { id: "case", en: "Case with power cord", ar: "الهيكل وكيبل الكهرباء", fnEn: "Grey case on rubber feet; AC 220 V cord; serial label underneath.", fnAr: "هيكل رمادي على أرجل مطاطية؛ كيبل 220 فولت؛ وملصق الرقم التسلسلي تحته.",
+      meshes: [box([1.7, 0.4, 2.25], [0, 0.2, 0], "#cfd0cc")], explode: [0, 0, 0] },
+  ],
+};
+
+/** Kenwood TK-80 HF SSB radiotelephone with KPS-10A DC power supply. */
+const kenwoodTk80: Archetype = {
+  key: "kenwood-tk80", en: "Kenwood TK-80 HF SSB radio with KPS-10A", ar: "جهاز الاتصال Kenwood TK-80 مع مزود KPS-10A", size: 2.8, basis: "photos",
+  parts: [
+    { id: "radio", en: "TK-80 transceiver", ar: "جهاز الإرسال والاستقبال TK-80", fnEn: "HF SSB radiotelephone: display, AT TUNE, SCAN, MENU, MODE and DATA keys, squelch, volume, tuning and clarifier knobs, built-in speaker; ANT (SO-239) and DC input at the back.", fnAr: "جهاز اتصال لاسلكي HF بنظام SSB: شاشة، وأزرار AT TUNE وSCAN وMENU وMODE وDATA، ومقابض الكتم والصوت والتوليف والتصحيح، وسماعة مدمجة؛ وفي الخلف منفذ الهوائي (SO-239) ودخل التغذية.",
+      meshes: [box([2.3, 0.85, 2.4], [0.55, 0.43, 0], "#2a2b2f"), photo("/devices/kenwood-tk80/tex-tk80.jpg", [2.3, 0.8], [0.55, 0.43, 1.202], [0, 0, 0])], explode: [0.5, 0, 0.3] },
+    { id: "psu", en: "KPS-10A DC power supply", ar: "مزود الطاقة KPS-10A", fnEn: "Mains-to-13.8 V DC supply with heat sink and fuse at the back; feeds the radio.", fnAr: "مزود يحوّل الكهرباء إلى تيار مستمر لتغذية الجهاز، مع مشتت حرارة ومصهر في الخلف.",
+      meshes: [box([1.5, 0.85, 2.0], [-1.45, 0.43, 0.15], "#77787c"), photo("/devices/kenwood-tk80/tex-kps.jpg", [1.5, 0.8], [-1.45, 0.43, 1.152], [0, 0, 0])], explode: [-0.7, 0, 0] },
+    { id: "mic", en: "Hand microphone", ar: "الميكروفون اليدوي", fnEn: "Push-to-talk microphone on a coiled cord.", fnAr: "ميكروفون بزر التحدث على سلك حلزوني.",
+      meshes: [box([0.35, 0.12, 0.55], [0.0, 0.06, 1.75], "#1b1b1d"), torus(0.45, 0.04, [-0.4, 0.04, 1.6], "#1b1b1d", [Math.PI / 2, 0, 0])], explode: [0, 0.4, 0.8] },
+  ],
+};
+
+/** K&H CI-23001 Keyboard/Display Module (King Instrument). */
+const ci23001: Archetype = {
+  key: "kh-ci-23001", en: "K&H CI-23001 keyboard / display module", ar: "وحدة لوحة المفاتيح والعرض K&H CI-23001", size: 2.4, basis: "photos",
+  parts: [
+    { id: "panel", en: "Module panel", ar: "لوحة الوحدة", fnEn: "8-digit multiplexed display, 16 logic LEDs, 8-way logic-level switch, two pulsers, 4×4 scanned keyboard, PIO and CTC chips, clock and DB25 connector.", fnAr: "شاشة أرقام مضاعفة من 8 خانات، و16 لمبة منطقية، ومفتاح مستويات منطقية بثمانية مفاتيح، ونابضان، ولوحة مفاتيح 4×4، وشرائح PIO وCTC، وساعة، ومنفذ DB25.",
+      meshes: [box([3.0, 0.04, 1.93], [0, 0.32, 0], "#dcdcd6"), photo("/devices/kh-ci-23001/tex-top.jpg", [3.0, 1.93], [0, 0.342, 0], [-Math.PI / 2, 0, 0])], explode: [0, 0.8, 0] },
+    { id: "keys", en: "4×4 keyboard", ar: "لوحة المفاتيح 4×4", fnEn: "Sixteen keys scanned by the microcomputer.", fnAr: "ستة عشر زراً يقرأها الحاسب الدقيق بالمسح.",
+      meshes: Array.from({ length: 16 }, (_, k) => box([0.14, 0.07, 0.14], [0.55 + (k % 4) * 0.19, 0.38, 0.05 + Math.floor(k / 4) * 0.19], "#3c7fa6")), explode: [0.3, 1.2, 0.3], parent: "panel" },
+    { id: "case", en: "Case", ar: "الهيكل", fnEn: "Grey case on four feet; serial label underneath.", fnAr: "هيكل رمادي على أربع أرجل؛ وملصق الرقم التسلسلي تحته.",
+      meshes: [box([3.05, 0.3, 1.98], [0, 0.15, 0], "#cfd0cc")], explode: [0, 0, 0] },
+  ],
+};
+
 export const archetypes: Record<string, Archetype> = Object.fromEntries(
-  [powerSupply, oscilloscope, benchInstrument, trainingBoard, kl93063, ps1502d, sso603, gordak952a, tgr1040, ex4210r, mz6, ps1502a, fibreTx, bee421c, ufs3Hwk, kl68007, ap04, nokiaTestBox, dt9205, kd2000, stereoWf10x, eds8806, st2132, fk9205x, zd99, sanyoStepper, dcMotorEncoder, wanfengKit, regavolt, jacIron, okWireWrap, phyweDigital, kehai950, agilent54642a, oneShot2008, kl68006, ci53001, cic500, fbAudio, fb295j, fb295h, fb295c, kandaPld, logicProbe, screwdriverSet, fb296f, fb295d, kl68013, telephone, networkUnit, solderingStation, solderingGun, microscope, fan, airPurifier, motor, variac, lightbox, multimeter, kitCase].map((a) => [a.key, a]),
+  [powerSupply, oscilloscope, benchInstrument, trainingBoard, kl93063, ps1502d, sso603, gordak952a, tgr1040, ex4210r, mz6, ps1502a, fibreTx, bee421c, ufs3Hwk, kl68007, ap04, nokiaTestBox, dt9205, kd2000, stereoWf10x, eds8806, st2132, fk9205x, zd99, sanyoStepper, dcMotorEncoder, wanfengKit, regavolt, jacIron, okWireWrap, phyweDigital, kehai950, agilent54642a, oneShot2008, kl68006, ci53001, cic500, fbAudio, fb295j, fb295h, fb295c, kandaPld, logicProbe, screwdriverSet, fb296f, fb295d, kl68013, bee422a, gptCharger, kl68002, kenwoodTk80, ci23001, telephone, networkUnit, solderingStation, solderingGun, microscope, fan, airPurifier, motor, variac, lightbox, multimeter, kitCase].map((a) => [a.key, a]),
 );
 
 export function getArchetype(key: string): Archetype | undefined {
