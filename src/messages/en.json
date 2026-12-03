@@ -543,7 +543,8 @@
     "has3dPhotos": "3D from photos",
     "addedOn": "Added on",
     "noneYet": "None.",
-    "openNewPage": "Visitor page"
+    "openNewPage": "Visitor page",
+    "exportExcel": "Download Excel"
   },
   "Access": {
     "title": "Private preview",

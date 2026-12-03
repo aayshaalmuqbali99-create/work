@@ -1,7 +1,7 @@
 import Image from "next/image";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import type { DeviceStatus } from "@prisma/client";
-import { ImageOff, Plus, Search } from "lucide-react";
+import { Download, ImageOff, Plus, Search } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { listDevices, STATUSES } from "@/features/admin/queries";
 import { formatOMR } from "@/features/catalog/format";
@@ -34,7 +34,10 @@ export default async function AdminDevicesPage({
     <div className="space-y-5">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <h1 className="text-2xl font-bold text-navy">{status === "REVIEW" ? t("navReview") : t("devicesTitle")}</h1>
-        <Link href="/admin/devices/new" className={btnPrimary}><Plus className="size-4" />{t("newDevice")}</Link>
+        <div className="flex flex-wrap gap-2">
+          <a href="/api/admin/export" download className="inline-flex items-center gap-2 rounded-xl border border-line bg-surface px-4 py-2 text-sm font-medium text-navy hover:border-teal"><Download className="size-4" aria-hidden="true" />{t("exportExcel")}</a>
+          <Link href="/admin/devices/new" className={btnPrimary}><Plus className="size-4" />{t("newDevice")}</Link>
+        </div>
       </div>
       {status === "REVIEW" && <p className="rounded-xl border border-amber-200 bg-amber-50 p-4 text-sm text-amber-900">{t("reviewIntro")}</p>}
 

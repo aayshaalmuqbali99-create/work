@@ -543,7 +543,8 @@
     "has3dPhotos": "مجسم من الصور",
     "addedOn": "أُضيف في",
     "noneYet": "لا يوجد.",
-    "openNewPage": "صفحة العرض للزوار"
+    "openNewPage": "صفحة العرض للزوار",
+    "exportExcel": "تنزيل Excel"
   },
   "Access": {
     "title": "معاينة خاصة",
