@@ -3181,8 +3181,76 @@ const ci23001: Archetype = {
   ],
 };
 
+/** K&H / King Instrument sensor-trainer and microcomputer modules, MERGE ISDN emulator and load-cell platform — built from photos of the actual units. */
+const kl_53010: Archetype = {
+  key: "kl-53010", en: "KL-53010 memory circuit experiment module", ar: "وحدة تجارب دوائر الذاكرة KL-53010", size: 2.4, basis: "photos",
+  parts: [
+    { id: "panel", en: "Module panel", ar: "لوحة الوحدة", fnEn: "Blocks a–g: two 74LS193 up/down counters, 74LS90 decade counters, a 27C256 EPROM, MC14520 counter, LED indicators and D-latch / gate circuits on 2 mm sockets.", fnAr: "الكتل a–g: عدادان صاعد/نازل 74LS193، وعدادات عشرية 74LS90، وذاكرة EPROM من نوع 27C256، وعداد MC14520، ولمبات، ودوائر مزالج وبوابات على مقابس 2 مم.",
+      meshes: [box([3.0, 0.04, 1.93], [0, 0.42, 0], "#d9dad6"), photo("/devices/kl-53010/tex-top.jpg", [3.0, 1.93], [0, 0.442, 0], [-Math.PI / 2, 0, 0])], explode: [0, 0.8, 0] },
+    { id: "eprom", en: "27C256 EPROM", ar: "ذاكرة EPROM ‏27C256", fnEn: "32 KB UV-erasable memory chip (ST M27C256B).", fnAr: "شريحة ذاكرة 32 كيلوبايت تُمسح بالأشعة فوق البنفسجية (ST M27C256B).",
+      meshes: [box([0.25, 0.08, 0.6], [-0.15, 0.5, 0.05], "#2a2b2f")], explode: [0, 1.4, 0], parent: "panel" },
+    { id: "case", en: "Case", ar: "الهيكل", fnEn: "Grey case on four feet; serial label underneath.", fnAr: "هيكل رمادي على أربع أرجل؛ وملصق الرقم التسلسلي تحته.",
+      meshes: [box([3.05, 0.4, 1.98], [0, 0.2, 0], "#cfd0cc")], explode: [0, 0, 0] },
+  ],
+};
+const kl_68004: Archetype = {
+  key: "kl-68004", en: "KL-68004 LVDT load module", ar: "وحدة الحساس LVDT ‏KL-68004", size: 2.4, basis: "photos",
+  parts: [
+    { id: "panel", en: "Module panel", ar: "لوحة الوحدة", fnEn: "LVDT displacement sensor in an aluminium block, with a Mitutoyo dial indicator (0.01 mm) to show the real displacement, and the LVDT SIGNAL OUTPUT socket.", fnAr: "حساس إزاحة LVDT داخل كتلة ألمنيوم، مع ساعة قياس Mitutoyo (0.01 مم) تبيّن الإزاحة الحقيقية، ومقبس خرج إشارة LVDT.",
+      meshes: [box([1.9, 0.04, 2.6], [0, 0.42, 0], "#d9dad6"), photo("/devices/kl-68004/tex-top.jpg", [1.9, 2.6], [0, 0.442, 0], [-Math.PI / 2, 0, 0])], explode: [0, 0.8, 0] },
+    { id: "dial", en: "Mitutoyo dial indicator", ar: "ساعة القياس Mitutoyo", fnEn: "Reads displacement in 0.01 mm steps.", fnAr: "تقرأ الإزاحة بدقة 0.01 مم.",
+      meshes: [cyl(0.38, 0.12, [-0.45, 0.52, -0.5], "#f2f2ee", "y"), cyl(0.04, 0.6, [-0.45, 0.5, 0.05], C.metal, "z", { metal: 0.9 })], explode: [0, 1.2, -0.3], parent: "panel" },
+    { id: "lvdt", en: "LVDT sensor", ar: "حساس LVDT", fnEn: "Linear variable differential transformer: its output voltage changes with core position.", fnAr: "محوّل تفاضلي خطي متغير: يتغير جهد خرجه بتغير موضع القلب.",
+      meshes: [box([0.4, 0.4, 0.9], [-0.45, 0.65, 0.6], "#c9ccd0", { metal: 0.7 })], explode: [0, 1.4, 0.4], parent: "panel" },
+    { id: "case", en: "Case", ar: "الهيكل", fnEn: "Cream case on rubber feet; serial label underneath.", fnAr: "هيكل كريمي على أرجل مطاطية؛ وملصق الرقم التسلسلي تحته.",
+      meshes: [box([1.95, 0.4, 2.65], [0, 0.2, 0], "#cfd0cc")], explode: [0, 0, 0] },
+  ],
+};
+const kl_68009: Archetype = {
+  key: "kl-68009", en: "KL-68009 encoder sensor module", ar: "وحدة حساس المُرمِّز KL-68009", size: 2.4, basis: "photos",
+  parts: [
+    { id: "panel", en: "Module panel", ar: "لوحة الوحدة", fnEn: "DC motor coupled to an MTL MES-30 rotary encoder; FORWARD / OFF / REVERSE switch, 0–30 V motor input, encoder outputs +5V, 0V, SIG.A, SIG.B, SIG.M and SENSOR OUTPUT socket.", fnAr: "محرك تيار مستمر موصول بمُرمِّز دوّار MTL MES-30؛ مفتاح أمام / إيقاف / خلف، ودخل المحرك 0–30 فولت، ومخارج المُرمِّز +5V و0V وSIG.A وSIG.B وSIG.M، ومقبس SENSOR OUTPUT.",
+      meshes: [box([2.6, 0.04, 1.74], [0, 0.42, 0], "#d9dad6"), photo("/devices/kl-68009/tex-top.jpg", [2.6, 1.74], [0, 0.442, 0], [-Math.PI / 2, 0, 0])], explode: [0, 0.8, 0] },
+    { id: "motor", en: "DC motor", ar: "محرك التيار المستمر", fnEn: "Turns the encoder shaft.", fnAr: "يدير عمود المُرمِّز.",
+      meshes: [cyl(0.3, 0.9, [-0.4, 0.75, 0], "#4b4436", "x", { metal: 0.4 })], explode: [-0.5, 1.2, 0], parent: "panel" },
+    { id: "encoder", en: "MTL rotary encoder", ar: "المُرمِّز الدوّار MTL", fnEn: "Outputs A, B and index (M) pulses as the shaft turns.", fnAr: "يُخرج نبضات A وB والفهرس (M) مع دوران العمود.",
+      meshes: [cyl(0.3, 0.35, [0.45, 0.75, 0], "#1b1b1d", "x")], explode: [0.5, 1.2, 0], parent: "panel" },
+    { id: "case", en: "Case", ar: "الهيكل", fnEn: "Grey case; serial label underneath.", fnAr: "هيكل رمادي؛ وملصق الرقم التسلسلي تحته.",
+      meshes: [box([2.65, 0.4, 1.79], [0, 0.2, 0], "#cfd0cc")], explode: [0, 0, 0] },
+  ],
+};
+const kl_62001: Archetype = {
+  key: "kl-62001", en: "KL-62001 µPA SENCONS microcontroller", ar: "وحدة التحكم الدقيق KL-62001 µPA SENCONS", size: 2.4, basis: "photos",
+  parts: [
+    { id: "panel", en: "Module panel", ar: "لوحة الوحدة", fnEn: "Status display & DCV meter, thumbwheel preset level, 12-bit D/A and A/D converters, instrumentation, differential, comparator and alarm amplifiers, single-chip micro & EPROM, potentiometers, RS-232C and DC power sockets; centre area holds a sensor module.", fnAr: "شاشة الحالة ومقياس الجهد، ومفتاح القيمة المحددة، ومحولا D/A وA/D بدقة 12 بت، ومكبرات الأجهزة والفرق والمقارن والإنذار، والمتحكم أحادي الشريحة وذاكرة EPROM، ومقاومات متغيرة، ومنفذ RS-232C ومقابس التغذية؛ والمنطقة الوسطى لتركيب وحدة الحساس.",
+      meshes: [box([3.2, 0.04, 2.4], [0, 0.42, 0], "#d9dad6"), photo("/devices/kl-62001/tex-top.jpg", [3.2, 2.4], [0, 0.442, 0], [-Math.PI / 2, 0, 0])], explode: [0, 0.8, 0] },
+    { id: "case", en: "Case", ar: "الهيكل", fnEn: "Cream base with power switch, fuse and IEC inlet at the back.", fnAr: "قاعدة كريمية مع مفتاح التشغيل والمصهر ومدخل الكهرباء في الخلف.",
+      meshes: [box([3.25, 0.4, 2.4499999999999997], [0, 0.2, 0], "#cfd0cc")], explode: [0, 0, 0] },
+  ],
+};
+const merge_isdn2000af: Archetype = {
+  key: "merge-isdn2000af", en: "MERGE ISDN 2000AF central office emulator", ar: "محاكي المقسم MERGE ISDN 2000AF", size: 2.6, basis: "photos",
+  parts: [
+    { id: "front", en: "Front panel", ar: "اللوحة الأمامية", fnEn: "Display, STATUS lamp and two ports, each with U and S/T RJ jacks and a U SYNC lamp.", fnAr: "الشاشة، ولمبة STATUS، ومنفذان لكل منهما مقبسا U وS/T ولمبة U SYNC.",
+      meshes: [photo("/devices/merge-isdn2000af/tex-front.jpg", [3.0, 1.0], [0, 0.5, 1.152], [0, 0, 0])], explode: [0, 0, 0.8] },
+    { id: "case", en: "Case with carry handle", ar: "الهيكل ومقبض الحمل", fnEn: "Cream case with vents and an aluminium carry handle.", fnAr: "هيكل كريمي مع فتحات تهوية ومقبض حمل ألمنيوم.",
+      meshes: [box([3.0, 1.0, 2.3], [0, 0.5, 0], "#e9e5d8"), box([3.2, 0.1, 0.12], [0, 1.15, -0.4], "#c9ccd0", { metal: 0.7 })], explode: [0, 0, 0] },
+    { id: "rear", en: "Rear panel", ar: "اللوحة الخلفية", fnEn: "Power switch, fuse (2 A), IEC inlet (115 or 220 V a.c.), RS-232 keypad jack and the serial label.", fnAr: "مفتاح التشغيل، والمصهر (2 أمبير)، ومدخل الكهرباء (115 أو 220 فولت)، ومقبس RS-232 للوحة المفاتيح، وملصق الرقم التسلسلي.",
+      meshes: [photo("/devices/merge-isdn2000af/tex-rear.jpg", [3.0, 1.0], [0, 0.5, -1.152], [0, Math.PI, 0])], explode: [0, 0, -0.8] },
+  ],
+};
+const load_cell: Archetype = {
+  key: "load-cell", en: "Load-cell weighing platform", ar: "منصة الوزن بخلية الحمل", size: 2.0, basis: "photos",
+  parts: [
+    { id: "pan", en: "Stainless steel pan", ar: "الصحن الستانلس", fnEn: "Weighing pan that presses on the load cell.", fnAr: "صحن الوزن الذي يضغط على خلية الحمل.",
+      meshes: [box([1.7, 0.06, 2.2], [0, 0.42, 0], "#c9ccd0", { metal: 0.85, rough: 0.25 })], explode: [0, 0.8, 0] },
+    { id: "frame", en: "Frame with load cell", ar: "الإطار وخلية الحمل", fnEn: "Grey cast frame with an X-shaped spider; the load cell is mounted in the centre and bends slightly under weight.", fnAr: "إطار رمادي مصبوب بأذرع على شكل X؛ وخلية الحمل مثبتة في الوسط وتنثني قليلاً تحت الوزن.",
+      meshes: [box([1.6, 0.35, 2.1], [0, 0.18, 0], "#6c6f74"), photo("/devices/load-cell/tex-bottom.jpg", [1.6, 2.1], [0, -0.002, 0], [Math.PI / 2, 0, 0]), box([0.5, 0.1, 0.25], [0, 0.32, 0], "#2a2b2f", { metal: 0.6 })], explode: [0, 0, 0] },
+  ],
+};
+
 export const archetypes: Record<string, Archetype> = Object.fromEntries(
-  [powerSupply, oscilloscope, benchInstrument, trainingBoard, kl93063, ps1502d, sso603, gordak952a, tgr1040, ex4210r, mz6, ps1502a, fibreTx, bee421c, ufs3Hwk, kl68007, ap04, nokiaTestBox, dt9205, kd2000, stereoWf10x, eds8806, st2132, fk9205x, zd99, sanyoStepper, dcMotorEncoder, wanfengKit, regavolt, jacIron, okWireWrap, phyweDigital, kehai950, agilent54642a, oneShot2008, kl68006, ci53001, cic500, fbAudio, fb295j, fb295h, fb295c, kandaPld, logicProbe, screwdriverSet, fb296f, fb295d, kl68013, bee422a, gptCharger, kl68002, kenwoodTk80, ci23001, telephone, networkUnit, solderingStation, solderingGun, microscope, fan, airPurifier, motor, variac, lightbox, multimeter, kitCase].map((a) => [a.key, a]),
+  [powerSupply, oscilloscope, benchInstrument, trainingBoard, kl93063, ps1502d, sso603, gordak952a, tgr1040, ex4210r, mz6, ps1502a, fibreTx, bee421c, ufs3Hwk, kl68007, ap04, nokiaTestBox, dt9205, kd2000, stereoWf10x, eds8806, st2132, fk9205x, zd99, sanyoStepper, dcMotorEncoder, wanfengKit, regavolt, jacIron, okWireWrap, phyweDigital, kehai950, agilent54642a, oneShot2008, kl68006, ci53001, cic500, fbAudio, fb295j, fb295h, fb295c, kandaPld, logicProbe, screwdriverSet, fb296f, fb295d, kl68013, bee422a, gptCharger, kl68002, kenwoodTk80, ci23001, kl_53010, kl_68004, kl_68009, kl_62001, merge_isdn2000af, load_cell, telephone, networkUnit, solderingStation, solderingGun, microscope, fan, airPurifier, motor, variac, lightbox, multimeter, kitCase].map((a) => [a.key, a]),
 );
 
 export function getArchetype(key: string): Archetype | undefined {

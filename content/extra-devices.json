@@ -1845,6 +1845,408 @@
         "Serial number: 023552 — Q.C OK",
         "Made in: Taiwan R.O.C."
       ]
+    },
+    {
+      "status": "PUBLISHED",
+      "quantity": 1,
+      "marketPriceOMR": null,
+      "brand": "King Instrument Electronics (K&H)",
+      "sourceKey": "manual:kl-53010",
+      "slug": "kl-53010-memory-circuit-experiment-module",
+      "category": "electronics",
+      "archetype": "kl-53010",
+      "model": "KL-53010",
+      "nameEn": "KL-53010 Memory Circuit Experiment Module (1)",
+      "nameAr": "وحدة تجارب دوائر الذاكرة KL-53010",
+      "descEn": "A K&H teaching module with seven experiment blocks (a–g) for memory and counter circuits: two 74LS193 synchronous up/down counters, 74LS90 decade counters, an ST M27C256B EPROM (32 KB) with address counters, an MC14520 dual counter, four LED indicators with diodes, and D-latch / gate circuits, all wired on 2 mm sockets with the circuit printed on the panel. Needs +5 V and +12 V.",
+      "descAr": "وحدة تعليمية من K&H فيها سبع كتل تجارب (a–g) لدوائر الذاكرة والعدادات: عدادان متزامنان صاعد/نازل 74LS193، وعدادات عشرية 74LS90، وذاكرة EPROM من ST نوع M27C256B (32 كيلوبايت) مع عدادات العناوين، وعداد مزدوج MC14520، وأربع لمبات مع ثنائيات، ودوائر مزالج وبوابات، كلها موصولة على مقابس 2 مم مع رسم الدائرة على اللوحة. تحتاج +5 و+12 فولت.",
+      "usesEn": [
+        "Reading data from an EPROM",
+        "Counters and address generation",
+        "Latches and memory timing"
+      ],
+      "usesAr": [
+        "قراءة البيانات من ذاكرة EPROM",
+        "العدادات وتوليد العناوين",
+        "المزالج وتوقيت الذاكرة"
+      ],
+      "benefitsEn": [
+        "Circuit printed around real chips"
+      ],
+      "benefitsAr": [
+        "الدائرة مرسومة حول شرائح حقيقية"
+      ],
+      "images": [
+        {
+          "url": "/devices/kl-53010/top-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/kl-53010/label.jpg",
+          "width": 2016,
+          "height": 1512
+        }
+      ],
+      "specsAr": [
+        "الشركة: King Instrument Electronics Co., Ltd. (شعار KI)",
+        "الموديل: KL-53010 MEMORY CIRCUIT EXPERIMENT MODULE (1)",
+        "الكتل: block a إلى block g",
+        "الشرائح: DM74LS193N (عدد 2)، وDM74LS90 (عدد 2)، وST M27C256B EPROM، وMC14520BCP، وCD4001/40xx، و74LS75 وبوابات أخرى (U1–U10)",
+        "المؤشرات: 4 لمبات حمراء (CR9–CR12)",
+        "التغذية: +5V و+12V والأرضي",
+        "التوصيل: مقابس 2 مم",
+        "الرقم التسلسلي: 023882 — Q.C OK",
+        "بلد الصنع: تايوان"
+      ],
+      "specsEn": [
+        "Maker: King Instrument Electronics Co., Ltd. (KI logo)",
+        "Model: KL-53010 MEMORY CIRCUIT EXPERIMENT MODULE (1)",
+        "Blocks: block a to block g",
+        "ICs: DM74LS193N (×2), DM74LS90 (×2), ST M27C256B EPROM, MC14520BCP, CD40xx, 74LS75 and gates (U1–U10)",
+        "Indicators: 4 red LEDs (CR9–CR12)",
+        "Power: +5V, +12V and ground",
+        "Connections: 2 mm sockets",
+        "Serial number: 023882 — Q.C OK",
+        "Made in: Taiwan R.O.C."
+      ]
+    },
+    {
+      "status": "PUBLISHED",
+      "quantity": 1,
+      "marketPriceOMR": null,
+      "brand": "King Instrument Electronics (K&H)",
+      "sourceKey": "manual:kl-68004",
+      "slug": "kl-68004-lvdt-load-module",
+      "category": "automation",
+      "archetype": "kl-68004",
+      "model": "KL-68004",
+      "nameEn": "KL-68004 LVDT Load Module (Sensor Trainer)",
+      "nameAr": "وحدة الحساس LVDT ‏KL-68004 (جهاز تدريب الحساسات)",
+      "descEn": "A KL-68000 sensor-trainer module for studying displacement measurement with an LVDT (linear variable differential transformer). The LVDT sits in an aluminium block; a Mitutoyo 2046F dial indicator (0.01 mm) shows the real displacement so students can compare it with the LVDT output at the LVDT SIGNAL OUTPUT socket.",
+      "descAr": "وحدة من سلسلة أجهزة تدريب الحساسات KL-68000 لدراسة قياس الإزاحة بحساس LVDT (محوّل تفاضلي خطي متغير). الحساس داخل كتلة ألمنيوم، وساعة قياس Mitutoyo 2046F (دقة 0.01 مم) تبيّن الإزاحة الحقيقية، فيقارنها الطلاب بخرج الحساس من مقبس LVDT SIGNAL OUTPUT.",
+      "usesEn": [
+        "Calibrating an LVDT against a dial indicator",
+        "Displacement and position measurement"
+      ],
+      "usesAr": [
+        "معايرة حساس LVDT مقارنة بساعة القياس",
+        "قياس الإزاحة والموضع"
+      ],
+      "benefitsEn": [
+        "Real Mitutoyo dial indicator as reference"
+      ],
+      "benefitsAr": [
+        "ساعة قياس Mitutoyo حقيقية كمرجع"
+      ],
+      "images": [
+        {
+          "url": "/devices/kl-68004/top-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/kl-68004/label.jpg",
+          "width": 1512,
+          "height": 2016
+        }
+      ],
+      "specsAr": [
+        "الشركة: King Instrument Electronics Co., Ltd. (شعار KI)",
+        "الموديل: KL-68004 LVDT LOAD",
+        "الحساس: LVDT داخل كتلة ألمنيوم",
+        "المرجع: ساعة قياس Mitutoyo No. 2046F، دقة 0.01 مم، صناعة اليابان (BVS353)",
+        "الخرج: مقبس LVDT SIGNAL OUTPUT (DIN)",
+        "الرقم التسلسلي: 025132 — Q.C OK",
+        "بلد الصنع: تايوان",
+        "ملاحظة: من سلسلة KL-68000 مثل KL-68002 وKL-68005 (البند 9) وKL-68006 وKL-68007"
+      ],
+      "specsEn": [
+        "Maker: King Instrument Electronics Co., Ltd. (KI logo)",
+        "Model: KL-68004 LVDT LOAD",
+        "Sensor: LVDT in aluminium block",
+        "Reference: Mitutoyo dial indicator No. 2046F, 0.01 mm, made in Japan (BVS353)",
+        "Output: LVDT SIGNAL OUTPUT (DIN) socket",
+        "Serial number: 025132 — Q.C OK",
+        "Made in: Taiwan R.O.C.",
+        "Note: KL-68000 series like KL-68002, KL-68005 (item 9), KL-68006, KL-68007"
+      ]
+    },
+    {
+      "status": "PUBLISHED",
+      "quantity": 1,
+      "marketPriceOMR": null,
+      "brand": "King Instrument Electronics (K&H)",
+      "sourceKey": "manual:kl-68009",
+      "slug": "kl-68009-encoder-sensor-module",
+      "category": "automation",
+      "archetype": "kl-68009",
+      "model": "KL-68009",
+      "nameEn": "KL-68009 Encoder Sensor Module (Sensor Trainer)",
+      "nameAr": "وحدة حساس المُرمِّز KL-68009 (جهاز تدريب الحساسات)",
+      "descEn": "A KL-68000 sensor-trainer module with a DC motor coupled through a flexible coupling to an MTL MES-30 rotary encoder. A FORWARD / OFF / REVERSE switch runs the motor from a 0–30 V input; the encoder outputs (+5 V, 0 V, SIG.A, SIG.B, SIG.M) are on colour-coded sockets and a SENSOR OUTPUT DIN socket, for counting pulses and finding speed and direction.",
+      "descAr": "وحدة من سلسلة أجهزة تدريب الحساسات KL-68000 فيها محرك تيار مستمر موصول بوصلة مرنة بمُرمِّز دوّار MTL MES-30. يشغّل مفتاح FORWARD / OFF / REVERSE المحرك من دخل 0–30 فولت، ومخارج المُرمِّز (+5V و0V وSIG.A وSIG.B وSIG.M) على مقابس ملوّنة ومقبس SENSOR OUTPUT، لعدّ النبضات ومعرفة السرعة والاتجاه.",
+      "usesEn": [
+        "Counting encoder pulses",
+        "Measuring speed and direction (A/B phase)",
+        "Position control experiments"
+      ],
+      "usesAr": [
+        "عدّ نبضات المُرمِّز",
+        "قياس السرعة والاتجاه (الطورين A وB)",
+        "تجارب التحكم بالموضع"
+      ],
+      "benefitsEn": [
+        "Real industrial encoder driven by its own motor"
+      ],
+      "benefitsAr": [
+        "مُرمِّز صناعي حقيقي يديره محرك خاص به"
+      ],
+      "images": [
+        {
+          "url": "/devices/kl-68009/top-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/kl-68009/label.jpg",
+          "width": 1512,
+          "height": 2016
+        }
+      ],
+      "specsAr": [
+        "الشركة: King Instrument Electronics Co., Ltd. (شعار KI)",
+        "الموديل: KL-68009 ENCODER SENSOR MODULE",
+        "المُرمِّز: MTL MES-30 (Microtech Laboratory)",
+        "المحرك: تيار مستمر بوصلة مرنة إلى المُرمِّز",
+        "مفتاح المحرك: FORWARD / OFF / REVERSE",
+        "دخل المحرك: 0–30 فولت مستمر",
+        "مخارج المُرمِّز: +5V، و0V، وSIG.A، وSIG.B، وSIG.M، وN.C.",
+        "مقبس SENSOR OUTPUT (DIN)",
+        "الرقم التسلسلي: 025154 — Q.C OK",
+        "بلد الصنع: تايوان"
+      ],
+      "specsEn": [
+        "Maker: King Instrument Electronics Co., Ltd. (KI logo)",
+        "Model: KL-68009 ENCODER SENSOR MODULE",
+        "Encoder: MTL MES-30 (Microtech Laboratory)",
+        "Motor: DC, flexible coupling to the encoder",
+        "Motor switch: FORWARD / OFF / REVERSE",
+        "Motor input: 0–30 V DC",
+        "Encoder outputs: +5V, 0V, SIG.A, SIG.B, SIG.M, N.C.",
+        "SENSOR OUTPUT (DIN) socket",
+        "Serial number: 025154 — Q.C OK",
+        "Made in: Taiwan R.O.C."
+      ]
+    },
+    {
+      "status": "PUBLISHED",
+      "quantity": 1,
+      "marketPriceOMR": null,
+      "brand": "King Instrument Electronics (K&H)",
+      "sourceKey": "manual:kl-62001",
+      "slug": "kl-62001-upa-sencons-microcontroller",
+      "category": "automation",
+      "archetype": "kl-62001",
+      "model": "KL-62001",
+      "nameEn": "KL-62001 µPA SENCONS Microcontroller (Sensor Control Trainer)",
+      "nameAr": "وحدة التحكم الدقيق KL-62001 µPA SENCONS (جهاز تدريب التحكم بالحساسات)",
+      "descEn": "The main unit of the KL-620 µPA SENCONS microcomputer sensing-control trainer. It has a status display with DCV meter (sensor, temp, %RH, lux, weight; 2000 mV / 20 V ranges), a thumbwheel preset level, 12-bit D/A and A/D converters, instrumentation, differential, comparator and alarm amplifiers, a single-chip microcontroller with EPROM, PIO/manual select, three potentiometers, RS-232C port and ±5 V / ±12 V supplies; sensor modules such as the KL-68000 series mount in the centre. Mains 220–240 V 50 Hz, 0.5 A fuse.",
+      "descAr": "الوحدة الرئيسية لجهاز KL-620 µPA SENCONS للتحكم والاستشعار بالحاسب الدقيق. فيها شاشة الحالة مع مقياس جهد (الحساس، والحرارة، والرطوبة، والإضاءة، والوزن؛ مدى 2000 ملي فولت / 20 فولت)، ومفتاح القيمة المحددة، ومحولا D/A وA/D بدقة 12 بت، ومكبرات الأجهزة والفرق والمقارن والإنذار، ومتحكم أحادي الشريحة مع EPROM، واختيار PIO/يدوي، وثلاث مقاومات متغيرة، ومنفذ RS-232C، وتغذية ±5 و±12 فولت؛ وتُركّب وحدات الحساسات مثل سلسلة KL-68000 في الوسط. التغذية 220–240 فولت 50 هرتز، ومصهر 0.5 أمبير.",
+      "usesEn": [
+        "Reading sensors through A/D conversion",
+        "Signal conditioning with op-amp circuits",
+        "Microcontroller-based process control"
+      ],
+      "usesAr": [
+        "قراءة الحساسات عبر التحويل التناظري الرقمي",
+        "معالجة الإشارات بدوائر مكبرات العمليات",
+        "التحكم بالعمليات بالمتحكم الدقيق"
+      ],
+      "benefitsEn": [
+        "Hub for all KL-68000 sensor modules"
+      ],
+      "benefitsAr": [
+        "الوحدة المركزية لكل وحدات حساسات KL-68000"
+      ],
+      "images": [
+        {
+          "url": "/devices/kl-62001/top-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/kl-62001/side-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/kl-62001/label.jpg",
+          "width": 1512,
+          "height": 2016
+        }
+      ],
+      "specsAr": [
+        "الشركة: King Instrument Electronics Co., Ltd. (شعار KI)",
+        "الموديل: KL-62001 µPA SENCONS Microcontroller",
+        "STATUS DISPLAY & DCV: شاشة حمراء، ومؤشرات SENSOR وTEMP و%RH وLUX وWEIGHT وDCV و2000mV و20V وAUX، وزرا MODE وRANGE",
+        "PRESET LEVEL: مفتاح رقمي بأربع خانات",
+        "D/A CONVERTER وA/D CONVERTER (DA0–DA11 وAD0–AD11)",
+        "المكبرات: INSTRUMENTATION، وDIFFERENTIAL، وCOMPARATOR، وALARM AMPLIFIER",
+        "SINGLE CHIP & EPROM: متحكم أحادي الشريحة، وEPROM ‏NMC27C64Q",
+        "SELECT: PIO / SINGLE CHIP و MANUAL / SINGLE CHIP، وPOTENTIOMETER (VR1–VR3)",
+        "المنافذ: RS-232C (DB25)، وGND و+5V و+12V و−5V و−12V، وDC POWER",
+        "الكهرباء: 220–240 فولت، 50 هرتز، مصهر 0.5 أمبير (20 مم)، قابس نوع D",
+        "الرقم التسلسلي: 001941",
+        "بلد الصنع: تايوان",
+        "ملاحظة: صندوق الملحقات KL-68013 (البند 16) لهذا الجهاز"
+      ],
+      "specsEn": [
+        "Maker: King Instrument Electronics Co., Ltd. (KI logo)",
+        "Model: KL-62001 µPA SENCONS Microcontroller",
+        "STATUS DISPLAY & DCV: red display; SENSOR, TEMP, %RH, LUX, WEIGHT, DCV, 2000mV, 20V, AUX indicators; MODE and RANGE keys",
+        "PRESET LEVEL: 4-digit thumbwheel switch",
+        "D/A CONVERTER and A/D CONVERTER (DA0–DA11, AD0–AD11)",
+        "Amplifiers: INSTRUMENTATION, DIFFERENTIAL, COMPARATOR, ALARM AMPLIFIER",
+        "SINGLE CHIP & EPROM: single-chip microcontroller, NMC27C64Q EPROM",
+        "SELECT: PIO / SINGLE CHIP and MANUAL / SINGLE CHIP; POTENTIOMETER (VR1–VR3)",
+        "Ports: RS-232C (DB25), GND, +5V, +12V, −5V, −12V, DC POWER",
+        "Mains: 220–240 V, 50 Hz, 0.5 A fuse (20 mm), plug type D",
+        "Serial number: 001941",
+        "Made in: Taiwan",
+        "Note: the KL-68013 accessories box (item 16) belongs to this trainer"
+      ]
+    },
+    {
+      "status": "PUBLISHED",
+      "quantity": 1,
+      "marketPriceOMR": null,
+      "brand": "MERGE Technologies Group, Inc.",
+      "sourceKey": "manual:merge-isdn2000af",
+      "slug": "merge-isdn-2000af-central-office-emulator",
+      "category": "telecom",
+      "archetype": "merge-isdn2000af",
+      "model": "ISDN 2000AF",
+      "nameEn": "MERGE ISDN 2000AF Basic Rate Interface Central Office Emulator",
+      "nameAr": "محاكي المقسم المركزي لواجهة ISDN الأساسية MERGE ISDN 2000AF",
+      "descEn": "A bench ISDN Basic Rate Interface central office (CO) emulator from MERGE Technologies (USA). It behaves like a telephone exchange so ISDN terminals can be connected and tested without a real line: two ports, each with a U interface and an S/T interface (RJ jacks) and a U SYNC lamp, a status lamp and display, and an RS-232 keypad jack. 115 or 220 V a.c. (selector inside), 2 A fuse, FCC Class B and CE.",
+      "descAr": "محاكي مقسم مركزي (CO) لواجهة ISDN الأساسية من MERGE Technologies (أمريكا). يعمل مثل المقسم الهاتفي، فيمكن توصيل أجهزة ISDN واختبارها بدون خط حقيقي: منفذان لكل منهما واجهة U وواجهة S/T (مقابس RJ) ولمبة U SYNC، ولمبة الحالة وشاشة، ومقبس RS-232 للوحة المفاتيح. يعمل على 115 أو 220 فولت (المفتاح بالداخل)، ومصهر 2 أمبير، ومطابق لـ FCC Class B وCE.",
+      "usesEn": [
+        "Testing ISDN telephones and terminal adapters",
+        "Teaching ISDN U and S/T interfaces",
+        "Telecom lab exchange simulation"
+      ],
+      "usesAr": [
+        "اختبار هواتف ISDN ومحولات الأطراف",
+        "تعليم واجهتي U وS/T في ISDN",
+        "محاكاة المقسم في مختبر الاتصالات"
+      ],
+      "benefitsEn": [
+        "Lab ISDN line without the telecom provider"
+      ],
+      "benefitsAr": [
+        "خط ISDN للمختبر بدون شركة الاتصالات"
+      ],
+      "images": [
+        {
+          "url": "/devices/merge-isdn2000af/front-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/merge-isdn2000af/top-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/merge-isdn2000af/rear-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        }
+      ],
+      "specsAr": [
+        "الشركة: MERGE Technologies Group, Inc. — نابا، كاليفورنيا، أمريكا",
+        "الموديل: ISDN 2000AF — ISDN Basic Rate Interface Central Office Emulator",
+        "المنافذ: PORT 1 وPORT 2، لكل منهما مقبس U ومقبس S/T ولمبة U SYNC",
+        "الواجهة: شاشة، ولمبة STATUS",
+        "الخلف: مقبس KEYPAD RS-232، ومفتاح التشغيل، ومصهر 2 أمبير، ومدخل IEC",
+        "الكهرباء: 115 أو 220 فولت متردد (مفتاح الاختيار داخل الجهاز)",
+        "المطابقة: FCC Class B، وFCC Part 15 paragraph 15.103(C)، وCE — Patent Pending",
+        "الرقم التسلسلي: AF00C13588",
+        "بلد الصنع: الولايات المتحدة",
+        "الهيكل: كريمي مع مقبض حمل ألمنيوم"
+      ],
+      "specsEn": [
+        "Maker: MERGE Technologies Group, Inc. — Napa, CA, USA",
+        "Model: ISDN 2000AF — ISDN Basic Rate Interface Central Office Emulator",
+        "Ports: PORT 1 and PORT 2, each with U and S/T jacks and a U SYNC lamp",
+        "Front: display and STATUS lamp",
+        "Rear: KEYPAD RS-232 jack, power switch, 2 A fuse, IEC inlet",
+        "Mains: 115 or 220 V a.c. (selector switch inside unit)",
+        "Compliance: FCC Class B, FCC Part 15 paragraph 15.103(C), CE — Patent Pending",
+        "Serial number: AF00C13588",
+        "Made in: USA",
+        "Case: cream with aluminium carry handle"
+      ]
+    },
+    {
+      "status": "PUBLISHED",
+      "quantity": 1,
+      "marketPriceOMR": null,
+      "brand": null,
+      "sourceKey": "manual:load-cell",
+      "slug": "load-cell-weighing-platform",
+      "category": "automation",
+      "archetype": "load-cell",
+      "model": null,
+      "nameEn": "Load-Cell Weighing Platform",
+      "nameAr": "منصة الوزن بخلية الحمل (Load Cell)",
+      "descEn": "A weighing platform with a stainless steel pan on a grey cast frame. A load cell bolted in the centre of the X-shaped spider bends slightly under weight; its strain-gauge signal is used to measure mass. Likely the weight sensor for the KL-620 µPA SENCONS trainer (WEIGHT range on its display). The pan shows surface wear.",
+      "descAr": "منصة وزن بصحن من الستانلس ستيل على إطار رمادي مصبوب. خلية الحمل مثبتة في وسط الأذرع على شكل X وتنثني قليلاً تحت الوزن، وتُستخدم إشارة مقياس الانفعال فيها لقياس الكتلة. على الأغلب حساس الوزن لجهاز KL-620 µPA SENCONS (فيه مدى WEIGHT على الشاشة). على الصحن آثار استخدام.",
+      "usesEn": [
+        "Weighing experiments with a strain-gauge load cell",
+        "Calibrating a weight sensor"
+      ],
+      "usesAr": [
+        "تجارب الوزن بخلية الحمل ومقياس الانفعال",
+        "معايرة حساس الوزن"
+      ],
+      "benefitsEn": [
+        "Shows how electronic scales work"
+      ],
+      "benefitsAr": [
+        "يوضح طريقة عمل الموازين الإلكترونية"
+      ],
+      "images": [
+        {
+          "url": "/devices/load-cell/bottom-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/load-cell/top-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        }
+      ],
+      "specsAr": [
+        "النوع: منصة وزن بخلية حمل (Load Cell)",
+        "الصحن: ستانلس ستيل، عليه آثار استخدام",
+        "الإطار: رمادي مصبوب بأذرع على شكل X مع أربع وسادات",
+        "خلية الحمل: مثبتة في الوسط ببرغيين",
+        "الأرقام المطبوعة: 630501119، وملصق 290BB020",
+        "الشركة والموديل: غير ظاهرين في الصور",
+        "ملاحظة: على الأغلب حساس الوزن لجهاز KL-620 µPA SENCONS"
+      ],
+      "specsEn": [
+        "Type: load-cell weighing platform",
+        "Pan: stainless steel, with wear marks",
+        "Frame: grey cast with X-shaped spider and four pads",
+        "Load cell: bolted in the centre with two screws",
+        "Printed numbers: 630501119, label 290BB020",
+        "Maker and model: not visible in the photos",
+        "Note: likely the weight sensor for the KL-620 µPA SENCONS trainer"
+      ]
     }
   ]
 }
