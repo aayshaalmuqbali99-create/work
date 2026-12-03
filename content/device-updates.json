@@ -2825,6 +2825,32 @@
         "Box: clear compartment box with contents sheet",
         "Note: part of workbook item 16 'KL-300 Digital Logic Lab Accessories Boxes' (18 boxes) — this KL-68013 box is one of them; the other 17 are KL-300"
       ]
+    },
+    {
+      "id": "2026-12-03-kl-93063-more-photos",
+      "sourceKey": "manual:kl-93063",
+      "images": [
+        {
+          "url": "/devices/kl-93063/top2-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/kl-93063/photo-studio.jpg",
+          "width": 1392,
+          "height": 1212
+        },
+        {
+          "url": "/devices/kl-93063/bottom2-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/kl-93063/photo-inside-studio.jpg",
+          "width": 1392,
+          "height": 1239
+        }
+      ]
     }
   ]
 }

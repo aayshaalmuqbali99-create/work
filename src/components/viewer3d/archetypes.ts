@@ -3249,8 +3249,43 @@ const load_cell: Archetype = {
   ],
 };
 
+/** K&H KL-930xx communication trainer boards: printed panel on top, clear acrylic base showing the PCB underneath. */
+const klCommBoard = (key: string, en: string, ar: string, base: string, w: number, d: number, inner: PartSpec[] = [], hasBottom = true): Archetype => ({
+  key, en, ar, size: 2.4, basis: "photos",
+  parts: [
+    { id: "panel", en: "Printed circuit panel", ar: "اللوحة المطبوعة عليها الدائرة", fnEn: "White panel with the full circuit diagram, test points (TP) and controls; the real parts sit on top in their drawn positions.", fnAr: "لوحة بيضاء عليها رسم الدائرة كاملاً ونقاط القياس (TP) والمقابض؛ والقطع الحقيقية مركّبة فوقها في أماكنها المرسومة.",
+      meshes: [box([w, 0.04, d], [0, 0.5, 0], "#e6e7e3"), photo(`${base}/tex-top.jpg`, [w, d], [0, 0.522, 0], [-Math.PI / 2, 0, 0])], explode: [0, 0.9, 0] },
+    ...inner,
+    { id: "pcb", en: "Circuit board under clear cover", ar: "لوحة الدوائر تحت الغطاء الشفاف", fnEn: "Green PCB with the resistors, capacitors, coils and speaker, visible through a clear acrylic base; serial label on the board.", fnAr: "لوحة دوائر خضراء فيها المقاومات والمكثفات والملفات والسماعة، تظهر من خلال قاعدة أكريليك شفافة؛ وملصق الرقم التسلسلي على اللوحة.",
+      meshes: [box([w - 0.1, 0.03, d - 0.1], [0, 0.2, 0], "#2f7a3e"), ...(hasBottom ? [photo(`${base}/tex-bottom.jpg`, [w - 0.1, d - 0.1], [0, 0.183, 0], [Math.PI / 2, 0, Math.PI])] : [])], explode: [0, 0, 0] },
+    { id: "base", en: "Clear acrylic base", ar: "القاعدة الأكريليك الشفافة", fnEn: "Transparent box with four rubber feet.", fnAr: "صندوق شفاف بأربع أرجل مطاطية.",
+      meshes: [box([w, 0.48, d], [0, 0.25, 0], "#dfe9ec", { glass: true })], explode: [0, -0.8, 0] },
+  ],
+});
+const kl93062 = klCommBoard("kl-93062", "KL-93062 AM transistor radio trainer", "جهاز تدريب راديو AM بالترانزستور KL-93062", "/devices/kl-93062", 3.0, 2.36, [
+  { id: "antenna", en: "Ferrite rod antenna", ar: "هوائي قضيب الفرّيت", fnEn: "Picks up AM broadcast signals.", fnAr: "يلتقط إشارات البث AM.",
+    meshes: [cyl(0.06, 0.9, [-0.75, 0.6, -0.95], "#1b1b1d", "x"), cyl(0.08, 0.25, [-0.75, 0.6, -0.95], "#b87333", "x", { metal: 0.6 })], explode: [0, 1.4, -0.4], parent: "panel" },
+  { id: "tuning", en: "Tuning dial (540–1600 kHz)", ar: "قرص التوليف (540–1600 كيلوهرتز)", fnEn: "Selects the station.", fnAr: "يختار المحطة.",
+    meshes: [cyl(0.25, 0.08, [-1.0, 0.57, 0.5], "#1b1b1d", "y")], explode: [-0.4, 1.4, 0.3], parent: "panel" },
+]);
+const kl93064 = klCommBoard("kl-93064", "KL-93064 FM stereo radio trainer", "جهاز تدريب راديو FM ستيريو KL-93064", "/devices/kl-93064", 3.0, 2.53, [
+  { id: "tuner", en: "FM tuner and frequency counter", ar: "موالف FM وعداد التردد", fnEn: "Shielded tuner module, LC7265 frequency counter and 7-segment frequency display.", fnAr: "وحدة موالف معزولة، وعداد التردد LC7265، وشاشة عرض التردد.",
+    meshes: [box([0.5, 0.15, 0.7], [-0.6, 0.6, -0.4], "#b9bcc0", { metal: 0.8 })], explode: [0, 1.4, -0.4], parent: "panel" },
+  { id: "amp", en: "BA5406 stereo amplifier with heat sinks", ar: "مكبر الصوت الستيريو BA5406 مع المشتتات", fnEn: "Drives the two built-in speakers.", fnAr: "يشغّل السماعتين المدمجتين.",
+    meshes: [box([0.35, 0.25, 0.25], [0.55, 0.65, 0.55], "#1b1b1d")], explode: [0.4, 1.4, 0.4], parent: "panel" },
+]);
+const kl93001: Archetype = {
+  key: "kl-93001", en: "KL-93001 oscillator and filter module", ar: "وحدة المذبذبات والمرشحات KL-93001", size: 2.2, basis: "photos",
+  parts: [
+    { id: "panel", en: "Experiment panel", ar: "لوحة التجارب", fnEn: "Colpitts and Hartley oscillators (chapter 1) and second-order LPF / HPF (chapter 2) with 2 mm sockets.", fnAr: "مذبذبا كولبتس وهارتلي (الفصل 1) ومرشحا التمرير المنخفض والعالي من الدرجة الثانية (الفصل 2) مع مقابس 2 مم.",
+      meshes: [box([2.0, 0.04, 2.5], [0, 0.42, 0], "#e6e7e3"), photo("/devices/kl-93001/tex-top.jpg", [2.0, 2.5], [0, 0.442, 0], [-Math.PI / 2, 0, 0])], explode: [0, 0.8, 0] },
+    { id: "case", en: "Plastic case", ar: "الهيكل البلاستيكي", fnEn: "Cream moulded case with the model and maker labels.", fnAr: "هيكل بلاستيكي كريمي مقولب عليه اسم الموديل والشركة.",
+      meshes: [box([2.1, 0.4, 2.6], [0, 0.2, 0], "#e4dcc6")], explode: [0, 0, 0] },
+  ],
+};
+
 export const archetypes: Record<string, Archetype> = Object.fromEntries(
-  [powerSupply, oscilloscope, benchInstrument, trainingBoard, kl93063, ps1502d, sso603, gordak952a, tgr1040, ex4210r, mz6, ps1502a, fibreTx, bee421c, ufs3Hwk, kl68007, ap04, nokiaTestBox, dt9205, kd2000, stereoWf10x, eds8806, st2132, fk9205x, zd99, sanyoStepper, dcMotorEncoder, wanfengKit, regavolt, jacIron, okWireWrap, phyweDigital, kehai950, agilent54642a, oneShot2008, kl68006, ci53001, cic500, fbAudio, fb295j, fb295h, fb295c, kandaPld, logicProbe, screwdriverSet, fb296f, fb295d, kl68013, bee422a, gptCharger, kl68002, kenwoodTk80, ci23001, kl_53010, kl_68004, kl_68009, kl_62001, merge_isdn2000af, load_cell, telephone, networkUnit, solderingStation, solderingGun, microscope, fan, airPurifier, motor, variac, lightbox, multimeter, kitCase].map((a) => [a.key, a]),
+  [powerSupply, oscilloscope, benchInstrument, trainingBoard, kl93063, ps1502d, sso603, gordak952a, tgr1040, ex4210r, mz6, ps1502a, fibreTx, bee421c, ufs3Hwk, kl68007, ap04, nokiaTestBox, dt9205, kd2000, stereoWf10x, eds8806, st2132, fk9205x, zd99, sanyoStepper, dcMotorEncoder, wanfengKit, regavolt, jacIron, okWireWrap, phyweDigital, kehai950, agilent54642a, oneShot2008, kl68006, ci53001, cic500, fbAudio, fb295j, fb295h, fb295c, kandaPld, logicProbe, screwdriverSet, fb296f, fb295d, kl68013, bee422a, gptCharger, kl68002, kenwoodTk80, ci23001, kl_53010, kl_68004, kl_68009, kl_62001, merge_isdn2000af, load_cell, kl93062, kl93064, kl93001, telephone, networkUnit, solderingStation, solderingGun, microscope, fan, airPurifier, motor, variac, lightbox, multimeter, kitCase].map((a) => [a.key, a]),
 );
 
 export function getArchetype(key: string): Archetype | undefined {

@@ -2247,6 +2247,259 @@
         "Maker and model: not visible in the photos",
         "Note: likely the weight sensor for the KL-620 µPA SENCONS trainer"
       ]
+    },
+    {
+      "status": "PUBLISHED",
+      "quantity": 1,
+      "marketPriceOMR": null,
+      "brand": "King Instrument Electronics (K&H)",
+      "category": "telecom",
+      "sourceKey": "manual:kl-93062",
+      "slug": "kl-93062-am-transistor-radio-trainer",
+      "archetype": "kl-93062",
+      "model": "KL-93062",
+      "nameEn": "KL-93062 AM Transistorized Radio Trainer",
+      "nameAr": "جهاز تدريب راديو AM بالترانزستور KL-93062",
+      "descEn": "A K&H communications trainer that is a complete working AM superheterodyne radio laid out on a printed circuit diagram: ferrite rod antenna, mixer & oscillator, first and second IF amplifiers with IF transformers, diode detector, volume control and a push-pull audio amplifier driving a built-in speaker. Test points TP1–TP8 let students follow the signal stage by stage. Clear acrylic base shows the PCB. Powered with +12 V.",
+      "descAr": "جهاز تدريب اتصالات من K&H، وهو راديو AM فوق تغايري كامل يعمل، مركّب على رسم الدائرة المطبوع: هوائي قضيب فرّيت، ومرحلة الخلط والمذبذب، ومكبرا التردد المتوسط الأول والثاني مع محولات IF، وكاشف بالثنائي، ومقبض الصوت، ومكبر صوت دفع-سحب يشغّل سماعة مدمجة. ونقاط القياس TP1–TP8 تسمح للطلاب بتتبع الإشارة مرحلة بمرحلة. القاعدة أكريليك شفافة تُظهر لوحة الدوائر. التغذية +12 فولت.",
+      "usesEn": [
+        "Superheterodyne receiver stages",
+        "IF alignment and signal tracing",
+        "Audio amplifier operation"
+      ],
+      "usesAr": [
+        "مراحل المستقبل فوق التغايري",
+        "ضبط التردد المتوسط وتتبع الإشارة",
+        "عمل مكبر الصوت"
+      ],
+      "benefitsEn": [
+        "A real working radio students can measure"
+      ],
+      "benefitsAr": [
+        "راديو حقيقي يعمل ويقيسه الطلاب"
+      ],
+      "images": [
+        {
+          "url": "/devices/kl-93062/top-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/kl-93062/bottom-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        }
+      ],
+      "specsAr": [
+        "الشركة: King Instrument Electronics Co., Ltd. (شعار KI)",
+        "الموديل: KL-93062 AM TRANSISTORIZEN RADIO",
+        "المراحل: ANTENNA، وMIXER & OSCILLATOR، وFIRST IF AMPLIFIER، وSECOND IF AMPLIFIER، وAUDIO AMPLIFIER، وSPEAKER",
+        "الترانزستورات: 2N3904 (Q1–Q4)، و2N3906 (Q5)، و3055 (Q6)، و2955 (Q7 — MOSPEC MJE2955T)",
+        "الثنائيات: 1N4148 (D1 وD2)",
+        "محولات IF: T1 وT2 وT3، والملفات L1 وL2",
+        "قرص التوليف: ELENCO AM RADIO من 540 إلى 1600 كيلوهرتز",
+        "مقبض الصوت VOLUME 50K",
+        "نقاط القياس: TP1 إلى TP8",
+        "السماعة: 8 أوم 0.5 واط",
+        "التغذية: +12V وGND، ومقبس DIN",
+        "الرقم التسلسلي: 023505 — Q.C OK — صناعة تايوان"
+      ],
+      "specsEn": [
+        "Maker: King Instrument Electronics Co., Ltd. (KI logo)",
+        "Model: KL-93062 AM TRANSISTORIZEN RADIO",
+        "Stages: ANTENNA, MIXER & OSCILLATOR, FIRST IF AMPLIFIER, SECOND IF AMPLIFIER, AUDIO AMPLIFIER, SPEAKER",
+        "Transistors: 2N3904 (Q1–Q4), 2N3906 (Q5), 3055 (Q6), 2955 (Q7 — MOSPEC MJE2955T)",
+        "Diodes: 1N4148 (D1, D2)",
+        "IF transformers T1, T2, T3; coils L1, L2",
+        "Tuning dial: ELENCO AM RADIO 540–1600 kHz",
+        "VOLUME 50K",
+        "Test points: TP1 to TP8",
+        "Speaker: 8 Ω 0.5 W",
+        "Power: +12V and GND, DIN socket",
+        "Serial number: 023505 — Q.C OK — made in Taiwan"
+      ]
+    },
+    {
+      "status": "PUBLISHED",
+      "quantity": 1,
+      "marketPriceOMR": null,
+      "brand": "King Instrument Electronics (K&H)",
+      "category": "telecom",
+      "sourceKey": "manual:kl-93064",
+      "slug": "kl-93064-fm-stereo-radio-trainer",
+      "archetype": "kl-93064",
+      "model": "KL-93064",
+      "nameEn": "KL-93064 FM Stereo Radio Trainer",
+      "nameAr": "جهاز تدريب راديو FM ستيريو KL-93064",
+      "descEn": "A K&H trainer that is a complete FM stereo receiver on a printed circuit diagram: shielded FM tuner, LC7265 frequency counter with LED frequency display, AN7224 FM IF amplifier and detector, LA3361 FM stereo multiplex decoder with stereo LED, signal-level meter driver, and a BA5406 stereo power amplifier driving two built-in speakers, with tuning, balance, volume and internal/external speaker controls. Test points TP1–TP19. Powered with +12 V and +5 V.",
+      "descAr": "جهاز تدريب من K&H، وهو مستقبل FM ستيريو كامل على رسم الدائرة المطبوع: موالف FM معزول، وعداد التردد LC7265 مع شاشة تردد، ومكبر وكاشف التردد المتوسط AN7224، وفك تعدد الإرسال الستيريو LA3361 مع لمبة ستيريو، ومشغّل مؤشر قوة الإشارة، ومكبر القدرة الستيريو BA5406 يشغّل سماعتين مدمجتين، مع مقابض التوليف والتوازن والصوت ومفتاح السماعة الداخلية/الخارجية. نقاط القياس TP1–TP19. التغذية +12 و+5 فولت.",
+      "usesEn": [
+        "FM reception and demodulation",
+        "Stereo multiplex decoding",
+        "Frequency counting and signal measurement"
+      ],
+      "usesAr": [
+        "استقبال FM وكشفه",
+        "فك تعدد الإرسال الستيريو",
+        "عدّ التردد وقياس الإشارة"
+      ],
+      "benefitsEn": [
+        "Complete stereo receiver with real ICs"
+      ],
+      "benefitsAr": [
+        "مستقبل ستيريو كامل بشرائح حقيقية"
+      ],
+      "images": [
+        {
+          "url": "/devices/kl-93064/top-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/kl-93064/bottom-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        }
+      ],
+      "specsAr": [
+        "الشركة: King Instrument Electronics Co., Ltd. (شعار KI)",
+        "الموديل: KL-93064 FM STEREO RADIO",
+        "الموالف: TUNER معزول مع مخارج OSC وIF وVCC وVT وAGC",
+        "عداد التردد: LB3500 / LC7265 مع شاشة FREQUENCY INDICATOR",
+        "التردد المتوسط: FM IF AMP ‏AN7224، وكاشف بلورة 10.7 ميغاهرتز",
+        "فك الستيريو: FM MPX ‏LA3361 مع لمبة",
+        "مشغّل العرض: DISPLAY DRIVER 3916 مع مؤشر قوة الإشارة",
+        "مكبر الصوت: BA5406 مع مشتتات حرارة، وسماعتان 8 أوم 0.5 واط",
+        "المقابض: TUNE، وBALANCE، وVOLUME، ومفتاح SPEAKER INT/EXT، ومخرجا L-OUT وR-OUT، وهوائي ANT (BNC)",
+        "نقاط القياس: TP1 إلى TP19",
+        "التغذية: +12V و+5V وGND، ومقبس DIN",
+        "الرقم التسلسلي: 023511 — Q.C OK — صناعة تايوان"
+      ],
+      "specsEn": [
+        "Maker: King Instrument Electronics Co., Ltd. (KI logo)",
+        "Model: KL-93064 FM STEREO RADIO",
+        "Tuner: shielded TUNER with OSC, IF, VCC, VT, AGC outputs",
+        "Frequency counter: LB3500 / LC7265 with FREQUENCY INDICATOR display",
+        "IF: FM IF AMP AN7224, 10.7 MHz crystal",
+        "Stereo decoder: FM MPX LA3361 with stereo LED",
+        "DISPLAY DRIVER 3916 with signal-level meter",
+        "Audio: BA5406 with heat sinks, two 8 Ω 0.5 W speakers",
+        "Controls: TUNE, BALANCE, VOLUME, SPEAKER INT/EXT switch, L-OUT and R-OUT, ANT (BNC)",
+        "Test points: TP1 to TP19",
+        "Power: +12V, +5V and GND, DIN socket",
+        "Serial number: 023511 — Q.C OK — made in Taiwan"
+      ]
+    },
+    {
+      "status": "PUBLISHED",
+      "quantity": 1,
+      "marketPriceOMR": null,
+      "brand": "King Instrument Electronics (K&H)",
+      "category": "electronics",
+      "sourceKey": "manual:kl-93001",
+      "slug": "kl-93001-oscillator-filter-module",
+      "archetype": "kl-93001",
+      "model": "KL-93001",
+      "nameEn": "KL-93001 Oscillator and Second-Order Filter Module",
+      "nameAr": "وحدة المذبذبات والمرشحات من الدرجة الثانية KL-93001",
+      "descEn": "A K&H experiment module with two chapters: Chapter 1 Oscillators — Colpitts (Fig. 1-3) and Hartley (Fig. 1-5) transistor oscillators with plug-in LC tank selection J1–J4; Chapter 2 Second-order filters — op-amp second-order low-pass (Fig. 2-3) and high-pass (Fig. 2-5) filters with selectable capacitors. Powered with ±12 V through a DIN socket.",
+      "descAr": "وحدة تجارب من K&H فيها فصلان: الفصل 1 المذبذبات — مذبذبا كولبتس (شكل 1-3) وهارتلي (شكل 1-5) بالترانزستور مع اختيار دائرة الرنين LC بالوصلات J1–J4؛ والفصل 2 المرشحات من الدرجة الثانية — مرشح تمرير منخفض (شكل 2-3) ومرشح تمرير عالٍ (شكل 2-5) بمكبرات العمليات مع اختيار المكثفات. التغذية ±12 فولت عبر مقبس DIN.",
+      "usesEn": [
+        "Colpitts and Hartley oscillators",
+        "Second-order active LPF and HPF",
+        "Frequency response measurements"
+      ],
+      "usesAr": [
+        "مذبذبا كولبتس وهارتلي",
+        "المرشحات الفعالة من الدرجة الثانية",
+        "قياس الاستجابة الترددية"
+      ],
+      "benefitsEn": [
+        "Figure numbers match the course book"
+      ],
+      "benefitsAr": [
+        "أرقام الأشكال تطابق كتاب المنهج"
+      ],
+      "images": [
+        {
+          "url": "/devices/kl-93001/top-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        }
+      ],
+      "specsAr": [
+        "الشركة: King Instrument Electronics Co., Ltd.",
+        "الموديل: KL-93001",
+        "الفصل 1 Oscillator: شكل 1-3 مذبذب كولبتس، وشكل 1-5 مذبذب هارتلي",
+        "الفصل 2 Second Order LPF and HPF: شكل 2-3 مرشح تمرير منخفض، وشكل 2-5 مرشح تمرير عالٍ",
+        "العناصر: ترانزستور Q1، ومكبرات عمليات U1:A وU1:B وU1:C، ووصلات J1–J4",
+        "المداخل والمخارج: I/P وO/P مع الأرضي",
+        "التغذية: +12V وGND و−12V، ومقبس DIN",
+        "ملاحظة: الرقم التسلسلي غير ظاهر في الصورة"
+      ],
+      "specsEn": [
+        "Maker: King Instrument Electronics Co., Ltd.",
+        "Model: KL-93001",
+        "Chapter 1 Oscillator: Fig. 1-3 Colpitts, Fig. 1-5 Hartley",
+        "Chapter 2 Second Order LPF and HPF: Fig. 2-3 LPF, Fig. 2-5 HPF",
+        "Parts: transistor Q1, op-amps U1:A, U1:B, U1:C, links J1–J4",
+        "I/P and O/P with ground",
+        "Power: +12V, GND, −12V, DIN socket",
+        "Note: serial number not visible in the photo"
+      ]
+    },
+    {
+      "status": "PUBLISHED",
+      "quantity": 1,
+      "marketPriceOMR": null,
+      "brand": "PX",
+      "category": "soldering",
+      "sourceKey": "manual:px-screwdrivers",
+      "slug": "px-mobile-phone-screwdriver-set",
+      "archetype": "kit-case",
+      "model": null,
+      "condition": "NEW",
+      "nameEn": "PX Mobile Phone Screwdriver Set (4 pcs, Torx)",
+      "nameAr": "طقم مفكات PX لصيانة الجوالات (4 قطع، توركس)",
+      "descEn": "A new, sealed set of four precision screwdrivers for opening mobile phones (Motorola, Ericsson, Nokia shown on the card), with blue soft-grip handles and Cr-V steel shafts; one handle is marked PX T7 × 50 mm Cr-V. From the PX 'Lianxing shouti peijian xilie' (mobile accessories) series.",
+      "descAr": "طقم جديد ومغلف من أربعة مفكات دقيقة لفتح الجوالات (مذكور على الكرت موتورولا وإريكسون ونوكيا)، بمقابض زرقاء لينة وأعمدة من فولاذ الكروم فاناديوم؛ وعلى أحد المقابض PX T7 × 50 mm Cr-V. من سلسلة PX لملحقات الجوالات.",
+      "usesEn": [
+        "Opening mobile phone housings"
+      ],
+      "usesAr": [
+        "فتح أغطية الجوالات"
+      ],
+      "benefitsEn": [
+        "Torx sizes used in phones"
+      ],
+      "benefitsAr": [
+        "مقاسات توركس المستخدمة في الجوالات"
+      ],
+      "images": [
+        {
+          "url": "/devices/px-screwdrivers/pack-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        }
+      ],
+      "specsAr": [
+        "العلامة: PX — 手提配件系列 (Lianxing shouti peijian xilie)",
+        "العدد: 4 مفكات",
+        "المقاس الظاهر: T7 × 50 مم Cr-V (توركس)",
+        "المقابض: زرقاء لينة",
+        "للجوالات: Motorola وEricsson وNokia (حسب الكرت)",
+        "الحالة: جديد ومغلف",
+        "ملاحظة: يختلف عن طقم المفكات السبعة في الصندوق الخشبي"
+      ],
+      "specsEn": [
+        "Brand: PX — 手提配件系列 (Lianxing shouti peijian xilie)",
+        "Count: 4 screwdrivers",
+        "Visible size: T7 × 50 mm Cr-V (Torx)",
+        "Handles: blue soft grip",
+        "For phones: Motorola, Ericsson, Nokia (per card)",
+        "Condition: new, sealed",
+        "Note: different from the 7-piece set in the wooden box"
+      ]
     }
   ]
 }
