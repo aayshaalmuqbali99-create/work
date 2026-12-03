@@ -2309,6 +2309,71 @@
         "Maker on box: 广州市文丰通讯五金厂, supervised by 广州市新讯公司 (Guangzhou, China)",
         "Five features on box: simple design; board held flat or on its side, both sides testable; double magnetic holders; double metal sheets stop the bench heating; grounding prevents static damage to BGA and IC chips"
       ]
+    },
+    {
+      "id": "2026-12-03-item-51-kehai-950",
+      "sourceKey": "inventory-v1:51",
+      "archetype": "kehai-950",
+      "brand": "KeHai",
+      "model": "950",
+      "nameEn": "KeHai 950 SMD Rework (Soldering) Station, ESD-Safe",
+      "nameAr": "محطة لحام KeHai 950 مضادة للكهرباء الساكنة (ESD)",
+      "descEn": "A temperature-controlled soldering station for SMD rework, marked ESD SAFE. The knob sets the tip temperature from 200 to 480 °C (392–896 °F), with a heater lamp, a 5-pin iron socket and a CAL trim hole on the front. Input AC 210–230 V, 3 A, 3 A fuse; made in China. The soldering iron handpiece is not in the photos.",
+      "descAr": "محطة لحام بتحكم في الحرارة لأعمال القطع السطحية (SMD)، مكتوب عليها ESD SAFE. يضبط المقبض حرارة الرأس من 200 إلى 480 °م (392–896 °ف)، وفي الواجهة لمبة السخان ومقبس الكاوية بخمسة أطراف وفتحة المعايرة CAL. الدخل 210–230 فولت متردد، 3 أمبير، مصهر 3 أمبير؛ صناعة الصين. الكاوية نفسها لا تظهر في الصور.",
+      "images": [
+        {
+          "url": "/devices/kehai-950/front-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/kehai-950/top-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/kehai-950/side-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/kehai-950/back-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        }
+      ],
+      "specsAr": [
+        "الشركة: KeHai",
+        "الموديل: 950 — SMD REWORK STATION",
+        "الحرارة: 200–480 °م (392–896 °ف)",
+        "الحماية: ESD SAFE (مضادة للكهرباء الساكنة)",
+        "الواجهة: لمبة السخان، ومقبس كاوية 5 أطراف، وفتحة معايرة CAL",
+        "التيار: 3 أمبير",
+        "الجهد: 210–230 فولت متردد",
+        "أقصى قدرة مكتوبة على الملصق: 550–580 واط",
+        "المصهر: 3 أمبير",
+        "مفتاح التشغيل: على الجانب",
+        "بلد الصنع: الصين",
+        "علامة CE",
+        "ملاحظة: الكاوية غير ظاهرة في الصور",
+        "ملاحظة: البند 51 في الإكسل (الكمية 1، السعر التقديري 45 ر.ع)"
+      ],
+      "specsEn": [
+        "Brand: KeHai",
+        "Model: 950 — SMD REWORK STATION",
+        "Temperature: 200–480 °C (392–896 °F)",
+        "Protection: ESD SAFE",
+        "Front: heater lamp, 5-pin iron socket, CAL trim",
+        "Input current: 3 A",
+        "Input voltage: AC 210–230 V",
+        "Max power on label: 550–580 W",
+        "Fuse: 3 A",
+        "Power switch: on the side",
+        "Made in: China",
+        "CE marked",
+        "Note: the iron handpiece is not in the photos",
+        "Note: workbook item 51 (quantity 1, indicative 45 OMR)"
+      ]
     }
   ]
 }

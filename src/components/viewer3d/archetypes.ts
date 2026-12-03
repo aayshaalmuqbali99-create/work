@@ -2658,8 +2658,156 @@ const jacIron: Archetype = {
   ],
 };
 
+/**
+ * O.K. Industries OK-11-240 electric wire-wrapping tool — built from photos of the actual tool in its tray.
+ */
+const okWireWrap: Archetype = {
+  key: "ok-wirewrap", en: "O.K. OK-11-240 electric wire-wrapping tool", ar: "أداة اللف الكهربائية للأسلاك O.K. OK-11-240", size: 2.0, basis: "photos",
+  parts: [
+    {
+      id: "tray", en: "Storage tray", ar: "صينية الحفظ",
+      fnEn: "Moulded cream tray that holds the tool and its cable.",
+      fnAr: "صينية كريمية مقولبة تحفظ الأداة وكيبلها.",
+      meshes: [box([3.0, 0.12, 2.4], [0, 0.06, 0], "#ece5cf"), box([2.8, 0.02, 2.2], [0, 0.13, 0], "#e2d9bd")],
+      explode: [0, -0.6, 0],
+    },
+    {
+      id: "tool", en: "Wire-wrapping gun with cable", ar: "مسدس لف الأسلاك مع الكيبل",
+      fnEn: "Blue pistol-grip motor housing with the wrapping bit at the front and trigger underneath; rated 240 V AC/DC, 50/60 Hz, 40 mA. The bit winds wire tightly around a square post for a solderless connection.",
+      fnAr: "هيكل المحرك الأزرق بمقبض المسدس، ورأس اللف في المقدمة والزناد تحته؛ 240 فولت متردد/مستمر، 50/60 هرتز، 40 ملي أمبير. يلف الرأس السلك بإحكام حول عمود مربع لتوصيل بدون لحام.",
+      meshes: [photo("/devices/ok-wirewrap/tex-tool.png", [2.7, 2.1], [0, 0.16, 0], [-Math.PI / 2, 0, 0])],
+      explode: [0, 1.1, 0],
+    },
+  ],
+};
+
+/**
+ * PHYWE 11225.93 Digitaltrainer nach FEoLL — built from photos of the actual trainer.
+ */
+const phyweDigital: Archetype = {
+  key: "phywe-digitaltrainer", en: "PHYWE digital logic trainer 11225.93", ar: "جهاز تدريب المنطق الرقمي PHYWE 11225.93", size: 2.6, basis: "photos",
+  parts: [
+    {
+      id: "case", en: "Case with power switch", ar: "الهيكل ومفتاح التشغيل",
+      fnEn: "Light-grey plastic case; the power switch and the 220 V / 50 Hz / 14 VA rating are on the side.",
+      fnAr: "هيكل بلاستيكي رمادي فاتح؛ ومفتاح التشغيل وبيانات 220 فولت / 50 هرتز / 14 VA على الجانب.",
+      meshes: [box([3.2, 0.5, 2.2], [0, 0.25, 0], "#d6d4cc")],
+      explode: [0, -0.7, 0],
+    },
+    {
+      id: "panel", en: "Logic panel", ar: "لوحة المنطق",
+      fnEn: "Printed gate symbols with 4 mm sockets: NAND, NOR, NOT, Schmitt-trigger NAND, four JK flip-flops, a 4-bit register and two full adders (VA).",
+      fnAr: "رموز البوابات المطبوعة مع مقابس 4 مم: NAND وNOR وNOT وNAND بمقدح شميت، وأربعة قلابات JK، وسجل 4 بت، وجامعان كاملان (VA).",
+      meshes: [box([3.0, 0.03, 1.96], [0, 0.51, 0], "#5d6066"), photo("/devices/phywe-digitaltrainer/tex-panel.jpg", [3.0, 1.96], [0, 0.527, 0], [-Math.PI / 2, 0, 0])],
+      explode: [0, 0.8, 0],
+    },
+    {
+      id: "leds", en: "Display LEDs (Anzeige 0–7)", ar: "لمبات العرض (Anzeige 0–7)",
+      fnEn: "Eight LEDs that show logic states.",
+      fnAr: "ثماني لمبات تبيّن الحالات المنطقية.",
+      meshes: Array.from({ length: 8 }, (_, k) => cyl(0.035, 0.08, [-0.6 + k * 0.17, 0.57, -0.78], "#e8603a", "y", { emissive: "#7a2a00" })),
+      explode: [0, 1.4, -0.3], parent: "panel",
+    },
+    {
+      id: "inputs", en: "Input keys (Eingabe 0–5) and single-step key", ar: "أزرار الإدخال (Eingabe 0–5) وزر الخطوة المفردة",
+      fnEn: "Six latching input keys with LEDs, plus a single-step clock key (Einzeltakt).",
+      fnAr: "ستة أزرار إدخال مع لمبات، وزر نبضة ساعة مفردة (Einzeltakt).",
+      meshes: Array.from({ length: 7 }, (_, k) => box([0.16, 0.08, 0.16], [-0.62 + k * 0.19 + (k === 6 ? 0.08 : 0), 0.57, 0.78], "#8c8f95")),
+      explode: [0, 1.2, 0.5], parent: "panel",
+    },
+    {
+      id: "clock", en: "Clock generator knob (Taktgenerator)", ar: "مقبض مولد الساعة (Taktgenerator)",
+      fnEn: "Sets the frequency of the built-in clock.",
+      fnAr: "يضبط تردد الساعة المدمجة.",
+      meshes: [cyl(0.08, 0.12, [0.88, 0.59, 0.78], "#ececec")],
+      explode: [0.4, 1.3, 0.5], parent: "panel",
+    },
+  ],
+};
+
+/**
+ * KeHai 950 SMD rework (soldering) station — built from photos of the actual unit.
+ */
+const kehai950: Archetype = {
+  key: "kehai-950", en: "KeHai 950 SMD rework station", ar: "محطة لحام KeHai 950", size: 2.2, basis: "photos",
+  parts: [
+    {
+      id: "front", en: "Front panel", ar: "اللوحة الأمامية",
+      fnEn: "Temperature knob (200–480 °C / 392–896 °F), heater lamp, 5-pin iron socket and CAL adjustment.",
+      fnAr: "مقبض الحرارة (200–480 °م / 392–896 °ف)، ولمبة السخان، ومقبس الكاوية بخمسة أطراف، وفتحة المعايرة CAL.",
+      meshes: [box([1.5, 1.0, 0.04], [0, 0.5, 1.0], "#1f2023"), photo("/devices/kehai-950/tex-front.jpg", [1.5, 1.0], [0, 0.5, 1.022], [0, 0, 0])],
+      explode: [0, 0, 0.9],
+    },
+    {
+      id: "knob", en: "Temperature knob", ar: "مقبض الحرارة",
+      fnEn: "Sets the tip temperature.",
+      fnAr: "يضبط حرارة رأس الكاوية.",
+      meshes: [cyl(0.13, 0.25, [0.06, 0.4, 1.15], "#151618", "z")],
+      explode: [0, 0, 1.6], parent: "front",
+    },
+    {
+      id: "case", en: "Case with transformer", ar: "الهيكل والمحوّل",
+      fnEn: "Black case with cooling fins; inside is the transformer and controller (not photographed).",
+      fnAr: "هيكل أسود بزعانف تبريد؛ وفي الداخل المحوّل ووحدة التحكم (لم يُصوَّرا).",
+      meshes: [box([1.5, 0.95, 2.0], [0, 0.48, 0], "#2a2b2f")],
+      explode: [0, 0, 0],
+    },
+    {
+      id: "back", en: "Rear label and power switch", ar: "الملصق الخلفي ومفتاح التشغيل",
+      fnEn: "Input 3 A, AC 210–230 V, made in China, fuse 3 A; the power switch is on the side.",
+      fnAr: "دخل 3 أمبير، 210–230 فولت متردد، صناعة الصين، مصهر 3 أمبير؛ ومفتاح التشغيل على الجانب.",
+      meshes: [photo("/devices/kehai-950/tex-label.jpg", [0.9, 0.36], [0.25, 0.3, -1.003], [0, Math.PI, 0]), box([0.2, 0.12, 0.04], [0.76, 0.2, 0.2], C.black, { rot: [0, Math.PI / 2, 0] })],
+      explode: [0, 0, -0.9],
+    },
+  ],
+};
+
+/**
+ * Agilent 54642A MegaZoom oscilloscope — built from photos of the actual unit.
+ */
+const agilent54642a: Archetype = {
+  key: "agilent-54642a", en: "Agilent 54642A oscilloscope", ar: "راسم الإشارة Agilent 54642A", size: 2.8, basis: "photos",
+  parts: [
+    {
+      id: "front", en: "Front panel", ar: "اللوحة الأمامية",
+      fnEn: "Screen, Horizontal / Measure / Waveform / File / Trigger / Run controls, two analogue inputs, external trigger and floppy drive.",
+      fnAr: "الشاشة، وأزرار Horizontal وMeasure وWaveform وFile وTrigger وRun، ومدخلان تناظريان، ومدخل القدح الخارجي، ومحرك الأقراص المرنة.",
+      meshes: [box([3.0, 1.6, 0.06], [0, 0.8, 0.95], "#ebe7dc"), photo("/devices/agilent-54642a/tex-front.jpg", [3.0, 1.57], [0, 0.8, 0.982], [0, 0, 0])],
+      explode: [0, 0, 1.0],
+    },
+    {
+      id: "screen", en: "Display", ar: "الشاشة",
+      fnEn: "Monochrome screen showing the waveforms.",
+      fnAr: "شاشة أحادية اللون تعرض أشكال الموجات.",
+      meshes: [box([1.25, 0.82, 0.03], [-0.7, 0.98, 1.0], "#9aa79a", { glass: true })],
+      explode: [-0.3, 0.3, 1.6], parent: "front",
+    },
+    {
+      id: "inputs", en: "Channel 1 / 2 and Ext Trigger BNC inputs", ar: "مداخل BNC للقناتين 1 و2 والقدح الخارجي",
+      fnEn: "1 MΩ ≈ 13 pF, 300 V RMS CAT I; 50 Ω ≤ 5 V RMS.",
+      fnAr: "1 ميغا أوم ≈ 13 بيكو فاراد، 300 فولت RMS فئة I؛ 50 أوم ≤ 5 فولت RMS.",
+      meshes: [0.25, 0.72, 1.3].map((x) => cyl(0.07, 0.15, [x, 0.33, 1.05], C.metal, "z", { metal: 0.85 })),
+      explode: [0.4, -0.3, 1.6], parent: "front",
+    },
+    {
+      id: "case", en: "Case", ar: "الهيكل",
+      fnEn: "Grey plastic case with ventilation slots and feet.",
+      fnAr: "هيكل بلاستيكي رمادي مع فتحات تهوية وأقدام.",
+      meshes: [box([2.9, 1.55, 1.8], [0, 0.78, 0], "#d9d9d4")],
+      explode: [0, 0, 0],
+    },
+    {
+      id: "handle", en: "Carrying handle / stand", ar: "مقبض الحمل / الحامل",
+      fnEn: "Ribbed grey handle that also tilts the scope up on the bench.",
+      fnAr: "مقبض رمادي مضلع يُستخدم للحمل ولرفع الجهاز على الطاولة.",
+      meshes: [box([3.2, 0.12, 0.14], [0, 0.55, 1.3], "#8e9096"), box([0.12, 0.12, 0.5], [-1.55, 0.55, 1.05], "#8e9096"), box([0.12, 0.12, 0.5], [1.55, 0.55, 1.05], "#8e9096")],
+      explode: [0, -0.5, 0.6],
+    },
+  ],
+};
+
 export const archetypes: Record<string, Archetype> = Object.fromEntries(
-  [powerSupply, oscilloscope, benchInstrument, trainingBoard, kl93063, ps1502d, sso603, gordak952a, tgr1040, ex4210r, mz6, ps1502a, fibreTx, bee421c, ufs3Hwk, kl68007, ap04, nokiaTestBox, dt9205, kd2000, stereoWf10x, eds8806, st2132, fk9205x, zd99, sanyoStepper, dcMotorEncoder, wanfengKit, regavolt, jacIron, telephone, networkUnit, solderingStation, solderingGun, microscope, fan, airPurifier, motor, variac, lightbox, multimeter, kitCase].map((a) => [a.key, a]),
+  [powerSupply, oscilloscope, benchInstrument, trainingBoard, kl93063, ps1502d, sso603, gordak952a, tgr1040, ex4210r, mz6, ps1502a, fibreTx, bee421c, ufs3Hwk, kl68007, ap04, nokiaTestBox, dt9205, kd2000, stereoWf10x, eds8806, st2132, fk9205x, zd99, sanyoStepper, dcMotorEncoder, wanfengKit, regavolt, jacIron, okWireWrap, phyweDigital, kehai950, agilent54642a, telephone, networkUnit, solderingStation, solderingGun, microscope, fan, airPurifier, motor, variac, lightbox, multimeter, kitCase].map((a) => [a.key, a]),
 );
 
 export function getArchetype(key: string): Archetype | undefined {

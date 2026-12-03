@@ -704,6 +704,249 @@
         "Tip shapes listed: A, B, BC, C, D, SB, SC",
         "Condition: new in pack"
       ]
+    },
+    {
+      "sourceKey": "manual:ok-wirewrap",
+      "slug": "ok-industries-ok-11-240-wire-wrapping-tool",
+      "status": "PUBLISHED",
+      "category": "electronics",
+      "archetype": "ok-wirewrap",
+      "brand": "O.K. Industries, Inc.",
+      "model": "OK-11-240",
+      "nameEn": "O.K. Industries OK-11-240 Electric Wire-Wrapping Tool",
+      "nameAr": "أداة اللف الكهربائية للأسلاك O.K. Industries OK-11-240",
+      "descEn": "An electric wire-wrapping tool made in the USA by O.K. Industries. It winds a wire tightly around a square post to make a reliable connection without soldering — used to build and modify prototype circuits. Supplied in its moulded storage tray.",
+      "descAr": "أداة كهربائية للف الأسلاك صناعة أمريكا من O.K. Industries. تلف السلك بإحكام حول عمود مربع لتعمل توصيلاً موثوقاً بدون لحام — وتُستخدم لبناء وتعديل الدوائر التجريبية. تأتي في صينية الحفظ الخاصة بها.",
+      "usesEn": [
+        "Building prototype circuits by wire-wrapping",
+        "Modifying backplanes and connector panels",
+        "Teaching solderless connection techniques"
+      ],
+      "usesAr": [
+        "بناء الدوائر التجريبية بلف الأسلاك",
+        "تعديل اللوحات الخلفية ولوحات الموصلات",
+        "تعليم طرق التوصيل بدون لحام"
+      ],
+      "benefitsEn": [
+        "Fast, reliable connections without heat",
+        "Easy to undo and change"
+      ],
+      "benefitsAr": [
+        "توصيلات سريعة وموثوقة بدون حرارة",
+        "سهلة الفك والتعديل"
+      ],
+      "quantity": 1,
+      "marketPriceOMR": null,
+      "images": [
+        {
+          "url": "/devices/ok-wirewrap/tray-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/ok-wirewrap/gun-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/ok-wirewrap/label-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        }
+      ],
+      "specsAr": [
+        "الشركة: O.K. INDUSTRIES, INC. — BRONX, N.Y. 10475 USA",
+        "الموديل: OK-11-240",
+        "النوع: أداة لف أسلاك كهربائية (Wire-Wrapping Tool)",
+        "الدخل: 240 فولت متردد/مستمر، 50/60 هرتز، 40 ملي أمبير",
+        "الرقم التسلسلي: 1031 (مكتوب بخط باهت على اللوحة)",
+        "التشغيل: زناد بمقبض مسدس",
+        "الكيبل: كيبل كهرباء بقابس ذي سنّين",
+        "الملحقات: صينية حفظ مقولبة",
+        "بلد الصنع: الولايات المتحدة"
+      ],
+      "specsEn": [
+        "Maker: O.K. INDUSTRIES, INC. — BRONX, N.Y. 10475 USA",
+        "Model: OK-11-240",
+        "Type: electric wire-wrapping tool",
+        "Input: 240 V AC/DC, 50/60 Hz, 40 mA",
+        "Serial number: 1031 (faint on the plate)",
+        "Operation: pistol-grip trigger",
+        "Cable: mains cable with two-pin plug",
+        "Accessories: moulded storage tray",
+        "Made in: USA"
+      ]
+    },
+    {
+      "sourceKey": "manual:phywe-digitaltrainer",
+      "slug": "phywe-digitaltrainer-11225-93",
+      "status": "PUBLISHED",
+      "category": "electronics",
+      "archetype": "phywe-digitaltrainer",
+      "brand": "PHYWE",
+      "model": "11225.93",
+      "nameEn": "PHYWE Digital Logic Trainer 11225.93 (Digitaltrainer nach FEoLL)",
+      "nameAr": "جهاز تدريب المنطق الرقمي PHYWE 11225.93",
+      "descEn": "A German digital logic trainer (\"Digitaltrainer nach FEoLL\"). The panel carries printed logic symbols with 4 mm sockets for NAND, NOR, NOT and Schmitt-trigger NAND gates, four JK flip-flops, a 4-bit register with LEDs, two full adders (VA), eight display LEDs (Anzeige 0–7), six input keys (Eingabe 0–5), a single-step clock key (Einzeltakt) and an adjustable clock generator (Taktgenerator). Mains powered 220 V / 50 Hz / 14 VA.",
+      "descAr": "جهاز تدريب ألماني على المنطق الرقمي («Digitaltrainer nach FEoLL»). على اللوحة رموز منطقية مطبوعة مع مقابس 4 مم لبوابات NAND وNOR وNOT وNAND بمقدح شميت، وأربعة قلابات JK، وسجل 4 بت مع لمبات، وجامعين كاملين (VA)، وثماني لمبات عرض (Anzeige 0–7)، وستة أزرار إدخال (Eingabe 0–5)، وزر نبضة مفردة (Einzeltakt)، ومولد ساعة قابل للضبط (Taktgenerator). يعمل على 220 فولت / 50 هرتز / 14 VA.",
+      "usesEn": [
+        "Building and testing logic gate circuits",
+        "Flip-flops, counters and registers",
+        "Binary addition with full adders",
+        "Clocked sequential circuits"
+      ],
+      "usesAr": [
+        "بناء دوائر البوابات المنطقية واختبارها",
+        "القلابات والعدادات والسجلات",
+        "الجمع الثنائي بالجامعات الكاملة",
+        "الدوائر التتابعية بالساعة"
+      ],
+      "benefitsEn": [
+        "Standard logic symbols printed on the panel",
+        "No breadboard needed — patch with leads",
+        "Built-in inputs, LEDs and clock"
+      ],
+      "benefitsAr": [
+        "رموز منطقية قياسية مطبوعة على اللوحة",
+        "لا يحتاج لوحة تجارب — التوصيل بالأسلاك",
+        "مداخل ولمبات وساعة مدمجة"
+      ],
+      "quantity": 1,
+      "marketPriceOMR": null,
+      "images": [
+        {
+          "url": "/devices/phywe-digitaltrainer/front-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/phywe-digitaltrainer/top-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/phywe-digitaltrainer/side-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        }
+      ],
+      "specsAr": [
+        "الشركة: PHYWE (ألمانيا)",
+        "رقم الصنف: 11225.93",
+        "الاسم على اللوحة: Digitaltrainer nach FEoLL",
+        "البوابات: NAND (&) وNOR (≥1) وNOT (1) وNAND بمقدح شميت",
+        "القلابات: 4 قلابات JK (S، 1J، C1، 1K، R) مع لمبات",
+        "السجل: سجل 4 بت (1,2D) مع لمبات h–k",
+        "الجامعات: جامعان كاملان (VA)",
+        "العرض: 8 لمبات (Anzeige 0–7)",
+        "الإدخال: 6 أزرار (Eingabe 0–5)، وزر نبضة مفردة (Einzeltakt)",
+        "الساعة: مولد ساعة بمقبض (Taktgenerator)",
+        "التوصيل: مقابس 4 مم",
+        "التغذية: 220 فولت / 50 هرتز / 14 VA، بعزل مزدوج",
+        "مفتاح التشغيل: على الجانب"
+      ],
+      "specsEn": [
+        "Maker: PHYWE (Germany)",
+        "Article No.: 11225.93",
+        "Panel title: Digitaltrainer nach FEoLL",
+        "Gates: NAND (&), NOR (≥1), NOT (1), Schmitt-trigger NAND",
+        "Flip-flops: 4 JK flip-flops (S, 1J, C1, 1K, R) with LEDs",
+        "Register: 4-bit register (1,2D) with LEDs h–k",
+        "Adders: two full adders (VA)",
+        "Display: 8 LEDs (Anzeige 0–7)",
+        "Input: 6 keys (Eingabe 0–5) and single-step key (Einzeltakt)",
+        "Clock: clock generator with knob (Taktgenerator)",
+        "Connections: 4 mm sockets",
+        "Power: 220 V / 50 Hz / 14 VA, double insulated",
+        "Power switch: on the side"
+      ]
+    },
+    {
+      "sourceKey": "manual:agilent-54642a",
+      "slug": "agilent-54642a-megazoom-oscilloscope",
+      "status": "PUBLISHED",
+      "category": "electronics",
+      "archetype": "agilent-54642a",
+      "brand": "Agilent Technologies",
+      "model": "54642A",
+      "nameEn": "Agilent 54642A MegaZoom Oscilloscope 500 MHz 2 GSa/s",
+      "nameAr": "راسم الإشارة Agilent 54642A MegaZoom بتردد 500 ميغاهرتز",
+      "descEn": "A two-channel digital storage oscilloscope from Agilent with MegaZoom deep memory, 500 MHz bandwidth and 2 GSa/s sampling. It has Horizontal, Measure (cursors, quick measurements), Waveform, File (save/recall, quick print), Trigger (edge, pulse width, pattern) and Run Control sections, two analogue BNC inputs, an external trigger input and a floppy disk drive. A ribbed handle doubles as a stand. The bezel has a small crack at one corner.",
+      "descAr": "راسم إشارة رقمي بقناتين من Agilent بذاكرة عميقة MegaZoom، وعرض نطاق 500 ميغاهرتز، ومعدل أخذ عينات 2 جيجا عينة/ثانية. فيه أقسام Horizontal وMeasure (المؤشرات والقياسات السريعة) وWaveform وFile (الحفظ والاسترجاع والطباعة السريعة) وTrigger (الحافة وعرض النبضة والنمط) وRun Control، ومدخلا BNC تناظريان، ومدخل قدح خارجي، ومحرك أقراص مرنة. ومقبض مضلع يُستخدم حاملاً أيضاً. في الإطار شق صغير عند إحدى الزوايا.",
+      "usesEn": [
+        "Viewing and measuring fast signals",
+        "Capturing single events and glitches",
+        "Teaching signal analysis and triggering"
+      ],
+      "usesAr": [
+        "عرض الإشارات السريعة وقياسها",
+        "التقاط الأحداث المفردة والنبضات العابرة",
+        "تعليم تحليل الإشارات والقدح"
+      ],
+      "benefitsEn": [
+        "High bandwidth for advanced labs",
+        "Deep memory keeps detail when zooming",
+        "Auto-scale makes it easy for students"
+      ],
+      "benefitsAr": [
+        "عرض نطاق عالٍ للمختبرات المتقدمة",
+        "الذاكرة العميقة تحفظ التفاصيل عند التكبير",
+        "Auto-Scale يسهّل الاستخدام على الطلاب"
+      ],
+      "quantity": 1,
+      "marketPriceOMR": null,
+      "images": [
+        {
+          "url": "/devices/agilent-54642a/front-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/agilent-54642a/top-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/agilent-54642a/side-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/agilent-54642a/side2-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        }
+      ],
+      "specsAr": [
+        "الشركة: Agilent Technologies",
+        "الموديل: 54642A OSCILLOSCOPE — MegaZoom",
+        "عرض النطاق: 500 ميغاهرتز",
+        "معدل العينات: 2 جيجا عينة/ثانية (2 GSa/s)",
+        "القنوات: 2 تناظرية (1 = X، 2 = Y)",
+        "ممانعة الدخل: 1 ميغا أوم ≈ 13 بيكو فاراد، 300 فولت RMS فئة I؛ أو 50 أوم ≤ 5 فولت RMS",
+        "القدح الخارجي: مدخل BNC (Ext Trigger)",
+        "القاعدة الزمنية: من 50 ثانية إلى 1 نانوثانية",
+        "الأقسام: Horizontal وMeasure وWaveform وFile وTrigger وRun Control وAnalog",
+        "التخزين: محرك أقراص مرنة",
+        "مخرج: Probe Comp",
+        "المقبض: مضلع ويُستخدم حاملاً",
+        "الحالة الظاهرة: شق صغير في زاوية الإطار"
+      ],
+      "specsEn": [
+        "Maker: Agilent Technologies",
+        "Model: 54642A OSCILLOSCOPE — MegaZoom",
+        "Bandwidth: 500 MHz",
+        "Sample rate: 2 GSa/s",
+        "Channels: 2 analogue (1 = X, 2 = Y)",
+        "Input: 1 MΩ ≈ 13 pF, 300 V RMS CAT I; or 50 Ω ≤ 5 V RMS",
+        "External trigger: BNC input (Ext Trigger)",
+        "Timebase: 50 s to 1 ns",
+        "Sections: Horizontal, Measure, Waveform, File, Trigger, Run Control, Analog",
+        "Storage: floppy disk drive",
+        "Output: Probe Comp",
+        "Handle: ribbed, doubles as a stand",
+        "Visible condition: small crack at one bezel corner"
+      ]
     }
   ]
 }
