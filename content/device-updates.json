@@ -1840,6 +1840,90 @@
         "Licence mark on front: MC 03000159",
         "Note: this is workbook item 73 'Analogue Multimeters' (quantity 2, indicative price 25 OMR) — the workbook photo shows the same FUKE FK9205X box; the meter is digital, not analogue"
       ]
+    },
+    {
+      "id": "2026-12-03-merge-item-46-into-78",
+      "sourceKey": "inventory-v1:78",
+      "mergeFrom": "inventory-v1:46"
+    },
+    {
+      "id": "2026-12-03-item-78-is-stereo-wf10x",
+      "sourceKey": "inventory-v1:78",
+      "mergeFrom": "manual:stereo-wf10x",
+      "keepQuantity": true,
+      "slug": "binocular-stereo-microscope-wf10x",
+      "status": "PUBLISHED",
+      "category": "microscopy",
+      "archetype": "stereo-wf10x",
+      "nameEn": "Binocular Stereo Microscope with WF10X Eyepieces",
+      "nameAr": "مجهر ستيريو بعينيتين مع عدسات WF10X",
+      "descEn": "A binocular stereo (dissecting) microscope on a pillar stand. Two separate optical paths give a three-dimensional view of the sample, which makes it well suited to inspecting circuit boards, solder joints, small components and specimens. It has a pair of WF10X wide-field eyepieces (one with dioptre adjustment), a rack focus with two knobs, a height-lock knob on the chrome pillar and stage clips on a heavy metal base. The unit is new, still in its foam packing with the eyepieces wrapped.",
+      "descAr": "مجهر ستيريو (تشريحي) بعينيتين على حامل بعمود. المساران البصريان المنفصلان يعطيان صورة مجسّمة ثلاثية الأبعاد للعيّنة، فيناسب فحص لوحات الدوائر ونقاط اللحام والقطع الصغيرة والعيّنات. فيه عدستان عينيتان WF10X واسعتا المجال (واحدة بضبط الديوبتر)، وضبط بؤري بمقبضين، ومقبض لتثبيت الارتفاع على العمود الكروم، ومشابك للعيّنة على قاعدة معدنية ثقيلة. الجهاز جديد وما زال في تغليفه الفلّيني والعدسات مغلفة.",
+      "usesEn": [
+        "Inspecting circuit boards and solder joints",
+        "Assisting fine soldering and repair of small components",
+        "Examining small specimens in 3D",
+        "Quality inspection practice"
+      ],
+      "usesAr": [
+        "فحص لوحات الدوائر ونقاط اللحام",
+        "المساعدة في اللحام الدقيق وصيانة القطع الصغيرة",
+        "فحص العيّنات الصغيرة بشكل مجسّم",
+        "التدريب على الفحص والجودة"
+      ],
+      "benefitsEn": [
+        "3D view makes depth and solder quality easy to judge",
+        "Simple and robust for students",
+        "Works well alongside soldering stations"
+      ],
+      "benefitsAr": [
+        "الصورة المجسّمة توضح العمق وجودة اللحام",
+        "بسيط ومتين للطلاب",
+        "يتكامل مع محطات اللحام"
+      ],
+      "images": [
+        {
+          "url": "/devices/stereo-wf10x/side-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/stereo-wf10x/back-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/stereo-wf10x/top-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        }
+      ],
+      "specsAr": [
+        "النوع: مجهر ستيريو بعينيتين (Binocular Stereo Microscope)",
+        "العدسات العينية: زوج WF10X (واسعة المجال، تكبير 10×) — مكتوب على العدستين",
+        "ضبط الديوبتر: في العدسة اليسرى",
+        "الضبط البؤري: مقبضان على جانبي وحدة الضبط",
+        "الحامل: عمود كروم مع مقبض نجمي لتثبيت الارتفاع",
+        "القاعدة: معدنية بيضاء مع مشبكين للعيّنة",
+        "الإضاءة: لا توجد إضاءة مدمجة ظاهرة في الصور",
+        "الحالة: جديد في التغليف (فلّين، والعدستان مغلفتان)",
+        "الملحقات الظاهرة: كيس فيه أغطية / واقيات عين سوداء",
+        "العلامة التجارية والموديل: غير ظاهرين في الصور",
+        "ملاحظة: يجمع بندين من الإكسل بنفس الجهاز: البند 46 «Optical / Metallurgical Inspection Microscopes» (2، سعر تقديري 395 ر.ع) والبند 78 «Stereo Inspection / Laboratory Microscopes» (8، سعر تقديري 280 ر.ع) — صورتهما في الإكسل واحدة"
+      ],
+      "specsEn": [
+        "Type: binocular stereo microscope",
+        "Eyepieces: pair of WF10X (wide field, 10×) — marked on the eyepieces",
+        "Dioptre adjustment: on the left eyepiece",
+        "Focus: two knobs on the focus block",
+        "Stand: chrome pillar with star knob height lock",
+        "Base: white metal with two stage clips",
+        "Illumination: no built-in light visible in the photos",
+        "Condition: new in packing (foam, eyepieces wrapped)",
+        "Accessories seen: bag with black eye guards / caps",
+        "Brand and model: not visible in the photos",
+        "Note: combines two workbook items for the same microscope: item 46 'Optical / Metallurgical Inspection Microscopes' (2, indicative 395 OMR) and item 78 'Stereo Inspection / Laboratory Microscopes' (8, indicative 280 OMR) — both share the same workbook photo"
+      ]
     }
   ]
 }
