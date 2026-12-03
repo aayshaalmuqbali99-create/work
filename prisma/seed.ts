@@ -151,7 +151,7 @@ async function main() {
     const dev = await db.device.findUnique({ where: { sourceKey: u.sourceKey } });
     if (!dev) continue;
     // Each field is optional: only what the update lists is changed.
-    const upd = u as { images?: { url: string; width: number; height: number }[]; brand?: string; model?: string; nameEn?: string; nameAr?: string; descEn?: string; descAr?: string; specsAr?: string[]; specsEn?: string[]; archetype?: string; slug?: string; status?: "PUBLISHED"; category?: string; usesEn?: string[]; usesAr?: string[]; benefitsEn?: string[]; benefitsAr?: string[] };
+    const upd = u as { images?: { url: string; width: number; height: number }[]; brand?: string; model?: string; nameEn?: string; nameAr?: string; descEn?: string; descAr?: string; specsAr?: string[]; specsEn?: string[]; archetype?: string; slug?: string; status?: "PUBLISHED"; category?: string; usesEn?: string[]; usesAr?: string[]; benefitsEn?: string[]; benefitsAr?: string[]; condition?: "NEW" | "USED" | "UNVERIFIED" };
     const cat = upd.category ? await db.category.findUnique({ where: { key: upd.category } }) : null;
     // Optional merge: another workbook item turned out to be the same device (its quantity moves here, it is archived).
     const mergeKey = (u as { mergeFrom?: string }).mergeFrom;
@@ -203,6 +203,7 @@ async function main() {
           ...(upd.usesAr ? { usesAr: upd.usesAr } : {}),
           ...(upd.benefitsEn ? { benefitsEn: upd.benefitsEn } : {}),
           ...(upd.benefitsAr ? { benefitsAr: upd.benefitsAr } : {}),
+          ...(upd.condition ? { condition: upd.condition } : {}),
         },
       }),
       db.auditLog.create({ data: { action: "seed.update", entity: "seed", entityId: u.id, after: { device: dev.slug } } }),

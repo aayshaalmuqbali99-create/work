@@ -2090,6 +2090,11 @@
         "Brand: not marked on the unit",
         "Note: workbook item 74 'Adjustable Soldering Stations' (quantity 17, indicative 40 OMR)"
       ]
+    },
+    {
+      "id": "2026-12-03-item-74-condition-new",
+      "sourceKey": "inventory-v1:74",
+      "condition": "NEW"
     }
   ]
 }
