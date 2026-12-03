@@ -2015,6 +2015,81 @@
         "Top label: certificate of conformity (合格证), barcode L0186406-5",
         "Note: this is workbook item 77 'Rework Soldering Stations / Hot-Air Rework Units' (quantity 59, indicative 45 OMR per unit)"
       ]
+    },
+    {
+      "id": "2026-12-03-item-74-zd99-photos-specs-3d",
+      "sourceKey": "inventory-v1:74",
+      "archetype": "zd99",
+      "model": "ZD-99",
+      "nameEn": "ZD-99 Adjustable Soldering Station",
+      "nameAr": "محطة لحام قابلة للضبط ZD-99",
+      "descEn": "A compact adjustable soldering station for general electronic and electrical repair. The controller has an on-off switch with power-on indicator light and a variable temperature knob (150 °C to 480 °C per the box). It comes with a soldering iron with replaceable tip, a safety-guard iron holder and a cleaning sponge. Set for 220–240 V.",
+      "descAr": "محطة لحام صغيرة قابلة للضبط لأعمال صيانة الإلكترونيات والكهرباء العامة. في وحدة التحكم مفتاح تشغيل مع لمبة بيان التشغيل، ومقبض لضبط الحرارة (من 150 إلى 480 °م حسب العلبة). تأتي مع كاوية برأس قابل للتغيير، وحامل للكاوية بواقٍ للأمان، وإسفنجة تنظيف. مضبوطة على 220–240 فولت.",
+      "usesEn": [
+        "Soldering electronic components on circuit boards",
+        "Repairing wires and connectors",
+        "Teaching correct soldering technique and temperature control"
+      ],
+      "usesAr": [
+        "لحام القطع الإلكترونية على لوحات الدوائر",
+        "إصلاح الأسلاك والموصلات",
+        "تعليم أسلوب اللحام الصحيح والتحكم بالحرارة"
+      ],
+      "benefitsEn": [
+        "Adjustable temperature suits different components",
+        "Safety holder reduces burns in the lab",
+        "Simple, low-cost station for every student bench"
+      ],
+      "benefitsAr": [
+        "الحرارة القابلة للضبط تناسب قطعاً مختلفة",
+        "حامل الأمان يقلل الحروق في المختبر",
+        "محطة بسيطة ومنخفضة التكلفة لكل طاولة طالب"
+      ],
+      "images": [
+        {
+          "url": "/devices/zd99/front-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/zd99/kit-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/zd99/box-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        }
+      ],
+      "specsAr": [
+        "الموديل: ZD-99 — مكتوب على اللوحة «SOLDERING IRON CONTROLLER»",
+        "النوع: محطة لحام قابلة للضبط (ADJUSTABLE SOLDERING STATION)",
+        "ضبط الحرارة: من 150 °م إلى 480 °م (حسب العلبة)",
+        "المفتاح: تشغيل / إيقاف مع لمبة بيان التشغيل",
+        "الجهد: 220–240 فولت (محدد على العلبة؛ يوجد إصدار 110–130 فولت)",
+        "الكاوية: مقبض أزرق مع رأس قابل للتغيير",
+        "الحامل: حامل كاوية بواقٍ للأمان (قفص حلزوني)",
+        "الملحقات: إسفنجة تنظيف، والعلبة",
+        "الاستخدام: لأعمال صيانة الإلكترونيات والكهرباء العامة",
+        "علامة CE",
+        "العلامة التجارية: غير مكتوبة على الجهاز",
+        "ملاحظة: البند 74 في الإكسل «Adjustable Soldering Stations» (الكمية 17، السعر التقديري 40 ر.ع)"
+      ],
+      "specsEn": [
+        "Model: ZD-99 — panel reads 'SOLDERING IRON CONTROLLER'",
+        "Type: ADJUSTABLE SOLDERING STATION",
+        "Temperature control: 150 °C to 480 °C (per box)",
+        "Switch: on-off with power-on indicator light",
+        "Voltage: 220–240 V (ticked on box; a 110–130 V version exists)",
+        "Iron: blue handle with replaceable tip",
+        "Holder: safety guard iron holder (spring cage)",
+        "Accessories: cleaning sponge, box",
+        "Use: general electronic and electrical repair",
+        "CE marked",
+        "Brand: not marked on the unit",
+        "Note: workbook item 74 'Adjustable Soldering Stations' (quantity 17, indicative 40 OMR)"
+      ]
     }
   ]
 }

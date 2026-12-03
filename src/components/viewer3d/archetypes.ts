@@ -2366,8 +2366,56 @@ const fk9205x: Archetype = {
   ],
 };
 
+/**
+ * ZD-99 adjustable soldering station — built from photos of the actual unit (front panel, kit, box).
+ * Sizes are estimated from the photos; the transformer and controller inside were not photographed.
+ */
+const zd99: Archetype = {
+  key: "zd99", en: "ZD-99 adjustable soldering station", ar: "محطة لحام قابلة للضبط ZD-99", size: 2.2, basis: "photos",
+  parts: [
+    {
+      id: "controller", en: "Controller housing and front panel", ar: "وحدة التحكم واللوحة الأمامية",
+      fnEn: "Light-blue housing with ventilation slots; the front panel has the red ON/OFF switch with power lamp and the temperature knob (about 150–480 °C).",
+      fnAr: "هيكل أزرق فاتح مع فتحات تهوية؛ وعلى اللوحة الأمامية مفتاح التشغيل الأحمر بلمبته، ومقبض ضبط الحرارة (تقريباً 150–480 °م).",
+      meshes: [
+        box([0.62, 1.05, 1.1], [-0.55, 0.62, -0.1], "#8fb4e0"),
+        photo("/devices/zd99/tex-panel.jpg", [0.5, 0.92], [-0.55, 0.62, 0.452], [0, 0, 0]),
+      ],
+      explode: [-0.6, 0.6, 0.4],
+    },
+    {
+      id: "knob", en: "Temperature knob", ar: "مقبض ضبط الحرارة",
+      fnEn: "Turn towards MAX for a hotter tip.",
+      fnAr: "أدره نحو MAX لتسخين الرأس أكثر.",
+      meshes: [cyl(0.09, 0.1, [-0.55, 0.38, 0.5], "#c8282c", "z")],
+      explode: [0, 0, 1.0], parent: "controller",
+    },
+    {
+      id: "base", en: "Base with cleaning sponge", ar: "القاعدة مع إسفنجة التنظيف",
+      fnEn: "Light-blue base with a tray for the wet sponge used to clean the iron tip.",
+      fnAr: "قاعدة زرقاء فاتحة فيها حوض للإسفنجة المبللة لتنظيف رأس الكاوية.",
+      meshes: [box([1.75, 0.12, 1.2], [0, 0.06, 0], "#8fb4e0"), box([0.75, 0.06, 0.85], [0.38, 0.15, 0.05], "#e8d79a", { rough: 0.95 })],
+      explode: [0, -0.6, 0],
+    },
+    {
+      id: "holder", en: "Iron holder (safety guard)", ar: "حامل الكاوية (واقي الأمان)",
+      fnEn: "Metal spring cage where the hot iron rests safely.",
+      fnAr: "قفص معدني حلزوني تُوضع فيه الكاوية الساخنة بأمان.",
+      meshes: [cyl(0.17, 0.75, [0.4, 0.55, -0.3], C.metal, "z", { metal: 0.85, rough: 0.3 }), cyl(0.2, 0.08, [0.4, 0.55, 0.1], C.black, "z")],
+      explode: [0.6, 0.9, -0.4],
+    },
+    {
+      id: "iron", en: "Soldering iron with replaceable tip", ar: "الكاوية مع رأس قابل للتغيير",
+      fnEn: "Light-blue handle with heat-resistant grip and a replaceable conical tip.",
+      fnAr: "مقبض أزرق فاتح بمسكة مقاومة للحرارة، ورأس مخروطي قابل للتغيير.",
+      meshes: [cyl(0.07, 0.6, [0.2, 0.2, 0.95], "#8fb4e0", "x"), cyl(0.08, 0.3, [0.6, 0.2, 0.95], C.black, "x"), cyl(0.035, 0.6, [1.05, 0.2, 0.95], C.metal, "x", { metal: 0.9 }), cyl(0.02, 0.15, [1.42, 0.2, 0.95], "#d8d8d8", "x")],
+      explode: [0.5, 0.4, 1.0],
+    },
+  ],
+};
+
 export const archetypes: Record<string, Archetype> = Object.fromEntries(
-  [powerSupply, oscilloscope, benchInstrument, trainingBoard, kl93063, ps1502d, sso603, gordak952a, tgr1040, ex4210r, mz6, ps1502a, fibreTx, bee421c, ufs3Hwk, kl68007, ap04, nokiaTestBox, dt9205, kd2000, stereoWf10x, eds8806, st2132, fk9205x, telephone, networkUnit, solderingStation, solderingGun, microscope, fan, airPurifier, motor, variac, lightbox, multimeter, kitCase].map((a) => [a.key, a]),
+  [powerSupply, oscilloscope, benchInstrument, trainingBoard, kl93063, ps1502d, sso603, gordak952a, tgr1040, ex4210r, mz6, ps1502a, fibreTx, bee421c, ufs3Hwk, kl68007, ap04, nokiaTestBox, dt9205, kd2000, stereoWf10x, eds8806, st2132, fk9205x, zd99, telephone, networkUnit, solderingStation, solderingGun, microscope, fan, airPurifier, motor, variac, lightbox, multimeter, kitCase].map((a) => [a.key, a]),
 );
 
 export function getArchetype(key: string): Archetype | undefined {
