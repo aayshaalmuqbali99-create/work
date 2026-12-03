@@ -15,25 +15,32 @@ import { fieldErrors, loginSchema, passwordSchema, type FormState } from "./sche
 let dummyHash: Promise<string> | null = null;
 const getDummyHash = () => (dummyHash ??= hash("labsouq-dummy-password-never-used"));
 
+/**
+ * Password-only sign-in: the password identifies the account (each user has their own password).
+ * Every active account is checked with Argon2 (there are only a few), so timing does not reveal which one matched.
+ */
 export async function loginAction(_prev: FormState, form: FormData): Promise<FormState> {
-  const parsed = loginSchema.safeParse({ email: form.get("email"), password: form.get("password") });
+  const parsed = loginSchema.safeParse({ password: form.get("password") });
   if (!parsed.success) return { ok: false, message: "loginFailed" };
-  const { email, password } = parsed.data;
+  const { password } = parsed.data;
   const { ip } = await clientInfo();
 
-  const byIp = await rateLimit(`login:ip:${ip}`, 20, 15 * 60_000);
-  const byEmail = await rateLimit(`login:email:${email}`, 5, 15 * 60_000);
-  if (!byIp.ok || !byEmail.ok) {
-    return { ok: false, message: "tooMany", fieldErrors: { seconds: String(Math.max(byIp.retryAfterSec, byEmail.retryAfterSec)) } };
+  // No e-mail to rate-limit on, so limit per IP and globally to stop password guessing.
+  const byIp = await rateLimit(`login:ip:${ip}`, 10, 15 * 60_000);
+  const global = await rateLimit("login:global", 60, 15 * 60_000);
+  if (!byIp.ok || !global.ok) {
+    return { ok: false, message: "tooMany", fieldErrors: { seconds: String(Math.max(byIp.retryAfterSec, global.retryAfterSec)) } };
   }
 
-  const user = await db.user.findUnique({ where: { email } });
-  const valid = await verify(user?.passwordHash ?? (await getDummyHash()), password).catch(() => false);
-  if (!user || !user.active || !valid) {
-    await audit({ userId: null, action: "auth.login_failed", entity: "user", entityId: user?.id ?? null, after: { email } });
+  const users = await db.user.findMany({ where: { active: true }, orderBy: { createdAt: "asc" } });
+  const checks = await Promise.all(users.map((u) => verify(u.passwordHash, password).catch(() => false)));
+  if (users.length === 0) await verify(await getDummyHash(), password).catch(() => false);
+  const user = users.find((_, i) => checks[i]);
+  if (!user) {
+    await audit({ userId: null, action: "auth.login_failed", entity: "user", entityId: null, after: { ip } });
     return { ok: false, message: "loginFailed" };
   }
-  await resetRateLimit(`login:email:${email}`);
+  await resetRateLimit(`login:ip:${ip}`);
   await createSession(user.id);
   await db.user.update({ where: { id: user.id }, data: { lastLoginAt: new Date() } });
   await audit({ userId: user.id, action: "auth.login", entity: "user", entityId: user.id });

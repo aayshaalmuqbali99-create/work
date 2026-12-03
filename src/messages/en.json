@@ -243,7 +243,7 @@
     "loginTitle": "Sign in to the control panel",
     "email": "Email",
     "password": "Password",
-    "loginFailed": "Email or password is incorrect.",
+    "loginFailed": "Incorrect password.",
     "tooMany": "Too many attempts. Try again in {seconds} seconds.",
     "logout": "Sign out",
     "viewSite": "View website",

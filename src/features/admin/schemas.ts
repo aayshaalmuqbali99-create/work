@@ -43,7 +43,6 @@ export const deviceSchema = z.object({
 export type DeviceInput = z.infer<typeof deviceSchema>;
 
 export const loginSchema = z.object({
-  email: z.string().trim().toLowerCase().email().max(200),
   password: z.string().min(1).max(200),
 });
 

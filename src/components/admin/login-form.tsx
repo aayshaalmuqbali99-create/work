@@ -12,18 +12,15 @@ export function LoginForm() {
   return (
     <form
       className="space-y-4"
-      // Submit manually so a failed attempt keeps the e-mail the user typed.
+      // Submit manually (keeps the form state on a failed attempt).
       onSubmit={(e) => {
         e.preventDefault();
         const data = new FormData(e.currentTarget);
         startTransition(() => action(data));
       }}
     >
-      <Field label={t("email")} htmlFor="email">
-        <input id="email" name="email" type="email" autoComplete="username" required dir="ltr" className={inputCls} />
-      </Field>
       <Field label={t("password")} htmlFor="password">
-        <input id="password" name="password" type="password" autoComplete="current-password" required dir="ltr" className={inputCls} />
+        <input id="password" name="password" type="password" autoComplete="current-password" required autoFocus dir="ltr" className={inputCls} />
       </Field>
       {state.message && (
         <p role="alert" className="rounded-xl bg-red-50 px-3 py-2 text-sm text-red-700">
