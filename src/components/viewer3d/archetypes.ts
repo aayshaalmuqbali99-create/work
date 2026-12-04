@@ -3358,8 +3358,45 @@ const rh74: Archetype = {
   ],
 };
 
+/** Aastra Dialog 4422 IP Office desk phone. */
+const aastra4422: Archetype = {
+  key: "aastra-4422", en: "Aastra Dialog 4422 IP Office phone", ar: "هاتف Aastra Dialog 4422 IP Office", size: 2.0, basis: "photos",
+  parts: [
+    { id: "top", en: "Keypad, display and function keys", ar: "لوحة الأرقام والشاشة ومفاتيح الوظائف", fnEn: "LCD display, 10 programmable keys with a label card, 12-key dial pad, volume, mute, speaker, headset and clear keys.", fnAr: "شاشة LCD، و10 مفاتيح قابلة للبرمجة مع بطاقة أسماء، ولوحة أرقام 12 زراً، ومفاتيح الصوت والكتم والسماعة الخارجية وسماعة الرأس والمسح.",
+      meshes: [box([1.45, 0.04, 2.15], [0, 0.3, 0], "#eceef0", { rot: [0.18, 0, 0] }), photo("/devices/aastra-4422/tex-top.jpg", [1.45, 2.15], [0, 0.325, 0], [-Math.PI / 2 + 0.18, 0, 0])], explode: [0, 0.7, 0] },
+    { id: "handset", en: "Handset with coiled cord", ar: "السماعة مع السلك الحلزوني", fnEn: "Handset that rests in the left cradle.", fnAr: "السماعة التي توضع في المكان الأيسر.",
+      meshes: [box([0.3, 0.18, 1.7], [-1.1, 0.12, 0], "#eceef0")], explode: [-0.6, 0.4, 0] },
+    { id: "base", en: "Base with ports", ar: "القاعدة والمنافذ", fnEn: "Power, two network (LAN / PC), headset and handset jacks underneath, with the product label.", fnAr: "منافذ الكهرباء والشبكة (LAN / PC) وسماعة الرأس والسماعة من الأسفل، مع ملصق المنتج.",
+      meshes: [box([1.5, 0.25, 2.2], [0, 0.12, 0], "#e4e6e8"), photo("/devices/aastra-4422/tex-bottom.jpg", [1.5, 2.2], [0, -0.002, 0], [Math.PI / 2, 0, 0])], explode: [0, -0.5, 0] },
+  ],
+};
+
+/** Schleuniger HC 207 kit: hand tool, programmable controller and cables in a carry case. */
+const hc207: Archetype = {
+  key: "schleuniger-hc207", en: "Schleuniger HC 207 kit", ar: "طقم Schleuniger HC 207", size: 2.4, basis: "photos",
+  parts: [
+    { id: "case", en: "Red carry case with foam", ar: "الحقيبة الحمراء مع الإسفنج", fnEn: "Red plastic case marked 'TX-MAINTENANCE' with cut foam inserts.", fnAr: "حقيبة بلاستيكية حمراء مكتوب عليها «TX-MAINTENANCE» مع إسفنج مقصوص.",
+      meshes: [box([3.0, 0.3, 2.2], [0, 0.15, 0], "#c8282c"), box([2.85, 0.04, 2.05], [0, 0.31, 0], "#4a4a4c")], explode: [0, -0.6, 0] },
+    { id: "tool", en: "HC 207 hand tool", ar: "الأداة اليدوية HC 207", fnEn: "Pistol-grip hand unit with clear front cover and a bench clamp.", fnAr: "وحدة يدوية بمقبض مسدس وغطاء أمامي شفاف ومشبك للتثبيت على الطاولة.",
+      meshes: [photo("/devices/schleuniger-hc207/tex-tool.png", [1.4, 1.17], [-0.7, 0.36, -0.2], [-Math.PI / 2, 0, 0])], explode: [-0.4, 0.9, 0] },
+    { id: "controller", en: "Programmable controller", ar: "وحدة التحكم القابلة للبرمجة", fnEn: "Display and keys for Cable No., Step, Length, Diameter, Quantity and 2nd function, with a carry strap; label lists programs for Nortel, Siemens M, Siemens F and Huawei.", fnAr: "شاشة ومفاتيح لرقم الكيبل والخطوة والطول والقطر والكمية والوظيفة الثانية، مع حزام حمل؛ وعلى الملصق برامج Nortel وSiemens M وSiemens F وHuawei.",
+      meshes: [box([1.0, 0.35, 0.7], [0.85, 0.5, 0.35], "#c9c0a0", { metal: 0.5 }), photo("/devices/schleuniger-hc207/tex-controller.jpg", [1.0, 0.35], [0.85, 0.5, 0.702], [0, 0, 0])], explode: [0.5, 0.9, 0.2] },
+  ],
+};
+
+/** Tellabs PFU225B plug-in board. */
+const pfu225b: Archetype = {
+  key: "tellabs-pfu225b", en: "Tellabs PFU225B plug-in board", ar: "لوحة Tellabs PFU225B", size: 2.0, basis: "photos",
+  parts: [
+    { id: "board", en: "Circuit board (both sides)", ar: "لوحة الدوائر (الوجهان)", fnEn: "Component side with capacitors, fuse, toroid inductor, relay and connectors; solder side with the part label.", fnAr: "وجه القطع وفيه المكثفات والمصهر والملف الحلقي والمرحّل والموصلات؛ ووجه اللحام وعليه ملصق القطعة.",
+      meshes: [box([1.6, 0.03, 2.25], [0, 0.1, 0], "#2f7a3e"), photo("/devices/tellabs-pfu225b/tex-front.jpg", [1.6, 2.25], [0, 0.117, 0], [-Math.PI / 2, 0, 0]), photo("/devices/tellabs-pfu225b/tex-back.jpg", [1.6, 2.25], [0, 0.083, 0], [Math.PI / 2, 0, Math.PI])], explode: [0, 0.5, 0] },
+    { id: "panel", en: "Front panel and backplane connectors", ar: "اللوحة الأمامية وموصلات الخلف", fnEn: "Metal front plate with sockets; two backplane connectors on the rear edge.", fnAr: "لوح أمامي معدني بالمقابس؛ وموصلان خلفيان على الحافة.",
+      meshes: [box([0.06, 0.4, 2.3], [0.83, 0.25, 0], "#c9ccd0", { metal: 0.8 }), box([0.15, 0.2, 0.8], [-0.85, 0.12, -0.55], "#d8d8d4"), box([0.15, 0.2, 0.8], [-0.85, 0.12, 0.55], "#d8d8d4")], explode: [0.6, 0, 0] },
+  ],
+};
+
 export const archetypes: Record<string, Archetype> = Object.fromEntries(
-  [powerSupply, oscilloscope, benchInstrument, trainingBoard, kl93063, ps1502d, sso603, gordak952a, tgr1040, ex4210r, mz6, ps1502a, fibreTx, bee421c, ufs3Hwk, kl68007, ap04, nokiaTestBox, dt9205, kd2000, stereoWf10x, eds8806, st2132, fk9205x, zd99, sanyoStepper, dcMotorEncoder, wanfengKit, regavolt, jacIron, okWireWrap, phyweDigital, kehai950, agilent54642a, oneShot2008, kl68006, ci53001, cic500, fbAudio, fb295j, fb295h, fb295c, kandaPld, logicProbe, screwdriverSet, fb296f, fb295d, kl68013, bee422a, gptCharger, kl68002, kenwoodTk80, ci23001, kl_53010, kl_68004, kl_68009, kl_62001, merge_isdn2000af, load_cell, kl93062, kl93064, kl93001, falconTt03, kl63002, kl63007, ctl7270, kl93004, dt01, rh74, telephone, networkUnit, solderingStation, solderingGun, microscope, fan, airPurifier, motor, variac, lightbox, multimeter, kitCase].map((a) => [a.key, a]),
+  [powerSupply, oscilloscope, benchInstrument, trainingBoard, kl93063, ps1502d, sso603, gordak952a, tgr1040, ex4210r, mz6, ps1502a, fibreTx, bee421c, ufs3Hwk, kl68007, ap04, nokiaTestBox, dt9205, kd2000, stereoWf10x, eds8806, st2132, fk9205x, zd99, sanyoStepper, dcMotorEncoder, wanfengKit, regavolt, jacIron, okWireWrap, phyweDigital, kehai950, agilent54642a, oneShot2008, kl68006, ci53001, cic500, fbAudio, fb295j, fb295h, fb295c, kandaPld, logicProbe, screwdriverSet, fb296f, fb295d, kl68013, bee422a, gptCharger, kl68002, kenwoodTk80, ci23001, kl_53010, kl_68004, kl_68009, kl_62001, merge_isdn2000af, load_cell, kl93062, kl93064, kl93001, falconTt03, kl63002, kl63007, ctl7270, kl93004, dt01, rh74, aastra4422, hc207, pfu225b, telephone, networkUnit, solderingStation, solderingGun, microscope, fan, airPurifier, motor, variac, lightbox, multimeter, kitCase].map((a) => [a.key, a]),
 );
 
 export function getArchetype(key: string): Archetype | undefined {

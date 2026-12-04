@@ -2783,6 +2783,154 @@
         "Serial number: 023810 — Q.C OK — made in Taiwan R.O.C.",
         "Case: cream plastic with vents and wire stand"
       ]
+    },
+    {
+      "sourceKey": "manual:schleuniger-hc207",
+      "slug": "schleuniger-hc207-kit",
+      "status": "PUBLISHED",
+      "category": "telecom",
+      "archetype": "schleuniger-hc207",
+      "brand": "Schleuniger",
+      "model": "HC 207",
+      "quantity": 1,
+      "marketPriceOMR": null,
+      "nameEn": "Schleuniger HC 207 Kit (hand tool + programmable controller)",
+      "nameAr": "طقم Schleuniger HC 207 (أداة يدوية + وحدة تحكم قابلة للبرمجة)",
+      "descEn": "A Schleuniger HC 207 kit in a red carry case marked 'TX-MAINTENANCE'. It contains the pistol-grip HC 207 hand unit with a clear front cover and a bench clamp, a programmable controller with LCD and keys for Cable No., Step, Length, Diameter, Quantity and 2nd function (mm/in), a shoulder strap, connecting cables with a UK mains plug, and spare parts. A label on the controller lists program numbers for Nortel (C05), Siemens M (C06), Siemens F (C07) and Huawei (C08), and a yellow tape says it must be used only with s/n 609.",
+      "descAr": "طقم Schleuniger HC 207 في حقيبة حمراء مكتوب عليها «TX-MAINTENANCE». يحتوي على الوحدة اليدوية HC 207 بمقبض مسدس وغطاء أمامي شفاف ومشبك للطاولة، ووحدة تحكم قابلة للبرمجة بشاشة LCD ومفاتيح لرقم الكيبل والخطوة والطول والقطر والكمية والوظيفة الثانية (مم/إنش)، وحزام كتف، وكيبلات توصيل بقابس بريطاني، وقطع غيار. وعلى وحدة التحكم ملصق بأرقام البرامج لـ Nortel ‏(C05) وSiemens M ‏(C06) وSiemens F ‏(C07) وHuawei ‏(C08)، وشريط أصفر يقول إنها تُستخدم فقط مع الرقم التسلسلي 609.",
+      "usesEn": [
+        "Telecom cable maintenance work",
+        "Programming jobs by cable number, length and diameter"
+      ],
+      "usesAr": [
+        "أعمال صيانة كيبلات الاتصالات",
+        "برمجة العمل حسب رقم الكيبل والطول والقطر"
+      ],
+      "benefitsEn": [
+        "Complete kit in its case"
+      ],
+      "benefitsAr": [
+        "طقم كامل في حقيبته"
+      ],
+      "images": [
+        {
+          "url": "/devices/schleuniger-hc207/open-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/schleuniger-hc207/tool-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/schleuniger-hc207/controller-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/schleuniger-hc207/controller-top.jpg",
+          "width": 1512,
+          "height": 2016
+        },
+        {
+          "url": "/devices/schleuniger-hc207/contents.jpg",
+          "width": 1512,
+          "height": 2016
+        },
+        {
+          "url": "/devices/schleuniger-hc207/case-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        }
+      ],
+      "specsAr": [
+        "الشركة: Schleuniger",
+        "الموديل: HC 207",
+        "الحقيبة: حمراء مكتوب عليها TX-MAINTENANCE، مع إسفنج",
+        "الوحدة اليدوية: مقبض مسدس، وغطاء أمامي شفاف، ومشبك للطاولة",
+        "وحدة التحكم: شاشة LCD، ومفاتيح C (Cable No.) وS (Step) وL (Length) وD (Dia.) وQ (Qty.) وF (2nd F)، وأرقام 0–9، وmm/in",
+        "ملصق البرامج: NORTEL C05، وSIEMENS M C06، وSIEMENS F C07، وHUAWEI C08",
+        "ملصق أصفر: !!use only with s/n 609!!",
+        "الملحقات: حزام كتف، وكيبلات توصيل وبيانات، وقابس بريطاني، وكيس قطع غيار",
+        "ملاحظة: الوظيفة الدقيقة والقيم الكهربائية غير مكتوبة على الأجزاء الظاهرة في الصور",
+        "ملاحظة: البند 56 في الإكسل (عدد أدوات) صورته حقيبة سوداء مختلفة"
+      ],
+      "specsEn": [
+        "Maker: Schleuniger",
+        "Model: HC 207",
+        "Case: red, marked TX-MAINTENANCE, with foam",
+        "Hand unit: pistol grip, clear front cover, bench clamp",
+        "Controller: LCD, keys C (Cable No.), S (Step), L (Length), D (Dia.), Q (Qty.), F (2nd F), digits 0–9, mm/in",
+        "Program label: NORTEL C05, SIEMENS M C06, SIEMENS F C07, HUAWEI C08",
+        "Yellow label: !!use only with s/n 609!!",
+        "Accessories: shoulder strap, connecting and data cables, UK mains plug, bag of spare parts",
+        "Note: exact function and electrical ratings are not printed on the parts seen in the photos",
+        "Note: workbook item 56 (tool kits) shows a different black case"
+      ]
+    },
+    {
+      "sourceKey": "manual:tellabs-pfu225b",
+      "slug": "tellabs-pfu225b-board",
+      "status": "PUBLISHED",
+      "category": "telecom",
+      "archetype": "tellabs-pfu225b",
+      "brand": "Tellabs",
+      "model": "PFU225B V3.0",
+      "quantity": 1,
+      "marketPriceOMR": null,
+      "nameEn": "Tellabs PFU225B V3.0 Plug-in Board",
+      "nameAr": "لوحة Tellabs PFU225B V3.0",
+      "descEn": "A Tellabs plug-in board (PFU225B V3.0) for telecom equipment racks, in its original foam packaging. The component side carries large electrolytic capacitors, a glass fuse, a toroidal inductor, an AXICOM relay, power semiconductors and connectors, with +24 V and −48 V markings; the solder side has the part label and a 'Delivery week 14/2005' sticker. It has a metal front plate with sockets and two backplane connectors.",
+      "descAr": "لوحة تركيب من Tellabs (PFU225B V3.0) لرفوف أجهزة الاتصالات، في تغليفها الإسفنجي الأصلي. في وجه القطع مكثفات كيميائية كبيرة، ومصهر زجاجي، وملف حلقي، ومرحّل AXICOM، وقطع قدرة، وموصلات، مع علامات +24 فولت و−48 فولت؛ وفي وجه اللحام ملصق القطعة وملصق «Delivery week 14/2005». ولها لوح أمامي معدني بمقابس وموصلان خلفيان.",
+      "usesEn": [
+        "Spare part for Tellabs telecom equipment",
+        "Showing students a real telecom rack card"
+      ],
+      "usesAr": [
+        "قطعة غيار لأجهزة اتصالات Tellabs",
+        "تعريف الطلاب ببطاقة حقيقية من رفوف الاتصالات"
+      ],
+      "benefitsEn": [
+        "In original packaging"
+      ],
+      "benefitsAr": [
+        "في تغليفها الأصلي"
+      ],
+      "images": [
+        {
+          "url": "/devices/tellabs-pfu225b/front-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/tellabs-pfu225b/back-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        }
+      ],
+      "specsAr": [
+        "الشركة: Tellabs",
+        "رقم القطعة: PFU225BV3.0 — الرقم 350710039",
+        "رقم اللوحة: 720020104",
+        "ملصق التسليم: Delivery week 14/2005",
+        "علامات على اللوحة: +24V و−48V، والمصهر F2، والثنائيات D75–D98",
+        "القطع الظاهرة: مكثفان كيميائيان 100µF، وملف حلقي، ومرحّل AXICOM V23079-D1005-B301، وموصلات Perlos DO32MS-C1A وCO32MS-C1A",
+        "اللوح الأمامي: معدني بمقابس D-sub",
+        "التغليف: إسفنج أبيض في علبة",
+        "ملاحظة: الوظيفة الدقيقة للوحة غير مكتوبة عليها"
+      ],
+      "specsEn": [
+        "Maker: Tellabs",
+        "Part: PFU225BV3.0 — No. 350710039",
+        "Board No.: 720020104",
+        "Label: Delivery week 14/2005",
+        "Board markings: +24V, −48V, fuse F2, diodes D75–D98",
+        "Visible parts: two 100 µF electrolytic capacitors, toroidal inductor, AXICOM V23079-D1005-B301 relay, Perlos DO32MS-C1A and CO32MS-C1A connectors",
+        "Front plate: metal with D-sub sockets",
+        "Packaging: white foam in box",
+        "Note: the exact function is not printed on the board"
+      ]
     }
   ]
 }

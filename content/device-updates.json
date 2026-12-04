@@ -3157,6 +3157,88 @@
           "height": 2576
         }
       ]
+    },
+    {
+      "id": "2026-12-04-item-64-aastra-4422",
+      "sourceKey": "inventory-v1:64",
+      "slug": "aastra-dialog-4422-ip-office-phone",
+      "archetype": "aastra-4422",
+      "brand": "Aastra",
+      "model": "Dialog 4422 IP Office",
+      "nameEn": "Aastra Dialog 4422 IP Office Desk Phone",
+      "nameAr": "هاتف مكتبي Aastra Dialog 4422 IP Office",
+      "descEn": "An IP (network) office desk phone from Aastra, designed by Aastra and assembled in Poland. It has a backlit LCD, ten programmable keys with a label card (Settings, Call List, Line), a 12-key dial pad, volume, mute, loudspeaker, headset and clear keys, and a handset on a coiled cord. Underneath are the power jack, two network jacks (LAN and PC), headset and handset jacks. Supplied with handset, cords, stand and the 'Install Cables' sheet.",
+      "descAr": "هاتف مكتبي يعمل عبر الشبكة (IP) من Aastra، صُمم لدى Aastra وجُمّع في بولندا. فيه شاشة LCD، وعشرة مفاتيح قابلة للبرمجة مع بطاقة أسماء (Settings وCall List وLine)، ولوحة أرقام 12 زراً، ومفاتيح الصوت والكتم والسماعة الخارجية وسماعة الرأس والمسح، وسماعة بسلك حلزوني. ومن الأسفل منفذ الكهرباء، ومنفذا الشبكة (LAN وPC)، ومنفذا سماعة الرأس والسماعة. يأتي مع السماعة والأسلاك والحامل وورقة «Install Cables».",
+      "usesEn": [
+        "VoIP and IP-PBX practicals",
+        "Telephony network configuration",
+        "Office telephone system training"
+      ],
+      "usesAr": [
+        "تجارب الاتصال عبر الإنترنت (VoIP) والمقاسم IP",
+        "إعداد شبكات الهاتف",
+        "التدريب على أنظمة هواتف المكاتب"
+      ],
+      "benefitsEn": [
+        "Real enterprise IP phone",
+        "Complete with handset, cords and setup sheet"
+      ],
+      "benefitsAr": [
+        "هاتف IP حقيقي يُستخدم في الشركات",
+        "كامل مع السماعة والأسلاك وورقة التركيب"
+      ],
+      "images": [
+        {
+          "url": "/devices/aastra-4422/front-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/aastra-4422/kit-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/aastra-4422/handset-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/aastra-4422/bottom-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        }
+      ],
+      "specsAr": [
+        "الشركة: AASTRA",
+        "الموديل: DIALOG 4422 — Dialog 4422 IP Office",
+        "اسم المنتج على الملصق: DIALOG 4000 IP",
+        "رمز المنتج: DBC 422 02/01001 — R3A",
+        "عنوان MAC: 00-1E-DF-04-D3-CF",
+        "الرقم التسلسلي: TU8H275396",
+        "تاريخ الإنتاج: 20081010",
+        "الاعتماد: TELEPERMIT PTC 220/04/008، وCE، وFCC Part 15",
+        "المنافذ: POWER، وشبكة LAN وPC، وHEADSET، وHANDSET",
+        "الواجهة: شاشة LCD، و10 مفاتيح قابلة للبرمجة، ولوحة أرقام، ومفاتيح الصوت والكتم والسماعة الخارجية وسماعة الرأس",
+        "الملحقات: سماعة بسلك حلزوني، وكيبل، وحامل، وورقة Dialog 4422 and 4425 Install Cables",
+        "Designed by Aastra — Assembled in Poland",
+        "ملاحظة: البند 64 في الإكسل مكتوب «Avaya Digital Telephone Sets»، وصورته نفس هذا الهاتف، والمكتوب على الجهاز AASTRA (الكمية 4، السعر التقديري 35 ر.ع)"
+      ],
+      "specsEn": [
+        "Maker: AASTRA",
+        "Model: DIALOG 4422 — Dialog 4422 IP Office",
+        "Product name on label: DIALOG 4000 IP",
+        "Product code: DBC 422 02/01001 — R3A",
+        "MAC: 00-1E-DF-04-D3-CF",
+        "Serial number: TU8H275396",
+        "Production date: 20081010",
+        "Approvals: TELEPERMIT PTC 220/04/008, CE, FCC Part 15",
+        "Ports: POWER, LAN and PC network, HEADSET, HANDSET",
+        "Front: LCD, 10 programmable keys, dial pad, volume, mute, speaker and headset keys",
+        "Accessories: handset with coiled cord, cable, stand, 'Dialog 4422 and 4425 Install Cables' sheet",
+        "Designed by Aastra — Assembled in Poland",
+        "Note: workbook item 64 says 'Avaya Digital Telephone Sets'; its photo shows this phone, marked AASTRA (quantity 4, indicative 35 OMR)"
+      ]
     }
   ]
 }
