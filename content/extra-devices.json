@@ -2422,6 +2422,16 @@
       ],
       "images": [
         {
+          "url": "/devices/kl-93001/top2-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/kl-93001/bottom-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
           "url": "/devices/kl-93001/top-studio.jpg",
           "width": 2400,
           "height": 1800
@@ -2435,7 +2445,8 @@
         "العناصر: ترانزستور Q1، ومكبرات عمليات U1:A وU1:B وU1:C، ووصلات J1–J4",
         "المداخل والمخارج: I/P وO/P مع الأرضي",
         "التغذية: +12V وGND و−12V، ومقبس DIN",
-        "ملاحظة: الرقم التسلسلي غير ظاهر في الصورة"
+        "الرقم التسلسلي: 023767 — Q.C OK — صناعة تايوان",
+        "الهيكل: بلاستيك كريمي مع فتحات تهوية وحامل سلكي قابل للطي"
       ],
       "specsEn": [
         "Maker: King Instrument Electronics Co., Ltd.",
@@ -2445,7 +2456,8 @@
         "Parts: transistor Q1, op-amps U1:A, U1:B, U1:C, links J1–J4",
         "I/P and O/P with ground",
         "Power: +12V, GND, −12V, DIN socket",
-        "Note: serial number not visible in the photo"
+        "Serial number: 023767 — Q.C OK — made in Taiwan R.O.C.",
+        "Case: cream plastic with vents and fold-out wire stand"
       ]
     },
     {
@@ -2705,6 +2717,71 @@
         "PCMCIA: SanDisk PC Card ATA (SDP3B, © 1998, made in USA, CE)",
         "PCMCIA: Mass Storage Card 48 MB",
         "System maker: not clearly marked in the photos"
+      ]
+    },
+    {
+      "sourceKey": "manual:kl-93004",
+      "slug": "kl-93004-fm-modulator-demodulator-module",
+      "status": "PUBLISHED",
+      "category": "telecom",
+      "archetype": "kl-93004",
+      "brand": "King Instrument Electronics (K&H)",
+      "model": "KL-93004",
+      "quantity": 1,
+      "marketPriceOMR": null,
+      "nameEn": "KL-93004 FM Modulator and Demodulator Module",
+      "nameAr": "وحدة التعديل وفك التعديل الترددي (FM) KL-93004",
+      "descEn": "A K&H experiment module for frequency modulation. Chapter 7 FM Modulator: Fig. 7-3 varactor-tuned MC1648 VCO modulator and Fig. 7-5 LM566 VCO modulator. Chapter 8 FM Demodulator: Fig. 8-4 LM565 phase-locked-loop (PLL) circuit and Fig. 8-7 FM-to-AM discriminator built with two LM318 op-amps. Three adjustment pots (VR1); powered with +5 V / −5 V via a DIN socket.",
+      "descAr": "وحدة تجارب من K&H للتعديل الترددي. الفصل 7 معدّل FM: شكل 7-3 معدّل بمذبذب MC1648 يُضبط بثنائي متغير السعة، وشكل 7-5 معدّل بمذبذب LM566. الفصل 8 كاشف FM: شكل 8-4 دائرة حلقة القفل الطوري (PLL) ‏LM565، وشكل 8-7 مميّز من FM إلى AM بمكبري عمليات LM318. ثلاث مقاومات ضبط (VR1)؛ والتغذية +5 / −5 فولت عبر مقبس DIN.",
+      "usesEn": [
+        "Generating FM with VCOs",
+        "FM demodulation with a PLL",
+        "Discriminator circuits"
+      ],
+      "usesAr": [
+        "توليد إشارة FM بالمذبذبات المتحكم بها بالجهد",
+        "كشف FM بحلقة القفل الطوري",
+        "دوائر المميّز"
+      ],
+      "benefitsEn": [
+        "Figure numbers match the course book"
+      ],
+      "benefitsAr": [
+        "أرقام الأشكال تطابق كتاب المنهج"
+      ],
+      "images": [
+        {
+          "url": "/devices/kl-93004/top-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/kl-93004/bottom-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        }
+      ],
+      "specsAr": [
+        "الشركة: King Instrument Electronics Co., Ltd. (شعار KI)",
+        "الموديل: KL-93004",
+        "الفصل 7 FM Modulator: شكل 7-3 (MC1648، وثنائي D1، والملفان L1 وL2) وشكل 7-5 (LM566)",
+        "الفصل 8 FM Demodulator: شكل 8-4 PLL Circuit (LM565) وشكل 8-7 FM to AM Discriminator Circuit (LM318 عدد 2)",
+        "الضبط: ثلاث مقاومات متغيرة VR1",
+        "المداخل والمخارج: I/P وO/P مع الأرضي، ووصلات J1–J3",
+        "التغذية: +5V وGND و−5V، ومقبس DIN",
+        "الرقم التسلسلي: 023810 — Q.C OK — صناعة تايوان",
+        "الهيكل: بلاستيك كريمي مع فتحات تهوية وحامل سلكي"
+      ],
+      "specsEn": [
+        "Maker: King Instrument Electronics Co., Ltd. (KI logo)",
+        "Model: KL-93004",
+        "Chapter 7 FM Modulator: Fig. 7-3 (MC1648, varactor D1, L1, L2) and Fig. 7-5 (LM566)",
+        "Chapter 8 FM Demodulator: Fig. 8-4 PLL Circuit (LM565) and Fig. 8-7 FM to AM Discriminator Circuit (2 × LM318)",
+        "Adjustment: three VR1 potentiometers",
+        "I/P and O/P with ground, links J1–J3",
+        "Power: +5V, GND, −5V, DIN socket",
+        "Serial number: 023810 — Q.C OK — made in Taiwan R.O.C.",
+        "Case: cream plastic with vents and wire stand"
       ]
     }
   ]

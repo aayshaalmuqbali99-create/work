@@ -2928,6 +2928,199 @@
         "Case: wooden with green felt-lined lid",
         "Note: workbook item 53 'Telephone Trainer Kit TT-03' (quantity 1, indicative 240 OMR)"
       ]
+    },
+    {
+      "id": "2026-12-04-item-8-dt01",
+      "sourceKey": "inventory-v1:8",
+      "slug": "dt-01-digital-trainer",
+      "archetype": "dt01",
+      "brand": null,
+      "model": "DT-01",
+      "nameEn": "DT-01 Digital Trainer (with breadboard)",
+      "nameAr": "جهاز التدريب الرقمي DT-01 (مع لوحة تجارب)",
+      "descEn": "A compact digital logic trainer in a white book-style case. The board has a variable clock (L 10–40 Hz / H 1 k–20 kHz) with CLOCK ADJ knob, eight logic switches (L/H), two debounced pulse switches (P1, P2), eight LED displays, four adaptor sockets, two BNC jacks, red/black 4 mm sockets, a logic-probe input with +5 V/GND, and a large solderless breadboard. Powered from an AC adaptor through an on-board 5 V regulator. Supplied with the DT-01 manual binder and an EP-3 edge plate.",
+      "descAr": "جهاز تدريب صغير على المنطق الرقمي في حقيبة بيضاء على شكل كتاب. في اللوحة ساعة متغيرة (L بين 10 و40 هرتز / H بين 1 و20 كيلوهرتز) مع مقبض CLOCK ADJ، وثمانية مفاتيح منطقية (L/H)، ونابضان بدون ارتداد (P1 وP2)، وثماني لمبات عرض، وأربعة مقابس محوّل، ومقبسا BNC، ومقابس 4 مم حمراء وسوداء، ومدخل مجس منطق مع +5 فولت والأرضي، ولوحة تجارب كبيرة بدون لحام. يعمل بمحوّل كهرباء عبر منظّم 5 فولت على اللوحة. يأتي مع ملف دليل DT-01 ولوح الحافة EP-3.",
+      "usesEn": [
+        "Building logic gate and flip-flop circuits",
+        "Counters and clocked circuits",
+        "Digital electronics practicals"
+      ],
+      "usesAr": [
+        "بناء دوائر البوابات المنطقية والقلابات",
+        "العدادات والدوائر بالساعة",
+        "تجارب الإلكترونيات الرقمية"
+      ],
+      "benefitsEn": [
+        "Everything for digital experiments on one portable board"
+      ],
+      "benefitsAr": [
+        "كل ما تحتاجه التجارب الرقمية على لوحة واحدة محمولة"
+      ],
+      "images": [
+        {
+          "url": "/devices/dt01/open-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/dt01/binder-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/dt01/edgeplate-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        }
+      ],
+      "specsAr": [
+        "الموديل: DT-01 DIGITAL TRAINER",
+        "الساعة: CLOCK ADJ، والمدى L بين 10 و40 هرتز وH بين 1 و20 كيلوهرتز",
+        "المفاتيح المنطقية: LOGIC SW بثمانية مفاتيح (1–8، L/H)",
+        "النابضان: PULSE SW (P1 وP2)",
+        "العرض: LED DISPLAY بثماني لمبات (0–7)",
+        "المقابس: ADAPTOR (1–4)، ومقبسا BNC، ومقبسان 4 مم أحمر وأسود، وCLOCK",
+        "مجس المنطق: LOGIC PROBE (+ / −) مع +5V وGND",
+        "لوحة التجارب: كبيرة بدون لحام (الصفوف A–J، والأعمدة 1–64)",
+        "التغذية: AC ADAPTOR مع منظّم 5 فولت",
+        "الملحقات: ملف دليل DT-01 DIGITAL TRAINER، ولوح الحافة EDGE PLATE Model EP-3",
+        "الحقيبة: بيضاء على شكل كتاب مع مكان للملحقات",
+        "ملاحظة: البند 8 في الإكسل «Electronic Breadboard / Prototyping Trainer Board» (الكمية 2، السعر التقديري 70 ر.ع)"
+      ],
+      "specsEn": [
+        "Model: DT-01 DIGITAL TRAINER",
+        "Clock: CLOCK ADJ; L 10–40 Hz, H 1 k–20 kHz",
+        "LOGIC SW: 8 switches (1–8, L/H)",
+        "PULSE SW: P1 and P2",
+        "LED DISPLAY: 8 LEDs (0–7)",
+        "Sockets: ADAPTOR (1–4), two BNC, red and black 4 mm, CLOCK",
+        "LOGIC PROBE (+ / −) with +5V and GND",
+        "Breadboard: large solderless (rows A–J, 1–64)",
+        "Power: AC ADAPTOR with 5 V regulator",
+        "Accessories: DT-01 DIGITAL TRAINER manual binder, EDGE PLATE Model EP-3",
+        "Case: white book-style with accessory tray",
+        "Note: workbook item 8 'Electronic Breadboard / Prototyping Trainer Board' (quantity 2, indicative 70 OMR)"
+      ]
+    },
+    {
+      "id": "2026-12-04-item-31-rh74",
+      "sourceKey": "inventory-v1:31",
+      "archetype": "kh-rh74",
+      "brand": "K&H",
+      "model": "RH-74",
+      "nameEn": "K&H Bread Board Model RH-74",
+      "nameAr": "لوحة التجارب K&H طراز RH-74",
+      "descEn": "A large K&H solderless breadboard on a blue moulded base: four terminal strips (rows A–J, 1–64) plus bus strips, and four 4 mm binding posts (GND, V1, V2, V3) to bring power to the board. Taiwan Patent No. 32945. Marked 'Electronic, Circuit Educational & Testing Devices'.",
+      "descAr": "لوحة تجارب كبيرة بدون لحام من K&H على قاعدة زرقاء مقولبة: أربع شرائح توصيل (الصفوف A–J والأعمدة 1–64) مع شرائح التغذية، وأربعة أطراف 4 مم (الأرضي وV1 وV2 وV3) لإيصال التغذية. براءة اختراع تايوان رقم 32945. مكتوب عليها «Electronic, Circuit Educational & Testing Devices».",
+      "images": [
+        {
+          "url": "/devices/kh-rh74/top-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/kh-rh74/bottom-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        }
+      ],
+      "specsAr": [
+        "الشركة: K&H (KANDH)",
+        "الموديل: Bread Board Model RH-74",
+        "الشرائح: 4 شرائح توصيل (A–J، 1–64) مع شرائح التغذية",
+        "أطراف التوصيل: GND (أخضر)، وV1 (أصفر)، وV2 (أسود)، وV3 (أحمر)",
+        "القاعدة: بلاستيك أزرق مقولب، والشرائح مثبتة ببراغي من الأسفل",
+        "براءة الاختراع: Taiwan Patent No. 32945",
+        "ملاحظة: في الإكسل البند 31 مكتوب «PH-74»، والمكتوب على اللوحة RH-74 (الكمية 11، السعر التقديري 80 ر.ع)"
+      ],
+      "specsEn": [
+        "Maker: K&H (KANDH)",
+        "Model: Bread Board Model RH-74",
+        "Strips: 4 terminal strips (A–J, 1–64) plus bus strips",
+        "Binding posts: GND (green), V1 (yellow), V2 (black), V3 (red)",
+        "Base: blue moulded plastic; strips screwed from below",
+        "Taiwan Patent No. 32945",
+        "Note: workbook item 31 says 'PH-74'; the board is marked RH-74 (quantity 11, indicative 80 OMR)"
+      ]
+    },
+    {
+      "id": "2026-12-04-tt03-manual-photos",
+      "sourceKey": "inventory-v1:53",
+      "images": [
+        {
+          "url": "/devices/falcon-tt03/open-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/falcon-tt03/top-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/falcon-tt03/manuals.jpg",
+          "width": 2016,
+          "height": 1512
+        },
+        {
+          "url": "/devices/falcon-tt03/lid.jpg",
+          "width": 2016,
+          "height": 1512
+        },
+        {
+          "url": "/devices/falcon-tt03/manual-circuit-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/falcon-tt03/manual-exp-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-kl-93001-serial-photos",
+      "sourceKey": "manual:kl-93001",
+      "images": [
+        {
+          "url": "/devices/kl-93001/top2-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/kl-93001/bottom-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/kl-93001/top-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        }
+      ],
+      "specsAr": [
+        "الشركة: King Instrument Electronics Co., Ltd.",
+        "الموديل: KL-93001",
+        "الفصل 1 Oscillator: شكل 1-3 مذبذب كولبتس، وشكل 1-5 مذبذب هارتلي",
+        "الفصل 2 Second Order LPF and HPF: شكل 2-3 مرشح تمرير منخفض، وشكل 2-5 مرشح تمرير عالٍ",
+        "العناصر: ترانزستور Q1، ومكبرات عمليات U1:A وU1:B وU1:C، ووصلات J1–J4",
+        "المداخل والمخارج: I/P وO/P مع الأرضي",
+        "التغذية: +12V وGND و−12V، ومقبس DIN",
+        "الرقم التسلسلي: 023767 — Q.C OK — صناعة تايوان",
+        "الهيكل: بلاستيك كريمي مع فتحات تهوية وحامل سلكي قابل للطي"
+      ],
+      "specsEn": [
+        "Maker: King Instrument Electronics Co., Ltd.",
+        "Model: KL-93001",
+        "Chapter 1 Oscillator: Fig. 1-3 Colpitts, Fig. 1-5 Hartley",
+        "Chapter 2 Second Order LPF and HPF: Fig. 2-3 LPF, Fig. 2-5 HPF",
+        "Parts: transistor Q1, op-amps U1:A, U1:B, U1:C, links J1–J4",
+        "I/P and O/P with ground",
+        "Power: +12V, GND, −12V, DIN socket",
+        "Serial number: 023767 — Q.C OK — made in Taiwan R.O.C.",
+        "Case: cream plastic with vents and fold-out wire stand"
+      ]
     }
   ]
 }

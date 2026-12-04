@@ -3323,8 +3323,43 @@ const ctl7270: Archetype = {
   ],
 };
 
+/** KL-93004 FM modulator / demodulator module (same cream case as KL-93001). */
+const kl93004: Archetype = {
+  key: "kl-93004", en: "KL-93004 FM modulator and demodulator module", ar: "وحدة التعديل وفك التعديل الترددي KL-93004", size: 2.2, basis: "photos",
+  parts: [
+    { id: "panel", en: "Experiment panel", ar: "لوحة التجارب", fnEn: "FM modulators (MC1648 VCO, LM566) and FM demodulators (LM565 PLL, LM318 discriminator) with three adjustment pots.", fnAr: "معدّلات FM (مذبذب MC1648 وLM566) وكواشف FM (حلقة PLL ‏LM565 ومميّز LM318) مع ثلاث مقاومات ضبط.",
+      meshes: [box([2.0, 0.04, 2.5], [0, 0.42, 0], "#e6e7e3"), photo("/devices/kl-93004/tex-top.jpg", [2.0, 2.5], [0, 0.442, 0], [-Math.PI / 2, 0, 0]), ...[[0.15, -0.6], [0.45, -0.4], [-0.15, 0.3]].map(([x, z]) => cyl(0.07, 0.18, [x, 0.53, z], C.black))], explode: [0, 0.8, 0] },
+    { id: "case", en: "Plastic case with stand", ar: "الهيكل البلاستيكي والحامل", fnEn: "Cream moulded case with vents and a fold-out wire stand underneath.", fnAr: "هيكل بلاستيكي كريمي مع فتحات تهوية وحامل سلكي قابل للطي من الأسفل.",
+      meshes: [box([2.1, 0.4, 2.6], [0, 0.2, 0], "#e4dcc6")], explode: [0, 0, 0] },
+  ],
+};
+
+/** DT-01 digital trainer in its white book-style case. */
+const dt01: Archetype = {
+  key: "dt01", en: "DT-01 digital trainer", ar: "جهاز التدريب الرقمي DT-01", size: 2.2, basis: "photos",
+  parts: [
+    { id: "board", en: "Trainer board with breadboard", ar: "لوحة التدريب مع لوحة التجارب", fnEn: "Clock (10–40 Hz / 1–20 kHz), 8 logic switches, 2 pulse switches, 8 LEDs, 4 adaptor sockets, 2 BNC jacks, logic-probe input and a large solderless breadboard; 5 V regulator from an AC adaptor.", fnAr: "ساعة (10–40 هرتز / 1–20 كيلوهرتز)، و8 مفاتيح منطقية، ونابضان، و8 لمبات، و4 مقابس محوّل، ومقبسا BNC، ومدخل مجس منطق، ولوحة تجارب كبيرة؛ ومنظّم 5 فولت من محوّل كهرباء.",
+      meshes: [box([2.2, 0.04, 2.15], [0, 0.3, 0.2], "#24563a"), photo("/devices/dt01/tex-top.jpg", [2.2, 2.15], [0, 0.322, 0.2], [-Math.PI / 2, 0, 0])], explode: [0, 0.8, 0] },
+    { id: "case", en: "White book-style case", ar: "الحقيبة البيضاء على شكل كتاب", fnEn: "Moulded case with a tray for accessories; the DT-01 manual binder and the EP-3 edge plate come with it.", fnAr: "حقيبة مقولبة فيها مكان للملحقات؛ ويأتي معها ملف دليل DT-01 ولوح الحافة EP-3.",
+      meshes: [box([2.5, 0.28, 2.9], [0, 0.14, 0], "#f1f1ee")], explode: [0, 0, 0] },
+  ],
+};
+
+/** K&H RH-74 bread board. */
+const rh74: Archetype = {
+  key: "kh-rh74", en: "K&H RH-74 bread board", ar: "لوحة التجارب K&H RH-74", size: 2.2, basis: "photos",
+  parts: [
+    { id: "strips", en: "Breadboard strips", ar: "شرائح لوحة التجارب", fnEn: "Solderless contact strips (rows A–J, 1–64) and bus strips; components plug in without soldering.", fnAr: "شرائح توصيل بدون لحام (الصفوف A–J والأعمدة 1–64) وشرائح التغذية؛ تُركّب القطع بدون لحام.",
+      meshes: [box([2.3, 0.08, 2.4], [0, 0.18, 0.05], "#efe9d6"), photo("/devices/kh-rh74/tex-top.jpg", [2.3, 2.6], [0, 0.222, 0], [-Math.PI / 2, 0, 0])], explode: [0, 0.8, 0] },
+    { id: "posts", en: "Binding posts (GND, V1, V2, V3)", ar: "أطراف التوصيل (الأرضي، V1، V2، V3)", fnEn: "Green, yellow, black and red 4 mm posts to bring power to the board.", fnAr: "أطراف 4 مم خضراء وصفراء وسوداء وحمراء لإيصال التغذية إلى اللوحة.",
+      meshes: [["#2fae5a", -0.75], ["#e8c020", -0.4], ["#1b1b1d", -0.05], ["#c8282c", 0.3]].map(([c, x]) => cyl(0.07, 0.18, [x as number, 0.3, -1.05], c as string)), explode: [0, 1.2, -0.3], parent: "strips" },
+    { id: "base", en: "Blue plastic base", ar: "القاعدة البلاستيكية الزرقاء", fnEn: "Moulded blue base with the screws that hold the strips.", fnAr: "قاعدة زرقاء مقولبة مع البراغي التي تثبّت الشرائح.",
+      meshes: [box([2.5, 0.15, 2.75], [0, 0.075, 0], "#2a3d8f")], explode: [0, -0.5, 0] },
+  ],
+};
+
 export const archetypes: Record<string, Archetype> = Object.fromEntries(
-  [powerSupply, oscilloscope, benchInstrument, trainingBoard, kl93063, ps1502d, sso603, gordak952a, tgr1040, ex4210r, mz6, ps1502a, fibreTx, bee421c, ufs3Hwk, kl68007, ap04, nokiaTestBox, dt9205, kd2000, stereoWf10x, eds8806, st2132, fk9205x, zd99, sanyoStepper, dcMotorEncoder, wanfengKit, regavolt, jacIron, okWireWrap, phyweDigital, kehai950, agilent54642a, oneShot2008, kl68006, ci53001, cic500, fbAudio, fb295j, fb295h, fb295c, kandaPld, logicProbe, screwdriverSet, fb296f, fb295d, kl68013, bee422a, gptCharger, kl68002, kenwoodTk80, ci23001, kl_53010, kl_68004, kl_68009, kl_62001, merge_isdn2000af, load_cell, kl93062, kl93064, kl93001, falconTt03, kl63002, kl63007, ctl7270, telephone, networkUnit, solderingStation, solderingGun, microscope, fan, airPurifier, motor, variac, lightbox, multimeter, kitCase].map((a) => [a.key, a]),
+  [powerSupply, oscilloscope, benchInstrument, trainingBoard, kl93063, ps1502d, sso603, gordak952a, tgr1040, ex4210r, mz6, ps1502a, fibreTx, bee421c, ufs3Hwk, kl68007, ap04, nokiaTestBox, dt9205, kd2000, stereoWf10x, eds8806, st2132, fk9205x, zd99, sanyoStepper, dcMotorEncoder, wanfengKit, regavolt, jacIron, okWireWrap, phyweDigital, kehai950, agilent54642a, oneShot2008, kl68006, ci53001, cic500, fbAudio, fb295j, fb295h, fb295c, kandaPld, logicProbe, screwdriverSet, fb296f, fb295d, kl68013, bee422a, gptCharger, kl68002, kenwoodTk80, ci23001, kl_53010, kl_68004, kl_68009, kl_62001, merge_isdn2000af, load_cell, kl93062, kl93064, kl93001, falconTt03, kl63002, kl63007, ctl7270, kl93004, dt01, rh74, telephone, networkUnit, solderingStation, solderingGun, microscope, fan, airPurifier, motor, variac, lightbox, multimeter, kitCase].map((a) => [a.key, a]),
 );
 
 export function getArchetype(key: string): Archetype | undefined {
