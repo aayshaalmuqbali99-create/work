@@ -167,3 +167,52 @@ export async function removePhotoAction(id: string): Promise<FormState> {
   revalidateTag(CATALOG_TAG);
   return { ok: true, message: "saved", at: Date.now() };
 }
+
+/** Quick edit from the devices list: quantity, condition and estimated price in one step. */
+export async function quickUpdateDeviceAction(
+  id: string,
+  input: { quantity: number; condition: "UNVERIFIED" | "NEW" | "USED"; price: string },
+): Promise<FormState> {
+  const user = await requireUser();
+  const qty = Math.floor(Number(input.quantity));
+  if (!Number.isFinite(qty) || qty < 0 || qty > 1_000_000) return { ok: false, message: "fixErrors" };
+  if (!["UNVERIFIED", "NEW", "USED"].includes(input.condition)) return { ok: false, message: "fixErrors" };
+  const priceText = String(input.price ?? "").trim().replace(",", ".");
+  const price = priceText === "" ? null : Number(priceText);
+  if (price != null && (!Number.isFinite(price) || price < 0 || price > 10_000_000)) return { ok: false, message: "fixErrors" };
+
+  const existing = await db.device.findFirst({ where: { id, deletedAt: null } });
+  if (!existing) return { ok: false, message: "notFound" };
+  const delta = qty - existing.quantity;
+  await db.$transaction(async (tx) => {
+    await tx.device.update({
+      where: { id },
+      data: { quantity: qty, condition: input.condition, marketPriceOMR: price == null ? null : new Prisma.Decimal(price) },
+    });
+    if (delta !== 0) {
+      await tx.inventoryTransaction.create({ data: { deviceId: id, type: "ADJUSTMENT", delta, quantityAfter: qty, reason: "Quick edit (devices list)", userId: user.id } });
+    }
+  });
+  await audit({
+    userId: user.id, action: "device.update", entity: "device", entityId: id,
+    before: { quantity: existing.quantity, condition: existing.condition, marketPriceOMR: existing.marketPriceOMR == null ? null : String(existing.marketPriceOMR) },
+    after: { quantity: qty, condition: input.condition, marketPriceOMR: price == null ? null : String(price) },
+  });
+  revalidateTag(CATALOG_TAG);
+  return { ok: true, message: "saved", at: Date.now() };
+}
+
+/**
+ * Delete a device (administrators only). Soft delete: hidden everywhere and kept in the database
+ * with its history, so it can be recovered if deleted by mistake.
+ */
+export async function deleteDeviceAction(id: string): Promise<FormState> {
+  const user = await requireUser("ADMIN");
+  const d = await db.device.findFirst({ where: { id, deletedAt: null } });
+  if (!d) return { ok: false, message: "notFound" };
+  await db.device.update({ where: { id }, data: { deletedAt: new Date(), status: "ARCHIVED" } });
+  await audit({ userId: user.id, action: "device.delete", entity: "device", entityId: id, before: { slug: d.slug, nameEn: d.nameEn, quantity: d.quantity, status: d.status } });
+  revalidateTag(CATALOG_TAG);
+  redirect({ href: "/admin/devices", locale: await getLocale() });
+  return { ok: true };
+}

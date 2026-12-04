@@ -8,12 +8,15 @@ import { formOptions } from "@/features/admin/form-options";
 import inventory from "@/data/inventory-rows.json";
 import { DeviceForm } from "@/components/admin/device-form";
 import { StatusControls } from "@/components/admin/status-controls";
+import { DeleteDevice } from "@/components/admin/delete-device";
+import { requirePageUser } from "@/features/admin/queries";
 import { PhotoManager } from "@/components/admin/photo-manager";
 import { Card, StatusBadge } from "@/components/admin/ui";
 
 export default async function EditDevicePage({ params }: { params: Promise<{ locale: string; id: string }> }) {
   const { locale, id } = await params;
   setRequestLocale(locale);
+  const me = await requirePageUser();
   const d = await getDeviceForEdit(id);
   if (!d) notFound();
   const t = await getTranslations("Admin");
@@ -61,6 +64,11 @@ export default async function EditDevicePage({ params }: { params: Promise<{ loc
             <StatusControls id={d.id} status={d.status} />
             {d.status !== "PUBLISHED" && <p className="mt-3 text-xs text-muted">{t("publishNeeds")}</p>}
           </Card>
+          {me.role === "ADMIN" && (
+            <Card title={t("deleteDevice")}>
+              <DeleteDevice id={d.id} name={locale === "ar" ? d.nameAr || d.nameEn : d.nameEn} />
+            </Card>
+          )}
           <Card title={t("section3d")}>
             <p className="mb-3 text-sm text-muted">
               {published3d ? <span className="font-medium text-emerald-700">{t("model_PUBLISHED")} · {t("verifiedLabel")}</span> : total3d ? `${total3d} × ${t("model_DRAFT")}` : t("noModels")}

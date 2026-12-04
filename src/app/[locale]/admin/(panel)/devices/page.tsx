@@ -4,9 +4,9 @@ import type { DeviceStatus } from "@prisma/client";
 import { Download, ImageOff, Plus, Search } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { listDevices, STATUSES } from "@/features/admin/queries";
-import { formatOMR } from "@/features/catalog/format";
 import { btnPrimary, inputCls, StatusBadge } from "@/components/admin/ui";
 import { cn } from "@/lib/utils";
+import { QuickEditRow } from "@/components/admin/quick-edit-row";
 
 export default async function AdminDevicesPage({
   params,
@@ -62,7 +62,7 @@ export default async function AdminDevicesPage({
       </div>
 
       <div className="overflow-x-auto rounded-card border border-line bg-surface">
-        <table className="w-full min-w-[760px] text-sm">
+        <table className="w-full min-w-[960px] text-sm">
           <thead className="border-b border-line bg-canvas text-xs text-muted">
             <tr>
               <th className="p-3 text-start font-medium">{t("colDevice")}</th>
@@ -70,12 +70,13 @@ export default async function AdminDevicesPage({
               <th className="p-3 text-start font-medium">{t("colQty")}</th>
               <th className="p-3 text-start font-medium">{t("colCondition")}</th>
               <th className="p-3 text-start font-medium">{t("colPrice")}</th>
+              <th className="p-3 text-end font-medium">{t("quickSave")}</th>
               <th className="p-3" />
             </tr>
           </thead>
           <tbody className="divide-y divide-line">
             {devices.length === 0 && (
-              <tr><td colSpan={6} className="p-8 text-center text-muted">{t("noDevices")}</td></tr>
+              <tr><td colSpan={7} className="p-8 text-center text-muted">{t("noDevices")}</td></tr>
             )}
             {devices.map((d) => {
               const img = d.images[0];
@@ -95,9 +96,7 @@ export default async function AdminDevicesPage({
                     </Link>
                   </td>
                   <td className="p-3"><StatusBadge status={d.status} label={t(`status_${d.status}`)} /></td>
-                  <td className="p-3 font-medium" dir="ltr">{d.quantity}</td>
-                  <td className="p-3 text-muted">{t(`cond_${d.condition}`)}</td>
-                  <td className="p-3" dir="ltr">{d.marketPriceOMR == null ? "—" : `${formatOMR(Number(d.marketPriceOMR))} OMR`}</td>
+                  <QuickEditRow id={d.id} quantity={d.quantity} condition={d.condition} price={d.marketPriceOMR == null ? "" : String(Number(d.marketPriceOMR))} />
                   <td className="p-3 text-end"><Link href={`/admin/devices/${d.id}`} className="font-medium text-teal hover:underline">{t("edit")}</Link></td>
                 </tr>
               );

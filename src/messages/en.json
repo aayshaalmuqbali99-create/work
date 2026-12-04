@@ -554,7 +554,11 @@
     "colItemNo": "Item No.",
     "colPhoto": "Photo",
     "photoNone": "No photo",
-    "photoWorkbook": "Workbook photo only"
+    "photoWorkbook": "Workbook photo only",
+    "quickSave": "Quick save",
+    "deleteDevice": "Delete device",
+    "deleteConfirm": "Delete “{name}”? It will disappear from the site and the control panel.",
+    "deleteHelp": "The device disappears from the site and the control panel; it stays in the records and can be recovered if needed."
   },
   "Access": {
     "title": "Private preview",
