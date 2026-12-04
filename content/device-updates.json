@@ -3121,6 +3121,42 @@
         "Serial number: 023767 — Q.C OK — made in Taiwan R.O.C.",
         "Case: cream plastic with vents and fold-out wire stand"
       ]
+    },
+    {
+      "id": "2026-12-04-tt03-manual-photos-full",
+      "sourceKey": "inventory-v1:53",
+      "images": [
+        {
+          "url": "/devices/falcon-tt03/open-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/falcon-tt03/top-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/falcon-tt03/manuals.jpg",
+          "width": 2016,
+          "height": 1512
+        },
+        {
+          "url": "/devices/falcon-tt03/lid.jpg",
+          "width": 2016,
+          "height": 1512
+        },
+        {
+          "url": "/devices/falcon-tt03/manual-circuit.jpg",
+          "width": 1512,
+          "height": 2016
+        },
+        {
+          "url": "/devices/falcon-tt03/manual-exp.jpg",
+          "width": 1512,
+          "height": 2016
+        }
+      ]
     }
   ]
 }
