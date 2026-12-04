@@ -2500,6 +2500,212 @@
         "Condition: new, sealed",
         "Note: different from the 7-piece set in the wooden box"
       ]
+    },
+    {
+      "status": "PUBLISHED",
+      "quantity": 1,
+      "marketPriceOMR": null,
+      "brand": "King Instrument Electronics (K&H)",
+      "category": "automation",
+      "sourceKey": "manual:kl-63002",
+      "slug": "kl-63002-general-transducer-module",
+      "archetype": "kl-63002",
+      "model": "KL-63002",
+      "nameEn": "KL-63002 General Transducer Module",
+      "nameAr": "وحدة المحوّلات (الحساسات) العامة KL-63002",
+      "descEn": "A K&H Educational Systems sensor module in a white book-style case, with four experiment circuits on a printed panel: a gas-smoke sensor and an ethanol sensor (Figaro TGS 822 visible) each with LM324 amplifier stages and a comparator output, and two Hall-effect sensor circuits. Supplies +12 V, +5 V and −12 V through a DIN socket. Supplied with its experiment manual binder.",
+      "descAr": "وحدة حساسات من K&H Educational Systems في حقيبة بيضاء على شكل كتاب، فيها أربع دوائر تجارب على لوحة مطبوعة: حساس الغاز والدخان وحساس الإيثانول (يظهر Figaro TGS 822)، لكل منهما مراحل تكبير LM324 ومخرج مقارن، ودائرتا حساس هول. التغذية +12 و+5 و−12 فولت عبر مقبس DIN. تأتي مع ملف دليل التجارب.",
+      "usesEn": [
+        "Gas, smoke and alcohol detection circuits",
+        "Hall-effect magnetic sensing",
+        "Signal conditioning with op-amps"
+      ],
+      "usesAr": [
+        "دوائر كشف الغاز والدخان والكحول",
+        "الاستشعار المغناطيسي بحساس هول",
+        "معالجة الإشارات بمكبرات العمليات"
+      ],
+      "benefitsEn": [
+        "Four sensor types in one module"
+      ],
+      "benefitsAr": [
+        "أربعة أنواع حساسات في وحدة واحدة"
+      ],
+      "images": [
+        {
+          "url": "/devices/kl-63002/open-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/kl-63002/panel-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/kl-63002/spine-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        }
+      ],
+      "specsAr": [
+        "الشركة: King Instrument Electronics Co., Ltd. — EDUCATIONAL SYSTEMS",
+        "الموديل: KL-63002 GENERAL TRANSDUCER MODULE",
+        "الدوائر: GAS-SMOKE SENSOR، وETHANOL SENSOR، وHALL-EFFECT SENSOR (1)، وHALL-EFFECT SENSOR (2)",
+        "الحساسات: Figaro (منها TGS 822 للإيثانول)، وحساسا هول",
+        "الشرائح: LM324N (U1)، ومقارنات ثمانية الأطراف (U2، U3، U6)",
+        "المخارج: J4 وJ8 وJ10 وJ11 (OUT)، ومقاومات ضبط R1 وR2 وR20 وR27",
+        "التغذية: +12V و+5V وGND و−12V، ومقبس DIN",
+        "الحقيبة: بيضاء على شكل كتاب، مع ملف الدليل KL-63002"
+      ],
+      "specsEn": [
+        "Maker: King Instrument Electronics Co., Ltd. — EDUCATIONAL SYSTEMS",
+        "Model: KL-63002 GENERAL TRANSDUCER MODULE",
+        "Circuits: GAS-SMOKE SENSOR, ETHANOL SENSOR, HALL-EFFECT SENSOR (1), HALL-EFFECT SENSOR (2)",
+        "Sensors: Figaro (incl. TGS 822 for ethanol), two Hall-effect sensors",
+        "ICs: LM324N (U1), 8-pin comparators (U2, U3, U6)",
+        "Outputs: J4, J8, J10, J11 (OUT); trimmers R1, R2, R20, R27",
+        "Power: +12V, +5V, GND, −12V, DIN socket",
+        "Case: white book-style, with KL-63002 manual binder"
+      ]
+    },
+    {
+      "status": "PUBLISHED",
+      "quantity": 1,
+      "marketPriceOMR": null,
+      "brand": "King Instrument Electronics (K&H)",
+      "category": "automation",
+      "sourceKey": "manual:kl-63007",
+      "slug": "kl-63007-load-cell-transducer-module",
+      "archetype": "kl-63007",
+      "model": "KL-63007",
+      "nameEn": "KL-63007 Load-Cell Transducer Module",
+      "nameAr": "وحدة محوّل خلية الحمل KL-63007",
+      "descEn": "A K&H Educational Systems module for weighing with a strain-gauge load cell. The load cell plugs into the LOAD CELL INPUT socket; the panel shows bridge excitation (+5 V / −5 V) and an amplifier chain of six HA17741 op-amps (U1–U6) with a reference (CR1) and zero/gain trimmers VR1 and VR2, output at J9. Supplies ±12 V and ±5 V through a DIN socket. Supplied in a white book-style case with its manual binder. The load-cell weighing platform on this site is likely used with it.",
+      "descAr": "وحدة من K&H Educational Systems للوزن بخلية حمل بمقياس الانفعال. تُوصل خلية الحمل بمقبس LOAD CELL INPUT؛ وتعرض اللوحة تغذية القنطرة (+5 / −5 فولت) وسلسلة تكبير من ستة مكبرات عمليات HA17741 (U1–U6) مع مرجع جهد (CR1) ومقاومتي ضبط الصفر والكسب VR1 وVR2، والمخرج J9. التغذية ±12 و±5 فولت عبر مقبس DIN. تأتي في حقيبة بيضاء على شكل كتاب مع ملف الدليل. وعلى الأغلب تُستخدم مع منصة الوزن بخلية الحمل الموجودة في المنصة.",
+      "usesEn": [
+        "Weighing with a strain-gauge load cell",
+        "Bridge circuits and instrumentation amplifiers",
+        "Zero and span calibration"
+      ],
+      "usesAr": [
+        "الوزن بخلية حمل بمقياس الانفعال",
+        "دوائر القنطرة ومكبرات الأجهزة",
+        "معايرة الصفر والمدى"
+      ],
+      "benefitsEn": [
+        "Shows every amplifier stage of an electronic scale"
+      ],
+      "benefitsAr": [
+        "يوضح كل مراحل التكبير في الميزان الإلكتروني"
+      ],
+      "images": [
+        {
+          "url": "/devices/kl-63007/open-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/kl-63007/panel-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/kl-63007/spine-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        }
+      ],
+      "specsAr": [
+        "الشركة: King Instrument Electronics Co., Ltd. — EDUCATIONAL SYSTEMS",
+        "الموديل: KL-63007 LOAD-CELL TRANSDUCER MODULE",
+        "المدخل: LOAD CELL INPUT (مقبس DIN) مع تغذية +5V و−5V",
+        "المكبرات: ستة مكبرات عمليات HA17741 (U1–U6)",
+        "مرجع الجهد: CR1",
+        "الضبط: VR1 (الصفر) وVR2 (الكسب)",
+        "المخرج: J9، والأرضي J10",
+        "التغذية: +12V و+5V وGND و−5V و−12V، ومقبس DIN",
+        "الحقيبة: بيضاء على شكل كتاب، مع ملف الدليل KL-63007"
+      ],
+      "specsEn": [
+        "Maker: King Instrument Electronics Co., Ltd. — EDUCATIONAL SYSTEMS",
+        "Model: KL-63007 LOAD-CELL TRANSDUCER MODULE",
+        "Input: LOAD CELL INPUT (DIN) with +5V / −5V excitation",
+        "Amplifiers: six HA17741 op-amps (U1–U6)",
+        "Reference: CR1",
+        "Trimmers: VR1 (zero), VR2 (gain)",
+        "Output: J9, ground J10",
+        "Power: +12V, +5V, GND, −5V, −12V, DIN socket",
+        "Case: white book-style, with KL-63007 manual binder"
+      ]
+    },
+    {
+      "status": "PUBLISHED",
+      "quantity": 1,
+      "marketPriceOMR": null,
+      "brand": null,
+      "category": "telecom",
+      "sourceKey": "manual:ctl7270-kit",
+      "slug": "7270-ctl-card-upgrade-kit",
+      "archetype": "ctl7270-kit",
+      "model": "7270 CTL Card Upgrade Kit (P/N 90-4452-13)",
+      "nameEn": "7270 Control (CTL) Card Upgrade Kit — P/N 90-4452-13",
+      "nameAr": "طقم ترقية بطاقة التحكم (CTL) للنظام 7270 — رقم القطعة 90-4452-13",
+      "descEn": "A boxed spare / upgrade kit for the control card of a 7270 telecom system, made in Canada. It contains a processor card with a Motorola MPC106 PCI bridge, IDT and Lattice chips and Samsung memory, plus two PCMCIA cards: a SanDisk PC Card ATA and a 48 MB Mass Storage Card. Useful as a spare part or to show students the inside of a telecom control card.",
+      "descAr": "طقم قطع غيار / ترقية في علبته لبطاقة التحكم في نظام اتصالات 7270، صناعة كندا. يحتوي على بطاقة معالج فيها جسر PCI من موتورولا MPC106، وشرائح IDT وLattice، وذاكرة سامسونج، مع بطاقتي PCMCIA: بطاقة SanDisk PC Card ATA وبطاقة تخزين 48 ميغابايت. مفيد كقطعة غيار أو لتعريف الطلاب بمكونات بطاقة التحكم في أنظمة الاتصالات.",
+      "usesEn": [
+        "Spare / upgrade for a 7270 system control card",
+        "Showing telecom processor-card components"
+      ],
+      "usesAr": [
+        "قطعة غيار أو ترقية لبطاقة التحكم في نظام 7270",
+        "التعريف بمكونات بطاقة معالج في أنظمة الاتصالات"
+      ],
+      "benefitsEn": [
+        "Complete boxed kit with storage cards"
+      ],
+      "benefitsAr": [
+        "طقم كامل في علبته مع بطاقات التخزين"
+      ],
+      "images": [
+        {
+          "url": "/devices/ctl7270-kit/card2-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/ctl7270-kit/card1-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/ctl7270-kit/label-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        }
+      ],
+      "specsAr": [
+        "الوصف على العلبة: 7270 CTL CARD UPGRADE KIT",
+        "رقم القطعة: P/N 90-4452-13",
+        "الرقم التسلسلي: S/N 46060100262",
+        "الكمية في العلبة: 1 — صناعة كندا (ملصق ZBIN)",
+        "بطاقة المعالج: Motorola MPC106ARX66CG، وIDT 71216 S10PF، وLattice، وشرائح ذاكرة Samsung، وأربعة موصلات لوحة",
+        "ملصقات على البطاقة: 87-1207-02-15-B، وK2S395، وNNC 3 ICT، وNNC 116 ASSY، وMade in Canada",
+        "بطاقة PCMCIA: SanDisk PC Card ATA (SDP3B، © 1998، صناعة أمريكا، CE)",
+        "بطاقة PCMCIA: Mass Storage Card سعة 48 ميغابايت",
+        "الشركة المصنّعة للنظام: غير مكتوبة بوضوح في الصور"
+      ],
+      "specsEn": [
+        "Box label: 7270 CTL CARD UPGRADE KIT",
+        "Part number: P/N 90-4452-13",
+        "Serial number: S/N 46060100262",
+        "Quantity in box: 1 — made in Canada (ZBIN sticker)",
+        "Processor card: Motorola MPC106ARX66CG, IDT 71216 S10PF, Lattice, Samsung memory chips, four board connectors",
+        "Card labels: 87-1207-02-15-B, K2S395, NNC 3 ICT, NNC 116 ASSY, Made in Canada",
+        "PCMCIA: SanDisk PC Card ATA (SDP3B, © 1998, made in USA, CE)",
+        "PCMCIA: Mass Storage Card 48 MB",
+        "System maker: not clearly marked in the photos"
+      ]
     }
   ]
 }

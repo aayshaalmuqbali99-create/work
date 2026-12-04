@@ -2851,6 +2851,83 @@
           "height": 1239
         }
       ]
+    },
+    {
+      "id": "2026-12-04-item-53-falcon-tt03",
+      "sourceKey": "inventory-v1:53",
+      "archetype": "falcon-tt03",
+      "brand": "FALCON (Technical Educational Products, India)",
+      "model": "TT-03",
+      "nameEn": "FALCON TT-03 Telephone Trainer Kit",
+      "nameAr": "حقيبة تدريب الهاتف FALCON TT-03",
+      "descEn": "A complete telephone trainer in a wooden case. The panel shows the three sections of a telephone — dialer, speech and ringer — with the real circuit board under a clear guard. A 12-key keypad dials in tone (DTMF) or pulse mode, with redial, flash, mute and on-hook/off-hook keys, a telephone line jack, a handset jack, a ringer with volume control, LEDs for hook, tone and ringer, test points (tone dial, mute, DP, mode out, TX/RX, ringer) and four switched faults for fault-finding. Supplied with handset, line cord, crocodile links, a circuit description manual and an experimental manual.",
+      "descAr": "جهاز تدريب هاتف كامل في حقيبة خشبية. تعرض اللوحة الأقسام الثلاثة للهاتف — الطلب، والكلام، والجرس — مع لوحة الدوائر الحقيقية تحت غطاء شفاف. لوحة أرقام من 12 زراً تطلب بالنغمة (DTMF) أو بالنبضات، مع أزرار إعادة الطلب وFlash والكتم ورفع/وضع السماعة، ومقبس خط الهاتف، ومقبس السماعة، وجرس مع ضبط الصوت، ولمبات للسماعة والنغمة والجرس، ونقاط قياس، وأربعة أعطال قابلة للتشغيل للتدريب على تحديد الأعطال. يأتي مع سماعة يدوية، وسلك خط، وأسلاك تمساح، ودليل شرح الدائرة، ودليل التجارب.",
+      "usesEn": [
+        "How a telephone set works: dialer, speech and ringer",
+        "Tone (DTMF) and pulse dialling",
+        "Fault finding with switched faults"
+      ],
+      "usesAr": [
+        "طريقة عمل جهاز الهاتف: الطلب والكلام والجرس",
+        "الطلب بالنغمة (DTMF) والنبضات",
+        "تحديد الأعطال بالأعطال القابلة للتشغيل"
+      ],
+      "benefitsEn": [
+        "Real circuit visible under the clear guard",
+        "Complete with handset and both manuals"
+      ],
+      "benefitsAr": [
+        "الدائرة الحقيقية ظاهرة تحت الغطاء الشفاف",
+        "كامل مع السماعة والدليلين"
+      ],
+      "images": [
+        {
+          "url": "/devices/falcon-tt03/open-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/falcon-tt03/top-studio.jpg",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "url": "/devices/falcon-tt03/manuals.jpg",
+          "width": 2016,
+          "height": 1512
+        },
+        {
+          "url": "/devices/falcon-tt03/lid.jpg",
+          "width": 2016,
+          "height": 1512
+        }
+      ],
+      "specsAr": [
+        "الشركة: FALCON — Technical Educational Products، مومباي، الهند",
+        "الموديل: TT-03 TELEPHONE TRAINER KIT",
+        "الأقسام: DIALER، وSPEECH، وRINGER",
+        "الطلب: لوحة 12 زراً، ومفتاح TONE / PULSE، وأزرار REDIAL وFLASH وMUTE، ومفتاح OFF HOOK / ON HOOK",
+        "المقابس: TELEPHONE LINE، وH/S (السماعة)",
+        "الجرس: مع مقبض VOLUME ولمبة",
+        "نقاط القياس: TONE DIAL، وMUTE، وDP، وMODE OUT، وTX1/TX2، وRX1/RX2، وRINGER (+) و(−)، وREF. GND",
+        "الأعطال: SWITCH FAULTS بأربعة مفاتيح (SF1)",
+        "الملحقات (حسب ملصق الغطاء): أسلاك تمساح 7 إنش أحمر ×1 وأسود ×1، وسماعة هاتف مع RG-11 وGE-200 ×1، وكبسولة ×1، وسلك هاتف RG-11 بطول 1.5 م ×1، ودليل التجارب SP/15/Rev.0 ×1، ودليل الدائرة SP/15/Rev.0 ×1",
+        "الحقيبة: خشبية بغطاء مبطّن بالجوخ الأخضر",
+        "ملاحظة: البند 53 في الإكسل «Telephone Trainer Kit TT-03» (الكمية 1، السعر التقديري 240 ر.ع)"
+      ],
+      "specsEn": [
+        "Maker: FALCON — Technical Educational Products, Mumbai, India",
+        "Model: TT-03 TELEPHONE TRAINER KIT",
+        "Sections: DIALER, SPEECH, RINGER",
+        "Dialing: 12-key keypad, TONE / PULSE switch, REDIAL, FLASH, MUTE keys, OFF HOOK / ON HOOK switch",
+        "Jacks: TELEPHONE LINE, H/S (handset)",
+        "Ringer: with VOLUME control and LED",
+        "Test points: TONE DIAL, MUTE, DP, MODE OUT, TX1/TX2, RX1/RX2, RINGER (+)/(−), REF. GND",
+        "Faults: SWITCH FAULTS, 4-way (SF1)",
+        "Accessories (lid label): crocodile links 7\" red ×1, black ×1; telephone handset with RG-11 with GE-200 ×1; capsule ×1; telephone cord with RG-11 1.5 m ×1; SP/15/Rev.0 TT-03 experiment manual ×1; SP/15/Rev.0 TT-03 circuit manual ×1",
+        "Case: wooden with green felt-lined lid",
+        "Note: workbook item 53 'Telephone Trainer Kit TT-03' (quantity 1, indicative 240 OMR)"
+      ]
     }
   ]
 }

@@ -3284,8 +3284,47 @@ const kl93001: Archetype = {
   ],
 };
 
+/** FALCON TT-03 telephone trainer kit in its wooden case. */
+const falconTt03: Archetype = {
+  key: "falcon-tt03", en: "FALCON TT-03 telephone trainer kit", ar: "حقيبة تدريب الهاتف FALCON TT-03", size: 2.6, basis: "photos",
+  parts: [
+    { id: "panel", en: "Trainer panel", ar: "لوحة التدريب", fnEn: "Dialer (keypad, tone/pulse, redial, flash, mute, hook), speech and ringer circuits under a clear guard, with test points and 4 switched faults.", fnAr: "دوائر الطلب (لوحة الأرقام، ونغمة/نبضة، وإعادة الطلب، وFlash، والكتم، والسماعة)، والكلام، والجرس تحت غطاء شفاف، مع نقاط قياس و4 أعطال قابلة للتشغيل.",
+      meshes: [box([3.0, 0.04, 2.3], [0, 0.42, 0], "#24394a"), photo("/devices/falcon-tt03/tex-top.jpg", [3.0, 2.3], [0, 0.442, 0], [-Math.PI / 2, 0, 0])], explode: [0, 0.8, 0] },
+    { id: "case", en: "Wooden case with lid", ar: "الحقيبة الخشبية والغطاء", fnEn: "Varnished wooden case with green felt-lined lid, hinges and clasp.", fnAr: "حقيبة خشبية ملمّعة بغطاء مبطّن بالجوخ الأخضر، مع مفصلات وقفل.",
+      meshes: [box([3.15, 0.42, 2.45], [0, 0.21, 0], "#d6a85a"), box([3.15, 0.25, 2.45], [0, 1.45, -1.25], "#d6a85a", { rot: [Math.PI / 2 - 0.25, 0, 0] })], explode: [0, 0, 0] },
+  ],
+};
+
+/** K&H KL-630xx transducer modules in white book-style cases. */
+const klBookModule = (key: string, en: string, ar: string, tex: string, fe: string, fa: string): Archetype => ({
+  key, en, ar, size: 2.2, basis: "photos",
+  parts: [
+    { id: "panel", en: "Module panel", ar: "لوحة الوحدة", fnEn: fe, fnAr: fa,
+      meshes: [box([2.4, 0.04, 1.6], [0, 0.32, 0], "#e6e7e3"), photo(tex, [2.4, 1.6], [0, 0.342, 0], [-Math.PI / 2, 0, 0])], explode: [0, 0.8, 0] },
+    { id: "case", en: "Book-style case", ar: "الحقيبة على شكل كتاب", fnEn: "White moulded case that closes like a book, with a black spine and snap tab; the experiment manual comes in a matching binder.", fnAr: "حقيبة بيضاء مقولبة تُغلق مثل الكتاب، بظهر أسود ولسان إغلاق؛ ودليل التجارب في ملف مطابق.",
+      meshes: [box([2.7, 0.3, 1.9], [0, 0.15, 0], "#f1f1ee"), box([2.7, 0.3, 1.9], [0, 0.15, -2.05], "#f1f1ee"), box([2.7, 0.3, 0.2], [0, 0.15, -1.0], "#1b1b1d")], explode: [0, 0, 0] },
+  ],
+});
+const kl63002 = klBookModule("kl-63002", "KL-63002 general transducer module", "وحدة المحوّلات العامة KL-63002", "/devices/kl-63002/tex-top.jpg",
+  "Four sensor circuits: gas-smoke and ethanol sensors (Figaro) with LM324 amplifiers and comparators, and two Hall-effect sensor circuits.",
+  "أربع دوائر حساسات: حساسا الغاز والدخان والإيثانول (Figaro) مع مكبرات LM324 ومقارنات، ودائرتا حساس هول.");
+const kl63007 = klBookModule("kl-63007", "KL-63007 load-cell transducer module", "وحدة محوّل خلية الحمل KL-63007", "/devices/kl-63007/tex-top.jpg",
+  "Load-cell input with bridge excitation and an instrumentation amplifier built from six op-amps (U1–U6), with zero and gain trimmers VR1, VR2.",
+  "مدخل خلية الحمل مع تغذية القنطرة، ومكبر أجهزة مبني من ستة مكبرات عمليات (U1–U6)، مع مقاومتي ضبط الصفر والكسب VR1 وVR2.");
+
+/** 7270 control card upgrade kit: processor card + PCMCIA storage cards. */
+const ctl7270: Archetype = {
+  key: "ctl7270-kit", en: "7270 control card upgrade kit", ar: "طقم ترقية بطاقة التحكم 7270", size: 2.0, basis: "photos",
+  parts: [
+    { id: "card2", en: "Processor card with PCMCIA mass-storage card", ar: "بطاقة المعالج مع بطاقة التخزين PCMCIA", fnEn: "Motorola MPC106 PCI bridge, Samsung memory chips and four board connectors; 48 MB PCMCIA mass storage card.", fnAr: "جسر PCI من موتورولا MPC106، وشرائح ذاكرة سامسونج، وأربعة موصلات؛ وبطاقة تخزين PCMCIA بسعة 48 ميغابايت.",
+      meshes: [photo("/devices/ctl7270-kit/tex-card2.png", [0.85, 2.0], [-0.55, 0.05, 0], [-Math.PI / 2, 0, 0]), box([0.8, 0.03, 1.3], [-0.55, 0.02, -0.33], "#2f7a3e")], explode: [-0.5, 0.6, 0] },
+    { id: "card1", en: "Card (other side) with SanDisk PCMCIA card", ar: "البطاقة (الوجه الآخر) مع بطاقة SanDisk", fnEn: "IDT 71216 and Lattice chips, Samsung memory, 'made in Canada' label; SanDisk PCMCIA PC Card ATA.", fnAr: "شرائح IDT 71216 وLattice، وذاكرة سامسونج، وملصق صناعة كندا؛ وبطاقة SanDisk PCMCIA PC Card ATA.",
+      meshes: [photo("/devices/ctl7270-kit/tex-card1.png", [2.0, 0.89], [0.55, 0.05, 0.4], [-Math.PI / 2, 0, Math.PI / 2])], explode: [0.5, 0.6, 0] },
+  ],
+};
+
 export const archetypes: Record<string, Archetype> = Object.fromEntries(
-  [powerSupply, oscilloscope, benchInstrument, trainingBoard, kl93063, ps1502d, sso603, gordak952a, tgr1040, ex4210r, mz6, ps1502a, fibreTx, bee421c, ufs3Hwk, kl68007, ap04, nokiaTestBox, dt9205, kd2000, stereoWf10x, eds8806, st2132, fk9205x, zd99, sanyoStepper, dcMotorEncoder, wanfengKit, regavolt, jacIron, okWireWrap, phyweDigital, kehai950, agilent54642a, oneShot2008, kl68006, ci53001, cic500, fbAudio, fb295j, fb295h, fb295c, kandaPld, logicProbe, screwdriverSet, fb296f, fb295d, kl68013, bee422a, gptCharger, kl68002, kenwoodTk80, ci23001, kl_53010, kl_68004, kl_68009, kl_62001, merge_isdn2000af, load_cell, kl93062, kl93064, kl93001, telephone, networkUnit, solderingStation, solderingGun, microscope, fan, airPurifier, motor, variac, lightbox, multimeter, kitCase].map((a) => [a.key, a]),
+  [powerSupply, oscilloscope, benchInstrument, trainingBoard, kl93063, ps1502d, sso603, gordak952a, tgr1040, ex4210r, mz6, ps1502a, fibreTx, bee421c, ufs3Hwk, kl68007, ap04, nokiaTestBox, dt9205, kd2000, stereoWf10x, eds8806, st2132, fk9205x, zd99, sanyoStepper, dcMotorEncoder, wanfengKit, regavolt, jacIron, okWireWrap, phyweDigital, kehai950, agilent54642a, oneShot2008, kl68006, ci53001, cic500, fbAudio, fb295j, fb295h, fb295c, kandaPld, logicProbe, screwdriverSet, fb296f, fb295d, kl68013, bee422a, gptCharger, kl68002, kenwoodTk80, ci23001, kl_53010, kl_68004, kl_68009, kl_62001, merge_isdn2000af, load_cell, kl93062, kl93064, kl93001, falconTt03, kl63002, kl63007, ctl7270, telephone, networkUnit, solderingStation, solderingGun, microscope, fan, airPurifier, motor, variac, lightbox, multimeter, kitCase].map((a) => [a.key, a]),
 );
 
 export function getArchetype(key: string): Archetype | undefined {
