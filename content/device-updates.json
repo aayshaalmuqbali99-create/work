@@ -3123,7 +3123,7 @@
       ]
     },
     {
-      "id": "2026-12-04-tt03-manual-photos-full",
+      "id": "2026-12-04-tt03-manual-photos-full-v2",
       "sourceKey": "inventory-v1:53",
       "images": [
         {
@@ -3148,13 +3148,13 @@
         },
         {
           "url": "/devices/falcon-tt03/manual-circuit.jpg",
-          "width": 1512,
-          "height": 2016
+          "width": 1932,
+          "height": 2576
         },
         {
           "url": "/devices/falcon-tt03/manual-exp.jpg",
-          "width": 1512,
-          "height": 2016
+          "width": 1932,
+          "height": 2576
         }
       ]
     }
