@@ -20,10 +20,10 @@ export const siteSchema = z.object({
     partnerLogoUrl: z.string().max(300).nullable().default("/brand/partner-logo.png"),
   }),
   theme: z.object({
-    navy: hex.default("#102F40"),
-    teal: hex.default("#167D83"),
-    tealLight: hex.default("#D6E9E8"),
-    background: hex.default("#F4F7F8"),
+    navy: hex.default("#2D13EA"),
+    teal: hex.default("#FF7800"),
+    tealLight: hex.default("#EEEBFF"),
+    background: hex.default("#F6F6F8"),
     radius: z.number().int().min(0).max(32).default(14),
     animations: z.boolean().default(true),
   }),
@@ -70,7 +70,8 @@ export const DEFAULT_SITE: SiteContent = siteSchema.parse({
 /** Parse stored JSON; anything invalid falls back to defaults (never breaks the public site). */
 export function readSite(data: unknown): SiteContent {
   const r = siteSchema.safeParse(data);
-  return r.success ? r.data : DEFAULT_SITE;
+  const site = r.success ? r.data : DEFAULT_SITE;
+  return { ...site, theme: migrateTheme(site.theme) };
 }
 
 /** WCAG contrast ratio between two hex colours. */
@@ -81,4 +82,15 @@ export function contrast(a: string, b: string) {
   };
   const [x, y] = [lum(a), lum(b)].sort((m, n) => n - m);
   return (x + 0.05) / (y + 0.05);
+}
+
+/** Colours of the pre-brand theme: saved versions that still hold them switch to the Omantel palette. */
+const LEGACY: Record<string, string> = { navy: "#102F40", teal: "#167D83", tealLight: "#D6E9E8", background: "#F4F7F8" };
+const BRAND: Record<string, string> = { navy: "#2D13EA", teal: "#FF7800", tealLight: "#EEEBFF", background: "#F6F6F8" };
+function migrateTheme(theme: SiteContent["theme"]): SiteContent["theme"] {
+  const out: Record<string, unknown> = { ...theme };
+  for (const k of Object.keys(LEGACY)) {
+    if (typeof out[k] === "string" && (out[k] as string).toUpperCase() === LEGACY[k]) out[k] = BRAND[k];
+  }
+  return out as SiteContent["theme"];
 }

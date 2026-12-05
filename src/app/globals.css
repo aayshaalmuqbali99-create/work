@@ -1,19 +1,26 @@
 @import "tailwindcss";
 
 /*
- * LabSouq design tokens.
+ * Omantel Assets design tokens.
  * Brand colours are CSS variables so the admin Theme settings (Phase 8) can override them
  * at runtime without a rebuild. Tailwind utilities (bg-navy, text-teal, …) read these variables.
  */
 :root {
-  --ls-navy: #102f40;
-  --ls-teal: #167d83;
-  --ls-teal-light: #d6e9e8;
+  /* Omantel brand guidelines (2024): primary Deep Sea + Gold Mountains + White, text in Dishdasha. */
+  --ls-navy: #2D13EA;      /* Deep Sea (primary) */
+  --ls-teal: #FF7800;      /* Gold Mountains (primary accent) */
+  --ls-teal-light: #EEEBFF;/* soft Deep Sea tint for chips/hover */
   --ls-white: #ffffff;
-  --ls-bg: #f4f7f8;
-  --ls-ink: #172b36;
-  --ls-muted: #5f6e75; /* darkened from #75838A to meet WCAG AA on #F4F7F8 */
-  --ls-line: #dde5e8;
+  --ls-bg: #F6F6F8;
+  --ls-ink: #1D1D1D;       /* Dishdasha */
+  --ls-muted: #5C5C66;
+  --ls-line: #E4E4EA;
+  --om-coral: #50D88D;     /* Oman Corals (secondary) */
+  --om-spring: #40E2D2;    /* Salalah Spring (secondary) */
+  --om-exotic: #FFC000;    /* Oman Exotic (secondary) */
+  --om-sky: #9C94FF;       /* Omani Sky (tertiary, small details only) */
+  --om-sunset: #FF9878;    /* Omani Sunset (tertiary) */
+  --om-silver: #B9B9B9;    /* Silver (tertiary) */
   --ls-radius: 14px;
 }
 
@@ -27,8 +34,16 @@
   --color-muted: var(--ls-muted);
   --color-line: var(--ls-line);
 
-  --font-sans: var(--font-inter), var(--font-plex-arabic), ui-sans-serif, system-ui, sans-serif;
-  --font-arabic: var(--font-plex-arabic), var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --color-coral: var(--om-coral);
+  --color-spring: var(--om-spring);
+  --color-exotic: var(--om-exotic);
+  --color-sky: var(--om-sky);
+  --color-sunset: var(--om-sunset);
+
+  /* Brand type: FS Alvar (Latin) / FS Albert Arabic. Those are licensed fonts; until the files are
+     added, Readex Pro (Arabic + Latin, rounded geometric) is the closest free match. */
+  --font-sans: "FS Alvar", "FS Albert Arabic", var(--font-brand), ui-sans-serif, system-ui, sans-serif;
+  --font-arabic: "FS Albert Arabic", var(--font-brand), ui-sans-serif, system-ui, sans-serif;
 
   --radius-card: var(--ls-radius);
 
@@ -93,7 +108,7 @@ html[data-motion="off"] *, html[data-motion="off"] *::before, html[data-motion="
 .ls-marquee { animation: ls-marquee 60s linear infinite; }
 html[dir="rtl"] .ls-marquee { animation-name: ls-marquee-rtl; }
 .ls-marquee-wrap:hover .ls-marquee { animation-play-state: paused; }
-.ls-gradient-text { background: linear-gradient(90deg, #7fe3e8, #3FB8BE 40%, #6aa8ff); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.ls-gradient-text { background: linear-gradient(90deg, #40E2D2, #FF7800 40%, #9C94FF); -webkit-background-clip: text; background-clip: text; color: transparent; }
 @media (prefers-reduced-motion: reduce) {
   .ls-hero-grid, .ls-float, .ls-float-slow, .ls-marquee { animation: none; }
 }

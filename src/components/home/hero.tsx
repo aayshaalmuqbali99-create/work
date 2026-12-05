@@ -22,7 +22,7 @@ export async function Hero({ text, slides }: { text: HeroText; slides: Slide[] }
         />
       )}
       {/* navy from the text side so the headline stays readable */}
-      <div aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-r from-[#0b2a5a]/90 via-[#0b2a5a]/45 to-transparent rtl:bg-gradient-to-l lg:from-[#0b2a5a]/70 lg:via-[#0b2a5a]/20" />
+      <div aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-r from-[#1D1D1D]/90 via-[#1D1D1D]/45 to-transparent rtl:bg-gradient-to-l lg:from-[#1D1D1D]/70 lg:via-[#1D1D1D]/20" />
 
       <div className="mx-auto flex min-h-[520px] max-w-[1560px] items-center px-4 pb-36 pt-14 sm:px-6 lg:min-h-[560px] lg:px-14 lg:pb-36">
         <div className="ls-enter max-w-lg">
@@ -31,7 +31,7 @@ export async function Hero({ text, slides }: { text: HeroText; slides: Slide[] }
           <div className="mt-9 flex flex-wrap gap-4">
             <Link
               href="/equipment"
-              className="group inline-flex items-center gap-2 rounded-full bg-gradient-to-l from-[#0a63e8] to-[#1b7cf5] px-8 py-3.5 font-semibold text-white shadow-lg shadow-[#0a63e8]/40 transition hover:brightness-110"
+              className="group inline-flex items-center gap-2 rounded-full bg-gradient-to-l from-[#2D13EA] to-[#2D13EA] px-8 py-3.5 font-semibold text-white shadow-lg shadow-[#2D13EA]/40 transition hover:brightness-110"
             >
               {t("browse")}
               <ArrowLeft className="size-5 transition-transform group-hover:-translate-x-0.5 ltr:rotate-180 ltr:group-hover:translate-x-0.5" />
@@ -48,14 +48,14 @@ export async function Hero({ text, slides }: { text: HeroText; slides: Slide[] }
       <svg aria-hidden="true" viewBox="0 0 1440 160" preserveAspectRatio="none" className="absolute inset-x-0 bottom-0 h-[110px] w-full sm:h-[150px]">
         <defs>
           <linearGradient id="hero-wave-line" x1="0" x2="1" y1="0" y2="0">
-            <stop offset="0" stopColor="#1b6fd1" />
-            <stop offset="0.45" stopColor="#7fb2f0" stopOpacity="0.6" />
+            <stop offset="0" stopColor="#2D13EA" />
+            <stop offset="0.45" stopColor="#9C94FF" stopOpacity="0.6" />
             <stop offset="0.75" stopColor="#ffffff" stopOpacity="0.4" />
-            <stop offset="1" stopColor="#f59e0b" />
+            <stop offset="1" stopColor="#FF7800" />
           </linearGradient>
           <linearGradient id="hero-wave-fill" x1="0" x2="0" y1="0" y2="1">
             <stop offset="0" stopColor="#ffffff" stopOpacity="0.92" />
-            <stop offset="1" stopColor="#f6f8fc" />
+            <stop offset="1" stopColor="#F7F6FF" />
           </linearGradient>
         </defs>
         <path d="M0 40 C 260 120, 520 150, 820 110 S 1250 30, 1440 40 V160 H0 Z" fill="url(#hero-wave-fill)" />

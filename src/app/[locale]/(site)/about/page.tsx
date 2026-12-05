@@ -22,19 +22,19 @@ export default async function AboutPage({ params }: { params: Promise<{ locale: 
   return (
     <>
       {/* Intro */}
-      <section className="relative isolate overflow-hidden bg-[#071423] text-white">
+      <section className="relative isolate overflow-hidden bg-[#141414] text-white">
         <div aria-hidden="true" className="ls-hero-grid absolute inset-0 -z-10" />
-        <div aria-hidden="true" className="ls-float-slow absolute -top-40 end-1/4 -z-10 size-[460px] rounded-full bg-[#167d83]/30 blur-[120px]" />
+        <div aria-hidden="true" className="ls-float-slow absolute -top-40 end-1/4 -z-10 size-[460px] rounded-full bg-[#2D13EA]/30 blur-[120px]" />
         <div className="mx-auto grid max-w-7xl items-center gap-10 px-4 py-16 sm:px-6 lg:grid-cols-[1fr_1.35fr] lg:px-8 lg:py-20">
           <div className="ls-enter">
-            <p className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-3.5 py-1.5 text-xs font-semibold text-[#9fe7ea]">
+            <p className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-3.5 py-1.5 text-xs font-semibold text-[#40E2D2]">
               <FlaskConical className="size-4" aria-hidden="true" />
               {t("eyebrow")}
             </p>
             <h1 className="mt-5 text-display font-bold tracking-tight"><span className="ls-gradient-text">{t("title")}</span></h1>
             <p className="mt-6 text-xl leading-relaxed text-white/85">{t("lead")}</p>
             <p className="mt-5 leading-relaxed text-white/70">{t("body1")}</p>
-            <p className="mt-6 border-s-4 border-[#3FB8BE] ps-4 font-medium text-white">{t("body2")}</p>
+            <p className="mt-6 border-s-4 border-[#FF7800] ps-4 font-medium text-white">{t("body2")}</p>
           </div>
           <figure className="ls-enter ls-enter-delay">
             <Image
@@ -56,10 +56,10 @@ export default async function AboutPage({ params }: { params: Promise<{ locale: 
       {/* Call to action */}
       <section className="py-16">
         <Reveal className="mx-auto max-w-4xl px-4 sm:px-6">
-          <div className="flex flex-col items-center gap-4 rounded-[28px] bg-gradient-to-br from-[#167d83] to-[#1b6fd1] p-10 text-center text-white shadow-xl">
+          <div className="flex flex-col items-center gap-4 rounded-[28px] bg-gradient-to-br from-[#2D13EA] to-[#2D13EA] p-10 text-center text-white shadow-xl">
             <h2 className="text-2xl font-bold">{t("ctaTitle")}</h2>
             <p className="text-white/85">{t("ctaText")}</p>
-            <Link href="/equipment" className="group mt-2 inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 font-semibold text-navy transition hover:bg-[#d6e9e8]">
+            <Link href="/equipment" className="group mt-2 inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 font-semibold text-navy transition hover:bg-[#EEEBFF]">
               {t("cta")}
               <ArrowRight className="size-4 transition-transform group-hover:translate-x-0.5 rtl:-scale-x-100 rtl:group-hover:-translate-x-0.5" />
             </Link>

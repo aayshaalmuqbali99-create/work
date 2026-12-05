@@ -72,7 +72,7 @@ function PartLabel({ text, selected, locale, position }: { text: string; selecte
       <span
         dir={locale === "ar" ? "rtl" : "ltr"}
         className={`whitespace-nowrap rounded-full border px-2 py-0.5 text-[12px] font-semibold shadow-md transition-colors ${
-          selected ? "border-teal bg-teal text-white" : "border-line bg-white/95 text-navy"
+          selected ? "border-teal bg-teal text-ink" : "border-line bg-white/95 text-navy"
         }`}
       >
         {text}
@@ -192,7 +192,7 @@ function IllustrativePart({ part, state, dimmed, onSelect }: { part: PartSpec; s
             <PhotoMaterial
               url={m.textureUrl}
               dimmed={dimmed}
-              emissive={selected ? "#167d83" : hover ? "#3fb8be" : "#000000"}
+              emissive={selected ? "#2D13EA" : hover ? "#FF7800" : "#000000"}
               emissiveIntensity={selected ? 0.35 : hover ? 0.15 : 0}
             />
           ) : (
@@ -202,7 +202,7 @@ function IllustrativePart({ part, state, dimmed, onSelect }: { part: PartSpec; s
             color={m.texture ? "#ffffff" : m.color}
             metalness={m.glass ? 0.1 : (m.metal ?? 0.1)}
             roughness={m.glass ? 0.05 : (m.rough ?? 0.55)}
-            emissive={selected ? "#167d83" : hover ? "#3fb8be" : (m.emissive ?? "#000000")}
+            emissive={selected ? "#2D13EA" : hover ? "#FF7800" : (m.emissive ?? "#000000")}
             emissiveIntensity={selected ? 0.55 : hover ? 0.25 : m.emissive ? 0.6 : 0}
             transparent={dimmed || m.glass}
             opacity={dimmed ? 0.15 : m.glass ? 0.22 : 1}
@@ -289,7 +289,7 @@ function GlbModel({ url, parts, state, onSelect }: { url: string; parts: PartInf
       it.obj.visible = !state.hidden.has(it.part.id);
       for (const m of it.mats) {
         if (selected || hoverId === it.part.id) {
-          m.mat.emissive.set(selected ? "#167d83" : "#3fb8be");
+          m.mat.emissive.set(selected ? "#2D13EA" : "#FF7800");
           m.mat.emissiveIntensity = selected ? 0.55 : 0.25;
         } else {
           m.mat.emissive.copy(m.emissive);
@@ -453,8 +453,8 @@ export function EquipmentScene({ model, state, onSelect, reducedMotion, dark = f
       onPointerMissed={() => onSelect(null)}
       gl={{ antialias: true, preserveDrawingBuffer: true }}
     >
-      <color attach="background" args={[dark ? "#0e2236" : "#eef3f4"]} />
-      <hemisphereLight args={["#ffffff", dark ? "#4d6680" : "#b9c7cc", dark ? 1.25 : 1.0]} />
+      <color attach="background" args={[dark ? "#1D1D1D" : "#F1F0FA"]} />
+      <hemisphereLight args={["#ffffff", dark ? "#5C5C66" : "#B9B9B9", dark ? 1.25 : 1.0]} />
       <directionalLight position={[5, 8, 6]} intensity={1.7} castShadow shadow-mapSize={[2048, 2048]} shadow-bias={-0.0004} shadow-normalBias={0.02} />
       <directionalLight position={[-6, 3, -4]} intensity={0.55} />
       <directionalLight position={[0, 2, 8]} intensity={0.35} />

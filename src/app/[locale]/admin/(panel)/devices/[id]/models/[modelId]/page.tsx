@@ -19,7 +19,7 @@ export default async function ModelEditorPage({ params }: { params: Promise<{ lo
   const name = locale === "ar" ? model.device.nameAr || model.device.nameEn : model.device.nameEn;
   return (
     <div className="space-y-5">
-      <Link href={`/admin/devices/${id}/models`} className="inline-flex items-center gap-1.5 text-sm font-medium text-teal"><ArrowLeft className="size-4 rtl:-scale-x-100" />{t("back3d")}</Link>
+      <Link href={`/admin/devices/${id}/models`} className="inline-flex items-center gap-1.5 text-sm font-medium text-navy"><ArrowLeft className="size-4 rtl:-scale-x-100" />{t("back3d")}</Link>
       <div className="flex flex-wrap items-center gap-3">
         <h1 className="text-2xl font-bold text-navy">{name} · {t("version", { n: model.version })}</h1>
         <StatusBadge status={model.status} label={t(`model_${model.status}`)} />

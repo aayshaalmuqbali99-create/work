@@ -25,7 +25,7 @@ export function WhySection({ text = {} }: { text?: SectionText }) {
             {items.map(({ key, icon: Icon }, i) => (
               <li key={key}>
                 <Reveal delay={i * 0.06}>
-                  <Icon className="mb-4 size-7 text-[#3FB8BE]" aria-hidden="true" />
+                  <Icon className="mb-4 size-7 text-[#FF7800]" aria-hidden="true" />
                   <h3 className="font-semibold">{t(`${key}Title`)}</h3>
                   <p className="mt-2 text-sm text-white/70">{t(`${key}Desc`)}</p>
                 </Reveal>
@@ -49,7 +49,7 @@ export function HowSection({ text = {} }: { text?: SectionText }) {
           {steps.map((s, i) => (
             <li key={s}>
               <Reveal delay={i * 0.08} className="h-full rounded-card border border-line bg-surface p-6">
-                <span className="font-mono text-sm font-semibold text-teal" dir="ltr">0{i + 1}</span>
+                <span className="font-mono text-sm font-semibold text-navy" dir="ltr">0{i + 1}</span>
                 <h3 className="mt-3 text-xl font-semibold text-navy">{t(s)}</h3>
                 <p className="mt-2 text-sm text-muted">{t(`${s}Desc`)}</p>
               </Reveal>

@@ -49,7 +49,7 @@ export function QuickEditRow({ id, quantity, condition, price }: { id: string; q
             type="button"
             onClick={save}
             disabled={!dirty || pending}
-            className="inline-flex items-center gap-1 rounded-full bg-navy px-3 py-1.5 text-xs font-semibold text-white transition hover:bg-teal disabled:cursor-not-allowed disabled:opacity-40"
+            className="inline-flex items-center gap-1 rounded-full bg-navy px-3 py-1.5 text-xs font-semibold text-white transition hover:bg-teal hover:text-ink disabled:cursor-not-allowed disabled:opacity-40"
           >
             {pending ? <Loader2 className="size-3.5 animate-spin" aria-hidden="true" /> : <Check className="size-3.5" aria-hidden="true" />}
             {t("save")}

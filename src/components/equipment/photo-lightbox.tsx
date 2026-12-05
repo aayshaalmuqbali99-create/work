@@ -166,7 +166,7 @@ export function PhotoLightbox({ photos, index, alt, onClose }: { photos: Photo[]
       {photos.length > 1 && (
         <div className="flex justify-center gap-2 overflow-x-auto p-3">
           {photos.map((p, k) => (
-            <button key={p.src} type="button" onClick={() => { setI(k); setLoaded(false); reset(); }} aria-current={k === i} className={`shrink-0 overflow-hidden rounded-lg border-2 ${k === i ? "border-[#3FB8BE]" : "border-white/10"}`}>
+            <button key={p.src} type="button" onClick={() => { setI(k); setLoaded(false); reset(); }} aria-current={k === i} className={`shrink-0 overflow-hidden rounded-lg border-2 ${k === i ? "border-[#FF7800]" : "border-white/10"}`}>
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src={p.src} alt="" className="h-14 w-14 object-cover" />
             </button>

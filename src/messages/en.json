@@ -4,6 +4,7 @@
     "description": "A digital platform to manage and showcase Omantel's assets and increase their use in support of technical education and sustainability."
   },
   "Brand": {
+    "omantelTagline": "Imagine to Life",
     "name": "Omantel Assets",
     "tagline": "Assets that inspire knowledge, value that builds the future"
   },
@@ -457,9 +458,9 @@
     "logoDefault": "Default Omantel Assets logo",
     "useDefaultLogo": "Use default logo",
     "emptyUsesDefault": "Leave empty to use the default text.",
-    "colorNavy": "Main colour (navy)",
-    "colorTeal": "Accent colour (teal)",
-    "colorTealLight": "Light accent",
+    "colorNavy": "Primary colour (Deep Sea)",
+    "colorTeal": "Accent colour (Gold Mountains)",
+    "colorTealLight": "Light tint colour",
     "colorBackground": "Page background",
     "radius": "Card corner roundness (px)",
     "animations": "Enable animations",

@@ -29,13 +29,13 @@ export default async function RequestsPage({ params }: { params: Promise<{ local
                   <div>
                     <div className="flex flex-wrap items-center gap-2">
                       <StatusBadge status={BADGE[r.status]} label={t(`rstatus_${r.status}`)} />
-                      <span className="rounded-full bg-[#e8f0fe] px-2.5 py-0.5 text-xs font-semibold text-[#1b6fd1]">{t(`rtype_${r.type}`)}</span>
+                      <span className="rounded-full bg-[#EEEBFF] px-2.5 py-0.5 text-xs font-semibold text-[#2D13EA]">{t(`rtype_${r.type}`)}</span>
                       <time className="text-xs text-muted">{fmt.format(r.createdAt)}</time>
                     </div>
                     <p className="mt-2 font-semibold text-navy">{r.name} · {r.organization}{r.city ? ` · ${r.city}` : ""}</p>
                     <p className="mt-1 flex flex-wrap gap-4 text-sm text-muted">
-                      <a href={`mailto:${r.email}`} className="inline-flex items-center gap-1 hover:text-teal" dir="ltr"><Mail className="size-4" />{r.email}</a>
-                      <a href={`tel:${r.phone.replace(/[^+\d]/g, "")}`} className="inline-flex items-center gap-1 hover:text-teal" dir="ltr"><Phone className="size-4" />{r.phone}</a>
+                      <a href={`mailto:${r.email}`} className="inline-flex items-center gap-1 hover:text-navy" dir="ltr"><Mail className="size-4" />{r.email}</a>
+                      <a href={`tel:${r.phone.replace(/[^+\d]/g, "")}`} className="inline-flex items-center gap-1 hover:text-navy" dir="ltr"><Phone className="size-4" />{r.phone}</a>
                     </p>
                   </div>
                 </div>

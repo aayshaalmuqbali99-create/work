@@ -33,7 +33,7 @@ export async function FeaturedSection({ text = {} }: { text?: SectionText }) {
             <h2 id="featured-title" className="text-h2 font-bold tracking-tight text-navy">{text.title || t("featuredTitle")}</h2>
             <p className="mt-3 text-muted">{text.subtitle || t("featuredSubtitle")}</p>
           </div>
-          <Link href="/equipment" className="group inline-flex items-center gap-2 font-semibold text-teal hover:text-navy">
+          <Link href="/equipment" className="group inline-flex items-center gap-2 font-semibold text-navy hover:text-navy">
             {t("viewAll")}
             <ArrowRight className="size-4 transition-transform group-hover:translate-x-0.5 rtl:-scale-x-100 rtl:group-hover:-translate-x-0.5" />
           </Link>

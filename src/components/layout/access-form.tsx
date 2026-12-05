@@ -35,7 +35,7 @@ export function AccessForm({ locale, next }: { locale: string; next: string }) {
           {t(state.message, { seconds: state.fieldErrors?.seconds ?? "" })}
         </p>
       )}
-      <button type="submit" disabled={pending} className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-navy px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-teal disabled:opacity-60">
+      <button type="submit" disabled={pending} className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-navy px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-teal hover:text-ink disabled:opacity-60">
         <LockKeyhole className="size-4" aria-hidden="true" />
         {t("enter")}
       </button>

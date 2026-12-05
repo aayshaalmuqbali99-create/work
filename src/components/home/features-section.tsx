@@ -6,12 +6,12 @@ import { Reveal } from "./reveal";
 export async function FeaturesSection() {
   const t = await getTranslations("Home");
   const items = [
-    { title: t("f1Title"), desc: t("f1Desc"), icon: GraduationCap, tone: "bg-[#e8f0fe] text-[#1b6fd1]" },
+    { title: t("f1Title"), desc: t("f1Desc"), icon: GraduationCap, tone: "bg-[#EEEBFF] text-[#2D13EA]" },
     { title: t("f2Title"), desc: t("f2Desc"), icon: Layers, tone: "bg-amber-100 text-amber-600" },
     { title: t("f3Title"), desc: t("f3Desc"), icon: Sprout, tone: "bg-emerald-100 text-emerald-700" },
   ];
   return (
-    <section aria-label={t("f1Title")} className="relative bg-[#f6f8fc] pb-14 pt-6">
+    <section aria-label={t("f1Title")} className="relative bg-[#F7F6FF] pb-14 pt-6">
       <div aria-hidden="true" className="absolute -bottom-10 start-0 -z-0 h-40 w-1/2 rounded-[50%] bg-white/60 blur-2xl" />
       <ul className="relative mx-auto grid max-w-6xl gap-10 px-4 sm:px-6 md:grid-cols-3 md:gap-0 lg:px-8">
         {items.map(({ title, desc, icon: Icon, tone }, i) => (
@@ -27,7 +27,7 @@ export async function FeaturesSection() {
         ))}
       </ul>
       <div className="mt-10 flex justify-center">
-        <a href="#site-footer" aria-label={t("more")} className="grid size-11 place-items-center rounded-full text-[#1b6fd1] transition hover:bg-white">
+        <a href="#site-footer" aria-label={t("more")} className="grid size-11 place-items-center rounded-full text-[#2D13EA] transition hover:bg-white">
           <ChevronsDown className="size-7 animate-bounce motion-reduce:animate-none" />
         </a>
       </div>

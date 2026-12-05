@@ -20,7 +20,7 @@ export default async function ModelsPage({ params }: { params: Promise<{ locale:
   const statusStyle = { PUBLISHED: "PUBLISHED", DRAFT: "DRAFT", ARCHIVED: "ARCHIVED" } as const;
   return (
     <div className="space-y-5">
-      <Link href={`/admin/devices/${id}`} className="inline-flex items-center gap-1.5 text-sm font-medium text-teal"><ArrowLeft className="size-4 rtl:-scale-x-100" />{name}</Link>
+      <Link href={`/admin/devices/${id}`} className="inline-flex items-center gap-1.5 text-sm font-medium text-navy"><ArrowLeft className="size-4 rtl:-scale-x-100" />{name}</Link>
       <h1 className="text-2xl font-bold text-navy">{t("models3dTitle")}</h1>
       <p className="text-sm text-muted">{t("models3dIntro")}</p>
       <div className="grid gap-5 lg:grid-cols-[1fr_360px]">
@@ -48,7 +48,7 @@ export default async function ModelsPage({ params }: { params: Promise<{ locale:
         <Card>
           <ModelUpload deviceId={id} />
           <p className="mt-4 text-xs text-muted">
-            {t("demoModelNote")} <a href="/demo-models/labsouq-demo-instrument.glb" download className="font-medium text-teal underline">{t("demoModel")}</a>
+            {t("demoModelNote")} <a href="/demo-models/labsouq-demo-instrument.glb" download className="font-medium text-navy underline">{t("demoModel")}</a>
           </p>
         </Card>
       </div>

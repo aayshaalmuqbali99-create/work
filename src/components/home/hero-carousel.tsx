@@ -42,7 +42,7 @@ export function HeroCarousel({ slides, alt, className = "absolute inset-0 -z-10"
               onClick={() => setIndex(i)}
               aria-label={t("slide", { n: i + 1 })}
               aria-current={i === index}
-              className={cn("h-2.5 rounded-full transition-all", i === index ? "w-7 bg-[#3b82f6]" : "w-2.5 bg-white/70 hover:bg-white")}
+              className={cn("h-2.5 rounded-full transition-all", i === index ? "w-7 bg-[#2D13EA]" : "w-2.5 bg-white/70 hover:bg-white")}
             />
           ))}
         </div>

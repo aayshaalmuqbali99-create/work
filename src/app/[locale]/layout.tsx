@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { Inter, IBM_Plex_Sans_Arabic } from "next/font/google";
+import { Readex_Pro } from "next/font/google";
 import { NextIntlClientProvider, hasLocale } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { routing, localeDirection } from "@/i18n/routing";
@@ -9,11 +9,10 @@ import { getSiteContent } from "@/features/site/data";
 import { SITE_URL } from "@/lib/site-url";
 import "../globals.css";
 
-const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
-const plexArabic = IBM_Plex_Sans_Arabic({
-  subsets: ["arabic"],
-  weight: ["400", "500", "600", "700"],
-  variable: "--font-plex-arabic",
+const brandFont = Readex_Pro({
+  subsets: ["arabic", "latin"],
+  weight: ["300", "400", "500", "600", "700"],
+  variable: "--font-brand",
   display: "swap",
 });
 
@@ -57,7 +56,7 @@ export default async function LocaleLayout({
     <html
       lang={locale}
       dir={localeDirection[locale]}
-      className={`${inter.variable} ${plexArabic.variable}`}
+      className={brandFont.variable}
       style={themeVars}
       data-motion={site.theme.animations ? "on" : "off"}
     >

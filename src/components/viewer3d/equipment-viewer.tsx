@@ -159,7 +159,7 @@ export function InteractiveEquipmentViewer({ model, deviceName, fallbackImage }:
     <section aria-label={t("title")} className="min-w-0 space-y-4 text-white">
       <div className="grid gap-4 xl:grid-cols-[minmax(0,1fr)_320px]">
         {/* Stage */}
-        <div ref={wrapRef} className={cn("relative overflow-hidden rounded-2xl border border-white/10 bg-[#0e2236] shadow-2xl shadow-black/30", fullscreen ? "h-dvh rounded-none" : "h-[440px] sm:h-[540px]")}>
+        <div ref={wrapRef} className={cn("relative overflow-hidden rounded-2xl border border-white/10 bg-[#1D1D1D] shadow-2xl shadow-black/30", fullscreen ? "h-dvh rounded-none" : "h-[440px] sm:h-[540px]")}>
           {webgl === null ? (
             <div className="grid h-full place-items-center text-sm text-white/60">{t("loading")}</div>
           ) : (
@@ -183,12 +183,12 @@ export function InteractiveEquipmentViewer({ model, deviceName, fallbackImage }:
           </div>
 
           {showSettings && (
-            <div className="absolute end-14 top-3 z-40 w-64 rounded-xl border border-white/10 bg-[#0b1b2b]/95 p-4 text-sm shadow-xl backdrop-blur">
+            <div className="absolute end-14 top-3 z-40 w-64 rounded-xl border border-white/10 bg-[#1D1D1D]/95 p-4 text-sm shadow-xl backdrop-blur">
               <div className="flex gap-2">
-                <button type="button" onClick={() => set({ paused: !state.paused })} className="inline-flex flex-1 items-center justify-center gap-1.5 rounded-full border border-white/15 px-3 py-1.5 text-xs font-medium hover:border-[#3FB8BE]">
+                <button type="button" onClick={() => set({ paused: !state.paused })} className="inline-flex flex-1 items-center justify-center gap-1.5 rounded-full border border-white/15 px-3 py-1.5 text-xs font-medium hover:border-[#FF7800]">
                   {state.paused ? <Play className="size-3.5" /> : <Pause className="size-3.5" />}{state.paused ? t("resume") : t("pause")}
                 </button>
-                <button type="button" aria-pressed={state.showLabels} onClick={() => set({ showLabels: !state.showLabels })} className={cn("inline-flex flex-1 items-center justify-center gap-1.5 rounded-full border px-3 py-1.5 text-xs font-medium", state.showLabels ? "border-[#3FB8BE] text-[#3FB8BE]" : "border-white/15")}>
+                <button type="button" aria-pressed={state.showLabels} onClick={() => set({ showLabels: !state.showLabels })} className={cn("inline-flex flex-1 items-center justify-center gap-1.5 rounded-full border px-3 py-1.5 text-xs font-medium", state.showLabels ? "border-[#FF7800] text-[#FF7800]" : "border-white/15")}>
                   <Tag className="size-3.5" />{t("labels")}
                 </button>
               </div>
@@ -196,7 +196,7 @@ export function InteractiveEquipmentViewer({ model, deviceName, fallbackImage }:
               <Slider label={t("speed")} value={state.speed} min={0.25} max={3} step={0.25} onChange={(v) => set({ speed: v })} suffix="×" />
               <div className="mt-3 flex flex-wrap gap-1">
                 {(["front", "rear", "top", "side", "iso"] as const).map((v) => (
-                  <button key={v} type="button" onClick={() => view(v)} className="rounded-full bg-white/10 px-2.5 py-1 text-[11px] font-semibold hover:bg-[#167d83]">{t(`view_${v}`)}</button>
+                  <button key={v} type="button" onClick={() => view(v)} className="rounded-full bg-white/10 px-2.5 py-1 text-[11px] font-semibold hover:bg-[#2D13EA]">{t(`view_${v}`)}</button>
                 ))}
               </div>
             </div>
@@ -212,7 +212,7 @@ export function InteractiveEquipmentViewer({ model, deviceName, fallbackImage }:
                 onClick={() => chooseMode(key)}
                 className={cn(
                   "flex min-w-[84px] flex-col items-center gap-1 rounded-xl border px-3 py-2 text-[11px] font-semibold backdrop-blur transition",
-                  mode === key ? "border-[#3FB8BE] bg-[#1b6fd1] text-white shadow-lg shadow-[#1b6fd1]/30" : "border-white/15 bg-white/5 text-white/85 hover:border-white/40",
+                  mode === key ? "border-[#FF7800] bg-[#2D13EA] text-white shadow-lg shadow-[#2D13EA]/30" : "border-white/15 bg-white/5 text-white/85 hover:border-white/40",
                 )}
               >
                 <Icon className="size-5" aria-hidden="true" />
@@ -224,17 +224,17 @@ export function InteractiveEquipmentViewer({ model, deviceName, fallbackImage }:
 
         {/* Layers with explanations (like an exploded-view legend) */}
         <aside className="flex flex-col gap-3">
-          <div className="rounded-2xl border border-[#3b82c4]/40 bg-white/[0.04] p-4">
-            <h3 className="mb-3 inline-flex rounded-full bg-[#1b6fd1] px-3 py-1 text-sm font-semibold">{t("layersTitle")}</h3>
+          <div className="rounded-2xl border border-[#2D13EA]/40 bg-white/[0.04] p-4">
+            <h3 className="mb-3 inline-flex rounded-full bg-[#2D13EA] px-3 py-1 text-sm font-semibold">{t("layersTitle")}</h3>
             <ol className="space-y-1">
               {tree.map(({ part, children }) => {
                 const Icon = iconFor(part);
                 const active = state.selected === part.id || children.some((c) => c.id === state.selected);
                 return (
                   <li key={part.id}>
-                    <div className={cn("group flex items-start gap-2 rounded-xl p-2 transition", active ? "bg-[#1b6fd1]/25" : "hover:bg-white/5")}>
+                    <div className={cn("group flex items-start gap-2 rounded-xl p-2 transition", active ? "bg-[#2D13EA]/25" : "hover:bg-white/5")}>
                       <button type="button" onClick={() => set({ selected: part.id })} className="flex flex-1 items-start gap-2 text-start">
-                        <Icon className="mt-0.5 size-4 shrink-0 text-[#3FB8BE]" aria-hidden="true" />
+                        <Icon className="mt-0.5 size-4 shrink-0 text-[#FF7800]" aria-hidden="true" />
                         <span>
                           <span className={cn("block text-sm font-semibold", state.hidden.has(part.id) && "line-through opacity-50")}>{name(part)}</span>
                           <span className="block text-xs leading-relaxed text-white/60">{fn(part)}</span>
@@ -249,7 +249,7 @@ export function InteractiveEquipmentViewer({ model, deviceName, fallbackImage }:
               })}
             </ol>
             <div className="mt-3 flex gap-2 border-t border-white/10 pt-3 text-xs">
-              <button type="button" onClick={() => set({ hidden: new Set() })} className="rounded-full px-2 py-1 text-[#3FB8BE] hover:bg-white/5">{t("showAll")}</button>
+              <button type="button" onClick={() => set({ hidden: new Set() })} className="rounded-full px-2 py-1 text-[#FF7800] hover:bg-white/5">{t("showAll")}</button>
               <button type="button" onClick={() => set({ hidden: new Set(parts.map((p) => p.id)), selected: null })} className="rounded-full px-2 py-1 text-white/60 hover:bg-white/5">{t("hideAll")}</button>
             </div>
           </div>
@@ -263,8 +263,8 @@ export function InteractiveEquipmentViewer({ model, deviceName, fallbackImage }:
                 <p className="text-xs text-white/60" lang={locale === "ar" ? "en" : "ar"} dir={locale === "ar" ? "ltr" : "rtl"}>{otherName(selected)}</p>
                 <p className="mt-2 text-sm text-white/85">{fn(selected)}</p>
                 <div className="mt-3 flex gap-2">
-                  <button type="button" onClick={() => isolate(selected.id)} className="inline-flex items-center gap-1.5 rounded-full border border-white/15 px-3 py-1.5 text-xs font-medium hover:border-[#3FB8BE]"><Focus className="size-3.5" />{t("isolate")}</button>
-                  <button type="button" onClick={() => set({ hidden: new Set(), selected: null })} className="inline-flex items-center gap-1.5 rounded-full border border-white/15 px-3 py-1.5 text-xs font-medium hover:border-[#3FB8BE]"><Boxes className="size-3.5" />{t("fullAssembly")}</button>
+                  <button type="button" onClick={() => isolate(selected.id)} className="inline-flex items-center gap-1.5 rounded-full border border-white/15 px-3 py-1.5 text-xs font-medium hover:border-[#FF7800]"><Focus className="size-3.5" />{t("isolate")}</button>
+                  <button type="button" onClick={() => set({ hidden: new Set(), selected: null })} className="inline-flex items-center gap-1.5 rounded-full border border-white/15 px-3 py-1.5 text-xs font-medium hover:border-[#FF7800]"><Boxes className="size-3.5" />{t("fullAssembly")}</button>
                 </div>
               </div>
             ) : (
@@ -275,7 +275,7 @@ export function InteractiveEquipmentViewer({ model, deviceName, fallbackImage }:
       </div>
 
       {/* Main components strip */}
-      <div className="min-w-0 rounded-2xl border border-[#3b82c4]/40 bg-white/[0.04] p-4">
+      <div className="min-w-0 rounded-2xl border border-[#2D13EA]/40 bg-white/[0.04] p-4">
         <h3 className="mb-3 font-semibold">{t("mainComponents")}</h3>
         <ul className="flex gap-2 overflow-x-auto pb-1">
           {parts.map((p) => {
@@ -285,9 +285,9 @@ export function InteractiveEquipmentViewer({ model, deviceName, fallbackImage }:
                 <button
                   type="button"
                   onClick={() => { set({ selected: p.id }); if (!state.exploded) chooseMode("exploded"); }}
-                  className={cn("flex w-28 flex-col items-center gap-2 rounded-xl border p-3 text-center text-[11px] font-medium leading-tight transition", state.selected === p.id ? "border-[#3FB8BE] bg-[#1b6fd1]/25" : "border-white/10 bg-white/5 hover:border-white/30")}
+                  className={cn("flex w-28 flex-col items-center gap-2 rounded-xl border p-3 text-center text-[11px] font-medium leading-tight transition", state.selected === p.id ? "border-[#FF7800] bg-[#2D13EA]/25" : "border-white/10 bg-white/5 hover:border-white/30")}
                 >
-                  <span className="grid size-11 place-items-center rounded-lg bg-white/10"><Icon className="size-6 text-[#3FB8BE]" aria-hidden="true" /></span>
+                  <span className="grid size-11 place-items-center rounded-lg bg-white/10"><Icon className="size-6 text-[#FF7800]" aria-hidden="true" /></span>
                   <span className="line-clamp-2">{name(p)}</span>
                 </button>
               </li>
@@ -301,7 +301,7 @@ export function InteractiveEquipmentViewer({ model, deviceName, fallbackImage }:
 
 function StageBtn({ label, onClick, children, active = false }: { label: string; onClick: () => void; children: React.ReactNode; active?: boolean }) {
   return (
-    <button type="button" aria-label={label} title={label} onClick={onClick} className={cn("inline-flex size-9 items-center justify-center rounded-full text-white ring-1 backdrop-blur transition hover:bg-[#167d83]", active ? "bg-[#167d83] ring-[#3FB8BE]" : "bg-white/10 ring-white/15")}>
+    <button type="button" aria-label={label} title={label} onClick={onClick} className={cn("inline-flex size-9 items-center justify-center rounded-full text-white ring-1 backdrop-blur transition hover:bg-[#2D13EA]", active ? "bg-[#2D13EA] ring-[#FF7800]" : "bg-white/10 ring-white/15")}>
       {children}
     </button>
   );
@@ -314,7 +314,7 @@ function Slider({ label, value, min, max, step, onChange, suffix = "" }: { label
         <span>{label}</span>
         <span dir="ltr">{value.toFixed(2).replace(/\.?0+$/, "")}{suffix}</span>
       </span>
-      <input type="range" min={min} max={max} step={step} value={value} onChange={(e) => onChange(Number(e.target.value))} className="mt-1 w-full accent-[#3FB8BE]" />
+      <input type="range" min={min} max={max} step={step} value={value} onChange={(e) => onChange(Number(e.target.value))} className="mt-1 w-full accent-[#FF7800]" />
     </label>
   );
 }

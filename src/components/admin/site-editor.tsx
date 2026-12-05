@@ -124,7 +124,7 @@ export function SiteEditor({ initial, published, versions }: { initial: SiteCont
                 { w: 820, icon: Tablet, label: t("previewTablet") },
                 { w: 390, icon: Smartphone, label: t("previewMobile") },
               ].map(({ w, icon: Icon, label }) => (
-                <button key={w} type="button" aria-pressed={previewWidth === w} onClick={() => setPreviewWidth(w)} className={cn(btnSecondary, previewWidth === w && "border-teal text-teal")}>
+                <button key={w} type="button" aria-pressed={previewWidth === w} onClick={() => setPreviewWidth(w)} className={cn(btnSecondary, previewWidth === w && "border-teal text-navy")}>
                   <Icon className="size-4" />{label}
                 </button>
               ))}
@@ -208,7 +208,7 @@ export function SiteEditor({ initial, published, versions }: { initial: SiteCont
             {(
               [
                 ["navy", t("colorNavy"), true],
-                ["teal", t("colorTeal"), true],
+                ["teal", t("colorTeal"), false],
                 ["tealLight", t("colorTealLight"), false],
                 ["background", t("colorBackground"), false],
               ] as const
@@ -230,11 +230,11 @@ export function SiteEditor({ initial, published, versions }: { initial: SiteCont
               );
             })}
             <Field label={t("radius")} htmlFor="c-radius">
-              <input id="c-radius" type="range" min={0} max={32} value={site.theme.radius} onChange={(e) => set("theme", "radius", Number(e.target.value))} className="w-full accent-[#167d83]" />
+              <input id="c-radius" type="range" min={0} max={32} value={site.theme.radius} onChange={(e) => set("theme", "radius", Number(e.target.value))} className="w-full accent-[#2D13EA]" />
               <span className="text-xs text-muted" dir="ltr">{site.theme.radius}px</span>
             </Field>
             <label className="flex items-center gap-3 text-sm font-medium text-navy">
-              <input type="checkbox" checked={site.theme.animations} onChange={(e) => set("theme", "animations", e.target.checked)} className="size-5 accent-[#167d83]" />
+              <input type="checkbox" checked={site.theme.animations} onChange={(e) => set("theme", "animations", e.target.checked)} className="size-5 accent-[#2D13EA]" />
               {t("animations")}
             </label>
           </div>
@@ -260,7 +260,7 @@ export function SiteEditor({ initial, published, versions }: { initial: SiteCont
             {text("hero", "subtitleEn", t("heroSubtitleEn"), { area: true, ltr: true })}
           </div>
           <label className="mt-4 flex items-center gap-3 text-sm font-medium text-navy">
-            <input type="checkbox" checked={site.hero.showVisual} onChange={(e) => set("hero", "showVisual", e.target.checked)} className="size-5 accent-[#167d83]" />
+            <input type="checkbox" checked={site.hero.showVisual} onChange={(e) => set("hero", "showVisual", e.target.checked)} className="size-5 accent-[#2D13EA]" />
             {t("showVisual")}
           </label>
           <div className="mt-6">
@@ -298,10 +298,10 @@ export function SiteEditor({ initial, published, versions }: { initial: SiteCont
             <li key={s.key}>
               <Card>
                 <div className="mb-3 flex flex-wrap items-center gap-3">
-                  <span className="grid size-8 place-items-center rounded-full bg-teal-light text-sm font-bold text-teal" dir="ltr">{i + 1}</span>
+                  <span className="grid size-8 place-items-center rounded-full bg-teal-light text-sm font-bold text-navy" dir="ltr">{i + 1}</span>
                   <h3 className="font-semibold text-navy">{t(`section_${s.key}`)}</h3>
                   <label className="ms-auto flex items-center gap-2 text-sm">
-                    <input type="checkbox" checked={s.enabled} onChange={(e) => update((d) => { d.sections[i].enabled = e.target.checked; return d; })} className="size-5 accent-[#167d83]" />
+                    <input type="checkbox" checked={s.enabled} onChange={(e) => update((d) => { d.sections[i].enabled = e.target.checked; return d; })} className="size-5 accent-[#2D13EA]" />
                     {t("sectionVisible")}
                   </label>
                   <button type="button" className={btnSecondary} disabled={i === 0} aria-label={t("moveUp")} title={t("moveUp")} onClick={() => update((d) => { [d.sections[i - 1], d.sections[i]] = [d.sections[i], d.sections[i - 1]]; return d; })}><ArrowUp className="size-4" /></button>

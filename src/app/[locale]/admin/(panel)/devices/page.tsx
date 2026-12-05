@@ -97,7 +97,7 @@ export default async function AdminDevicesPage({
                   </td>
                   <td className="p-3"><StatusBadge status={d.status} label={t(`status_${d.status}`)} /></td>
                   <QuickEditRow id={d.id} quantity={d.quantity} condition={d.condition} price={d.marketPriceOMR == null ? "" : String(Number(d.marketPriceOMR))} />
-                  <td className="p-3 text-end"><Link href={`/admin/devices/${d.id}`} className="font-medium text-teal hover:underline">{t("edit")}</Link></td>
+                  <td className="p-3 text-end"><Link href={`/admin/devices/${d.id}`} className="font-medium text-navy hover:underline">{t("edit")}</Link></td>
                 </tr>
               );
             })}

@@ -22,7 +22,7 @@ export function ModelUpload({ deviceId }: { deviceId: string }) {
       <input type="hidden" name="deviceId" value={deviceId} />
       <p className="text-sm font-medium text-navy">{t("uploadModel")}</p>
       <label htmlFor="glb" className={cn(inputCls, "flex cursor-pointer items-center gap-3 focus-within:border-teal focus-within:ring-4 focus-within:ring-teal/10")}>
-        <span className="shrink-0 rounded-full bg-teal-light px-3 py-1 text-xs font-semibold text-teal">{t("chooseFile")}</span>
+        <span className="shrink-0 rounded-full bg-teal-light px-3 py-1 text-xs font-semibold text-navy">{t("chooseFile")}</span>
         <span className="truncate text-muted" dir="ltr">{fileName ?? t("noFile")}</span>
         <input id="glb" name="file" type="file" accept=".glb,model/gltf-binary" required className="sr-only" onChange={(e) => setFileName(e.target.files?.[0]?.name ?? null)} />
       </label>

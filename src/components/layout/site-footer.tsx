@@ -15,13 +15,14 @@ export function SiteFooter({ brand, content = {} }: { brand?: BrandProps; conten
         <div className="space-y-4">
           <Logo inverted brand={brand} />
           <p className="max-w-sm text-sm">{content.tagline || t("Brand.tagline")}</p>
+          <p className="text-2xl font-bold text-[#FF7800]">{t("Brand.omantelTagline")}</p>
           {content.text && <p className="max-w-sm text-sm text-white/70">{content.text}</p>}
-          <p className="text-sm text-teal-light/80">{t("Footer.market")}</p>
+          <p className="text-sm text-white/80">{t("Footer.market")}</p>
           {(content.email || content.phone || content.address) && (
             <ul className="space-y-1.5 text-sm">
-              {content.email && <li className="flex items-center gap-2"><Mail className="size-4 text-[#3FB8BE]" aria-hidden="true" /><a href={`mailto:${content.email}`} dir="ltr" className="hover:text-white">{content.email}</a></li>}
-              {content.phone && <li className="flex items-center gap-2"><Phone className="size-4 text-[#3FB8BE]" aria-hidden="true" /><a href={`tel:${content.phone.replace(/[^+\d]/g, "")}`} dir="ltr" className="hover:text-white">{content.phone}</a></li>}
-              {content.address && <li className="flex items-center gap-2"><MapPin className="size-4 text-[#3FB8BE]" aria-hidden="true" />{content.address}</li>}
+              {content.email && <li className="flex items-center gap-2"><Mail className="size-4 text-[#FF7800]" aria-hidden="true" /><a href={`mailto:${content.email}`} dir="ltr" className="hover:text-white">{content.email}</a></li>}
+              {content.phone && <li className="flex items-center gap-2"><Phone className="size-4 text-[#FF7800]" aria-hidden="true" /><a href={`tel:${content.phone.replace(/[^+\d]/g, "")}`} dir="ltr" className="hover:text-white">{content.phone}</a></li>}
+              {content.address && <li className="flex items-center gap-2"><MapPin className="size-4 text-[#FF7800]" aria-hidden="true" />{content.address}</li>}
             </ul>
           )}
         </div>

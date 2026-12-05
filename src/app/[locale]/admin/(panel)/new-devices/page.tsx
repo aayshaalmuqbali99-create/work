@@ -42,8 +42,8 @@ export default async function NewDevicesPage({ params }: { params: Promise<{ loc
                 </div>
                 <p className="text-xs text-muted">{t("addedOn")}: {fmt.format(d.createdAt)} · {t("colQty")}: <span dir="ltr">{d.quantity}</span></p>
                 <div className="flex gap-3 pt-1 text-sm">
-                  <Link href={`/admin/devices/${d.id}`} className="inline-flex items-center gap-1 font-medium text-teal hover:underline"><Pencil className="size-4" />{t("edit")}</Link>
-                  {d.status === "PUBLISHED" && <Link href={`/equipment/${d.slug}`} target="_blank" className="inline-flex items-center gap-1 font-medium text-teal hover:underline"><ExternalLink className="size-4" />{t("openPublic")}</Link>}
+                  <Link href={`/admin/devices/${d.id}`} className="inline-flex items-center gap-1 font-medium text-navy hover:underline"><Pencil className="size-4" />{t("edit")}</Link>
+                  {d.status === "PUBLISHED" && <Link href={`/equipment/${d.slug}`} target="_blank" className="inline-flex items-center gap-1 font-medium text-navy hover:underline"><ExternalLink className="size-4" />{t("openPublic")}</Link>}
                 </div>
               </div>
             </li>
@@ -56,7 +56,7 @@ export default async function NewDevicesPage({ params }: { params: Promise<{ loc
     <div className="space-y-5">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <h1 className="text-2xl font-bold text-navy">{t("newDevicesTitle")}</h1>
-        <Link href="/equipment/new" target="_blank" className="inline-flex items-center gap-2 rounded-full bg-navy px-5 py-2.5 text-sm font-semibold text-white hover:bg-teal"><ExternalLink className="size-4" />{t("openNewPage")}</Link>
+        <Link href="/equipment/new" target="_blank" className="inline-flex items-center gap-2 rounded-full bg-navy px-5 py-2.5 text-sm font-semibold text-white hover:bg-teal hover:text-ink"><ExternalLink className="size-4" />{t("openNewPage")}</Link>
       </div>
       <p className="text-sm text-muted">{t("newDevicesIntro")}</p>
       <Card title={`${t("addedOutside")} (${added.length})`}><List items={added} /></Card>

@@ -42,16 +42,16 @@ export default async function DevicePage({ params }: { params: Promise<{ locale:
 
   return (
     <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8">
-      <Link href="/equipment" className="inline-flex items-center gap-1.5 text-sm font-medium text-teal hover:text-navy">
+      <Link href="/equipment" className="inline-flex items-center gap-1.5 text-sm font-medium text-navy hover:text-navy">
         <ArrowLeft className="size-4 rtl:-scale-x-100" aria-hidden="true" />
         {t("back")}
       </Link>
 
       <header className="ls-enter mt-4 max-w-4xl">
-        {d.category && <p className="text-sm font-semibold text-teal">{tc(d.category)}</p>}
+        {d.category && <p className="text-sm font-semibold text-navy">{tc(d.category)}</p>}
         <h1 className="mt-1 text-h2 font-bold tracking-tight text-navy">{d.name}</h1>
         <p className="mt-1 text-muted" lang={locale === "ar" ? "en" : "ar"} dir={locale === "ar" ? "ltr" : "rtl"}>{d.altName}</p>
-        <Link href={`/request?device=${d.slug}`} className="mt-5 inline-flex items-center gap-2 rounded-full bg-[#1b6fd1] px-6 py-3 font-semibold text-white shadow-lg shadow-[#1b6fd1]/30 transition hover:bg-[#2b7ff0]">
+        <Link href={`/request?device=${d.slug}`} className="mt-5 inline-flex items-center gap-2 rounded-full bg-[#2D13EA] px-6 py-3 font-semibold text-white shadow-lg shadow-[#2D13EA]/30 transition hover:bg-[#2D13EA]">
           <ShoppingCart className="size-4" aria-hidden="true" />
           {tr("fromDevice")}
         </Link>
@@ -82,14 +82,14 @@ export default async function DevicePage({ params }: { params: Promise<{ locale:
       </dl>
 
       {/* Showcase: dark stage with title, features, real photo and the interactive 3D model */}
-      <section className="mt-10 overflow-hidden rounded-[28px] bg-[radial-gradient(120%_80%_at_80%_0%,#16426e_0%,#0d2440_45%,#081626_100%)] p-5 text-white shadow-2xl shadow-navy/20 sm:p-8" aria-labelledby="explore-3d">
+      <section className="mt-10 overflow-hidden rounded-[28px] bg-[radial-gradient(120%_80%_at_80%_0%,#16426e_0%,#2410C4_45%,#081626_100%)] p-5 text-white shadow-2xl shadow-navy/20 sm:p-8" aria-labelledby="explore-3d">
         <div className="flex flex-col gap-6 xl:flex-row xl:items-start xl:justify-between">
           <div className="flex items-start gap-4">
-            <span className="grid size-14 shrink-0 place-items-center rounded-2xl border border-white/20 bg-white/5"><Cpu className="size-7 text-[#3FB8BE]" aria-hidden="true" /></span>
+            <span className="grid size-14 shrink-0 place-items-center rounded-2xl border border-white/20 bg-white/5"><Cpu className="size-7 text-[#FF7800]" aria-hidden="true" /></span>
             <div>
               <h2 id="explore-3d" className="text-2xl font-bold sm:text-3xl">{d.name}</h2>
               <p className="mt-1 max-w-xl text-sm text-white/70">{t("explore3dSub")}</p>
-              <span className="mt-3 block h-1 w-24 rounded-full bg-[#1b6fd1]" />
+              <span className="mt-3 block h-1 w-24 rounded-full bg-[#2D13EA]" />
             </div>
           </div>
           {d.uses.length > 0 && (
@@ -98,7 +98,7 @@ export default async function DevicePage({ params }: { params: Promise<{ locale:
                 const Icon = [GraduationCap, Activity, Share2][i % 3];
                 return (
                   <li key={u} className="flex flex-col items-center gap-2 rounded-xl border border-white/10 bg-white/[0.04] p-3 text-center text-xs text-white/85">
-                    <Icon className="size-6 text-[#3FB8BE]" aria-hidden="true" />
+                    <Icon className="size-6 text-[#FF7800]" aria-hidden="true" />
                     {u}
                   </li>
                 );
@@ -129,18 +129,18 @@ export default async function DevicePage({ params }: { params: Promise<{ locale:
             <p className="mt-3 text-ink">{d.desc || t("notProvided")}</p>
           </section>
           {d.uses.length > 0 && (<section>
-            <h2 className="flex items-center gap-2 text-xl font-bold text-navy"><FlaskConical className="size-5 text-teal" aria-hidden="true" />{t("uses")}</h2>
+            <h2 className="flex items-center gap-2 text-xl font-bold text-navy"><FlaskConical className="size-5 text-navy" aria-hidden="true" />{t("uses")}</h2>
             <ul className="mt-3 space-y-2">
               {d.uses.map((u) => (
-                <li key={u} className="flex gap-2 text-ink"><CheckCircle2 className="mt-1 size-4 shrink-0 text-teal" aria-hidden="true" />{u}</li>
+                <li key={u} className="flex gap-2 text-ink"><CheckCircle2 className="mt-1 size-4 shrink-0 text-navy" aria-hidden="true" />{u}</li>
               ))}
             </ul>
           </section>)}
           {d.benefits.length > 0 && (<section className="rounded-card bg-navy p-6 text-white">
-            <h2 className="flex items-center gap-2 text-xl font-bold"><GraduationCap className="size-5 text-[#3FB8BE]" aria-hidden="true" />{t("benefits")}</h2>
+            <h2 className="flex items-center gap-2 text-xl font-bold"><GraduationCap className="size-5 text-[#FF7800]" aria-hidden="true" />{t("benefits")}</h2>
             <ul className="mt-3 space-y-2">
               {d.benefits.map((b) => (
-                <li key={b} className="flex gap-2 text-white/85"><CheckCircle2 className="mt-1 size-4 shrink-0 text-[#3FB8BE]" aria-hidden="true" />{b}</li>
+                <li key={b} className="flex gap-2 text-white/85"><CheckCircle2 className="mt-1 size-4 shrink-0 text-[#FF7800]" aria-hidden="true" />{b}</li>
               ))}
             </ul>
           </section>)}

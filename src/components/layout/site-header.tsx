@@ -66,8 +66,8 @@ export function SiteHeader({ brand, user = null }: { brand?: BrandProps; user?: 
                     href={item.href}
                     aria-current={active ? "page" : undefined}
                     className={cn(
-                      "inline-flex items-center gap-2 rounded-xl px-3.5 py-2 text-sm font-semibold transition-colors",
-                      active ? "bg-[#e8f0fe] text-[#1b6fd1]" : "text-ink hover:bg-canvas hover:text-navy",
+                      "inline-flex items-center gap-1.5 whitespace-nowrap rounded-xl px-2.5 py-2 text-sm font-semibold transition-colors",
+                      active ? "bg-[#EEEBFF] text-[#2D13EA]" : "text-ink hover:bg-canvas hover:text-navy",
                     )}
                   >
                     <Icon className="size-[18px]" aria-hidden="true" />
@@ -134,7 +134,7 @@ export function SiteHeader({ brand, user = null }: { brand?: BrandProps; user?: 
                 const Icon = ICONS[item.key];
                 return (
                   <li key={item.key}>
-                    <Link href={item.href} onClick={() => setOpen(false)} className={cn("flex items-center gap-3 rounded-xl px-3 py-2.5 font-medium", isActive(item.href) ? "bg-[#e8f0fe] text-[#1b6fd1]" : "text-ink hover:bg-canvas")}>
+                    <Link href={item.href} onClick={() => setOpen(false)} className={cn("flex items-center gap-3 rounded-xl px-3 py-2.5 font-medium", isActive(item.href) ? "bg-[#EEEBFF] text-[#2D13EA]" : "text-ink hover:bg-canvas")}>
                       <Icon className="size-5" aria-hidden="true" />
                       {t(item.key)}
                     </Link>

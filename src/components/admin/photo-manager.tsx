@@ -49,7 +49,7 @@ export function PhotoManager({
         <p className="text-sm font-medium text-navy">{t("uploadPhoto")}</p>
         {/* Native file input is visually hidden so the button text follows the site language. */}
         <label htmlFor="file" className={cn(inputCls, "flex cursor-pointer items-center gap-3 focus-within:border-teal focus-within:ring-4 focus-within:ring-teal/10")}>
-          <span className="shrink-0 rounded-full bg-teal-light px-3 py-1 text-xs font-semibold text-teal">{t("chooseFile")}</span>
+          <span className="shrink-0 rounded-full bg-teal-light px-3 py-1 text-xs font-semibold text-navy">{t("chooseFile")}</span>
           <span className="truncate text-muted">{fileName ?? t("noFile")}</span>
           <input id="file" name="file" type="file" accept="image/jpeg,image/png,image/webp" required className="sr-only" onChange={(e) => setFileName(e.target.files?.[0]?.name ?? null)} />
         </label>
@@ -79,7 +79,7 @@ export function PhotoManager({
                     <Image src={p.src} alt={`Photo ${n}`} width={p.width} height={p.height} className="h-20 w-auto object-contain" />
                     <span>{t("workbookPhoto", { n })}</span>
                     {num === suggestedPhoto && <span className="absolute start-1 top-1 rounded bg-amber-400 px-1 text-[10px] font-bold text-navy">{t("photoSuggested")}</span>}
-                    {isCurrent && <Check className="absolute end-1 top-1 size-4 text-teal" />}
+                    {isCurrent && <Check className="absolute end-1 top-1 size-4 text-navy" />}
                   </button>
                 </li>
               );

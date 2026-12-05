@@ -26,7 +26,7 @@ export default async function DashboardPage({ params }: { params: Promise<{ loca
         {kpis.map(({ label, value, icon: Icon, href, warn }) => {
           const body = (
             <div className="flex items-center gap-4 rounded-card border border-line bg-surface p-5 transition hover:border-teal/40">
-              <span className={`grid size-11 place-items-center rounded-xl ${warn ? "bg-amber-100 text-amber-700" : "bg-teal-light text-teal"}`}>
+              <span className={`grid size-11 place-items-center rounded-xl ${warn ? "bg-amber-100 text-amber-700" : "bg-teal-light text-navy"}`}>
                 <Icon className="size-5" aria-hidden="true" />
               </span>
               <div>
@@ -67,7 +67,7 @@ export default async function DashboardPage({ params }: { params: Promise<{ loca
                   <tr key={r.id} className="hover:bg-canvas/60">
                     <td className="p-2.5 font-mono text-navy" dir="ltr">{r.sourceItemNos.join(" + ") || "—"}</td>
                     <td className="p-2.5">
-                      <Link href={`/admin/devices/${r.id}`} className="font-medium text-navy hover:text-teal">{locale === "ar" ? r.nameAr || r.nameEn : r.nameEn}</Link>
+                      <Link href={`/admin/devices/${r.id}`} className="font-medium text-navy hover:text-navy">{locale === "ar" ? r.nameAr || r.nameEn : r.nameEn}</Link>
                     </td>
                     <td className="p-2.5" dir="ltr">{r.quantity}</td>
                     <td className="p-2.5">
@@ -84,7 +84,7 @@ export default async function DashboardPage({ params }: { params: Promise<{ loca
           </div>
         </div>
       </Card>
-      <Card title={t("recent")} actions={<Link href="/admin/activity" className="text-sm font-medium text-teal">{t("navActivity")}</Link>}>
+      <Card title={t("recent")} actions={<Link href="/admin/activity" className="text-sm font-medium text-navy">{t("navActivity")}</Link>}>
         <ActivityList entries={d.recent} locale={locale} compact />
       </Card>
     </div>

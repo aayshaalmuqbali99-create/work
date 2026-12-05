@@ -8,7 +8,7 @@ import { cn } from "@/lib/utils";
 
 type Option = { slug: string; name: string; quantity: number };
 
-const input = "w-full rounded-xl border border-line bg-surface px-3.5 py-2.5 text-sm outline-none transition focus:border-[#1b6fd1] focus:ring-4 focus:ring-[#1b6fd1]/10 aria-[invalid=true]:border-red-500";
+const input = "w-full rounded-xl border border-line bg-surface px-3.5 py-2.5 text-sm outline-none transition focus:border-[#2D13EA] focus:ring-4 focus:ring-[#2D13EA]/10 aria-[invalid=true]:border-red-500";
 
 export function RequestForm({ options, initialSlug }: { options: Option[]; initialSlug?: string }) {
   const t = useTranslations("Request");
@@ -23,7 +23,7 @@ export function RequestForm({ options, initialSlug }: { options: Option[]; initi
         <CheckCircle2 className="size-14 text-emerald-600" aria-hidden="true" />
         <h2 className="text-2xl font-bold text-navy">{t("sentTitle")}</h2>
         <p className="text-muted">{t("sentText")}</p>
-        <button type="button" onClick={() => window.location.reload()} className="mt-2 rounded-full border border-line px-5 py-2.5 text-sm font-semibold text-navy hover:border-[#1b6fd1]">{t("newRequest")}</button>
+        <button type="button" onClick={() => window.location.reload()} className="mt-2 rounded-full border border-line px-5 py-2.5 text-sm font-semibold text-navy hover:border-[#2D13EA]">{t("newRequest")}</button>
       </div>
     );
   }
@@ -50,7 +50,7 @@ export function RequestForm({ options, initialSlug }: { options: Option[]; initi
               type="button"
               aria-pressed={type === value}
               onClick={() => setType(value)}
-              className={cn("flex items-center gap-3 rounded-2xl border-2 p-4 text-start text-sm font-semibold transition", type === value ? "border-[#1b6fd1] bg-[#e8f0fe] text-[#1b6fd1]" : "border-line text-ink hover:border-[#1b6fd1]/40")}
+              className={cn("flex items-center gap-3 rounded-2xl border-2 p-4 text-start text-sm font-semibold transition", type === value ? "border-[#2D13EA] bg-[#EEEBFF] text-[#2D13EA]" : "border-line text-ink hover:border-[#2D13EA]/40")}
             >
               <Icon className="size-6 shrink-0" aria-hidden="true" />
               {label}
@@ -111,7 +111,7 @@ export function RequestForm({ options, initialSlug }: { options: Option[]; initi
         })}
         {err("items") && <p className="text-xs font-medium text-red-600">{err("items")}</p>}
         {rows.length < 30 && (
-          <button type="button" onClick={() => setRows((r) => [...r, { slug: "", qty: 1 }])} className="inline-flex items-center gap-1.5 rounded-full border border-dashed border-[#1b6fd1] px-4 py-2 text-sm font-semibold text-[#1b6fd1] hover:bg-[#e8f0fe]">
+          <button type="button" onClick={() => setRows((r) => [...r, { slug: "", qty: 1 }])} className="inline-flex items-center gap-1.5 rounded-full border border-dashed border-[#2D13EA] px-4 py-2 text-sm font-semibold text-[#2D13EA] hover:bg-[#EEEBFF]">
             <Plus className="size-4" />{t("addItem")}
           </button>
         )}
@@ -126,7 +126,7 @@ export function RequestForm({ options, initialSlug }: { options: Option[]; initi
       {state.message && !state.ok && <p role="alert" className="rounded-xl bg-red-50 px-4 py-3 text-sm text-red-700">{t(state.message)}</p>}
 
       <div className="flex flex-wrap items-center gap-4">
-        <button type="submit" disabled={pending} className="inline-flex items-center gap-2 rounded-full bg-[#1b6fd1] px-7 py-3 font-semibold text-white shadow-lg shadow-[#1b6fd1]/30 transition hover:bg-[#2b7ff0] disabled:opacity-60">
+        <button type="submit" disabled={pending} className="inline-flex items-center gap-2 rounded-full bg-[#2D13EA] px-7 py-3 font-semibold text-white shadow-lg shadow-[#2D13EA]/30 transition hover:bg-[#2D13EA] disabled:opacity-60">
           <Send className="size-4 rtl:-scale-x-100" />{pending ? t("sending") : t("submit")}
         </button>
         <p className="text-xs text-muted">{t("privacy")}</p>

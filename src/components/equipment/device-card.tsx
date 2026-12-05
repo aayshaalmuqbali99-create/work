@@ -36,14 +36,14 @@ export function DeviceCard({ device }: { device: LocalizedDevice }) {
         )}
       </div>
       <div className="flex flex-1 flex-col p-4">
-        <p className="text-xs font-semibold text-teal">{device.category ? tc(device.category) : "\u00a0"}</p>
+        <p className="text-xs font-semibold text-navy">{device.category ? tc(device.category) : "\u00a0"}</p>
         <h3 className="mt-1 line-clamp-2 font-semibold leading-snug text-navy">{device.name}</h3>
         {(device.brand || device.model) && (
           <p className="mt-1 truncate text-xs text-muted" dir="ltr">{[device.brand, device.model].filter(Boolean).join(" · ")}</p>
         )}
         <div className="mt-auto flex items-end justify-between gap-2 pt-4 text-sm">
           <span className="inline-flex items-center gap-1.5 text-ink">
-            <Package className="size-4 text-teal" aria-hidden="true" />
+            <Package className="size-4 text-navy" aria-hidden="true" />
             {t("units", { count: device.quantity })}
           </span>
           {device.indicativeNewUnitPriceOMR != null && (

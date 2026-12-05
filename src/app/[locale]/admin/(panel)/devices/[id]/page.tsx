@@ -30,7 +30,7 @@ export default async function EditDevicePage({ params }: { params: Promise<{ loc
 
   return (
     <div className="space-y-5">
-      <Link href="/admin/devices" className="inline-flex items-center gap-1.5 text-sm font-medium text-teal"><ArrowLeft className="size-4 rtl:-scale-x-100" />{t("devicesTitle")}</Link>
+      <Link href="/admin/devices" className="inline-flex items-center gap-1.5 text-sm font-medium text-navy"><ArrowLeft className="size-4 rtl:-scale-x-100" />{t("devicesTitle")}</Link>
       <div className="flex flex-wrap items-start justify-between gap-3">
         <div>
           <h1 className="text-2xl font-bold text-navy">{locale === "ar" ? d.nameAr || d.nameEn : d.nameEn}</h1>
@@ -40,7 +40,7 @@ export default async function EditDevicePage({ params }: { params: Promise<{ loc
           </div>
         </div>
         {d.status === "PUBLISHED" && (
-          <Link href={`/equipment/${d.slug}`} target="_blank" className="inline-flex items-center gap-1.5 text-sm font-medium text-teal hover:underline">
+          <Link href={`/equipment/${d.slug}`} target="_blank" className="inline-flex items-center gap-1.5 text-sm font-medium text-navy hover:underline">
             <ExternalLink className="size-4" />{t("openPublic")}
           </Link>
         )}

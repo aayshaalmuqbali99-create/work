@@ -8,9 +8,9 @@ export type BrandProps = { name?: string; logoUrl?: string | null; partnerLogoUr
 function Mark({ inverted }: { inverted: boolean }) {
   return (
     <svg viewBox="0 0 40 40" className="size-10 shrink-0" aria-hidden="true">
-      <path d="M20 5 4 13l16 8 16-8z" fill="none" stroke={inverted ? "#ffffff" : "#102F40"} strokeWidth="2.4" strokeLinejoin="round" />
-      <path d="m4 20 16 8 16-8" fill="none" stroke="#F59E0B" strokeWidth="2.4" strokeLinejoin="round" strokeLinecap="round" />
-      <path d="m4 27 16 8 16-8" fill="none" stroke={inverted ? "#ffffff" : "#102F40"} strokeWidth="2.4" strokeLinejoin="round" strokeLinecap="round" />
+      <path d="M20 5 4 13l16 8 16-8z" fill="none" stroke={inverted ? "#ffffff" : "#2D13EA"} strokeWidth="2.4" strokeLinejoin="round" />
+      <path d="m4 20 16 8 16-8" fill="none" stroke="#FF7800" strokeWidth="2.4" strokeLinejoin="round" strokeLinecap="round" />
+      <path d="m4 27 16 8 16-8" fill="none" stroke={inverted ? "#ffffff" : "#2D13EA"} strokeWidth="2.4" strokeLinejoin="round" strokeLinecap="round" />
     </svg>
   );
 }

@@ -58,7 +58,7 @@ export function StatusBadge({ status, label }: { status: string; label: string }
 }
 
 export const btnPrimary =
-  "inline-flex items-center justify-center gap-2 rounded-full bg-navy px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-teal disabled:cursor-not-allowed disabled:opacity-60";
+  "inline-flex items-center justify-center gap-2 rounded-full bg-navy px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-teal hover:text-ink disabled:cursor-not-allowed disabled:opacity-60";
 export const btnSecondary =
   "inline-flex items-center justify-center gap-2 rounded-full border border-line bg-surface px-4 py-2 text-sm font-medium text-navy transition hover:border-teal disabled:opacity-60";
 export const btnDanger =

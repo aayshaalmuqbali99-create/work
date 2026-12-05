@@ -39,7 +39,7 @@ export function DeviceGallery({ photos, alt, dark = false }: { photos: Photo[]; 
                 onClick={() => setI(k)}
                 aria-label={`${alt} ${k + 1}`}
                 aria-current={k === i}
-                className={cn("block overflow-hidden rounded-lg border-2 transition", k === i ? "border-[#3FB8BE]" : dark ? "border-white/10 hover:border-white/40" : "border-line hover:border-teal")}
+                className={cn("block overflow-hidden rounded-lg border-2 transition", k === i ? "border-[#FF7800]" : dark ? "border-white/10 hover:border-white/40" : "border-line hover:border-teal")}
               >
                 <Image src={p.src} alt="" width={p.width} height={p.height} sizes="56px" className="h-14 w-14 object-cover" />
               </button>

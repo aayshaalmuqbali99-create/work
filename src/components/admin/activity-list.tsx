@@ -27,7 +27,7 @@ export async function ActivityList({ entries, locale, compact = false }: { entri
                 <span className="font-medium text-navy">{e.user?.name ?? t("system")}</span>{" "}
                 <code className="rounded bg-canvas px-1.5 py-0.5 text-xs" dir="ltr">{e.action}</code>{" "}
                 {e.device && (
-                  <Link href={`/admin/devices/${e.entityId}`} className="text-teal hover:underline">
+                  <Link href={`/admin/devices/${e.entityId}`} className="text-navy hover:underline">
                     {locale === "ar" ? e.device.nameAr || e.device.nameEn : e.device.nameEn}
                   </Link>
                 )}

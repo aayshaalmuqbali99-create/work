@@ -28,7 +28,7 @@ export function ModelVersionActions({ id, deviceId, status }: { id: string; devi
       {status !== "PUBLISHED" && (
         <div className="flex flex-wrap items-center gap-3 rounded-xl bg-canvas p-3">
           <label className="flex items-center gap-2 text-sm text-ink">
-            <input type="checkbox" checked={confirmed} onChange={(e) => setConfirmed(e.target.checked)} className="size-4 accent-[#167d83]" />
+            <input type="checkbox" checked={confirmed} onChange={(e) => setConfirmed(e.target.checked)} className="size-4 accent-[#2D13EA]" />
             {t("verifyConfirm")}
           </label>
           <button type="button" disabled={pending || !confirmed} className={btnPrimary} onClick={() => run(() => publishModelAction(id, confirmed))}><Eye className="size-4" />{t("publishModel")}</button>
