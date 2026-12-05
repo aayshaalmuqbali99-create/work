@@ -112,3 +112,29 @@ html[dir="rtl"] .ls-marquee { animation-name: ls-marquee-rtl; }
 @media (prefers-reduced-motion: reduce) {
   .ls-hero-grid, .ls-float, .ls-float-slow, .ls-marquee { animation: none; }
 }
+
+/* ---- Homepage highlight illustrations ---- */
+@keyframes ls-ping-k { 0% { transform: scale(1); opacity: .55; } 80%,100% { transform: scale(1.35); opacity: 0; } }
+@keyframes ls-bob-k { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
+@keyframes ls-spin-k { to { transform: rotate(360deg); } }
+@keyframes ls-wave-k { 0% { stroke-dashoffset: 120; } 60%,100% { stroke-dashoffset: 0; } }
+@keyframes ls-sway-k { 0%,100% { transform: rotate(-6deg); } 50% { transform: rotate(6deg); } }
+@keyframes ls-grow-k { 0%,100% { transform: scale(.94); } 50% { transform: scale(1.04); } }
+@keyframes ls-ripple-k { 0% { transform: scale(.6); opacity: .9; } 100% { transform: scale(4.4); opacity: 0; } }
+.ls-ping { animation: ls-ping-k 2.8s cubic-bezier(0,0,.2,1) infinite; }
+.ls-bob { animation: ls-bob-k 3s ease-in-out infinite; }
+.ls-spin { transform-origin: 60px 60px; animation: ls-spin-k 9s linear infinite; }
+.ls-orbit { transform-origin: 60px 60px; animation: ls-spin-k 6s linear infinite; }
+.ls-wave { stroke-dasharray: 120; animation: ls-wave-k 2.6s ease-out infinite; }
+.ls-grow { transform-origin: 60px 92px; animation: ls-grow-k 4s ease-in-out infinite; }
+.ls-sway-l { transform-box: fill-box; transform-origin: 100% 100%; animation: ls-sway-k 3.4s ease-in-out infinite; }
+.ls-sway-r { transform-box: fill-box; transform-origin: 0% 100%; animation: ls-sway-k 3.4s ease-in-out infinite reverse; }
+.ls-ripple { transform-box: fill-box; transform-origin: center; animation: ls-ripple-k 3s ease-out infinite; }
+.ls-ripple-2 { animation-delay: 1.5s; }
+.group:hover .ls-spin { animation-duration: 2.5s; }
+.group:hover .ls-orbit { animation-duration: 2s; }
+@media (prefers-reduced-motion: reduce) {
+  .ls-ping, .ls-bob, .ls-spin, .ls-orbit, .ls-wave, .ls-grow, .ls-sway-l, .ls-sway-r, .ls-ripple { animation: none; }
+  .ls-ping, .ls-ripple { display: none; }
+  .ls-wave { stroke-dasharray: none; }
+}
