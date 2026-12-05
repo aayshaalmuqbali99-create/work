@@ -57,7 +57,7 @@ export function SiteHeader({ brand, user = null }: { brand?: BrandProps; user?: 
         <Logo brand={brand} />
         <nav className="hidden flex-1 justify-center lg:flex" aria-label={t("menu")}>
           <ul className="flex items-center gap-1">
-            {primaryNav.map((item) => {
+            {primaryNav.filter((item) => item.key !== "home").map((item) => {
               const Icon = ICONS[item.key];
               const active = isActive(item.href);
               return (
