@@ -2,6 +2,7 @@ import { getTranslations } from "next-intl/server";
 import { ArrowLeft, PlayCircle } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { HeroCarousel, type Slide } from "./hero-carousel";
+import { BrandText } from "@/components/layout/brand-text";
 
 export type HeroText = { eyebrow?: string; title?: string; subtitle?: string; showVisual: boolean };
 
@@ -26,7 +27,7 @@ export async function Hero({ text, slides }: { text: HeroText; slides: Slide[] }
 
       <div className="mx-auto flex min-h-[520px] max-w-[1560px] items-center px-4 pb-36 pt-14 sm:px-6 lg:min-h-[560px] lg:px-14 lg:pb-36">
         <div className="ls-enter max-w-lg">
-          <h1 className="border-s-4 border-amber-500 ps-5 text-[clamp(2.1rem,1.4rem+2.6vw,3.6rem)] font-bold leading-[1.15] tracking-tight drop-shadow-sm">{title}</h1>
+          <h1 className="border-s-4 border-amber-500 ps-5 text-[clamp(2.1rem,1.4rem+2.6vw,3.6rem)] font-bold leading-[1.15] tracking-tight drop-shadow-sm"><BrandText text={title} inverted /></h1>
           <p className="mt-6 max-w-lg text-xl leading-relaxed text-white/95 drop-shadow-sm">{text.subtitle || t("subtitle")}</p>
           <div className="mt-9 flex flex-wrap gap-4">
             <Link

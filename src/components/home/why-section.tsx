@@ -3,6 +3,7 @@ import { Box, FileQuestion, Languages, ShieldCheck } from "lucide-react";
 import { Reveal } from "./reveal";
 import { SectionHeading } from "./section-heading";
 import type { SectionText } from "./types";
+import { BrandText } from "@/components/layout/brand-text";
 
 const items = [
   { key: "honest", icon: ShieldCheck },
@@ -18,7 +19,7 @@ export function WhySection({ text = {} }: { text?: SectionText }) {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="rounded-[28px] bg-navy px-6 py-14 text-white sm:px-12">
           <div className="mb-10 max-w-2xl">
-            <h2 id="why-title" className="text-h2 font-bold tracking-tight">{text.title || t("title")}</h2>
+            <h2 id="why-title" className="text-h2 font-bold tracking-tight"><BrandText text={text.title || t("title")} inverted /></h2>
             <p className="mt-3 text-white/70">{text.subtitle || t("subtitle")}</p>
           </div>
           <ul className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">

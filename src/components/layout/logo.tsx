@@ -1,6 +1,10 @@
 import Image from "next/image";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
+import { BrandText } from "./brand-text";
+
+/** The official bilingual logotype shipped with the site. */
+const OFFICIAL = "/brand/partner-logo.png";
 
 export type BrandProps = { name?: string; logoUrl?: string | null; partnerLogoUrl?: string | null };
 
@@ -23,21 +27,25 @@ export function Logo({ inverted = false, brand = {} }: { inverted?: boolean; bra
   const t = useTranslations("Brand");
   const label = brand.name || t("name");
   return (
-    <span className="inline-flex items-center gap-3">
+    <span className="inline-flex shrink-0 items-center gap-5">
       <Link href="/" className="group inline-flex items-center gap-2" aria-label={label}>
         {brand.logoUrl ? (
           <Image src={brand.logoUrl} alt={label} width={200} height={48} className={`h-10 w-auto object-contain ${inverted ? "rounded bg-white/90 p-1" : ""}`} />
         ) : (
           <>
             <Mark inverted={inverted} />
-            <span className={`whitespace-nowrap text-lg font-bold tracking-tight sm:text-xl ${inverted ? "text-white" : "text-navy"}`}>{label}</span>
+            <span className={`whitespace-nowrap text-lg font-bold tracking-tight sm:text-xl ${inverted ? "text-white" : "text-navy"}`}><BrandText text={label} inverted={inverted} /></span>
           </>
         )}
       </Link>
       {brand.partnerLogoUrl && (
         <>
-          <span className={`hidden h-9 w-px sm:block ${inverted ? "bg-white/25" : "bg-line"}`} aria-hidden="true" />
-          <Image src={brand.partnerLogoUrl} alt="" width={160} height={48} className={`hidden h-9 w-auto object-contain sm:block ${inverted ? "rounded bg-white/90 p-1" : ""}`} />
+          <span className={`hidden h-9 w-px xl:block ${inverted ? "bg-white/25" : "bg-line"}`} aria-hidden="true" />
+          {brand.partnerLogoUrl === OFFICIAL ? (
+            <Image src={inverted ? "/brand/omantel-bilingual-white.png" : OFFICIAL} alt="Omantel عُمانتل" width={1731} height={764} className="hidden h-9 w-auto object-contain xl:block" />
+          ) : (
+            <Image src={brand.partnerLogoUrl} alt="" width={160} height={48} className={`hidden h-9 w-auto object-contain xl:block ${inverted ? "rounded bg-white/90 p-1" : ""}`} />
+          )}
         </>
       )}
     </span>
