@@ -90,7 +90,7 @@ p{margin:0 0 12px}
 .ah{display:flex;align-items:center;gap:10px;padding:8px 12px;background:#fff;border-bottom:1px solid #dde2ee}
 .av{width:34px;height:34px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-weight:700;font-size:14px;flex:none}
 .ah b{font-size:14px;display:block;line-height:1.2}.ah small{font-size:11px;color:#667}
-.chat{flex:1;padding:12px;display:flex;flex-direction:column;gap:8px;overflow:hidden}
+.chat{flex:1;padding:12px;display:flex;flex-direction:column;gap:8px;overflow-y:auto;scrollbar-width:none}
 .bub{background:#fff;border-radius:14px 14px 14px 4px;padding:10px 12px;font-size:13px;line-height:1.65;align-self:flex-start;max-width:92%;box-shadow:0 1px 2px #0001;animation:up .4s ease}
 @keyframes up{from{opacity:0;transform:translateY(10px)}}
 .mini{display:flex;gap:8px;align-items:center;background:#fff;border-radius:12px;padding:8px;align-self:flex-start;font-size:12px;animation:up .4s .2s backwards}
@@ -100,6 +100,10 @@ p{margin:0 0 12px}
 .noti{margin:20px 10px 0;background:#ffffffee;color:#101632;border-radius:16px;padding:10px 12px;font-size:12.5px;line-height:1.55;animation:drop .55s cubic-bezier(.2,1.4,.4,1)}
 @keyframes drop{from{transform:translateY(-120%);opacity:0}}
 .noti b{font-size:13px}
+.invimg{display:block;width:100%;height:auto;border-radius:16px;box-shadow:0 18px 40px -26px #16267a}
+.xs .invimg{width:min(760px,100%)}
+.bub p{margin:0 0 7px}.bub p:last-child{margin:0}
+.bub .sig{font-weight:700;color:#16267a}
 .card{border-radius:20px;background:var(--navy);color:#fff;padding:22px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:center;max-width:470px;margin-inline:auto;position:relative;overflow:hidden}
 .card::after{content:"";position:absolute;inset:auto -40px -60px auto;width:180px;height:180px;border-radius:50%;background:var(--cyan);opacity:.25}
 .card h4{font-size:24px;line-height:1.25;margin:4px 0 10px}
@@ -260,17 +264,17 @@ footer.nav{border-top:1px solid var(--line);display:flex;align-items:center;just
 
 <section class="slide g" data-t="الدعوة" data-te="Invitation" hidden>
   <p class="kicker" data-en="3. Invitation and RSVP">٣. الدعوة وتأكيد الحضور</p>
-  <h2 data-en="A message on the phone, and a card with a QR code to confirm attendance">رسالة على الجوال، وبطاقة برمز QR لتأكيد الحضور</h2>
+  <h2 data-en="A personal invitation for every employee, with a QR code to confirm">دعوة شخصية باسم كل موظف، برمز QR لتأكيد الحضور</h2>
   <div class="preview">
     <div class="phone"><div class="scr" id="ph3"></div></div>
     <div>
-      <p class="lead" data-en="The invitation arrives as a short message from Taha Hussein with the invitation card. Staff scan the code and confirm in one tap.">تصل الدعوة برسالة قصيرة من طه حسين ومعها بطاقة الدعوة. يمسح الموظف الرمز ويؤكد حضوره بضغطة واحدة.</p>
-      <div class="card" id="card3"></div>
+      <p class="lead" data-en="A letter from Taha Hussein, General Manager of Technical Operations, reaches each employee’s phone with their named card. They scan the QR code and confirm in one tap.">تصل رسالة من طه حسين، المدير العام للعمليات الفنية، إلى جوال كل موظف ومعها بطاقته باسمه. يمسح الموظف رمز QR ويؤكد حضوره بضغطة واحدة.</p>
+      <img class="invimg" id="inv3" alt="" width="1536" height="1024">
       <div class="qnav" style="margin-top:16px">
         <button class="btn blue" id="confBtn" data-en="Preview confirmation">معاينة التأكيد</button>
         <button class="btn ghost" id="resetInv" data-en="Show the message again">إعادة عرض الرسالة</button>
       </div>
-      <p class="note" style="margin-top:8px" data-en="Sample QR code for preview only.">رمز QR تجريبي للمعاينة فقط.</p>
+      <p class="note" style="margin-top:8px" data-en="The name on the card is an example (Salim Al Hadhrami) and changes for each employee. Sample QR code for preview only.">الاسم في البطاقة مثال (سالم الحضرمي) ويتغير لكل موظف. رمز QR تجريبي للمعاينة فقط.</p>
     </div>
   </div>
 </section>
@@ -380,7 +384,12 @@ const $=s=>document.querySelector(s);
 const fmt=n=>Math.round(n).toLocaleString('en-US');
 let lang='ar';try{if(localStorage.getItem('od-lang')==='en')lang='en'}catch(e){}
 const L=(a,e)=>lang==='en'?e:a;
-const INVITE={ar:'زملائي وزميلاتي في العمليات الفنية، يسعدني نلتقي في يوم مفتوح نقضيه مع بعض بعيداً عن روتين العمل اليومي. ننتظركم الساعة ١٠ صباحاً. لتأكيد حضوركم، امسحوا رمز الـQR على بطاقة الدعوة. طه حسين',en:'Dear colleagues in Technical Operations, I am happy that we will meet for an open day together, away from the daily work routine. We look forward to seeing you at 10 am. To confirm your attendance, please scan the QR code on the invitation card. Taha Hussein'};
+const INVITE={
+ ar:{to:'سالم الحضرمي،',p:['يسعدني أن أدعوك إلى اليوم المفتوح لدائرة العمليات الفنية، وأن نلتقي في أجواء مختلفة عن إيقاع العمل اليومي.','أقدّر ما تبذله مع زملائك كل يوم، في الميدان والمكاتب، وما أراه من تعاون بينكم حين تتسارع الأولويات. ولهذا يسعدني أن نخصص وقتًا نجتمع فيه كفريق، ونستمتع بصحبة زملائنا بعيدًا عن انشغالات العمل.','يسعدني أن تكون معنا.'],close:'مع خالص التقدير،',sig:'طه حسين',role:'المدير العام للعمليات الفنية | عمانتل'},
+ en:{to:'Dear Salim Al Hadhrami,',p:['I’m delighted to invite you to our Technical Operations Open Day, where we can spend some time together away from the daily pressures of work.','I appreciate the work you and your colleagues do every day, in the field and in the office, and the way you support one another when priorities shift. I hope you’ll enjoy taking a breather and spending time together as a team.','I look forward to seeing you there.'],close:'With best wishes,',sig:'Taha Hussein',role:'General Manager, Technical Operations | Omantel'}};
+const letterHTML=()=>{const v=INVITE[lang];return `<p><b>${v.to}</b></p>${v.p.map(x=>`<p>${x}</p>`).join('')}<p>${v.close}<br><span class="sig">${v.sig}</span><br><small>${v.role}</small></p>`};
+const INVIMG=()=>({src:`images/invite/invitation-${lang}.jpg`,alt:L('بطاقة دعوة اليوم المفتوح باسم سالم الحضرمي مع رمز QR','Open day invitation card for Salim Al Hadhrami with a QR code')});
+const invImg=()=>{const i=INVIMG();return `<img class="invimg" src="${i.src}" alt="${i.alt}" width="1536" height="1024">`};
 const HOTELS=[
  {id:'voco',n:'voco Muscat Al Mouj',img:'images/hotels/voco-muscat-al-mouj.jpg',map:'https://www.google.com/maps/search/?api=1&query=voco+Muscat+Al+Mouj',gal:'https://www.ihg.com/voco/hotels/us/en/muscat/mctal/hoteldetail/gallery',
   ar:{nm:'فوكو مسقط الموج',a:'الموج، المارينا',alt:'واجهة فندق voco مسقط الموج',halls:'المساحات المنشورة',cap:'السعة القصوى المنشورة 70',out:'بانتظار التأكيد',warn:'يُطلب تأكيد مساحة بديلة تتسع لـ150 موظفاً'},
@@ -412,8 +421,8 @@ function qr(seed){let s=seed;const r=()=>(s=s*16807%2147483647)/2147483647;const
  return `<svg viewBox="-1 -1 27 27" shape-rendering="crispEdges" fill="#16267a">${o+f(0,0)+f(18,0)+f(0,18)}</svg>`}
 const status='<div class="sb"><span>9:41</span><span>●●● 5G</span></div>';
 const TIME=()=>L('الساعة ١٠ صباحاً','10:00 am'),VENUE=()=>L('يُعلن بعد اعتماد الفندق','Announced once the hotel is approved');
-const chatScr=()=>`${status}<div class="ah"><div class="av">${L('ط','T')}</div><div><b>${L('طه حسين','Taha Hussein')}</b><small>${L('العمليات الفنية','Technical Operations')}</small></div></div><div class="chat"><div class="bub">${INVITE[lang]}</div><div class="mini">${qr(7)}<div><b>${L('بطاقة الدعوة','Invitation card')}</b><br>${L('اليوم المفتوح','Open day')}</div></div></div>`;
-const lockScr=()=>`${status}<div class="t">9:12</div><div style="font-size:13px;opacity:.85">${L('الأحد','Sunday')}</div><div class="noti"><b>${L('طه حسين','Taha Hussein')}</b><br>${INVITE[lang].slice(0,lang==='en'?92:58)}…</div>`;
+const chatScr=()=>`${status}<div class="ah"><div class="av">${L('ط','T')}</div><div><b>${L('طه حسين','Taha Hussein')}</b><small>${L('المدير العام للعمليات الفنية','GM, Technical Operations')}</small></div></div><div class="chat"><div class="bub">${letterHTML()}</div><div class="mini">${qr(7)}<div><b>${L('بطاقة الدعوة','Invitation card')}</b><br>${L('اليوم المفتوح','Open day')}</div></div></div>`;
+const lockScr=()=>`${status}<div class="t">9:12</div><div style="font-size:13px;opacity:.85">${L('الأحد','Sunday')}</div><div class="noti"><b>${L('طه حسين','Taha Hussein')}</b><br>${INVITE[lang].to} ${INVITE[lang].p[0].slice(0,lang==='en'?70:48)}…</div>`;
 const confScr=ph=>ph===3?`${status}<div class="done">${check}<b>${L('تم تأكيد حضورك','Your attendance is confirmed')}</b><span>${L('نراك الساعة ١٠ صباحاً','See you at 10:00 am')}</span></div>`:
  `${status}<div class="ah"><div class="av">✓</div><div><b>${L('تأكيد الحضور','Confirm attendance')}</b><small>${L('اليوم المفتوح','Open day')}</small></div></div><div class="conf"><div class="ev"><b>${L('اليوم المفتوح – العمليات الفنية','Open Day – Technical Operations')}</b>${TIME()}<br>${L('المكان: ','Venue: ')}${VENUE()}</div><button class="opt yes${ph===2?' tap':''}" data-yes>${L('أؤكد حضوري','I confirm my attendance')}</button><button class="opt">${L('أعتذر عن الحضور','I can’t attend')}</button></div>`;
 const cardHTML=()=>`<div style="position:relative;z-index:1"><span class="k">${L('دعوة','Invitation')}</span><h4>${L('اليوم المفتوح للعمليات الفنية','Technical Operations Open Day')}</h4><dl><dt>${L('الموعد','Time')}</dt><dd>${TIME()}</dd><dt>${L('المكان','Venue')}</dt><dd>${VENUE()}</dd></dl></div><div class="qr">${qr(7)}${L('امسح لتأكيد الحضور','Scan to confirm')}</div>`;
@@ -506,8 +515,8 @@ $('#appr').onclick=e=>{const b=e.target.closest('[data-ok]');if(!b)return;st.ok[
 
 /* experience */
 const SC=[
- {t:['وصول الدعوة','The invitation arrives'],p:['تصل رسالة من طه حسين إلى جوال كل موظف، ومعها بطاقة الدعوة.','A message from Taha Hussein reaches every employee’s phone, with the invitation card.'],ph:t=>t<2600?0:1,r:ph=>`<div class="phone"><div class="scr${ph?'':' lock'}">${ph?chatScr():lockScr()}</div></div>`},
- {t:['تأكيد الحضور','Confirming attendance'],p:['يمسح الموظف رمز QR ويختار «أؤكد حضوري».','The employee scans the QR code and taps “I confirm my attendance”.'],ph:t=>t<2000?0:t<3600?1:t<4400?2:3,r:ph=>ph?`<div class="phone"><div class="scr">${confScr(ph)}</div></div>`:`<div class="card" style="width:min(470px,100%)">${cardHTML()}</div>`},
+ {t:['وصول الدعوة','The invitation arrives'],p:['تصل رسالة شخصية من طه حسين، المدير العام للعمليات الفنية، إلى جوال كل موظف باسمه.','A personal letter from Taha Hussein, GM of Technical Operations, reaches every employee’s phone by name.'],ph:t=>t<2600?0:1,r:ph=>`<div class="phone"><div class="scr${ph?'':' lock'}">${ph?chatScr():lockScr()}</div></div>`},
+ {t:['تأكيد الحضور','Confirming attendance'],p:['يمسح الموظف رمز QR ويختار «أؤكد حضوري».','The employee scans the QR code and taps “I confirm my attendance”.'],ph:t=>t<2000?0:t<3600?1:t<4400?2:3,r:ph=>ph?`<div class="phone"><div class="scr">${confScr(ph)}</div></div>`:invImg()},
  {t:['ألعاب الطاولات','Board games'],p:['ساعتان من الألعاب الخفيفة مع فريق Never Board، بين زملاء الميدان والمكاتب.','Two hours of light games with the Never Board team, among field and office colleagues.'],ph:()=>0,r:()=>gamesSVG()},
  {t:['سؤال العمليات الفنية','A Technical Ops question'],p:['سؤال من صميم العمل، والإجابة الصحيحة تظهر فور الاختيار.','A question straight from our work; the right answer shows as soon as one is chosen.'],ph:t=>t<3000?0:1,r:ph=>`<div class="quizbox" style="width:min(560px,100%)">${quizHTML(0,ph?1:null)}</div>`},
  {t:['تكريم أول خمسة','Honouring the top five'],p:['تظهر أعلى النقاط على الشاشة ويُكرَّم أول خمسة.','The top scores appear on screen and the top five are honoured.'],ph:()=>0,r:()=>`<div class="lb" style="width:min(560px,100%)">${lbHTML()}</div>`},
@@ -538,7 +547,7 @@ function applyLang(){const R=document.documentElement;R.lang=lang;R.dir=lang==='
  const lb=$('#langBtn');lb.textContent=L('English','عربي');lb.lang=L('en','ar');lb.setAttribute('aria-label',L('Switch to English','التبديل إلى العربية'));
  $('#chips').setAttribute('aria-label',L('الأقسام','Sections'));$('#xp').setAttribute('aria-label',L('تجربة الموظف','Employee experience'));
  $('#prev').textContent=PREV();$('#next').textContent=NEXT();fsLabel();
- renderChips();renderHotels();renderBudget();renderQ();showChat();$('#card3').innerHTML=cardHTML();$('#gamesIllo').innerHTML=gamesSVG();$('#vou6').innerHTML=vouHTML();
+ renderChips();renderHotels();renderBudget();renderQ();showChat();{const i=INVIMG(),im=$('#inv3');im.src=i.src;im.alt=i.alt}$('#gamesIllo').innerHTML=gamesSVG();$('#vou6').innerHTML=vouHTML();
  if(!$('#lbWrap').hidden)$('#lb5').innerHTML=lbHTML();
  if(!$('#xp').hidden){xRender(true);xLabels()}}
 $('#langBtn').onclick=()=>{lang=lang==='en'?'ar':'en';try{localStorage.setItem('od-lang',lang)}catch(e){}applyLang()};
