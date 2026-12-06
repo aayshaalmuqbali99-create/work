@@ -1,0 +1,483 @@
+<title>اليوم المفتوح للعمليات الفنية</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: an internal proposal shown to management and filmed
+   IDEA a presentation deck in the operator's brand: deep blue fields, cyan and green signals
+   PICTURE each section's working preview drawn large (phone, invite card, quiz, voucher, budget bar)
+   COLOUR white ground, navy #16267a fields, cyan #00a9e0, green #7cc242 accent
+   TYPE IBM Plex Sans Arabic 700 + 400
+   LAYOUT navy top bar with section chips; one section per screen, text beside its preview; phone stacks */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a1030);--ink:light-dark(#0d1640,#eef2ff);--muted:light-dark(#4a5578,#a9b3d6);--blue:light-dark(#1d2f8c,#8fa2ff);--navy:#16267a;--cyan:#00a9e0;--green:#7cc242;--greenInk:light-dark(#3f7a12,#a6e070);--panel:light-dark(#f2f5ff,#121a45);--line:light-dark(#d6ddf2,#28326c);--warn:light-dark(#a4500b,#ffb36b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "IBM Plex Sans Arabic",Tahoma,sans-serif;overflow:hidden;display:grid;grid-template-rows:auto 1fr auto}
+button,input,select{font:inherit}
+.g{padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px))}
+header.bar{background:var(--navy);color:#fff;padding-top:calc(10px + env(safe-area-inset-top,0px));padding-bottom:10px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.brand{font-weight:700;font-size:17px;line-height:1.25;flex:1 1 220px}
+.brand small{display:block;font-weight:400;font-size:13px;color:#b9c6ff}
+.chips{display:flex;gap:6px;overflow-x:auto;flex:1 1 100%;order:3;scrollbar-width:none;padding-bottom:2px}
+.chip{flex:none;border:1px solid #3a4ba8;background:transparent;color:#dfe6ff;border-radius:999px;padding:6px 13px;font-size:14px;cursor:pointer;white-space:nowrap}
+.chip[aria-current=true]{background:#fff;color:var(--navy);border-color:#fff;font-weight:700}
+.btn{border:0;border-radius:12px;padding:10px 18px;min-height:44px;cursor:pointer;font-weight:700;display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
+.btn:focus-visible,.chip:focus-visible{outline:3px solid var(--cyan);outline-offset:2px}
+.btn.pri{background:var(--green);color:#0d2100}
+.btn.pri:hover{filter:brightness(1.07)}
+.btn.blue{background:var(--navy);color:#fff}
+.btn.ghost{background:transparent;color:inherit;border:1px solid currentColor}
+.btn:active{transform:translateY(1px)}
+main{overflow-y:auto;overscroll-behavior:contain}
+.slide{padding-block:clamp(22px,3.5vw,48px);max-width:1320px;margin-inline:auto;animation:in .45s ease}
+@keyframes in{from{opacity:0;transform:translateX(-18px)}to{opacity:1;transform:none}}
+.kicker{color:var(--cyan);font-weight:700;font-size:15px;margin:0 0 4px}
+h2{font-size:clamp(28px,3.6vw,46px);line-height:1.15;margin:0 0 12px;letter-spacing:-.01em}
+h3{font-size:20px;margin:0 0 6px}
+p{margin:0 0 12px}
+.lead{font-size:18px;color:var(--muted);max-width:62ch}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(20px,4vw,56px);align-items:start}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(9.5em,1fr));gap:12px;margin:18px 0}
+.stat{border-top:3px solid var(--cyan);padding-top:8px}
+.stat b{display:block;font-size:clamp(30px,3.4vw,42px);line-height:1.1;white-space:nowrap}
+.stat span{color:var(--muted);font-size:15px}
+.dots{display:grid;grid-template-columns:repeat(15,1fr);gap:6px;background:var(--panel);border-radius:18px;padding:20px}
+.dots i{aspect-ratio:1;border-radius:50%;background:var(--blue);animation:pop .5s backwards}
+@keyframes pop{from{transform:scale(0)}}
+.cap{color:var(--muted);font-size:14px;margin-top:8px}
+.route{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:26px;position:relative}
+.route::before{content:"";position:absolute;top:13px;right:12%;left:12%;height:4px;background:linear-gradient(to left,var(--cyan),var(--green));border-radius:2px}
+.stop{text-align:center;position:relative;padding:0 6px}
+.stop i{display:block;width:30px;height:30px;border-radius:50%;background:var(--bg);border:5px solid var(--cyan);margin:0 auto 8px}
+.stop:last-child i{border-color:var(--green)}
+.stop b{display:block;font-size:15px}
+.stop span{font-size:13px;color:var(--muted)}
+.hotels{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:18px}
+.hotel{border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;background:var(--bg)}
+.hotel.pick{border-color:var(--green);box-shadow:0 0 0 2px var(--green)}
+.slot{display:grid;place-items:center;aspect-ratio:16/10;background:var(--panel) center/cover no-repeat;cursor:pointer;color:var(--muted);font-size:14px;text-align:center;position:relative}
+.slot.has span{display:none}
+.slot svg{width:54px;height:54px;display:block;margin:0 auto 4px;opacity:.7}
+.hb{padding:14px;display:flex;flex-direction:column;gap:10px;flex:1}
+.price{font-size:22px;font-weight:700;line-height:1.2}
+.price.wait{color:var(--warn);font-size:17px}
+.price small{display:block;font-size:13px;font-weight:400;color:var(--muted)}
+.f{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:14px;color:var(--muted)}
+.f input,.f select{width:9.5em;font-size:16px;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+.pickbtn{margin-top:auto;width:100%;justify-content:center;font-size:15px}
+.note{font-size:14px;color:var(--muted)}
+.phone{width:min(290px,78vw);aspect-ratio:9/18.6;border-radius:38px;border:10px solid #0b0f24;background:#0b0f24;position:relative;overflow:hidden;margin-inline:auto;box-shadow:0 18px 40px -22px #0b0f24}
+.scr{position:absolute;inset:0;background:#eef1f8;color:#101632;display:flex;flex-direction:column;font-size:14px;border-radius:28px;overflow:hidden}
+.sb{display:flex;justify-content:space-between;padding:8px 18px 4px;font-size:12px;font-weight:700;direction:ltr}
+.ah{display:flex;align-items:center;gap:10px;padding:8px 12px;background:#fff;border-bottom:1px solid #dde2ee}
+.av{width:34px;height:34px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-weight:700;font-size:14px;flex:none}
+.ah b{font-size:14px;display:block;line-height:1.2}.ah small{font-size:11px;color:#667}
+.chat{flex:1;padding:12px;display:flex;flex-direction:column;gap:8px;overflow:hidden}
+.bub{background:#fff;border-radius:14px 14px 14px 4px;padding:10px 12px;font-size:13px;line-height:1.65;align-self:flex-start;max-width:92%;box-shadow:0 1px 2px #0001;animation:up .4s ease}
+@keyframes up{from{opacity:0;transform:translateY(10px)}}
+.mini{display:flex;gap:8px;align-items:center;background:#fff;border-radius:12px;padding:8px;align-self:flex-start;font-size:12px;animation:up .4s .2s backwards}
+.mini svg{width:40px;height:40px}
+.lock{background:linear-gradient(160deg,var(--navy),#0a6fa8 70%,var(--cyan));color:#fff;align-items:center}
+.lock .t{font-size:52px;font-weight:300;margin-top:30px;direction:ltr}
+.noti{margin:20px 10px 0;background:#ffffffee;color:#101632;border-radius:16px;padding:10px 12px;font-size:12.5px;line-height:1.55;animation:drop .55s cubic-bezier(.2,1.4,.4,1)}
+@keyframes drop{from{transform:translateY(-120%);opacity:0}}
+.noti b{font-size:13px}
+.card{border-radius:20px;background:var(--navy);color:#fff;padding:22px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:center;max-width:470px;margin-inline:auto;position:relative;overflow:hidden}
+.card::after{content:"";position:absolute;inset:auto -40px -60px auto;width:180px;height:180px;border-radius:50%;background:var(--cyan);opacity:.25}
+.card h4{font-size:24px;line-height:1.25;margin:4px 0 10px}
+.card .k{color:#9fe3ff;font-size:13px}
+.card dl{margin:0;font-size:14px;display:grid;gap:3px}
+.card dd{margin:0;color:#dbe3ff}
+.qr{background:#fff;padding:8px;border-radius:12px;text-align:center;color:#16267a;font-size:11px;position:relative;z-index:1}
+.qr svg{width:112px;height:112px;display:block}
+.conf{flex:1;padding:14px;display:flex;flex-direction:column;gap:10px}
+.ev{background:#fff;border-radius:14px;padding:12px;font-size:13px}
+.ev b{font-size:15px;display:block;margin-bottom:4px}
+.opt{border:2px solid #c9d1e6;background:#fff;border-radius:12px;padding:12px;text-align:center;font-weight:700;font-size:14px;cursor:pointer;color:#101632;position:relative}
+.opt.yes{border-color:var(--navy)}
+.opt.tap{background:var(--navy);color:#fff}
+.opt.tap::after{content:"";position:absolute;left:50%;top:50%;width:46px;height:46px;margin:-23px;border-radius:50%;background:#fff6;animation:ring .7s ease-out}
+@keyframes ring{from{transform:scale(.2);opacity:1}to{transform:scale(2.2);opacity:0}}
+.done{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center;padding:16px;animation:up .4s}
+.done svg{width:84px;height:84px}
+.done b{font-size:20px;color:#2f6b0b}
+.preview{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(18px,3vw,40px);align-items:center}
+.games{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:start}
+.offer{border:2px solid var(--green);border-radius:18px;padding:20px;margin:16px 0}
+.tag{display:inline-block;background:var(--green);color:#0d2100;font-weight:700;font-size:13px;border-radius:999px;padding:3px 12px}
+.tag.w{background:transparent;color:var(--warn);border:1px solid var(--warn)}
+.big{font-size:clamp(40px,5vw,60px);font-weight:700;line-height:1.1;white-space:nowrap}
+.big small{font-size:20px;color:var(--muted);font-weight:500}
+ul.ck{list-style:none;padding:0;margin:10px 0 0;display:grid;gap:6px}
+ul.ck li{padding-right:26px;position:relative}
+ul.ck li::before{content:"";position:absolute;right:2px;top:.55em;width:12px;height:7px;border:solid var(--greenInk);border-width:0 0 3px 3px;transform:rotate(-45deg)}
+.illo{width:100%;display:block;border-radius:18px;background:var(--panel)}
+.quizbox{background:var(--panel);border-radius:18px;padding:clamp(16px,2.5vw,26px);min-height:300px}
+.q{font-size:clamp(20px,2.2vw,26px);font-weight:700;margin:6px 0 14px;line-height:1.4}
+.ans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.an{border:2px solid var(--line);background:var(--bg);color:var(--ink);border-radius:14px;padding:14px;text-align:start;cursor:pointer;font-size:16px;min-height:56px;display:flex;gap:10px;align-items:center}
+.an i{font-style:normal;width:28px;height:28px;border-radius:50%;background:var(--panel);display:grid;place-items:center;font-weight:700;flex:none;font-size:14px}
+.an:hover:not(:disabled){border-color:var(--cyan)}
+.an.ok{border-color:var(--green);background:color-mix(in srgb,var(--green) 18%,var(--bg))}
+.an.ok i{background:var(--green);color:#0d2100}
+.an.no{border-color:#d9534f;opacity:.75}
+.an:disabled{cursor:default}
+.fb{margin-top:12px;font-weight:700;min-height:1.6em}
+.qnav{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px;align-items:center}
+.lb{display:grid;gap:8px}
+.row{display:grid;grid-template-columns:44px minmax(0,1fr) minmax(0,1.2fr) auto;gap:12px;align-items:center;background:var(--panel);border-radius:14px;padding:10px 14px;animation:up .5s backwards}
+.row .r{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:18px;background:var(--bg);border:2px solid var(--line)}
+.row:first-child .r{background:var(--green);border-color:var(--green);color:#0d2100}
+.row b{display:block;line-height:1.3}.row small{color:var(--muted);font-size:13px}
+.track{height:10px;border-radius:5px;background:var(--line);overflow:hidden}
+.track i{display:block;height:100%;background:var(--cyan);border-radius:5px}
+.pts{font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}
+.vou{display:grid;grid-template-columns:minmax(0,1fr) 120px;border-radius:20px;overflow:hidden;max-width:620px;background:linear-gradient(135deg,#f3fbff,#e8f7ee);color:#0d1640;position:relative;box-shadow:0 16px 36px -24px #16267a}
+.vou .m{padding:24px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;align-items:center}
+.vou svg{width:86px;height:86px}
+.vou h4{font-size:clamp(22px,2.6vw,30px);line-height:1.2;margin:2px 0 8px}
+.vou .st{background:var(--navy);color:#fff;display:grid;place-items:center;text-align:center;padding:12px;border-inline-start:2px dashed #fff8;font-size:13px}
+.vou .st b{font-size:30px;display:block;direction:ltr}
+.vou dl{margin:0;font-size:14px;display:grid;grid-template-columns:auto 1fr;gap:2px 10px}
+.vou dt{color:#4a5578}.vou dd{margin:0;font-weight:700;color:#a4500b}
+.budget{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:start}
+.stack{display:flex;height:64px;border-radius:14px;overflow:hidden;background:var(--panel);margin:18px 0 8px;border:1px solid var(--line)}
+.stack i{display:block;height:100%}
+.sg{background:var(--green)}.sv{background:var(--cyan)}
+.svr{background:repeating-linear-gradient(45deg,var(--cyan) 0 4px,transparent 4px 8px)}
+.sh{background:var(--navy)}
+.axis{display:flex;justify-content:space-between;font-size:13px;color:var(--muted)}
+table{border-collapse:collapse;width:100%;margin-top:14px}
+th,td{padding:10px 8px;border-bottom:1px solid var(--line);text-align:start}
+th{font-size:14px;color:var(--muted);font-weight:500}
+td.n{white-space:nowrap;font-weight:700;font-variant-numeric:tabular-nums}
+.sw{display:inline-block;width:12px;height:12px;border-radius:3px;margin-inline-end:6px;vertical-align:middle}
+.appr{display:grid;gap:10px}
+.ap{border:1px solid var(--line);border-radius:14px;padding:14px;display:flex;align-items:center;gap:12px;justify-content:space-between;flex-wrap:wrap}
+.ap.ok{border-color:var(--green);background:color-mix(in srgb,var(--green) 10%,var(--bg))}
+.ap b{display:block}.ap small{color:var(--muted)}
+.ap .btn{font-size:14px;min-height:40px;padding:8px 14px}
+.over{color:#d9534f;font-weight:700}
+footer.nav{border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:10px;padding-top:10px;padding-bottom:calc(10px + env(safe-area-inset-bottom,0px));background:var(--bg)}
+.count{color:var(--muted);font-size:14px;font-variant-numeric:tabular-nums}
+#xp{position:fixed;inset:0;z-index:50;background:#0a1030;color:#fff;display:grid;grid-template-rows:auto 1fr auto}
+.xh{display:flex;align-items:center;gap:12px;padding-top:calc(14px + env(safe-area-inset-top,0px));padding-bottom:8px}
+.segs{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;flex:1}
+.segs span{height:5px;border-radius:3px;background:#ffffff33;overflow:hidden}
+.segs span i{display:block;height:100%;width:0;background:var(--cyan)}
+.xs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,5vw,70px);align-items:center;overflow-y:auto;padding-block:10px}
+.xs .tx{animation:in .5s}
+.xs .num{color:var(--green);font-weight:700;font-size:18px}
+.xs h3{font-size:clamp(30px,4.4vw,56px);line-height:1.15;margin:6px 0 12px}
+.xs p{font-size:clamp(17px,1.8vw,21px);color:#c3cdf5;max-width:30ch}
+.xs .vis{display:grid;place-items:center;animation:up .5s}
+.xf{display:flex;justify-content:space-between;align-items:center;gap:10px;padding-top:8px;padding-bottom:calc(16px + env(safe-area-inset-bottom,0px))}
+#xp .btn.ghost{color:#fff}
+#xp .quizbox,#xp .row{background:#141c4d;color:#fff}
+#xp .an{background:#0f1640;color:#fff;border-color:#2c3780}
+#xp .row .r{background:#0a1030;border-color:#2c3780}
+#xp .row small{color:#a9b3d6}
+#xp .track{background:#2c3780}
+.x-games{width:min(520px,100%)}
+.xs .phone{width:min(290px,78vw,calc((100svh - 300px)*.48))}
+@media (max-width:1000px){.hotels{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:760px){.two,.games,.budget,.preview{grid-template-columns:minmax(0,1fr)}.xs{grid-template-columns:minmax(0,1fr);align-content:start}.xs p{max-width:none}.ans{grid-template-columns:minmax(0,1fr)}.row{grid-template-columns:40px minmax(0,1fr) auto}.row .track{display:none}}
+@media (max-width:520px){.hotels{grid-template-columns:minmax(0,1fr)}.route{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:18px}.route::before{display:none}.card{grid-template-columns:minmax(0,1fr)}.qr{justify-self:start}.vou{grid-template-columns:minmax(0,1fr)}.vou .st{border-inline-start:0;border-top:2px dashed #fff8}.brand small{display:none}#fsBtn span{display:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+
+<header class="bar g">
+  <div class="brand">مقترح اليوم المفتوح للعمليات الفنية – عمانتل<small>عرض للإدارة · بيانات المعاينات تجريبية</small></div>
+  <button class="btn pri" id="xpBtn"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19 12 7 4v16z" transform="scale(-1,1) translate(-24,0)"/></svg>شاهد تجربة الموظف</button>
+  <button class="btn ghost" id="fsBtn" aria-label="ملء الشاشة"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg><span>ملء الشاشة</span></button>
+  <nav class="chips" id="chips" aria-label="الأقسام"></nav>
+</header>
+
+<main id="main">
+<section class="slide g" data-t="الفكرة">
+  <div class="two">
+    <div>
+      <p class="kicker">١. فكرة اليوم المفتوح</p>
+      <h2>يوم يجمع فريق العمليات الفنية خارج روتين العمل</h2>
+      <p class="lead">لقاء لموظفي فرق الميدان والمكاتب يقضون فيه وقتاً مع زملائهم بعيداً عن المهام اليومية: ألعاب، مسابقة من صميم عملنا، وتكريم في الختام.</p>
+      <div class="stats">
+        <div class="stat"><b>150</b><span>موظفاً من الميدان والمكاتب</span></div>
+        <div class="stat"><b>10:00</b><span>صباحاً بداية اللقاء</span></div>
+        <div class="stat"><b>5,000</b><span>ريال عماني سقف الميزانية</span></div>
+      </div>
+      <button class="btn pri" data-xp>شاهد تجربة الموظف</button>
+    </div>
+    <div>
+      <div class="dots" id="dots" aria-label="150 موظفاً"></div>
+      <p class="cap">كل نقطة موظف واحد: 150 دعوة لفرق الميدان والمكاتب.</p>
+    </div>
+  </div>
+  <div class="route">
+    <div class="stop"><i></i><b>الوصول</b><span>10:00 صباحاً</span></div>
+    <div class="stop"><i></i><b>ألعاب الطاولات</b><span>ساعتان مع Never Board</span></div>
+    <div class="stop"><i></i><b>مسابقة العمليات الفنية</b><span>أسئلة من الميدان والمكتب</span></div>
+    <div class="stop"><i></i><b>التكريم والهدايا</b><span>أول خمسة وقسائم المساج</span></div>
+  </div>
+</section>
+
+<section class="slide g" data-t="الفنادق" hidden>
+  <p class="kicker">٢. الفنادق المقترحة</p>
+  <h2>أربعة فنادق مرشّحة بانتظار عروض الأسعار</h2>
+  <p class="lead">أدخل السعر الإجمالي لـ150 موظفاً وسعة القاعة وتوفر الجلسة الخارجية لكل فندق، واضغط على الصورة لإضافتها. الفندق المرشّح ينتقل إلى قسم الميزانية.</p>
+  <div class="hotels" id="hotels"></div>
+  <p class="note" style="margin-top:12px">الأسعار والسعات تُدخل من عروض الفنادق الرسمية؛ لم تُضف أي أرقام تقديرية.</p>
+</section>
+
+<section class="slide g" data-t="الدعوة" hidden>
+  <p class="kicker">٣. الدعوة وتأكيد الحضور</p>
+  <h2>رسالة على الجوال، وبطاقة برمز QR لتأكيد الحضور</h2>
+  <div class="preview">
+    <div class="phone"><div class="scr" id="ph3"></div></div>
+    <div>
+      <p class="lead">تصل الدعوة برسالة قصيرة من طه حسين ومعها بطاقة الدعوة. يمسح الموظف الرمز ويؤكد حضوره بضغطة واحدة.</p>
+      <div class="card" id="card3"></div>
+      <div class="qnav" style="margin-top:16px">
+        <button class="btn blue" id="confBtn">معاينة التأكيد</button>
+        <button class="btn ghost" id="resetInv">إعادة عرض الرسالة</button>
+      </div>
+      <p class="note" style="margin-top:8px">رمز QR تجريبي للمعاينة فقط.</p>
+    </div>
+  </div>
+</section>
+
+<section class="slide g" data-t="الألعاب" hidden>
+  <div class="games">
+    <div>
+      <p class="kicker">٤. ألعاب الطاولات مع Never Board</p>
+      <h2>ساعتان من ألعاب الطاولات الخفيفة في موقع الفعالية</h2>
+      <div class="offer">
+        <span class="tag">عرض مستلم</span>
+        <div class="big" style="margin-top:10px">250 <small>ريالاً عمانياً</small></div>
+        <ul class="ck">
+          <li>إحضار ألعاب طاولات خفيفة تناسب المجموعات</li>
+          <li>تواجد فريق Never Board في موقع الفعالية لمدة ساعتين</li>
+          <li>التكلفة شاملة للعرض كما ورد من المورّد</li>
+        </ul>
+      </div>
+    </div>
+    <div>
+      <label class="slot" id="nbSlot" style="aspect-ratio:16/11;border-radius:18px"><input type="file" accept="image/*" hidden><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="m21 16-5-5-8 8"/></svg>أضف صورة من حساب Never Board</span></label>
+      <div id="gamesIllo" style="margin-top:12px"></div>
+    </div>
+  </div>
+</section>
+
+<section class="slide g" data-t="المسابقة" hidden>
+  <div class="two">
+    <div>
+      <p class="kicker">٥. مسابقة العمليات الفنية</p>
+      <h2>أسئلة من عملنا اليومي، والتكريم لأول خمسة</h2>
+      <p class="lead">أسئلة قصيرة عن الصيانة وعقود المواقع وبلاغات الأعطال، تُجاب من الجوال وتُحتسب النقاط مباشرة.</p>
+      <button class="btn pri" id="tryQ">جرّب سؤالاً</button>
+      <div id="lbWrap" style="margin-top:22px" hidden>
+        <h3>هكذا تظهر أول خمسة مراكز للتكريم</h3>
+        <div class="lb" id="lb5"></div>
+        <p class="note" style="margin-top:8px">أسماء ونقاط تجريبية.</p>
+      </div>
+    </div>
+    <div class="quizbox" id="quiz"><p class="note">اضغط «جرّب سؤالاً» لمعاينة سؤال تفاعلي بأربع إجابات.</p></div>
+  </div>
+</section>
+
+<section class="slide g" data-t="الهدايا" hidden>
+  <p class="kicker">٦. هدايا الموظفين</p>
+  <h2>بعد التكريم: قسائم استرخاء للموظفين</h2>
+  <div class="two" style="align-items:center">
+    <div id="vou6"></div>
+    <div>
+      <div class="stats">
+        <div class="stat"><b>10</b><span>قسائم مقترحة مبدئياً</span></div>
+        <div class="stat"><b style="font-size:24px;color:var(--warn)">قيد التأكيد</b><span>المزوّد والسعر النهائي</span></div>
+      </div>
+      <p class="lead">تُسلَّم القسائم بعد مشهد التكريم. المخصص التقديري 200–250 ريالاً لحين تأكيد المزوّد.</p>
+    </div>
+  </div>
+</section>
+
+<section class="slide g" data-t="الميزانية" hidden>
+  <p class="kicker">٧. الميزانية والاعتمادات</p>
+  <h2 id="bTitle">يتبقى 4,500–4,550 ريالاً للفندق وبقية البنود</h2>
+  <div class="budget">
+    <div>
+      <div class="stack" id="stack" aria-label="توزيع الميزانية"></div>
+      <div class="axis"><span>0</span><span>2,500</span><span>5,000 ر.ع</span></div>
+      <div style="overflow-x:auto"><table id="btab"></table></div>
+    </div>
+    <div>
+      <h3>المطلوب اعتماده</h3>
+      <div class="appr" id="appr"></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="nav g">
+  <button class="btn ghost" id="prev">→ السابق</button>
+  <span class="count" id="count">1 / 7</span>
+  <button class="btn blue" id="next">التالي ←</button>
+</footer>
+
+<div id="xp" hidden role="dialog" aria-label="تجربة الموظف">
+  <div class="xh g">
+    <div class="segs" id="segs"></div>
+    <button class="btn ghost" id="xpClose" aria-label="إغلاق">إغلاق</button>
+  </div>
+  <div class="xs g" id="xstage"></div>
+  <div class="xf g">
+    <button class="btn ghost" id="xPrev">→ السابق</button>
+    <button class="btn ghost" id="xPlay">إيقاف مؤقت</button>
+    <button class="btn pri" id="xNext">التالي ←</button>
+  </div>
+</div>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const fmt=n=>Math.round(n).toLocaleString('en-US');
+const INVITE='زملائي وزميلاتي في العمليات الفنية، يسعدني نلتقي في يوم مفتوح نقضيه مع بعض بعيداً عن روتين العمل اليومي. ننتظركم الساعة ١٠ صباحاً. لتأكيد حضوركم، امسحوا رمز الـQR على بطاقة الدعوة. طه حسين';
+const HOTELS=[{id:'fouko',n:'فوكو'},{id:'jw',n:'JW Marriott'},{id:'ic',n:'إنتركونتننتال'},{id:'dv',n:'ديفولي'}];
+const QS=[
+ {q:'ماذا يعني PM في أعمال الصيانة؟',a:['إدارة المشاريع','الصيانة الوقائية','الصيانة الطارئة','مراقبة الأداء'],c:1},
+ {q:'اقترب موعد انتهاء عقد إيجار أحد المواقع. ما الإجراء الصحيح؟',a:['الانتظار حتى انتهاء العقد','إيقاف الموقع مؤقتاً','إبلاغ فريق عقود المواقع مبكراً لبدء التجديد','الاتفاق مع المالك شفهياً'],c:2},
+ {q:'وصل بلاغ عطل في أحد المواقع. ما الخطوة الأولى؟',a:['تسجيل البلاغ وتحديد أولويته حسب أثره على الخدمة','إغلاق البلاغ بعد الاتصال بالعميل','انتظار بلاغ ثانٍ للتأكد','تحويله لأي فريق دون مراجعة'],c:0}];
+const TOP=[['مريم البلوشية','فريق الميدان',960],['سالم الحارثي','الصيانة الوقائية',930],['خالد الرواحي','عقود المواقع',890],['نورة السعدية','مركز البلاغات',870],['أحمد الهنائي','فريق الميدان',845]];
+let st={h:{},pick:null,ok:{}};
+try{const v=JSON.parse(localStorage.getItem('od-omantel-v1'));if(v)st=Object.assign(st,v)}catch(e){}
+const save=()=>{try{localStorage.setItem('od-omantel-v1',JSON.stringify(st))}catch(e){}};
+const check='<svg viewBox="0 0 84 84"><circle cx="42" cy="42" r="40" fill="#7cc242"/><path d="M24 43l12 12 24-26" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+
+function qr(seed){let s=seed;const r=()=>(s=s*16807%2147483647)/2147483647;const N=25;let o='';
+ const fz=(x,y)=>(x<8&&y<8)||(x>16&&y<8)||(x<8&&y>16);
+ for(let y=0;y<N;y++)for(let x=0;x<N;x++)if(!fz(x,y)&&r()>.52)o+=`<rect x="${x}" y="${y}" width="1" height="1"/>`;
+ const f=(x,y)=>`<rect x="${x}" y="${y}" width="7" height="7"/><rect x="${x+1}" y="${y+1}" width="5" height="5" fill="#fff"/><rect x="${x+2}" y="${y+2}" width="3" height="3"/>`;
+ return `<svg viewBox="-1 -1 27 27" shape-rendering="crispEdges" fill="#16267a">${o+f(0,0)+f(18,0)+f(0,18)}</svg>`}
+const status='<div class="sb"><span>9:41</span><span>●●● 5G</span></div>';
+const chatScr=()=>`${status}<div class="ah"><div class="av">ط</div><div><b>طه حسين</b><small>العمليات الفنية</small></div></div><div class="chat"><div class="bub">${INVITE}</div><div class="mini">${qr(7)}<div><b>بطاقة الدعوة</b><br>اليوم المفتوح</div></div></div>`;
+const lockScr=()=>`${status}<div class="t">9:12</div><div style="font-size:13px;opacity:.85">الأحد</div><div class="noti"><b>طه حسين</b><br>زملائي وزميلاتي في العمليات الفنية، يسعدني نلتقي في يوم مفتوح…</div>`;
+const confScr=ph=>ph===3?`${status}<div class="done">${check}<b>تم تأكيد حضورك</b><span>نراك الساعة ١٠ صباحاً</span></div>`:
+ `${status}<div class="ah"><div class="av">✓</div><div><b>تأكيد الحضور</b><small>اليوم المفتوح</small></div></div><div class="conf"><div class="ev"><b>اليوم المفتوح – العمليات الفنية</b>الساعة ١٠ صباحاً<br>المكان: يُعلن بعد اعتماد الفندق</div><button class="opt yes${ph===2?' tap':''}" data-yes>أؤكد حضوري</button><button class="opt">أعتذر عن الحضور</button></div>`;
+const cardHTML=()=>`<div style="position:relative;z-index:1"><span class="k">دعوة</span><h4>اليوم المفتوح للعمليات الفنية</h4><dl><dt>الموعد</dt><dd>الساعة ١٠ صباحاً</dd><dt>المكان</dt><dd>يُعلن بعد اعتماد الفندق</dd></dl></div><div class="qr">${qr(7)}امسح لتأكيد الحضور</div>`;
+const quizHTML=(i,ch)=>{const q=QS[i];return `<p class="note" style="margin:0">سؤال ${i+1} من ${QS.length}${i?' · تجريبي':''}</p><div class="q">${q.q}</div><div class="ans">${q.a.map((a,k)=>`<button class="an${ch!=null&&k===q.c?' ok':''}${ch===k&&k!==q.c?' no':''}" data-k="${k}"${ch!=null?' disabled':''}><i>${'أبجد'[k]}</i>${a}</button>`).join('')}</div><div class="fb" style="color:${ch==null?'inherit':ch===q.c?'var(--greenInk)':'#d9534f'}">${ch==null?'':ch===q.c?'إجابة صحيحة: '+q.a[q.c]:'الإجابة الصحيحة: '+q.a[q.c]}</div>`};
+const lbHTML=()=>TOP.map((t,i)=>`<div class="row" style="animation-delay:${(4-i)*.18}s"><div class="r">${i+1}</div><div><b>${t[0]}</b><small>${t[1]}</small></div><div class="track"><i style="width:${t[2]/10}%"></i></div><div class="pts">${t[2]} نقطة</div></div>`).join('');
+const vouHTML=()=>`<div class="vou"><div class="m"><svg viewBox="0 0 90 90"><ellipse cx="45" cy="78" rx="34" ry="7" fill="#16267a" opacity=".12"/><ellipse cx="45" cy="66" rx="30" ry="10" fill="#16267a"/><ellipse cx="45" cy="50" rx="23" ry="8.5" fill="#00a9e0"/><ellipse cx="45" cy="37" rx="16" ry="6.5" fill="#7cc242"/><path d="M45 31c-2-12 6-20 16-22-1 11-7 19-16 22z" fill="#7cc242"/><path d="M45 31c3-7 8-12 14-17" stroke="#fff" stroke-width="1.4" fill="none"/></svg><div><span class="note" style="color:#4a5578">هدية تقدير من العمليات الفنية</span><h4>لحظة استرخاء – جلسة مساج</h4><dl><dt>المزوّد</dt><dd>قيد التأكيد</dd><dt>السعر النهائي</dt><dd>قيد التأكيد</dd></dl></div></div><div class="st"><div>قسيمة<b>01 / 10</b>عدد مبدئي</div></div></div>`;
+const gamesSVG=()=>{let s=3,r=()=>(s=s*16807%2147483647)/2147483647,t='';
+ for(let y=0;y<5;y++)for(let x=0;x<5;x++)t+=`<rect x="${150+x*20}" y="${80+y*20}" width="19" height="19" rx="3" fill="${(x+y)%2?'#00a9e0':'#ffffff'}" opacity="${(x+y)%2?.85:.9}"/>`;
+ const die=(x,y,a,n)=>`<g transform="translate(${x} ${y}) rotate(${a})"><rect x="-14" y="-14" width="28" height="28" rx="6" fill="#fff" stroke="#c9d1e6"/>${[[0,0],[-7,-7],[7,7],[-7,7],[7,-7]].slice(0,n).map(p=>`<circle cx="${p[0]}" cy="${p[1]}" r="2.6" fill="#16267a"/>`).join('')}</g>`;
+ const pawn=(x,y,c)=>`<g transform="translate(${x} ${y})"><ellipse cx="0" cy="16" rx="11" ry="4" fill="#0006"/><path d="M-9 15c1-9 4-12 4-16a7 7 0 1 1 10 0c0 4 3 7 4 16z" fill="${c}"/></g>`;
+ const cards=[-18,-6,6].map((a,i)=>`<rect x="-16" y="-24" width="32" height="46" rx="5" transform="translate(${305+i*4} 150) rotate(${a})" fill="${['#7cc242','#fff','#00a9e0'][i]}" stroke="#16267a" stroke-width="1.5"/>`).join('');
+ return `<svg class="illo x-games" viewBox="0 0 400 250" role="img" aria-label="رسم توضيحي لطاولة ألعاب"><rect x="20" y="30" width="360" height="200" rx="34" fill="#16267a"/><rect x="30" y="40" width="340" height="180" rx="28" fill="#1d3399"/>${t}${pawn(170,92,'#7cc242')}${pawn(230,152,'#ffd23f')}${die(90,90,-12,5)}${die(110,165,18,3)}${cards}${pawn(72,130,'#00a9e0')}<text x="200" y="22" text-anchor="middle" font-size="13" fill="currentColor" style="paint-order:stroke;stroke:var(--panel);stroke-width:4px">ساعتان من اللعب الجماعي</text></svg>`};
+
+/* deck */
+const slides=[...document.querySelectorAll('.slide')];let cur=0;
+$('#chips').innerHTML=slides.map((s,i)=>`<button class="chip" data-i="${i}">${i+1}. ${s.dataset.t}</button>`).join('');
+function go(i){cur=Math.max(0,Math.min(slides.length-1,i));slides.forEach((s,k)=>s.hidden=k!==cur);
+ document.querySelectorAll('.chip').forEach((c,k)=>{c.setAttribute('aria-current',k===cur);if(k===cur)c.scrollIntoView({block:'nearest',inline:'nearest'})});
+ $('#count').textContent=`${cur+1} / ${slides.length}`;$('#prev').disabled=cur===0;$('#next').disabled=cur===slides.length-1;$('#main').scrollTop=0;
+ if(location.hash!=='#s'+(cur+1))history.replaceState(null,'','#s'+(cur+1));}
+$('#chips').onclick=e=>{const b=e.target.closest('.chip');if(b)go(+b.dataset.i)};
+$('#prev').onclick=()=>go(cur-1);$('#next').onclick=()=>go(cur+1);
+const fromHash=()=>{const m=location.hash.match(/^#s([1-7])$/);if(m)go(+m[1]-1)};
+addEventListener('hashchange',fromHash);
+addEventListener('keydown',e=>{if(e.target.closest('input,select'))return;
+ if(!$('#xp').hidden){if(e.key==='ArrowLeft')xGo(xi+1);if(e.key==='ArrowRight')xGo(xi-1);if(e.key==='Escape')xClose();if(e.key===' '){e.preventDefault();togglePlay()}return}
+ if(e.key==='ArrowLeft'||e.key==='PageDown')go(cur+1);if(e.key==='ArrowRight'||e.key==='PageUp')go(cur-1)});
+const fsBtn=$('#fsBtn');
+fsBtn.onclick=()=>{try{if(document.fullscreenElement)document.exitFullscreen();else document.documentElement.requestFullscreen().catch(()=>{})}catch(e){}};
+document.addEventListener('fullscreenchange',()=>{fsBtn.querySelector('span').textContent=document.fullscreenElement?'خروج من ملء الشاشة':'ملء الشاشة'});
+
+/* s1 */
+$('#dots').innerHTML=Array.from({length:150},(_,i)=>`<i style="animation-delay:${(i%15)*.02+Math.floor(i/15)*.03}s"></i>`).join('');
+
+/* s2 hotels */
+function renderHotels(){$('#hotels').innerHTML=HOTELS.map(h=>{const d=st.h[h.id]||{};const p=+d.p||0;
+ return `<article class="hotel${st.pick===h.id?' pick':''}" data-id="${h.id}"><label class="slot"><input type="file" accept="image/*" hidden><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-5h6v5M9 10h.01M15 10h.01M12 10h.01"/></svg>أضف صورة الفندق</span></label>
+ <div class="hb"><h3>${h.n}</h3><div class="price${p?'':' wait'}">${p?fmt(p)+' ر.ع<small>لـ150 موظفاً، نحو '+fmt(p/150)+' ر.ع للفرد</small>':'بانتظار عرض السعر'}</div>
+ <label class="f">السعر لـ150 (ر.ع)<input type="number" min="0" inputmode="numeric" id="p-${h.id}" data-f="p" value="${d.p||''}" placeholder="—"></label>
+ <label class="f">سعة القاعة<input type="number" min="0" inputmode="numeric" id="c-${h.id}" data-f="c" value="${d.c||''}" placeholder="بانتظار التأكيد"></label>
+ <label class="f">جلسة خارجية<select id="o-${h.id}" data-f="o">${['بانتظار التأكيد','متوفرة','غير متوفرة'].map(o=>`<option${d.o===o?' selected':''}>${o}</option>`).join('')}</select></label>
+ <button class="btn ${st.pick===h.id?'pri':'ghost'} pickbtn" data-pick>${st.pick===h.id?'مرشّح للاعتماد':'رشّح للاعتماد'}</button></div></article>`}).join('');
+ HOTELS.forEach(h=>{const im=imgs[h.id];if(im){const s=document.querySelector(`[data-id="${h.id}"] .slot`);s.style.backgroundImage=`url(${im})`;s.classList.add('has')}})}
+const imgs={};
+$('#hotels').addEventListener('change',e=>{const card=e.target.closest('.hotel');if(!card)return;const id=card.dataset.id;
+ if(e.target.type==='file'){readImg(e.target.files[0],u=>{imgs[id]=u;renderHotels()});return}
+ st.h[id]=st.h[id]||{};st.h[id][e.target.dataset.f]=e.target.value;save();
+ if(e.target.dataset.f==='p'){const pr=card.querySelector('.price'),p=+e.target.value||0;pr.className='price'+(p?'':' wait');pr.innerHTML=p?fmt(p)+' ر.ع<small>لـ150 موظفاً، نحو '+fmt(p/150)+' ر.ع للفرد</small>':'بانتظار عرض السعر'}
+ renderBudget()});
+$('#hotels').addEventListener('click',e=>{if(!e.target.closest('[data-pick]'))return;const id=e.target.closest('.hotel').dataset.id;st.pick=st.pick===id?null:id;save();renderHotels();renderBudget()});
+function readImg(f,cb){if(!f)return;const r=new FileReader();r.onload=()=>cb(r.result);r.readAsDataURL(f)}
+$('#nbSlot input').onchange=e=>readImg(e.target.files[0],u=>{const s=$('#nbSlot');s.style.backgroundImage=`url(${u})`;s.classList.add('has')});
+
+/* s3 invite */
+let tm3=[];const ph3=$('#ph3');
+const showChat=()=>{tm3.forEach(clearTimeout);ph3.innerHTML=chatScr()};
+showChat();$('#card3').innerHTML=cardHTML();
+$('#confBtn').onclick=()=>{tm3.forEach(clearTimeout);ph3.innerHTML=confScr(1);tm3=[setTimeout(()=>ph3.innerHTML=confScr(2),1300),setTimeout(()=>ph3.innerHTML=confScr(3),2100)]};
+ph3.onclick=e=>{if(e.target.closest('[data-yes]')){tm3.forEach(clearTimeout);ph3.innerHTML=confScr(2);tm3=[setTimeout(()=>ph3.innerHTML=confScr(3),600)]}};
+$('#resetInv').onclick=showChat;
+
+/* s4 */
+$('#gamesIllo').innerHTML=gamesSVG();
+
+/* s5 quiz */
+let qi=0;const qz=$('#quiz');
+function renderQ(ch){qz.innerHTML=quizHTML(qi,ch)+(ch!=null?`<div class="qnav">${qi<QS.length-1?'<button class="btn blue" data-nq>السؤال التالي</button>':''}<button class="btn pri" data-lb>عرض أول خمسة</button></div>`:'')}
+$('#tryQ').onclick=()=>{qi=0;renderQ(null)};
+qz.onclick=e=>{const a=e.target.closest('.an');if(a&&!a.disabled){renderQ(+a.dataset.k);return}
+ if(e.target.closest('[data-nq]')){qi++;renderQ(null)}
+ if(e.target.closest('[data-lb]')){$('#lbWrap').hidden=false;$('#lb5').innerHTML=lbHTML();$('#lbWrap').scrollIntoView({behavior:'smooth',block:'nearest'})}};
+
+/* s6 */
+$('#vou6').innerHTML=vouHTML();
+
+/* s7 budget */
+function renderBudget(){const cap=5000,g=250,vl=200,vh=250;const h=st.pick?HOTELS.find(x=>x.id===st.pick):null;const hp=h?(+(st.h[h.id]||{}).p||0):0;
+ const pc=v=>v/cap*100+'%';
+ $('#stack').innerHTML=`<i class="sg" style="width:${pc(g)}" title="ألعاب الطاولات"></i><i class="sv" style="width:${pc(vl)}"></i><i class="svr" style="width:${pc(vh-vl)}"></i>${hp?`<i class="sh" style="width:${pc(Math.min(hp,cap-g-vh))}"></i>`:''}`;
+ const lo=cap-g-vh-hp,hi=cap-g-vl-hp;
+ $('#bTitle').textContent=hp?(lo<0?`سعر ${h.n} يتجاوز الرصيد المتاح`:`بعد ${h.n} يتبقى ${fmt(lo)}–${fmt(hi)} ريالاً لبقية البنود`):'يتبقى 4,500–4,550 ريالاً للفندق وبقية البنود';
+ $('#btab').innerHTML=`<thead><tr><th>البند</th><th>المبلغ (ر.ع)</th><th>الحالة</th></tr></thead><tbody>
+ <tr><td>سقف الميزانية</td><td class="n">5,000</td><td>معتمد كسقف</td></tr>
+ <tr><td><span class="sw sg"></span>ألعاب الطاولات – Never Board</td><td class="n">250</td><td><span class="tag">عرض مستلم</span></td></tr>
+ <tr><td><span class="sw sv"></span>قسائم المساج (10 مبدئياً)</td><td class="n">200–250</td><td><span class="tag w">تقديري</span></td></tr>
+ ${h?`<tr><td><span class="sw sh"></span>الفندق – ${h.n}</td><td class="n">${hp?fmt(hp):'—'}</td><td>${hp?'عرض مُدخل':'<span class="tag w">بانتظار عرض السعر</span>'}</td></tr>`:''}
+ <tr><td><b>${hp?'المتبقي لبقية البنود':'الرصيد المتاح للفندق وبقية البنود'}</b></td><td class="n ${lo<0?'over':''}">${fmt(lo)}–${fmt(hi)}</td><td>${hp?'بعد سعر الفندق':'قبل إدخال الأسعار'}</td></tr></tbody>`;
+ const items=[['hotel','اعتماد الفندق',h?`${h.n}${hp?' – '+fmt(hp)+' ر.ع':' – بانتظار عرض السعر'}`:'رشّح فندقاً من قسم الفنادق'],['games','اعتماد عرض ألعاب الطاولات','Never Board – ساعتان – 250 ر.ع'],['vou','اعتماد عدد قسائم المساج','10 قسائم مبدئياً، المزوّد والسعر قيد التأكيد']];
+ $('#appr').innerHTML=items.map(([k,t,s])=>`<div class="ap${st.ok[k]?' ok':''}"><div><b>${t}</b><small>${s}</small></div><button class="btn ${st.ok[k]?'pri':'blue'}" data-ok="${k}">${st.ok[k]?'معتمد ✓':'اعتماد'}</button></div>`).join('')}
+$('#appr').onclick=e=>{const b=e.target.closest('[data-ok]');if(!b)return;st.ok[b.dataset.ok]=!st.ok[b.dataset.ok];save();renderBudget()};
+
+/* experience */
+const SC=[
+ {t:'وصول الدعوة',p:'تصل رسالة من طه حسين إلى جوال كل موظف، ومعها بطاقة الدعوة.',ph:t=>t<2600?0:1,r:ph=>`<div class="phone"><div class="scr${ph?'':' lock'}">${ph?chatScr():lockScr()}</div></div>`},
+ {t:'تأكيد الحضور',p:'يمسح الموظف رمز QR ويختار «أؤكد حضوري».',ph:t=>t<2000?0:t<3600?1:t<4400?2:3,r:ph=>ph?`<div class="phone"><div class="scr">${confScr(ph)}</div></div>`:`<div class="card" style="width:min(470px,100%)">${cardHTML()}</div>`},
+ {t:'ألعاب الطاولات',p:'ساعتان من الألعاب الخفيفة مع فريق Never Board، بين زملاء الميدان والمكاتب.',ph:()=>0,r:()=>gamesSVG()},
+ {t:'سؤال العمليات الفنية',p:'سؤال من صميم العمل، والإجابة الصحيحة تظهر فور الاختيار.',ph:t=>t<3000?0:1,r:ph=>`<div class="quizbox" style="width:min(560px,100%)">${quizHTML(0,ph?1:null)}</div>`},
+ {t:'تكريم أول خمسة',p:'تظهر أعلى النقاط على الشاشة ويُكرَّم أول خمسة.',ph:()=>0,r:()=>`<div class="lb" style="width:min(560px,100%)">${lbHTML()}</div>`},
+ {t:'قسيمة المساج',p:'لحظة استرخاء هدية للموظفين بعد التكريم.',ph:()=>0,r:()=>`<div style="width:min(620px,100%)">${vouHTML()}</div>`}];
+const DUR=6500;let xi=0,el=0,play=true,lastPh=-1,tick=null;
+$('#segs').innerHTML=SC.map(()=>'<span><i></i></span>').join('');
+const segs=[...document.querySelectorAll('#segs i')];
+function xRender(){const s=SC[xi],ph=s.ph(el);if(ph===lastPh)return;const first=lastPh===-1;lastPh=ph;
+ if(first)$('#xstage').innerHTML=`<div class="tx"><div class="num">${xi+1} / ${SC.length}</div><h3>${s.t}</h3><p>${s.p}</p></div><div class="vis">${s.r(ph)}</div>`;
+ else $('#xstage .vis').innerHTML=s.r(ph)}
+function xGo(i){if(i<0)i=0;if(i>=SC.length){xEnd();return}xi=i;el=0;lastPh=-1;xRender();segs.forEach((g,k)=>g.style.width=k<xi?'100%':'0');$('#xNext').textContent=xi===SC.length-1?'إنهاء':'التالي ←'}
+function xEnd(){play=false;clearInterval(tick);$('#xPlay').textContent='إعادة التجربة';segs.forEach(g=>g.style.width='100%');
+ $('#xstage').innerHTML=`<div class="tx"><div class="num">انتهت التجربة</div><h3>من الدعوة إلى الهدية في يوم واحد</h3><p>150 موظفاً، الساعة 10 صباحاً، ضمن سقف 5,000 ريال.</p></div><div class="vis">${check.replace('<svg','<svg width="160" height="160"')}</div>`;xi=SC.length}
+function step(){if(!play)return;el+=100;segs[xi]&&(segs[xi].style.width=Math.min(100,el/DUR*100)+'%');xRender();if(el>=DUR)xGo(xi+1)}
+function togglePlay(){if(xi>=SC.length){play=true;$('#xPlay').textContent='إيقاف مؤقت';clearInterval(tick);tick=setInterval(step,100);xGo(0);return}play=!play;$('#xPlay').textContent=play?'إيقاف مؤقت':'تشغيل'}
+function xOpen(){const x=$('#xp');x.hidden=false;play=true;$('#xPlay').textContent='إيقاف مؤقت';clearInterval(tick);tick=setInterval(step,100);xGo(0);
+ try{if(document.fullscreenElement!==x&&x.requestFullscreen)x.requestFullscreen().catch(()=>{})}catch(e){}}
+function xClose(){clearInterval(tick);$('#xp').hidden=true;try{if(document.fullscreenElement===$('#xp'))document.exitFullscreen()}catch(e){}}
+document.querySelectorAll('#xpBtn,[data-xp]').forEach(b=>b.onclick=xOpen);
+$('#xpClose').onclick=xClose;$('#xPrev').onclick=()=>xGo(xi>=SC.length?SC.length-1:xi-1);$('#xNext').onclick=()=>xGo(xi+1);$('#xPlay').onclick=togglePlay;
+document.addEventListener('fullscreenchange',()=>{if(!document.fullscreenElement&&!$('#xp').hidden&&false)xClose()});
+
+renderHotels();renderBudget();go(0);fromHash();
+}
+</script>
