@@ -127,8 +127,8 @@ p{margin:0 0 12px}
 .big{font-size:clamp(40px,5vw,60px);font-weight:700;line-height:1.1;white-space:nowrap}
 .big small{font-size:20px;color:var(--muted);font-weight:500}
 ul.ck{list-style:none;padding:0;margin:10px 0 0;display:grid;gap:6px}
-ul.ck li{padding-right:26px;position:relative}
-ul.ck li::before{content:"";position:absolute;right:2px;top:.55em;width:12px;height:7px;border:solid var(--greenInk);border-width:0 0 3px 3px;transform:rotate(-45deg)}
+ul.ck li{padding-inline-start:26px;position:relative}
+ul.ck li::before{content:"";position:absolute;inset-inline-start:2px;top:.55em;width:12px;height:7px;border:solid var(--greenInk);border-width:0 0 3px 3px;transform:rotate(-45deg)}
 .illo{width:100%;display:block;border-radius:18px;background:var(--panel)}
 .quizbox{background:var(--panel);border-radius:18px;padding:clamp(16px,2.5vw,26px);min-height:300px}
 .q{font-size:clamp(20px,2.2vw,26px);font-weight:700;margin:6px 0 14px;line-height:1.4}
@@ -201,151 +201,154 @@ footer.nav{border-top:1px solid var(--line);display:flex;align-items:center;just
 @media (max-width:1000px){.hotels{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:760px){.two,.games,.budget,.preview{grid-template-columns:minmax(0,1fr)}.xs{grid-template-columns:minmax(0,1fr);align-content:start}.xs p{max-width:none}.ans{grid-template-columns:minmax(0,1fr)}.row{grid-template-columns:40px minmax(0,1fr) auto}.row .track{display:none}}
 @media (max-width:520px){.hotels{grid-template-columns:minmax(0,1fr)}.route{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:18px}.route::before{display:none}.card{grid-template-columns:minmax(0,1fr)}.qr{justify-self:start}.vou{grid-template-columns:minmax(0,1fr)}.vou .st{border-inline-start:0;border-top:2px dashed #fff8}.brand small{display:none}#fsBtn span{display:none}}
+[dir=ltr] #xpBtn svg{transform:scaleX(-1)}
+.lang{border:1px solid #6f80d8;background:#fff1;color:#fff;border-radius:999px;min-height:44px;padding:8px 16px;font-weight:700;cursor:pointer}
+.lang:focus-visible{outline:3px solid var(--cyan);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
-
 <header class="bar g">
-  <div class="brand">مقترح اليوم المفتوح للعمليات الفنية – عمانتل<small>عرض للإدارة · بيانات المعاينات تجريبية</small></div>
-  <button class="btn pri" id="xpBtn"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19 12 7 4v16z" transform="scale(-1,1) translate(-24,0)"/></svg>شاهد تجربة الموظف</button>
-  <button class="btn ghost" id="fsBtn" aria-label="ملء الشاشة"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg><span>ملء الشاشة</span></button>
-  <nav class="chips" id="chips" aria-label="الأقسام"></nav>
+  <div class="brand"><span data-en="Technical Operations Open Day Proposal – Omantel">مقترح اليوم المفتوح للعمليات الفنية – عمانتل</span><small data-en="For management review · preview data is sample">عرض للإدارة · بيانات المعاينات تجريبية</small></div>
+  <button class="lang" id="langBtn" lang="en">English</button>
+  <button class="btn pri" id="xpBtn"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19 12 7 4v16z" transform="scale(-1,1) translate(-24,0)"/></svg><span data-en="Watch the employee experience">شاهد تجربة الموظف</span></button>
+  <button class="btn ghost" id="fsBtn"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg><span id="fsTxt">ملء الشاشة</span></button>
+  <nav class="chips" id="chips"></nav>
 </header>
 
 <main id="main">
-<section class="slide g" data-t="الفكرة">
+<section class="slide g" data-t="الفكرة" data-te="Idea">
   <div class="two">
     <div>
-      <p class="kicker">١. فكرة اليوم المفتوح</p>
-      <h2>بعد فترة تشغيل مكثفة وضغط عمل، يوم للاسترخاء فقط</h2>
-      <p class="lead">مرّ فريق العمليات الفنية بفترة عمليات مكثفة وضغط عمل متواصل. فكرة اليوم المفتوح أن يرتاح الموظفون ويقضوا وقتاً مع زملائهم من الميدان والمكاتب، بلا أي تعب أو تكليف.</p>
+      <p class="kicker" data-en="1. The open day idea">١. فكرة اليوم المفتوح</p>
+      <h2 data-en="After a period of intense operations and work pressure, a day just to relax">بعد فترة تشغيل مكثفة وضغط عمل، يوم للاسترخاء فقط</h2>
+      <p class="lead" data-en="The Technical Operations team has been through a period of intense operations and constant work pressure. The idea of the open day is for staff to unwind and spend time with colleagues from the field and the offices, with no effort or duties asked of them.">مرّ فريق العمليات الفنية بفترة عمليات مكثفة وضغط عمل متواصل. فكرة اليوم المفتوح أن يرتاح الموظفون ويقضوا وقتاً مع زملائهم من الميدان والمكاتب، بلا أي تعب أو تكليف.</p>
       <div class="calm">
-        <div><span>ما مرّ به الفريق</span><b>عمليات مكثفة وضغط عمل</b></div>
-        <div><span>اليوم المفتوح</span><b>استرخاء بلا أي تعب</b></div>
+        <div><span data-en="What the team went through">ما مرّ به الفريق</span><b data-en="Intense operations and work pressure">عمليات مكثفة وضغط عمل</b></div>
+        <div><span data-en="The open day">اليوم المفتوح</span><b data-en="Relaxation, no effort at all">استرخاء بلا أي تعب</b></div>
       </div>
       <ul class="ck">
-        <li>لا مهام ولا تحضير ولا عروض تقديمية على الموظفين</li>
-        <li>الألعاب والمسابقة خفيفة والمشاركة فيها اختيارية</li>
-        <li>التنظيم كله على اللجنة، والموظف يحضر ويستمتع فقط</li>
+        <li data-en="No tasks, preparation or presentations for staff">لا مهام ولا تحضير ولا عروض تقديمية على الموظفين</li>
+        <li data-en="Games and the quiz are light, and joining in is optional">الألعاب والمسابقة خفيفة والمشاركة فيها اختيارية</li>
+        <li data-en="The committee handles all organising; staff just come and enjoy">التنظيم كله على اللجنة، والموظف يحضر ويستمتع فقط</li>
       </ul>
       <div class="stats">
-        <div class="stat"><b>150</b><span>موظفاً من الميدان والمكاتب</span></div>
-        <div class="stat"><b>10:00</b><span>صباحاً بداية اللقاء</span></div>
-        <div class="stat"><b>5,000</b><span>ريال عماني سقف الميزانية</span></div>
+        <div class="stat"><b>150</b><span data-en="staff from the field and offices">موظفاً من الميدان والمكاتب</span></div>
+        <div class="stat"><b>10:00</b><span data-en="am start">صباحاً بداية اللقاء</span></div>
+        <div class="stat"><b>5,000</b><span data-en="OMR budget ceiling">ريال عماني سقف الميزانية</span></div>
       </div>
-      <button class="btn pri" data-xp>شاهد تجربة الموظف</button>
+      <button class="btn pri" data-xp data-en="Watch the employee experience">شاهد تجربة الموظف</button>
     </div>
     <div>
-      <div class="dots" id="dots" aria-label="150 موظفاً"></div>
-      <p class="cap">كل نقطة موظف واحد: 150 دعوة لفرق الميدان والمكاتب.</p>
+      <div class="dots" id="dots"></div>
+      <p class="cap" data-en="Each dot is one employee: 150 invitations for the field and office teams.">كل نقطة موظف واحد: 150 دعوة لفرق الميدان والمكاتب.</p>
     </div>
   </div>
   <div class="route">
-    <div class="stop"><i></i><b>الوصول</b><span>10:00 صباحاً</span></div>
-    <div class="stop"><i></i><b>ألعاب الطاولات</b><span>ساعتان مع Never Board</span></div>
-    <div class="stop"><i></i><b>مسابقة العمليات الفنية</b><span>أسئلة من الميدان والمكتب</span></div>
-    <div class="stop"><i></i><b>التكريم والهدايا</b><span>أول خمسة وقسائم المساج</span></div>
+    <div class="stop"><i></i><b data-en="Arrival">الوصول</b><span data-en="10:00 am">10:00 صباحاً</span></div>
+    <div class="stop"><i></i><b data-en="Board games">ألعاب الطاولات</b><span data-en="Two hours with Never Board">ساعتان مع Never Board</span></div>
+    <div class="stop"><i></i><b data-en="Technical Ops quiz">مسابقة العمليات الفنية</b><span data-en="Questions from field and office work">أسئلة من الميدان والمكتب</span></div>
+    <div class="stop"><i></i><b data-en="Awards and gifts">التكريم والهدايا</b><span data-en="Top five and massage vouchers">أول خمسة وقسائم المساج</span></div>
   </div>
 </section>
 
-<section class="slide g" data-t="الفنادق" hidden>
-  <p class="kicker">٢. خيارات الفنادق</p>
-  <h2>أربعة فنادق في مسقط، والأسعار بانتظار عروض الفنادق</h2>
-  <p class="lead">المطلوب مساحة لـ150 موظفاً ضمن سقف إجمالي 5,000 ريال عماني لليوم المفتوح. أدخل سعر كل فندق عند وصول عرضه، والفندق المرشّح ينتقل إلى قسم الميزانية.</p>
+<section class="slide g" data-t="الفنادق" data-te="Hotels" hidden>
+  <p class="kicker" data-en="2. Hotel options">٢. خيارات الفنادق</p>
+  <h2 data-en="Four hotels in Muscat, with prices awaiting the hotels' quotes">أربعة فنادق في مسقط، والأسعار بانتظار عروض الفنادق</h2>
+  <p class="lead" data-en="We need space for 150 staff within the open day's total ceiling of 5,000 OMR. Enter each hotel's price when its quote arrives; the shortlisted hotel carries into the budget section.">المطلوب مساحة لـ150 موظفاً ضمن سقف إجمالي 5,000 ريال عماني لليوم المفتوح. أدخل سعر كل فندق عند وصول عرضه، والفندق المرشّح ينتقل إلى قسم الميزانية.</p>
   <div class="hotels" id="hotels"></div>
-  <p class="note" style="margin-top:12px">الصور الرسمية لكل فندق عبر زر «الصور الرسمية». الأسعار تُدخل من عروض الفنادق فقط، ولم تُضف أي أرقام تقديرية.</p>
+  <p class="note" style="margin-top:12px" data-en="Each hotel's official photos are under “Official photos”. Prices come from hotel quotes only; no estimates have been added.">الصور الرسمية لكل فندق عبر زر «الصور الرسمية». الأسعار تُدخل من عروض الفنادق فقط، ولم تُضف أي أرقام تقديرية.</p>
 </section>
 
-<section class="slide g" data-t="الدعوة" hidden>
-  <p class="kicker">٣. الدعوة وتأكيد الحضور</p>
-  <h2>رسالة على الجوال، وبطاقة برمز QR لتأكيد الحضور</h2>
+<section class="slide g" data-t="الدعوة" data-te="Invitation" hidden>
+  <p class="kicker" data-en="3. Invitation and RSVP">٣. الدعوة وتأكيد الحضور</p>
+  <h2 data-en="A message on the phone, and a card with a QR code to confirm attendance">رسالة على الجوال، وبطاقة برمز QR لتأكيد الحضور</h2>
   <div class="preview">
     <div class="phone"><div class="scr" id="ph3"></div></div>
     <div>
-      <p class="lead">تصل الدعوة برسالة قصيرة من طه حسين ومعها بطاقة الدعوة. يمسح الموظف الرمز ويؤكد حضوره بضغطة واحدة.</p>
+      <p class="lead" data-en="The invitation arrives as a short message from Taha Hussein with the invitation card. Staff scan the code and confirm in one tap.">تصل الدعوة برسالة قصيرة من طه حسين ومعها بطاقة الدعوة. يمسح الموظف الرمز ويؤكد حضوره بضغطة واحدة.</p>
       <div class="card" id="card3"></div>
       <div class="qnav" style="margin-top:16px">
-        <button class="btn blue" id="confBtn">معاينة التأكيد</button>
-        <button class="btn ghost" id="resetInv">إعادة عرض الرسالة</button>
+        <button class="btn blue" id="confBtn" data-en="Preview confirmation">معاينة التأكيد</button>
+        <button class="btn ghost" id="resetInv" data-en="Show the message again">إعادة عرض الرسالة</button>
       </div>
-      <p class="note" style="margin-top:8px">رمز QR تجريبي للمعاينة فقط.</p>
+      <p class="note" style="margin-top:8px" data-en="Sample QR code for preview only.">رمز QR تجريبي للمعاينة فقط.</p>
     </div>
   </div>
 </section>
 
-<section class="slide g" data-t="الألعاب" hidden>
+<section class="slide g" data-t="الألعاب" data-te="Games" hidden>
   <div class="games">
     <div>
-      <p class="kicker">٤. ألعاب الطاولات مع Never Board</p>
-      <h2>ساعتان من ألعاب الطاولات الخفيفة في موقع الفعالية</h2>
+      <p class="kicker" data-en="4. Board games with Never Board">٤. ألعاب الطاولات مع Never Board</p>
+      <h2 data-en="Two hours of light board games at the venue">ساعتان من ألعاب الطاولات الخفيفة في موقع الفعالية</h2>
       <div class="offer">
-        <span class="tag">عرض مستلم</span>
-        <div class="big" style="margin-top:10px">250 <small>ريالاً عمانياً</small></div>
+        <span class="tag" data-en="Quote received">عرض مستلم</span>
+        <div class="big" style="margin-top:10px">250 <small data-en="OMR">ريالاً عمانياً</small></div>
         <ul class="ck">
-          <li>إحضار ألعاب طاولات خفيفة تناسب المجموعات</li>
-          <li>تواجد فريق Never Board في موقع الفعالية لمدة ساعتين</li>
-          <li>التكلفة شاملة للعرض كما ورد من المورّد</li>
+          <li data-en="Bring light board games suited to groups">إحضار ألعاب طاولات خفيفة تناسب المجموعات</li>
+          <li data-en="Never Board team on site at the venue for two hours">تواجد فريق Never Board في موقع الفعالية لمدة ساعتين</li>
+          <li data-en="Cost covers the offer as quoted by the supplier">التكلفة شاملة للعرض كما ورد من المورّد</li>
         </ul>
       </div>
       <div class="who">
-        <h3>من هم Never Board؟</h3>
-        <p style="margin-bottom:6px">متجر ومقهى متخصص في ألعاب الطاولات في مسقط، يقدّم نفسه بأنه «بيت ألعاب الطاولات في عُمان».</p>
+        <h3 data-en="Who are Never Board?">من هم Never Board؟</h3>
+        <p style="margin-bottom:6px" data-en="A board game store and café in Muscat that describes itself as “Oman's home for board games”.">متجر ومقهى متخصص في ألعاب الطاولات في مسقط، يقدّم نفسه بأنه «بيت ألعاب الطاولات في عُمان».</p>
         <ul class="ck">
-          <li>بيع ألعاب الطاولات مع التوصيل داخل عُمان</li>
-          <li>تنظيم أمسيات ألعاب جماعية وبطولات</li>
+          <li data-en="Sells board games with delivery across Oman">بيع ألعاب الطاولات مع التوصيل داخل عُمان</li>
+          <li data-en="Runs group game nights and tournaments">تنظيم أمسيات ألعاب جماعية وبطولات</li>
         </ul>
-        <p class="note" style="margin:8px 0 0">المصدر: موقعهم neverboard.om</p>
+        <p class="note" style="margin:8px 0 0" data-en="Source: their website neverboard.om">المصدر: موقعهم neverboard.om</p>
       </div>
     </div>
     <div>
-      <label class="slot" id="nbSlot" style="aspect-ratio:16/11;border-radius:18px"><input type="file" accept="image/*" hidden><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="m21 16-5-5-8 8"/></svg>أضف صورة من حساب Never Board</span></label>
+      <label class="slot" id="nbSlot" style="aspect-ratio:16/11;border-radius:18px"><input type="file" accept="image/*" hidden><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="m21 16-5-5-8 8"/></svg><span data-en="Add a photo from Never Board's account">أضف صورة من حساب Never Board</span></span></label>
       <div id="gamesIllo" style="margin-top:12px"></div>
     </div>
   </div>
 </section>
 
-<section class="slide g" data-t="المسابقة" hidden>
+<section class="slide g" data-t="المسابقة" data-te="Quiz" hidden>
   <div class="two">
     <div>
-      <p class="kicker">٥. مسابقة العمليات الفنية</p>
-      <h2>أسئلة من عملنا اليومي، والتكريم لأول خمسة</h2>
-      <p class="lead">أسئلة قصيرة عن الصيانة وعقود المواقع وبلاغات الأعطال، تُجاب من الجوال وتُحتسب النقاط مباشرة.</p>
-      <button class="btn pri" id="tryQ">جرّب سؤالاً</button>
+      <p class="kicker" data-en="5. Technical Operations quiz">٥. مسابقة العمليات الفنية</p>
+      <h2 data-en="Questions from our daily work, and awards for the top five">أسئلة من عملنا اليومي، والتكريم لأول خمسة</h2>
+      <p class="lead" data-en="Short questions on maintenance, site contracts and fault tickets, answered by phone with points counted live.">أسئلة قصيرة عن الصيانة وعقود المواقع وبلاغات الأعطال، تُجاب من الجوال وتُحتسب النقاط مباشرة.</p>
+      <button class="btn pri" id="tryQ" data-en="Try a question">جرّب سؤالاً</button>
       <div id="lbWrap" style="margin-top:22px" hidden>
-        <h3>هكذا تظهر أول خمسة مراكز للتكريم</h3>
+        <h3 data-en="How the top five places will appear">هكذا تظهر أول خمسة مراكز للتكريم</h3>
         <div class="lb" id="lb5"></div>
-        <p class="note" style="margin-top:8px">أسماء ونقاط تجريبية.</p>
+        <p class="note" style="margin-top:8px" data-en="Sample names and points.">أسماء ونقاط تجريبية.</p>
       </div>
     </div>
-    <div class="quizbox" id="quiz"><p class="note">اضغط «جرّب سؤالاً» لمعاينة سؤال تفاعلي بأربع إجابات.</p></div>
+    <div class="quizbox" id="quiz"></div>
   </div>
 </section>
 
-<section class="slide g" data-t="الهدايا" hidden>
-  <p class="kicker">٦. هدايا الموظفين</p>
-  <h2>بعد التكريم: قسائم استرخاء للموظفين</h2>
+<section class="slide g" data-t="الهدايا" data-te="Gifts" hidden>
+  <p class="kicker" data-en="6. Staff gifts">٦. هدايا الموظفين</p>
+  <h2 data-en="After the awards: relaxation vouchers for staff">بعد التكريم: قسائم استرخاء للموظفين</h2>
   <div class="two" style="align-items:center">
     <div id="vou6"></div>
     <div>
       <div class="stats">
-        <div class="stat"><b>10</b><span>قسائم مقترحة مبدئياً</span></div>
-        <div class="stat"><b style="font-size:24px;color:var(--warn)">قيد التأكيد</b><span>المزوّد والسعر النهائي</span></div>
+        <div class="stat"><b>10</b><span data-en="vouchers proposed initially">قسائم مقترحة مبدئياً</span></div>
+        <div class="stat"><b style="font-size:24px;color:var(--warn)" data-en="To be confirmed">قيد التأكيد</b><span data-en="Provider and final price">المزوّد والسعر النهائي</span></div>
       </div>
-      <p class="lead">تُسلَّم القسائم بعد مشهد التكريم. المخصص التقديري 200–250 ريالاً لحين تأكيد المزوّد.</p>
+      <p class="lead" data-en="Vouchers are handed out after the awards. The estimated allowance is 200–250 OMR until the provider is confirmed.">تُسلَّم القسائم بعد مشهد التكريم. المخصص التقديري 200–250 ريالاً لحين تأكيد المزوّد.</p>
     </div>
   </div>
 </section>
 
-<section class="slide g" data-t="الميزانية" hidden>
-  <p class="kicker">٧. الميزانية والاعتمادات</p>
-  <h2 id="bTitle">يتبقى 4,500–4,550 ريالاً للفندق وبقية البنود</h2>
+<section class="slide g" data-t="الميزانية" data-te="Budget" hidden>
+  <p class="kicker" data-en="7. Budget and approvals">٧. الميزانية والاعتمادات</p>
+  <h2 id="bTitle"></h2>
   <div class="budget">
     <div>
-      <div class="stack" id="stack" aria-label="توزيع الميزانية"></div>
-      <div class="axis"><span>0</span><span>2,500</span><span>5,000 ر.ع</span></div>
+      <div class="stack" id="stack"></div>
+      <div class="axis"><span>0</span><span>2,500</span><span data-en="5,000 OMR">5,000 ر.ع</span></div>
       <div style="overflow-x:auto"><table id="btab"></table></div>
     </div>
     <div>
-      <h3>المطلوب اعتماده</h3>
+      <h3 data-en="Approvals requested">المطلوب اعتماده</h3>
       <div class="appr" id="appr"></div>
     </div>
   </div>
@@ -353,21 +356,21 @@ footer.nav{border-top:1px solid var(--line);display:flex;align-items:center;just
 </main>
 
 <footer class="nav g">
-  <button class="btn ghost" id="prev">→ السابق</button>
+  <button class="btn ghost" id="prev"></button>
   <span class="count" id="count">1 / 7</span>
-  <button class="btn blue" id="next">التالي ←</button>
+  <button class="btn blue" id="next"></button>
 </footer>
 
-<div id="xp" hidden role="dialog" aria-label="تجربة الموظف">
+<div id="xp" hidden role="dialog">
   <div class="xh g">
     <div class="segs" id="segs"></div>
-    <button class="btn ghost" id="xpClose" aria-label="إغلاق">إغلاق</button>
+    <button class="btn ghost" id="xpClose" data-en="Close">إغلاق</button>
   </div>
   <div class="xs g" id="xstage"></div>
   <div class="xf g">
-    <button class="btn ghost" id="xPrev">→ السابق</button>
-    <button class="btn ghost" id="xPlay">إيقاف مؤقت</button>
-    <button class="btn pri" id="xNext">التالي ←</button>
+    <button class="btn ghost" id="xPrev"></button>
+    <button class="btn ghost" id="xPlay"></button>
+    <button class="btn pri" id="xNext"></button>
   </div>
 </div>
 
@@ -375,21 +378,32 @@ footer.nav{border-top:1px solid var(--line);display:flex;align-items:center;just
 {
 const $=s=>document.querySelector(s);
 const fmt=n=>Math.round(n).toLocaleString('en-US');
-const INVITE='زملائي وزميلاتي في العمليات الفنية، يسعدني نلتقي في يوم مفتوح نقضيه مع بعض بعيداً عن روتين العمل اليومي. ننتظركم الساعة ١٠ صباحاً. لتأكيد حضوركم، امسحوا رمز الـQR على بطاقة الدعوة. طه حسين';
+let lang='ar';try{if(localStorage.getItem('od-lang')==='en')lang='en'}catch(e){}
+const L=(a,e)=>lang==='en'?e:a;
+const INVITE={ar:'زملائي وزميلاتي في العمليات الفنية، يسعدني نلتقي في يوم مفتوح نقضيه مع بعض بعيداً عن روتين العمل اليومي. ننتظركم الساعة ١٠ صباحاً. لتأكيد حضوركم، امسحوا رمز الـQR على بطاقة الدعوة. طه حسين',en:'Dear colleagues in Technical Operations, I am happy that we will meet for an open day together, away from the daily work routine. We look forward to seeing you at 10 am. To confirm your attendance, please scan the QR code on the invitation card. Taha Hussein'};
 const HOTELS=[
- {id:'voco',n:'voco Muscat Al Mouj',ar:'فوكو مسقط الموج',a:'الموج، المارينا',img:'images/hotels/voco-muscat-al-mouj.jpg',alt:'واجهة فندق voco مسقط الموج',map:'https://www.google.com/maps/search/?api=1&query=voco+Muscat+Al+Mouj',gal:'https://www.ihg.com/voco/hotels/us/en/muscat/mctal/hoteldetail/gallery',halls:'المساحات المنشورة',cap:'السعة القصوى المنشورة 70',out:'بانتظار التأكيد',warn:'يُطلب تأكيد مساحة بديلة تتسع لـ150 موظفاً'},
- {id:'jw',n:'JW Marriott Hotel Muscat',ar:'جي دبليو ماريوت مسقط',a:'مدينة العرفان، مرتفعات المطار',img:'images/hotels/jw-marriott-muscat.jpg',alt:'قاعة احتفالات فندق JW Marriott مسقط',map:'https://www.google.com/maps/search/?api=1&query=JW+Marriott+Hotel+Muscat',gal:'https://www.marriott.com/en-us/hotels/mctmj-jw-marriott-hotel-muscat/photos/',halls:'قاعات الاحتفالات',cap:'بانتظار التأكيد',out:'بانتظار التأكيد'},
- {id:'ic',n:'InterContinental Muscat',ar:'إنتركونتيننتال مسقط',a:'شاطئ القرم، شارع الخارجية',img:'images/hotels/intercontinental-muscat.jpg',alt:'قاعة في فندق إنتركونتيننتال مسقط',map:'https://www.google.com/maps/search/?api=1&query=InterContinental+Muscat',gal:'https://www.ihg.com/intercontinental/hotels/us/en/muscat/mscha/hoteldetail/gallery',halls:'قاعة جبرين',cap:'بانتظار التأكيد',out:'Palm Garden (للاستفسار)'},
- {id:'tivoli',n:'Tivoli LA VIE Muscat',ar:'تيفولي لا في مسقط',a:'مدينة العرفان',img:'images/hotels/tivoli-la-vie-muscat.jpg',alt:'قاعة جُمان في فندق تيفولي لا في مسقط',map:'https://www.google.com/maps/search/?api=1&query=23.566666%2C58.306055',gal:'https://media.minorhotels.com/en-GLO/assets/241590/',halls:'قاعة جُمان',cap:'بانتظار التأكيد',out:'Hole 10 (للاستفسار)'}];
+ {id:'voco',n:'voco Muscat Al Mouj',img:'images/hotels/voco-muscat-al-mouj.jpg',map:'https://www.google.com/maps/search/?api=1&query=voco+Muscat+Al+Mouj',gal:'https://www.ihg.com/voco/hotels/us/en/muscat/mctal/hoteldetail/gallery',
+  ar:{nm:'فوكو مسقط الموج',a:'الموج، المارينا',alt:'واجهة فندق voco مسقط الموج',halls:'المساحات المنشورة',cap:'السعة القصوى المنشورة 70',out:'بانتظار التأكيد',warn:'يُطلب تأكيد مساحة بديلة تتسع لـ150 موظفاً'},
+  en:{nm:'voco Muscat Al Mouj',a:'Al Mouj, The Marina',alt:'Exterior of voco Muscat Al Mouj',halls:'Published event spaces',cap:'Published maximum capacity 70',out:'To be confirmed',warn:'An alternative space for 150 staff must be confirmed'}},
+ {id:'jw',n:'JW Marriott Hotel Muscat',img:'images/hotels/jw-marriott-muscat.jpg',map:'https://www.google.com/maps/search/?api=1&query=JW+Marriott+Hotel+Muscat',gal:'https://www.marriott.com/en-us/hotels/mctmj-jw-marriott-hotel-muscat/photos/',
+  ar:{nm:'جي دبليو ماريوت مسقط',a:'مدينة العرفان، مرتفعات المطار',alt:'قاعة احتفالات فندق JW Marriott مسقط',halls:'قاعات الاحتفالات',cap:'بانتظار التأكيد',out:'بانتظار التأكيد'},
+  en:{nm:'JW Marriott Hotel Muscat',a:'Madinat Al Irfan, Airport Heights',alt:'Ballroom at JW Marriott Hotel Muscat',halls:'Ballrooms',cap:'To be confirmed',out:'To be confirmed'}},
+ {id:'ic',n:'InterContinental Muscat',img:'images/hotels/intercontinental-muscat.jpg',map:'https://www.google.com/maps/search/?api=1&query=InterContinental+Muscat',gal:'https://www.ihg.com/intercontinental/hotels/us/en/muscat/mscha/hoteldetail/gallery',
+  ar:{nm:'إنتركونتيننتال مسقط',a:'شاطئ القرم، شارع الخارجية',alt:'قاعة في فندق إنتركونتيننتال مسقط',halls:'قاعة جبرين',cap:'بانتظار التأكيد',out:'Palm Garden (للاستفسار)'},
+  en:{nm:'InterContinental Muscat',a:'Qurum Beach, Al Kharijiya Street',alt:'Event hall at InterContinental Muscat',halls:'Jabrin Hall',cap:'To be confirmed',out:'Palm Garden (to enquire)'}},
+ {id:'tivoli',n:'Tivoli LA VIE Muscat',img:'images/hotels/tivoli-la-vie-muscat.jpg',map:'https://www.google.com/maps/search/?api=1&query=23.566666%2C58.306055',gal:'https://media.minorhotels.com/en-GLO/assets/241590/',
+  ar:{nm:'تيفولي لا في مسقط',a:'مدينة العرفان',alt:'قاعة جُمان في فندق تيفولي لا في مسقط',halls:'قاعة جُمان',cap:'بانتظار التأكيد',out:'Hole 10 (للاستفسار)'},
+  en:{nm:'Tivoli LA VIE Muscat',a:'Madinat Al Irfan',alt:'Juman Ballroom at Tivoli LA VIE Muscat',halls:'Juman Ballroom',cap:'To be confirmed',out:'Hole 10 (to enquire)'}}];
 const QS=[
- {q:'ماذا يعني PM في أعمال الصيانة؟',a:['إدارة المشاريع','الصيانة الوقائية','الصيانة الطارئة','مراقبة الأداء'],c:1},
- {q:'اقترب موعد انتهاء عقد إيجار أحد المواقع. ما الإجراء الصحيح؟',a:['الانتظار حتى انتهاء العقد','إيقاف الموقع مؤقتاً','إبلاغ فريق عقود المواقع مبكراً لبدء التجديد','الاتفاق مع المالك شفهياً'],c:2},
- {q:'وصل بلاغ عطل في أحد المواقع. ما الخطوة الأولى؟',a:['تسجيل البلاغ وتحديد أولويته حسب أثره على الخدمة','إغلاق البلاغ بعد الاتصال بالعميل','انتظار بلاغ ثانٍ للتأكد','تحويله لأي فريق دون مراجعة'],c:0}];
-const TOP=[['مريم البلوشية','فريق الميدان',960],['سالم الحارثي','الصيانة الوقائية',930],['خالد الرواحي','عقود المواقع',890],['نورة السعدية','مركز البلاغات',870],['أحمد الهنائي','فريق الميدان',845]];
+ {ar:{q:'ماذا يعني PM في أعمال الصيانة؟',a:['إدارة المشاريع','الصيانة الوقائية','الصيانة الطارئة','مراقبة الأداء']},en:{q:'What does PM stand for in maintenance work?',a:['Project management','Preventive maintenance','Emergency maintenance','Performance monitoring']},c:1},
+ {ar:{q:'اقترب موعد انتهاء عقد إيجار أحد المواقع. ما الإجراء الصحيح؟',a:['الانتظار حتى انتهاء العقد','إيقاف الموقع مؤقتاً','إبلاغ فريق عقود المواقع مبكراً لبدء التجديد','الاتفاق مع المالك شفهياً']},en:{q:'A site lease is about to expire. What is the right step?',a:['Wait until the lease ends','Shut the site down temporarily','Tell the site contracts team early to start renewal','Agree verbally with the landlord']},c:2},
+ {ar:{q:'وصل بلاغ عطل في أحد المواقع. ما الخطوة الأولى؟',a:['تسجيل البلاغ وتحديد أولويته حسب أثره على الخدمة','إغلاق البلاغ بعد الاتصال بالعميل','انتظار بلاغ ثانٍ للتأكد','تحويله لأي فريق دون مراجعة']},en:{q:'A fault ticket comes in for a site. What is the first step?',a:['Log the ticket and set its priority by service impact','Close the ticket after calling the customer','Wait for a second ticket to be sure','Pass it to any team without review']},c:0}];
+const TOP=[[['مريم البلوشية','Maryam Al Balushi'],['فريق الميدان','Field team'],960],[['سالم الحارثي','Salim Al Harthy'],['الصيانة الوقائية','Preventive maintenance'],930],[['خالد الرواحي','Khalid Al Rawahi'],['عقود المواقع','Site contracts'],890],[['نورة السعدية','Noora Al Saadi'],['مركز البلاغات','Fault desk'],870],[['أحمد الهنائي','Ahmed Al Hinai'],['فريق الميدان','Field team'],845]];
 let st={h:{},pick:null,ok:{}};
 try{const v=JSON.parse(localStorage.getItem('od-omantel-v2'));if(v)st=Object.assign(st,v)}catch(e){}
 const save=()=>{try{localStorage.setItem('od-omantel-v2',JSON.stringify(st))}catch(e){}};
 const check='<svg viewBox="0 0 84 84"><circle cx="42" cy="42" r="40" fill="#7cc242"/><path d="M24 43l12 12 24-26" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const PREV=()=>L('→ السابق','← Previous'),NEXT=()=>L('التالي ←','Next →');
 
 function qr(seed){let s=seed;const r=()=>(s=s*16807%2147483647)/2147483647;const N=25;let o='';
  const fz=(x,y)=>(x<8&&y<8)||(x>16&&y<8)||(x<8&&y>16);
@@ -397,24 +411,25 @@ function qr(seed){let s=seed;const r=()=>(s=s*16807%2147483647)/2147483647;const
  const f=(x,y)=>`<rect x="${x}" y="${y}" width="7" height="7"/><rect x="${x+1}" y="${y+1}" width="5" height="5" fill="#fff"/><rect x="${x+2}" y="${y+2}" width="3" height="3"/>`;
  return `<svg viewBox="-1 -1 27 27" shape-rendering="crispEdges" fill="#16267a">${o+f(0,0)+f(18,0)+f(0,18)}</svg>`}
 const status='<div class="sb"><span>9:41</span><span>●●● 5G</span></div>';
-const chatScr=()=>`${status}<div class="ah"><div class="av">ط</div><div><b>طه حسين</b><small>العمليات الفنية</small></div></div><div class="chat"><div class="bub">${INVITE}</div><div class="mini">${qr(7)}<div><b>بطاقة الدعوة</b><br>اليوم المفتوح</div></div></div>`;
-const lockScr=()=>`${status}<div class="t">9:12</div><div style="font-size:13px;opacity:.85">الأحد</div><div class="noti"><b>طه حسين</b><br>زملائي وزميلاتي في العمليات الفنية، يسعدني نلتقي في يوم مفتوح…</div>`;
-const confScr=ph=>ph===3?`${status}<div class="done">${check}<b>تم تأكيد حضورك</b><span>نراك الساعة ١٠ صباحاً</span></div>`:
- `${status}<div class="ah"><div class="av">✓</div><div><b>تأكيد الحضور</b><small>اليوم المفتوح</small></div></div><div class="conf"><div class="ev"><b>اليوم المفتوح – العمليات الفنية</b>الساعة ١٠ صباحاً<br>المكان: يُعلن بعد اعتماد الفندق</div><button class="opt yes${ph===2?' tap':''}" data-yes>أؤكد حضوري</button><button class="opt">أعتذر عن الحضور</button></div>`;
-const cardHTML=()=>`<div style="position:relative;z-index:1"><span class="k">دعوة</span><h4>اليوم المفتوح للعمليات الفنية</h4><dl><dt>الموعد</dt><dd>الساعة ١٠ صباحاً</dd><dt>المكان</dt><dd>يُعلن بعد اعتماد الفندق</dd></dl></div><div class="qr">${qr(7)}امسح لتأكيد الحضور</div>`;
-const quizHTML=(i,ch)=>{const q=QS[i];return `<p class="note" style="margin:0">سؤال ${i+1} من ${QS.length}${i?' · تجريبي':''}</p><div class="q">${q.q}</div><div class="ans">${q.a.map((a,k)=>`<button class="an${ch!=null&&k===q.c?' ok':''}${ch===k&&k!==q.c?' no':''}" data-k="${k}"${ch!=null?' disabled':''}><i>${'أبجد'[k]}</i>${a}</button>`).join('')}</div><div class="fb" style="color:${ch==null?'inherit':ch===q.c?'var(--greenInk)':'#d9534f'}">${ch==null?'':ch===q.c?'إجابة صحيحة: '+q.a[q.c]:'الإجابة الصحيحة: '+q.a[q.c]}</div>`};
-const lbHTML=()=>TOP.map((t,i)=>`<div class="row" style="animation-delay:${(4-i)*.18}s"><div class="r">${i+1}</div><div><b>${t[0]}</b><small>${t[1]}</small></div><div class="track"><i style="width:${t[2]/10}%"></i></div><div class="pts">${t[2]} نقطة</div></div>`).join('');
-const vouHTML=()=>`<div class="vou"><div class="m"><svg viewBox="0 0 90 90"><ellipse cx="45" cy="78" rx="34" ry="7" fill="#16267a" opacity=".12"/><ellipse cx="45" cy="66" rx="30" ry="10" fill="#16267a"/><ellipse cx="45" cy="50" rx="23" ry="8.5" fill="#00a9e0"/><ellipse cx="45" cy="37" rx="16" ry="6.5" fill="#7cc242"/><path d="M45 31c-2-12 6-20 16-22-1 11-7 19-16 22z" fill="#7cc242"/><path d="M45 31c3-7 8-12 14-17" stroke="#fff" stroke-width="1.4" fill="none"/></svg><div><span class="note" style="color:#4a5578">هدية تقدير من العمليات الفنية</span><h4>لحظة استرخاء – جلسة مساج</h4><dl><dt>المزوّد</dt><dd>قيد التأكيد</dd><dt>السعر النهائي</dt><dd>قيد التأكيد</dd></dl></div></div><div class="st"><div>قسيمة<b>01 / 10</b>عدد مبدئي</div></div></div>`;
-const gamesSVG=()=>{let s=3,r=()=>(s=s*16807%2147483647)/2147483647,t='';
+const TIME=()=>L('الساعة ١٠ صباحاً','10:00 am'),VENUE=()=>L('يُعلن بعد اعتماد الفندق','Announced once the hotel is approved');
+const chatScr=()=>`${status}<div class="ah"><div class="av">${L('ط','T')}</div><div><b>${L('طه حسين','Taha Hussein')}</b><small>${L('العمليات الفنية','Technical Operations')}</small></div></div><div class="chat"><div class="bub">${INVITE[lang]}</div><div class="mini">${qr(7)}<div><b>${L('بطاقة الدعوة','Invitation card')}</b><br>${L('اليوم المفتوح','Open day')}</div></div></div>`;
+const lockScr=()=>`${status}<div class="t">9:12</div><div style="font-size:13px;opacity:.85">${L('الأحد','Sunday')}</div><div class="noti"><b>${L('طه حسين','Taha Hussein')}</b><br>${INVITE[lang].slice(0,lang==='en'?92:58)}…</div>`;
+const confScr=ph=>ph===3?`${status}<div class="done">${check}<b>${L('تم تأكيد حضورك','Your attendance is confirmed')}</b><span>${L('نراك الساعة ١٠ صباحاً','See you at 10:00 am')}</span></div>`:
+ `${status}<div class="ah"><div class="av">✓</div><div><b>${L('تأكيد الحضور','Confirm attendance')}</b><small>${L('اليوم المفتوح','Open day')}</small></div></div><div class="conf"><div class="ev"><b>${L('اليوم المفتوح – العمليات الفنية','Open Day – Technical Operations')}</b>${TIME()}<br>${L('المكان: ','Venue: ')}${VENUE()}</div><button class="opt yes${ph===2?' tap':''}" data-yes>${L('أؤكد حضوري','I confirm my attendance')}</button><button class="opt">${L('أعتذر عن الحضور','I can’t attend')}</button></div>`;
+const cardHTML=()=>`<div style="position:relative;z-index:1"><span class="k">${L('دعوة','Invitation')}</span><h4>${L('اليوم المفتوح للعمليات الفنية','Technical Operations Open Day')}</h4><dl><dt>${L('الموعد','Time')}</dt><dd>${TIME()}</dd><dt>${L('المكان','Venue')}</dt><dd>${VENUE()}</dd></dl></div><div class="qr">${qr(7)}${L('امسح لتأكيد الحضور','Scan to confirm')}</div>`;
+const quizHTML=(i,ch)=>{const Q=QS[i],q=Q[lang],c=Q.c;return `<p class="note" style="margin:0">${L(`سؤال ${i+1} من ${QS.length}`,`Question ${i+1} of ${QS.length}`)}${i?L(' · تجريبي',' · sample'):''}</p><div class="q">${q.q}</div><div class="ans">${q.a.map((a,k)=>`<button class="an${ch!=null&&k===c?' ok':''}${ch===k&&k!==c?' no':''}" data-k="${k}"${ch!=null?' disabled':''}><i>${L('أبجد','ABCD')[k]}</i>${a}</button>`).join('')}</div><div class="fb" style="color:${ch==null?'inherit':ch===c?'var(--greenInk)':'#d9534f'}">${ch==null?'':(ch===c?L('إجابة صحيحة: ','Correct: '):L('الإجابة الصحيحة: ','Correct answer: '))+q.a[c]}</div>`};
+const lbHTML=()=>TOP.map((t,i)=>`<div class="row" style="animation-delay:${(4-i)*.18}s"><div class="r">${i+1}</div><div><b>${L(...t[0])}</b><small>${L(...t[1])}</small></div><div class="track"><i style="width:${t[2]/10}%"></i></div><div class="pts">${t[2]} ${L('نقطة','pts')}</div></div>`).join('');
+const vouHTML=()=>`<div class="vou"><div class="m"><svg viewBox="0 0 90 90"><ellipse cx="45" cy="78" rx="34" ry="7" fill="#16267a" opacity=".12"/><ellipse cx="45" cy="66" rx="30" ry="10" fill="#16267a"/><ellipse cx="45" cy="50" rx="23" ry="8.5" fill="#00a9e0"/><ellipse cx="45" cy="37" rx="16" ry="6.5" fill="#7cc242"/><path d="M45 31c-2-12 6-20 16-22-1 11-7 19-16 22z" fill="#7cc242"/><path d="M45 31c3-7 8-12 14-17" stroke="#fff" stroke-width="1.4" fill="none"/></svg><div><span class="note" style="color:#4a5578">${L('هدية تقدير من العمليات الفنية','A thank-you gift from Technical Operations')}</span><h4>${L('لحظة استرخاء – جلسة مساج','A Moment to Relax – Massage Session')}</h4><dl><dt>${L('المزوّد','Provider')}</dt><dd>${L('قيد التأكيد','To be confirmed')}</dd><dt>${L('السعر النهائي','Final price')}</dt><dd>${L('قيد التأكيد','To be confirmed')}</dd></dl></div></div><div class="st"><div>${L('قسيمة','Voucher')}<b>01 / 10</b>${L('عدد مبدئي','initial count')}</div></div></div>`;
+const gamesSVG=()=>{let t='';
  for(let y=0;y<5;y++)for(let x=0;x<5;x++)t+=`<rect x="${150+x*20}" y="${80+y*20}" width="19" height="19" rx="3" fill="${(x+y)%2?'#00a9e0':'#ffffff'}" opacity="${(x+y)%2?.85:.9}"/>`;
  const die=(x,y,a,n)=>`<g transform="translate(${x} ${y}) rotate(${a})"><rect x="-14" y="-14" width="28" height="28" rx="6" fill="#fff" stroke="#c9d1e6"/>${[[0,0],[-7,-7],[7,7],[-7,7],[7,-7]].slice(0,n).map(p=>`<circle cx="${p[0]}" cy="${p[1]}" r="2.6" fill="#16267a"/>`).join('')}</g>`;
  const pawn=(x,y,c)=>`<g transform="translate(${x} ${y})"><ellipse cx="0" cy="16" rx="11" ry="4" fill="#0006"/><path d="M-9 15c1-9 4-12 4-16a7 7 0 1 1 10 0c0 4 3 7 4 16z" fill="${c}"/></g>`;
  const cards=[-18,-6,6].map((a,i)=>`<rect x="-16" y="-24" width="32" height="46" rx="5" transform="translate(${305+i*4} 150) rotate(${a})" fill="${['#7cc242','#fff','#00a9e0'][i]}" stroke="#16267a" stroke-width="1.5"/>`).join('');
- return `<svg class="illo x-games" viewBox="0 0 400 250" role="img" aria-label="رسم توضيحي لطاولة ألعاب"><rect x="20" y="30" width="360" height="200" rx="34" fill="#16267a"/><rect x="30" y="40" width="340" height="180" rx="28" fill="#1d3399"/>${t}${pawn(170,92,'#7cc242')}${pawn(230,152,'#ffd23f')}${die(90,90,-12,5)}${die(110,165,18,3)}${cards}${pawn(72,130,'#00a9e0')}<text x="200" y="22" text-anchor="middle" font-size="13" fill="currentColor" style="paint-order:stroke;stroke:var(--panel);stroke-width:4px">ساعتان من اللعب الجماعي</text></svg>`};
+ return `<svg class="illo x-games" viewBox="0 0 400 250" role="img" aria-label="${L('رسم توضيحي لطاولة ألعاب','Illustration of a game table')}"><rect x="20" y="30" width="360" height="200" rx="34" fill="#16267a"/><rect x="30" y="40" width="340" height="180" rx="28" fill="#1d3399"/>${t}${pawn(170,92,'#7cc242')}${pawn(230,152,'#ffd23f')}${die(90,90,-12,5)}${die(110,165,18,3)}${cards}${pawn(72,130,'#00a9e0')}<text x="200" y="22" text-anchor="middle" font-size="13" fill="currentColor" style="paint-order:stroke;stroke:var(--panel);stroke-width:4px">${L('ساعتان من اللعب الجماعي','Two hours of group play')}</text></svg>`};
 
 /* deck */
 const slides=[...document.querySelectorAll('.slide')];let cur=0;
-$('#chips').innerHTML=slides.map((s,i)=>`<button class="chip" data-i="${i}">${i+1}. ${s.dataset.t}</button>`).join('');
+const renderChips=()=>{$('#chips').innerHTML=slides.map((s,i)=>`<button class="chip" data-i="${i}" aria-current="${i===cur}">${i+1}. ${L(s.dataset.t,s.dataset.te)}</button>`).join('')};
 function go(i){cur=Math.max(0,Math.min(slides.length-1,i));slides.forEach((s,k)=>s.hidden=k!==cur);
  document.querySelectorAll('.chip').forEach((c,k)=>{c.setAttribute('aria-current',k===cur);if(k===cur)c.scrollIntoView({block:'nearest',inline:'nearest'})});
  $('#count').textContent=`${cur+1} / ${slides.length}`;$('#prev').disabled=cur===0;$('#next').disabled=cur===slides.length-1;$('#main').scrollTop=0;
@@ -424,30 +439,33 @@ $('#prev').onclick=()=>go(cur-1);$('#next').onclick=()=>go(cur+1);
 const fromHash=()=>{const m=location.hash.match(/^#s([1-7])$/);if(m)go(+m[1]-1)};
 addEventListener('hashchange',fromHash);
 addEventListener('keydown',e=>{if(e.target.closest('input,select'))return;
- if(!$('#xp').hidden){if(e.key==='ArrowLeft')xGo(xi+1);if(e.key==='ArrowRight')xGo(xi-1);if(e.key==='Escape')xClose();if(e.key===' '){e.preventDefault();togglePlay()}return}
- if(e.key==='ArrowLeft'||e.key==='PageDown')go(cur+1);if(e.key==='ArrowRight'||e.key==='PageUp')go(cur-1)});
-const fsBtn=$('#fsBtn');
-fsBtn.onclick=()=>{try{if(document.fullscreenElement)document.exitFullscreen();else document.documentElement.requestFullscreen().catch(()=>{})}catch(e){}};
-document.addEventListener('fullscreenchange',()=>{fsBtn.querySelector('span').textContent=document.fullscreenElement?'خروج من ملء الشاشة':'ملء الشاشة'});
+ const fw=lang==='en'?'ArrowRight':'ArrowLeft',bk=lang==='en'?'ArrowLeft':'ArrowRight';
+ if(!$('#xp').hidden){if(e.key===fw)xGo(xi+1);if(e.key===bk)xGo(xi-1);if(e.key==='Escape')xClose();if(e.key===' '){e.preventDefault();togglePlay()}return}
+ if(e.key===fw||e.key==='PageDown')go(cur+1);if(e.key===bk||e.key==='PageUp')go(cur-1)});
+const fsLabel=()=>{$('#fsTxt').textContent=document.fullscreenElement?L('خروج من ملء الشاشة','Exit full screen'):L('ملء الشاشة','Full screen')};
+$('#fsBtn').onclick=()=>{try{if(document.fullscreenElement)document.exitFullscreen();else document.documentElement.requestFullscreen().catch(()=>{})}catch(e){}};
+document.addEventListener('fullscreenchange',fsLabel);
 
 /* s1 */
 $('#dots').innerHTML=Array.from({length:150},(_,i)=>`<i style="animation-delay:${(i%15)*.02+Math.floor(i/15)*.03}s"></i>`).join('');
 
 /* s2 hotels */
-function renderHotels(){$('#hotels').innerHTML=HOTELS.map(h=>{const d=st.h[h.id]||{};const p=+d.p||0;
- return `<article class="hotel${st.pick===h.id?' pick':''}" data-id="${h.id}"><label class="slot" title="اضغط لاستبدال الصورة"><input type="file" accept="image/*" hidden><img src="${h.img}" alt="${h.alt}" loading="lazy" onerror="this.remove()"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-5h6v5M9 10h.01M15 10h.01M12 10h.01"/></svg>${h.ar}<br><small>الصورة الرسمية في «الصور الرسمية»</small></span></label>
- <div class="hb"><div><h3 dir="ltr" style="text-align:right">${h.n}</h3><div class="area">${h.a}</div></div><div class="price${p?'':' wait'}">${p?fmt(p)+' ر.ع<small>لـ150 موظفاً، نحو '+fmt(p/150)+' ر.ع للفرد</small>':'بانتظار عرض السعر'}</div>
- <dl class="facts"><dt>للاستفسار</dt><dd>${h.halls}</dd><dt>السعة</dt><dd>${h.cap}</dd><dt>جلسة خارجية</dt><dd>${h.out}</dd></dl>
- ${h.warn?`<p class="hwarn">${h.warn}</p>`:''}
- <label class="f">السعر (ر.ع)<input type="number" min="0" inputmode="numeric" id="p-${h.id}" data-f="p" value="${d.p||''}" placeholder="—"></label>
- <div class="links"><a class="btn ghost" href="${h.map}" target="_blank" rel="noopener">اللوكيشن</a><a class="btn ghost" href="${h.gal}" target="_blank" rel="noopener">الصور الرسمية</a></div>
- <button class="btn ${st.pick===h.id?'pri':'blue'} pickbtn" data-pick>${st.pick===h.id?'مرشّح للاعتماد':'رشّح للاعتماد'}</button></div></article>`}).join('');
- HOTELS.forEach(h=>{const im=imgs[h.id];if(im){const s=document.querySelector(`[data-id="${h.id}"] .slot`);s.querySelector('img')?.remove();s.style.backgroundImage=`url(${im})`;s.classList.add('has')}})}
+const OMR=()=>L(' ر.ع',' OMR');
+const priceHTML=p=>p?fmt(p)+OMR()+`<small>${L('لـ150 موظفاً، نحو ','for 150 staff, about ')}${fmt(p/150)}${OMR()}${L(' للفرد',' per person')}</small>`:L('بانتظار عرض السعر','Awaiting price quote');
 const imgs={};
+function renderHotels(){$('#hotels').innerHTML=HOTELS.map(h=>{const d=st.h[h.id]||{};const p=+d.p||0;const t=h[lang];
+ return `<article class="hotel${st.pick===h.id?' pick':''}" data-id="${h.id}"><label class="slot" title="${L('اضغط لاستبدال الصورة','Click to replace the photo')}"><input type="file" accept="image/*" hidden><img src="${h.img}" alt="${t.alt}" loading="lazy" onerror="this.remove()"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-5h6v5M9 10h.01M15 10h.01M12 10h.01"/></svg>${t.nm}<br><small>${L('الصورة الرسمية في «الصور الرسمية»','See “Official photos”')}</small></span></label>
+ <div class="hb"><div><h3 dir="ltr" style="text-align:start">${h.n}</h3><div class="area">${t.a}</div></div><div class="price${p?'':' wait'}">${priceHTML(p)}</div>
+ <dl class="facts"><dt>${L('للاستفسار','Enquire about')}</dt><dd>${t.halls}</dd><dt>${L('السعة','Capacity')}</dt><dd>${t.cap}</dd><dt>${L('جلسة خارجية','Outdoor area')}</dt><dd>${t.out}</dd></dl>
+ ${t.warn?`<p class="hwarn">${t.warn}</p>`:''}
+ <label class="f">${L('السعر (ر.ع)','Price (OMR)')}<input type="number" min="0" inputmode="numeric" id="p-${h.id}" data-f="p" value="${d.p||''}" placeholder="—"></label>
+ <div class="links"><a class="btn ghost" href="${h.map}" target="_blank" rel="noopener">${L('اللوكيشن','Location')}</a><a class="btn ghost" href="${h.gal}" target="_blank" rel="noopener">${L('الصور الرسمية','Official photos')}</a></div>
+ <button class="btn ${st.pick===h.id?'pri':'blue'} pickbtn" data-pick>${st.pick===h.id?L('مرشّح للاعتماد','Shortlisted'):L('رشّح للاعتماد','Shortlist for approval')}</button></div></article>`}).join('');
+ HOTELS.forEach(h=>{const im=imgs[h.id];if(im){const s=document.querySelector(`[data-id="${h.id}"] .slot`);s.querySelector('img')?.remove();s.style.backgroundImage=`url(${im})`;s.classList.add('has')}})}
 $('#hotels').addEventListener('change',e=>{const card=e.target.closest('.hotel');if(!card)return;const id=card.dataset.id;
  if(e.target.type==='file'){readImg(e.target.files[0],u=>{imgs[id]=u;renderHotels()});return}
  st.h[id]=st.h[id]||{};st.h[id][e.target.dataset.f]=e.target.value;save();
- if(e.target.dataset.f==='p'){const pr=card.querySelector('.price'),p=+e.target.value||0;pr.className='price'+(p?'':' wait');pr.innerHTML=p?fmt(p)+' ر.ع<small>لـ150 موظفاً، نحو '+fmt(p/150)+' ر.ع للفرد</small>':'بانتظار عرض السعر'}
+ if(e.target.dataset.f==='p'){const pr=card.querySelector('.price'),p=+e.target.value||0;pr.className='price'+(p?'':' wait');pr.innerHTML=priceHTML(p)}
  renderBudget()});
 $('#hotels').addEventListener('click',e=>{if(!e.target.closest('[data-pick]'))return;const id=e.target.closest('.hotel').dataset.id;st.pick=st.pick===id?null:id;save();renderHotels();renderBudget()});
 function readImg(f,cb){if(!f)return;const r=new FileReader();r.onload=()=>cb(r.result);r.readAsDataURL(f)}
@@ -456,67 +474,75 @@ $('#nbSlot input').onchange=e=>readImg(e.target.files[0],u=>{const s=$('#nbSlot'
 /* s3 invite */
 let tm3=[];const ph3=$('#ph3');
 const showChat=()=>{tm3.forEach(clearTimeout);ph3.innerHTML=chatScr()};
-showChat();$('#card3').innerHTML=cardHTML();
 $('#confBtn').onclick=()=>{tm3.forEach(clearTimeout);ph3.innerHTML=confScr(1);tm3=[setTimeout(()=>ph3.innerHTML=confScr(2),1300),setTimeout(()=>ph3.innerHTML=confScr(3),2100)]};
 ph3.onclick=e=>{if(e.target.closest('[data-yes]')){tm3.forEach(clearTimeout);ph3.innerHTML=confScr(2);tm3=[setTimeout(()=>ph3.innerHTML=confScr(3),600)]}};
 $('#resetInv').onclick=showChat;
 
-/* s4 */
-$('#gamesIllo').innerHTML=gamesSVG();
-
 /* s5 quiz */
-let qi=0;const qz=$('#quiz');
-function renderQ(ch){qz.innerHTML=quizHTML(qi,ch)+(ch!=null?`<div class="qnav">${qi<QS.length-1?'<button class="btn blue" data-nq>السؤال التالي</button>':''}<button class="btn pri" data-lb>عرض أول خمسة</button></div>`:'')}
-$('#tryQ').onclick=()=>{qi=0;renderQ(null)};
-qz.onclick=e=>{const a=e.target.closest('.an');if(a&&!a.disabled){renderQ(+a.dataset.k);return}
- if(e.target.closest('[data-nq]')){qi++;renderQ(null)}
+let qi=0,qch=null,qOpen=false;const qz=$('#quiz');
+function renderQ(){if(!qOpen){qz.innerHTML=`<p class="note">${L('اضغط «جرّب سؤالاً» لمعاينة سؤال تفاعلي بأربع إجابات.','Press “Try a question” to preview an interactive question with four answers.')}</p>`;return}
+ qz.innerHTML=quizHTML(qi,qch)+(qch!=null?`<div class="qnav">${qi<QS.length-1?`<button class="btn blue" data-nq>${L('السؤال التالي','Next question')}</button>`:''}<button class="btn pri" data-lb>${L('عرض أول خمسة','Show the top five')}</button></div>`:'')}
+$('#tryQ').onclick=()=>{qi=0;qch=null;qOpen=true;renderQ()};
+qz.onclick=e=>{const a=e.target.closest('.an');if(a&&!a.disabled){qch=+a.dataset.k;renderQ();return}
+ if(e.target.closest('[data-nq]')){qi++;qch=null;renderQ()}
  if(e.target.closest('[data-lb]')){$('#lbWrap').hidden=false;$('#lb5').innerHTML=lbHTML();$('#lbWrap').scrollIntoView({behavior:'smooth',block:'nearest'})}};
-
-/* s6 */
-$('#vou6').innerHTML=vouHTML();
 
 /* s7 budget */
 function renderBudget(){const cap=5000,g=250,vl=200,vh=250;const h=st.pick?HOTELS.find(x=>x.id===st.pick):null;const hp=h?(+(st.h[h.id]||{}).p||0):0;
  const pc=v=>v/cap*100+'%';
- $('#stack').innerHTML=`<i class="sg" style="width:${pc(g)}" title="ألعاب الطاولات"></i><i class="sv" style="width:${pc(vl)}"></i><i class="svr" style="width:${pc(vh-vl)}"></i>${hp?`<i class="sh" style="width:${pc(Math.min(hp,cap-g-vh))}"></i>`:''}`;
- const lo=cap-g-vh-hp,hi=cap-g-vl-hp;
- $('#bTitle').textContent=hp?(lo<0?`سعر ${h.n} يتجاوز الرصيد المتاح`:`بعد ${h.n} يتبقى ${fmt(lo)}–${fmt(hi)} ريالاً لبقية البنود`):'يتبقى 4,500–4,550 ريالاً للفندق وبقية البنود';
- $('#btab').innerHTML=`<thead><tr><th>البند</th><th>المبلغ (ر.ع)</th><th>الحالة</th></tr></thead><tbody>
- <tr><td>سقف الميزانية</td><td class="n">5,000</td><td>معتمد كسقف</td></tr>
- <tr><td><span class="sw sg"></span>ألعاب الطاولات – Never Board</td><td class="n">250</td><td><span class="tag">عرض مستلم</span></td></tr>
- <tr><td><span class="sw sv"></span>قسائم المساج (10 مبدئياً)</td><td class="n">200–250</td><td><span class="tag w">تقديري</span></td></tr>
- ${h?`<tr><td><span class="sw sh"></span>الفندق – ${h.n}</td><td class="n">${hp?fmt(hp):'—'}</td><td>${hp?'عرض مُدخل':'<span class="tag w">بانتظار عرض السعر</span>'}</td></tr>`:''}
- <tr><td><b>${hp?'المتبقي لبقية البنود':'الرصيد المتاح للفندق وبقية البنود'}</b></td><td class="n ${lo<0?'over':''}">${fmt(lo)}–${fmt(hi)}</td><td>${hp?'بعد سعر الفندق':'قبل إدخال الأسعار'}</td></tr></tbody>`;
- const items=[['hotel','اعتماد الفندق',h?`${h.n}${hp?' – '+fmt(hp)+' ر.ع':' – بانتظار عرض السعر'}`:'رشّح فندقاً من قسم الفنادق'],['games','اعتماد عرض ألعاب الطاولات','Never Board – ساعتان – 250 ر.ع'],['vou','اعتماد عدد قسائم المساج','10 قسائم مبدئياً، المزوّد والسعر قيد التأكيد']];
- $('#appr').innerHTML=items.map(([k,t,s])=>`<div class="ap${st.ok[k]?' ok':''}"><div><b>${t}</b><small>${s}</small></div><button class="btn ${st.ok[k]?'pri':'blue'}" data-ok="${k}">${st.ok[k]?'معتمد ✓':'اعتماد'}</button></div>`).join('')}
+ $('#stack').innerHTML=`<i class="sg" style="width:${pc(g)}" title="${L('ألعاب الطاولات','Board games')}"></i><i class="sv" style="width:${pc(vl)}"></i><i class="svr" style="width:${pc(vh-vl)}"></i>${hp?`<i class="sh" style="width:${pc(Math.min(hp,cap-g-vh))}"></i>`:''}`;
+ $('#stack').setAttribute('aria-label',L('توزيع الميزانية','Budget breakdown'));
+ const lo=cap-g-vh-hp,hi=cap-g-vl-hp,rng=`${fmt(lo)}–${fmt(hi)}`;
+ $('#bTitle').textContent=hp?(lo<0?L(`سعر ${h.n} يتجاوز الرصيد المتاح`,`${h.n}'s price exceeds the available balance`):L(`بعد ${h.n} يتبقى ${rng} ريالاً لبقية البنود`,`After ${h.n}, ${rng} OMR remains for other items`)):L('يتبقى 4,500–4,550 ريالاً للفندق وبقية البنود','4,500–4,550 OMR remains for the hotel and other items');
+ $('#btab').innerHTML=`<thead><tr><th>${L('البند','Item')}</th><th>${L('المبلغ (ر.ع)','Amount (OMR)')}</th><th>${L('الحالة','Status')}</th></tr></thead><tbody>
+ <tr><td>${L('سقف الميزانية','Budget ceiling')}</td><td class="n">5,000</td><td>${L('معتمد كسقف','Set as ceiling')}</td></tr>
+ <tr><td><span class="sw sg"></span>${L('ألعاب الطاولات','Board games')} – Never Board</td><td class="n">250</td><td><span class="tag">${L('عرض مستلم','Quote received')}</span></td></tr>
+ <tr><td><span class="sw sv"></span>${L('قسائم المساج (10 مبدئياً)','Massage vouchers (10 initially)')}</td><td class="n">200–250</td><td><span class="tag w">${L('تقديري','Estimate')}</span></td></tr>
+ ${h?`<tr><td><span class="sw sh"></span>${L('الفندق','Hotel')} – ${h.n}</td><td class="n">${hp?fmt(hp):'—'}</td><td>${hp?L('عرض مُدخل','Quote entered'):`<span class="tag w">${L('بانتظار عرض السعر','Awaiting price quote')}</span>`}</td></tr>`:''}
+ <tr><td><b>${hp?L('المتبقي لبقية البنود','Remaining for other items'):L('الرصيد المتاح للفندق وبقية البنود','Available for the hotel and other items')}</b></td><td class="n ${lo<0?'over':''}">${rng}</td><td>${hp?L('بعد سعر الفندق','After the hotel price'):L('قبل إدخال الأسعار','Before prices are entered')}</td></tr></tbody>`;
+ const items=[['hotel',L('اعتماد الفندق','Approve the hotel'),h?`${h.n} – ${hp?fmt(hp)+OMR():L('بانتظار عرض السعر','awaiting price quote')}`:L('رشّح فندقاً من قسم الفنادق','Shortlist a hotel in the Hotels section')],['games',L('اعتماد عرض ألعاب الطاولات','Approve the board games offer'),L('Never Board – ساعتان – 250 ر.ع','Never Board – two hours – 250 OMR')],['vou',L('اعتماد عدد قسائم المساج','Approve the number of massage vouchers'),L('10 قسائم مبدئياً، المزوّد والسعر قيد التأكيد','10 vouchers initially; provider and price to be confirmed')]];
+ $('#appr').innerHTML=items.map(([k,t,s])=>`<div class="ap${st.ok[k]?' ok':''}"><div><b>${t}</b><small>${s}</small></div><button class="btn ${st.ok[k]?'pri':'blue'}" data-ok="${k}">${st.ok[k]?L('معتمد ✓','Approved ✓'):L('اعتماد','Approve')}</button></div>`).join('')}
 $('#appr').onclick=e=>{const b=e.target.closest('[data-ok]');if(!b)return;st.ok[b.dataset.ok]=!st.ok[b.dataset.ok];save();renderBudget()};
 
 /* experience */
 const SC=[
- {t:'وصول الدعوة',p:'تصل رسالة من طه حسين إلى جوال كل موظف، ومعها بطاقة الدعوة.',ph:t=>t<2600?0:1,r:ph=>`<div class="phone"><div class="scr${ph?'':' lock'}">${ph?chatScr():lockScr()}</div></div>`},
- {t:'تأكيد الحضور',p:'يمسح الموظف رمز QR ويختار «أؤكد حضوري».',ph:t=>t<2000?0:t<3600?1:t<4400?2:3,r:ph=>ph?`<div class="phone"><div class="scr">${confScr(ph)}</div></div>`:`<div class="card" style="width:min(470px,100%)">${cardHTML()}</div>`},
- {t:'ألعاب الطاولات',p:'ساعتان من الألعاب الخفيفة مع فريق Never Board، بين زملاء الميدان والمكاتب.',ph:()=>0,r:()=>gamesSVG()},
- {t:'سؤال العمليات الفنية',p:'سؤال من صميم العمل، والإجابة الصحيحة تظهر فور الاختيار.',ph:t=>t<3000?0:1,r:ph=>`<div class="quizbox" style="width:min(560px,100%)">${quizHTML(0,ph?1:null)}</div>`},
- {t:'تكريم أول خمسة',p:'تظهر أعلى النقاط على الشاشة ويُكرَّم أول خمسة.',ph:()=>0,r:()=>`<div class="lb" style="width:min(560px,100%)">${lbHTML()}</div>`},
- {t:'قسيمة المساج',p:'لحظة استرخاء هدية للموظفين بعد التكريم.',ph:()=>0,r:()=>`<div style="width:min(620px,100%)">${vouHTML()}</div>`}];
+ {t:['وصول الدعوة','The invitation arrives'],p:['تصل رسالة من طه حسين إلى جوال كل موظف، ومعها بطاقة الدعوة.','A message from Taha Hussein reaches every employee’s phone, with the invitation card.'],ph:t=>t<2600?0:1,r:ph=>`<div class="phone"><div class="scr${ph?'':' lock'}">${ph?chatScr():lockScr()}</div></div>`},
+ {t:['تأكيد الحضور','Confirming attendance'],p:['يمسح الموظف رمز QR ويختار «أؤكد حضوري».','The employee scans the QR code and taps “I confirm my attendance”.'],ph:t=>t<2000?0:t<3600?1:t<4400?2:3,r:ph=>ph?`<div class="phone"><div class="scr">${confScr(ph)}</div></div>`:`<div class="card" style="width:min(470px,100%)">${cardHTML()}</div>`},
+ {t:['ألعاب الطاولات','Board games'],p:['ساعتان من الألعاب الخفيفة مع فريق Never Board، بين زملاء الميدان والمكاتب.','Two hours of light games with the Never Board team, among field and office colleagues.'],ph:()=>0,r:()=>gamesSVG()},
+ {t:['سؤال العمليات الفنية','A Technical Ops question'],p:['سؤال من صميم العمل، والإجابة الصحيحة تظهر فور الاختيار.','A question straight from our work; the right answer shows as soon as one is chosen.'],ph:t=>t<3000?0:1,r:ph=>`<div class="quizbox" style="width:min(560px,100%)">${quizHTML(0,ph?1:null)}</div>`},
+ {t:['تكريم أول خمسة','Honouring the top five'],p:['تظهر أعلى النقاط على الشاشة ويُكرَّم أول خمسة.','The top scores appear on screen and the top five are honoured.'],ph:()=>0,r:()=>`<div class="lb" style="width:min(560px,100%)">${lbHTML()}</div>`},
+ {t:['قسيمة المساج','The massage voucher'],p:['لحظة استرخاء هدية للموظفين بعد التكريم.','A moment to relax, as a gift for staff after the awards.'],ph:()=>0,r:()=>`<div style="width:min(620px,100%)">${vouHTML()}</div>`}];
 const DUR=6500;let xi=0,el=0,play=true,lastPh=-1,tick=null;
 $('#segs').innerHTML=SC.map(()=>'<span><i></i></span>').join('');
 const segs=[...document.querySelectorAll('#segs i')];
-function xRender(){const s=SC[xi],ph=s.ph(el);if(ph===lastPh)return;const first=lastPh===-1;lastPh=ph;
- if(first)$('#xstage').innerHTML=`<div class="tx"><div class="num">${xi+1} / ${SC.length}</div><h3>${s.t}</h3><p>${s.p}</p></div><div class="vis">${s.r(ph)}</div>`;
+function xRender(force){if(xi>=SC.length){if(force)xEnd();return}const s=SC[xi],ph=s.ph(el);if(ph===lastPh&&!force)return;const first=lastPh===-1||force;lastPh=ph;
+ if(first)$('#xstage').innerHTML=`<div class="tx"><div class="num">${xi+1} / ${SC.length}</div><h3>${L(...s.t)}</h3><p>${L(...s.p)}</p></div><div class="vis">${s.r(ph)}</div>`;
  else $('#xstage .vis').innerHTML=s.r(ph)}
-function xGo(i){if(i<0)i=0;if(i>=SC.length){xEnd();return}xi=i;el=0;lastPh=-1;xRender();segs.forEach((g,k)=>g.style.width=k<xi?'100%':'0');$('#xNext').textContent=xi===SC.length-1?'إنهاء':'التالي ←'}
-function xEnd(){play=false;clearInterval(tick);$('#xPlay').textContent='إعادة التجربة';segs.forEach(g=>g.style.width='100%');
- $('#xstage').innerHTML=`<div class="tx"><div class="num">انتهت التجربة</div><h3>من الدعوة إلى الهدية في يوم واحد</h3><p>150 موظفاً، الساعة 10 صباحاً، ضمن سقف 5,000 ريال.</p></div><div class="vis">${check.replace('<svg','<svg width="160" height="160"')}</div>`;xi=SC.length}
+const xLabels=()=>{$('#xPrev').textContent=PREV();$('#xNext').textContent=xi>=SC.length-1?L('إنهاء','Finish'):NEXT();$('#xPlay').textContent=xi>=SC.length?L('إعادة التجربة','Replay'):play?L('إيقاف مؤقت','Pause'):L('تشغيل','Play')};
+function xGo(i){if(i<0)i=0;if(i>=SC.length){xEnd();return}xi=i;el=0;lastPh=-1;xRender();segs.forEach((g,k)=>g.style.width=k<xi?'100%':'0');xLabels()}
+function xEnd(){play=false;clearInterval(tick);xi=SC.length;segs.forEach(g=>g.style.width='100%');xLabels();
+ $('#xstage').innerHTML=`<div class="tx"><div class="num">${L('انتهت التجربة','End of the experience')}</div><h3>${L('من الدعوة إلى الهدية في يوم واحد','From invitation to gift in one day')}</h3><p>${L('150 موظفاً، الساعة 10 صباحاً، ضمن سقف 5,000 ريال.','150 staff, 10:00 am, within a 5,000 OMR ceiling.')}</p></div><div class="vis">${check.replace('<svg','<svg width="160" height="160"')}</div>`}
 function step(){if(!play)return;el+=100;segs[xi]&&(segs[xi].style.width=Math.min(100,el/DUR*100)+'%');xRender();if(el>=DUR)xGo(xi+1)}
-function togglePlay(){if(xi>=SC.length){play=true;$('#xPlay').textContent='إيقاف مؤقت';clearInterval(tick);tick=setInterval(step,100);xGo(0);return}play=!play;$('#xPlay').textContent=play?'إيقاف مؤقت':'تشغيل'}
-function xOpen(){const x=$('#xp');x.hidden=false;play=true;$('#xPlay').textContent='إيقاف مؤقت';clearInterval(tick);tick=setInterval(step,100);xGo(0);
+function togglePlay(){if(xi>=SC.length){play=true;clearInterval(tick);tick=setInterval(step,100);xGo(0);return}play=!play;xLabels()}
+function xOpen(){const x=$('#xp');x.hidden=false;play=true;clearInterval(tick);tick=setInterval(step,100);xGo(0);
  try{if(document.fullscreenElement!==x&&x.requestFullscreen)x.requestFullscreen().catch(()=>{})}catch(e){}}
 function xClose(){clearInterval(tick);$('#xp').hidden=true;try{if(document.fullscreenElement===$('#xp'))document.exitFullscreen()}catch(e){}}
 document.querySelectorAll('#xpBtn,[data-xp]').forEach(b=>b.onclick=xOpen);
 $('#xpClose').onclick=xClose;$('#xPrev').onclick=()=>xGo(xi>=SC.length?SC.length-1:xi-1);$('#xNext').onclick=()=>xGo(xi+1);$('#xPlay').onclick=togglePlay;
-document.addEventListener('fullscreenchange',()=>{if(!document.fullscreenElement&&!$('#xp').hidden&&false)xClose()});
 
-renderHotels();renderBudget();if(/^#s[1-7]$/.test(location.hash))fromHash();else go(0);
+/* language */
+const tEls=[...document.querySelectorAll('[data-en]')];tEls.forEach(e=>e.dataset.ar=e.innerHTML);
+function applyLang(){const R=document.documentElement;R.lang=lang;R.dir=lang==='en'?'ltr':'rtl';
+ tEls.forEach(e=>e.innerHTML=lang==='en'?e.dataset.en:e.dataset.ar);
+ document.title=L('اليوم المفتوح للعمليات الفنية','Technical Ops Open Day');
+ const lb=$('#langBtn');lb.textContent=L('English','عربي');lb.lang=L('en','ar');lb.setAttribute('aria-label',L('Switch to English','التبديل إلى العربية'));
+ $('#chips').setAttribute('aria-label',L('الأقسام','Sections'));$('#xp').setAttribute('aria-label',L('تجربة الموظف','Employee experience'));
+ $('#prev').textContent=PREV();$('#next').textContent=NEXT();fsLabel();
+ renderChips();renderHotels();renderBudget();renderQ();showChat();$('#card3').innerHTML=cardHTML();$('#gamesIllo').innerHTML=gamesSVG();$('#vou6').innerHTML=vouHTML();
+ if(!$('#lbWrap').hidden)$('#lb5').innerHTML=lbHTML();
+ if(!$('#xp').hidden){xRender(true);xLabels()}}
+$('#langBtn').onclick=()=>{lang=lang==='en'?'ar':'en';try{localStorage.setItem('od-lang',lang)}catch(e){}applyLang()};
+
+applyLang();if(/^#s[1-7]$/.test(location.hash))fromHash();else go(0);
 }
 </script>
