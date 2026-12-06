@@ -115,6 +115,12 @@ p{margin:0 0 12px}
 .conf{flex:1;padding:14px;display:flex;flex-direction:column;gap:10px}
 .ev{background:#fff;border-radius:14px;padding:12px;font-size:13px}
 .ev b{font-size:15px;display:block;margin-bottom:4px}
+.dl{font-size:12px;font-weight:700;margin-bottom:-6px}
+.dsel{width:100%;font-size:16px;padding:9px 10px;border:2px solid #c9d1e6;border-radius:12px;background:#fff;color:#101632}
+.dsel.on{border-color:var(--cyan);box-shadow:0 0 0 3px #00a9e033}
+.dsel.bad{border-color:#d9534f}
+.dwarn{color:#c0392b;font-size:12px;margin-top:-6px}
+.done span{font-size:14px}
 .opt{border:2px solid #c9d1e6;background:#fff;border-radius:12px;padding:12px;text-align:center;font-weight:700;font-size:14px;cursor:pointer;color:#101632;position:relative}
 .opt.yes{border-color:var(--navy)}
 .opt.tap{background:var(--navy);color:#fff}
@@ -268,7 +274,7 @@ footer.nav{border-top:1px solid var(--line);display:flex;align-items:center;just
   <div class="preview">
     <div class="phone"><div class="scr" id="ph3"></div></div>
     <div>
-      <p class="lead" data-en="A letter from Taha Hussein, General Manager of Technical Operations, reaches each employee’s phone with their named card. They scan the QR code and confirm in one tap.">تصل رسالة من طه حسين، المدير العام للعمليات الفنية، إلى جوال كل موظف ومعها بطاقته باسمه. يمسح الموظف رمز QR ويؤكد حضوره بضغطة واحدة.</p>
+      <p class="lead" data-en="A letter from Taha Hussein, General Manager of Technical Operations, reaches each employee’s phone with their named card. They scan the QR code, choose their department and confirm.">تصل رسالة من طه حسين، المدير العام للعمليات الفنية، إلى جوال كل موظف ومعها بطاقته باسمه. يمسح الموظف رمز QR، يختار قسمه، ثم يؤكد حضوره.</p>
       <img class="invimg" id="inv3" alt="" width="1536" height="1024">
       <div class="qnav" style="margin-top:16px">
         <button class="btn blue" id="confBtn" data-en="Preview confirmation">معاينة التأكيد</button>
@@ -407,7 +413,8 @@ const QS=[
  {ar:{q:'ماذا يعني PM في أعمال الصيانة؟',a:['إدارة المشاريع','الصيانة الوقائية','الصيانة الطارئة','مراقبة الأداء']},en:{q:'What does PM stand for in maintenance work?',a:['Project management','Preventive maintenance','Emergency maintenance','Performance monitoring']},c:1},
  {ar:{q:'اقترب موعد انتهاء عقد إيجار أحد المواقع. ما الإجراء الصحيح؟',a:['الانتظار حتى انتهاء العقد','إيقاف الموقع مؤقتاً','إبلاغ فريق عقود المواقع مبكراً لبدء التجديد','الاتفاق مع المالك شفهياً']},en:{q:'A site lease is about to expire. What is the right step?',a:['Wait until the lease ends','Shut the site down temporarily','Tell the site contracts team early to start renewal','Agree verbally with the landlord']},c:2},
  {ar:{q:'وصل بلاغ عطل في أحد المواقع. ما الخطوة الأولى؟',a:['تسجيل البلاغ وتحديد أولويته حسب أثره على الخدمة','إغلاق البلاغ بعد الاتصال بالعميل','انتظار بلاغ ثانٍ للتأكد','تحويله لأي فريق دون مراجعة']},en:{q:'A fault ticket comes in for a site. What is the first step?',a:['Log the ticket and set its priority by service impact','Close the ticket after calling the customer','Wait for a second ticket to be sure','Pass it to any team without review']},c:0}];
-const TOP=[[['مريم البلوشية','Maryam Al Balushi'],['فريق الميدان','Field team'],960],[['سالم الحارثي','Salim Al Harthy'],['الصيانة الوقائية','Preventive maintenance'],930],[['خالد الرواحي','Khalid Al Rawahi'],['عقود المواقع','Site contracts'],890],[['نورة السعدية','Noora Al Saadi'],['مركز البلاغات','Fault desk'],870],[['أحمد الهنائي','Ahmed Al Hinai'],['فريق الميدان','Field team'],845]];
+const DEPTS=[['تشغيل وصيانة المرافق','Facility Operation and Maintenance'],['قسم الأمن المادي','Physical Security Department'],['القسم الكهروميكانيكي','Electromechanical Department'],['قسم الشبكة','Network Department'],['قسم الكابلات البحرية','Submarine Department'],['قسم المكتب الخلفي للعمليات','Operation Back Office Department']];
+const TOP=[[['مريم البلوشية','Maryam Al Balushi'],DEPTS[3],960],[['سالم الحارثي','Salim Al Harthy'],DEPTS[2],930],[['خالد الرواحي','Khalid Al Rawahi'],DEPTS[1],890],[['نورة السعدية','Noora Al Saadi'],DEPTS[5],870],[['أحمد الهنائي','Ahmed Al Hinai'],DEPTS[4],845]];
 let st={h:{},pick:null,ok:{}};
 try{const v=JSON.parse(localStorage.getItem('od-omantel-v2'));if(v)st=Object.assign(st,v)}catch(e){}
 const save=()=>{try{localStorage.setItem('od-omantel-v2',JSON.stringify(st))}catch(e){}};
@@ -423,8 +430,11 @@ const status='<div class="sb"><span>9:41</span><span>●●● 5G</span></div>';
 const TIME=()=>L('الساعة ١٠ صباحاً','10:00 am'),VENUE=()=>L('يُعلن بعد اعتماد الفندق','Announced once the hotel is approved');
 const chatScr=()=>`${status}<div class="ah"><div class="av">${L('ط','T')}</div><div><b>${L('طه حسين','Taha Hussein')}</b><small>${L('المدير العام للعمليات الفنية','GM, Technical Operations')}</small></div></div><div class="chat"><div class="bub">${letterHTML()}</div><div class="mini">${qr(7)}<div><b>${L('بطاقة الدعوة','Invitation card')}</b><br>${L('اليوم المفتوح','Open day')}</div></div></div>`;
 const lockScr=()=>`${status}<div class="t">9:12</div><div style="font-size:13px;opacity:.85">${L('الأحد','Sunday')}</div><div class="noti"><b>${L('طه حسين','Taha Hussein')}</b><br>${INVITE[lang].to} ${INVITE[lang].p[0].slice(0,lang==='en'?70:48)}…</div>`;
-const confScr=ph=>ph===3?`${status}<div class="done">${check}<b>${L('تم تأكيد حضورك','Your attendance is confirmed')}</b><span>${L('نراك الساعة ١٠ صباحاً','See you at 10:00 am')}</span></div>`:
- `${status}<div class="ah"><div class="av">✓</div><div><b>${L('تأكيد الحضور','Confirm attendance')}</b><small>${L('اليوم المفتوح','Open day')}</small></div></div><div class="conf"><div class="ev"><b>${L('اليوم المفتوح – العمليات الفنية','Open Day – Technical Operations')}</b>${TIME()}<br>${L('المكان: ','Venue: ')}${VENUE()}</div><button class="opt yes${ph===2?' tap':''}" data-yes>${L('أؤكد حضوري','I confirm my attendance')}</button><button class="opt">${L('أعتذر عن الحضور','I can’t attend')}</button></div>`;
+/* phases: 1 empty, 2 department chosen, 3 tapping confirm, 4 done; d = chosen department index */
+const confScr=(ph,d=3,warn=false)=>ph===4?`${status}<div class="done">${check}<b>${L('تم تأكيد حضورك','Your attendance is confirmed')}</b><span>${L(...DEPTS[d])}</span><span>${L('نراك الساعة ١٠ صباحاً','See you at 10:00 am')}</span></div>`:
+ `${status}<div class="ah"><div class="av">✓</div><div><b>${L('تأكيد الحضور','Confirm attendance')}</b><small>${L('اليوم المفتوح','Open day')}</small></div></div><div class="conf"><div class="ev"><b>${L('اليوم المفتوح – العمليات الفنية','Open Day – Technical Operations')}</b>${TIME()}<br>${L('المكان: ','Venue: ')}${VENUE()}</div>
+ <label class="dl" for="dept-${ph}">${L('القسم','Your department')}</label><select class="dsel${ph===2?' on':''}${warn?' bad':''}" id="dept-${ph}" data-dept><option value="">${L('اختر قسمك','Choose your department')}</option>${DEPTS.map((x,k)=>`<option value="${k}"${ph>=2&&k===d?' selected':''}>${L(...x)}</option>`).join('')}</select>${warn?`<small class="dwarn">${L('اختر قسمك أولاً','Please choose your department first')}</small>`:''}
+ <button class="opt yes${ph===3?' tap':''}" data-yes>${L('أؤكد حضوري','I confirm my attendance')}</button><button class="opt">${L('أعتذر عن الحضور','I can’t attend')}</button></div>`;
 const cardHTML=()=>`<div style="position:relative;z-index:1"><span class="k">${L('دعوة','Invitation')}</span><h4>${L('اليوم المفتوح للعمليات الفنية','Technical Operations Open Day')}</h4><dl><dt>${L('الموعد','Time')}</dt><dd>${TIME()}</dd><dt>${L('المكان','Venue')}</dt><dd>${VENUE()}</dd></dl></div><div class="qr">${qr(7)}${L('امسح لتأكيد الحضور','Scan to confirm')}</div>`;
 const quizHTML=(i,ch)=>{const Q=QS[i],q=Q[lang],c=Q.c;return `<p class="note" style="margin:0">${L(`سؤال ${i+1} من ${QS.length}`,`Question ${i+1} of ${QS.length}`)}${i?L(' · تجريبي',' · sample'):''}</p><div class="q">${q.q}</div><div class="ans">${q.a.map((a,k)=>`<button class="an${ch!=null&&k===c?' ok':''}${ch===k&&k!==c?' no':''}" data-k="${k}"${ch!=null?' disabled':''}><i>${L('أبجد','ABCD')[k]}</i>${a}</button>`).join('')}</div><div class="fb" style="color:${ch==null?'inherit':ch===c?'var(--greenInk)':'#d9534f'}">${ch==null?'':(ch===c?L('إجابة صحيحة: ','Correct: '):L('الإجابة الصحيحة: ','Correct answer: '))+q.a[c]}</div>`};
 const lbHTML=()=>TOP.map((t,i)=>`<div class="row" style="animation-delay:${(4-i)*.18}s"><div class="r">${i+1}</div><div><b>${L(...t[0])}</b><small>${L(...t[1])}</small></div><div class="track"><i style="width:${t[2]/10}%"></i></div><div class="pts">${t[2]} ${L('نقطة','pts')}</div></div>`).join('');
@@ -483,8 +493,9 @@ $('#nbSlot input').onchange=e=>readImg(e.target.files[0],u=>{const s=$('#nbSlot'
 /* s3 invite */
 let tm3=[];const ph3=$('#ph3');
 const showChat=()=>{tm3.forEach(clearTimeout);ph3.innerHTML=chatScr()};
-$('#confBtn').onclick=()=>{tm3.forEach(clearTimeout);ph3.innerHTML=confScr(1);tm3=[setTimeout(()=>ph3.innerHTML=confScr(2),1300),setTimeout(()=>ph3.innerHTML=confScr(3),2100)]};
-ph3.onclick=e=>{if(e.target.closest('[data-yes]')){tm3.forEach(clearTimeout);ph3.innerHTML=confScr(2);tm3=[setTimeout(()=>ph3.innerHTML=confScr(3),600)]}};
+$('#confBtn').onclick=()=>{tm3.forEach(clearTimeout);ph3.innerHTML=confScr(1);tm3=[setTimeout(()=>ph3.innerHTML=confScr(2),1100),setTimeout(()=>ph3.innerHTML=confScr(3),2200),setTimeout(()=>ph3.innerHTML=confScr(4),3000)]};
+ph3.onclick=e=>{if(!e.target.closest('[data-yes]'))return;tm3.forEach(clearTimeout);const sel=ph3.querySelector('[data-dept]');const v=sel?sel.value:'';
+ if(v===''){ph3.innerHTML=confScr(1,3,true);return}const d=+v;ph3.innerHTML=confScr(3,d);tm3=[setTimeout(()=>ph3.innerHTML=confScr(4,d),600)]};
 $('#resetInv').onclick=showChat;
 
 /* s5 quiz */
@@ -516,7 +527,7 @@ $('#appr').onclick=e=>{const b=e.target.closest('[data-ok]');if(!b)return;st.ok[
 /* experience */
 const SC=[
  {t:['وصول الدعوة','The invitation arrives'],p:['تصل رسالة شخصية من طه حسين، المدير العام للعمليات الفنية، إلى جوال كل موظف باسمه.','A personal letter from Taha Hussein, GM of Technical Operations, reaches every employee’s phone by name.'],ph:t=>t<2600?0:1,r:ph=>`<div class="phone"><div class="scr${ph?'':' lock'}">${ph?chatScr():lockScr()}</div></div>`},
- {t:['تأكيد الحضور','Confirming attendance'],p:['يمسح الموظف رمز QR ويختار «أؤكد حضوري».','The employee scans the QR code and taps “I confirm my attendance”.'],ph:t=>t<2000?0:t<3600?1:t<4400?2:3,r:ph=>ph?`<div class="phone"><div class="scr">${confScr(ph)}</div></div>`:invImg()},
+ {t:['تأكيد الحضور','Confirming attendance'],p:['يمسح الموظف رمز QR، يختار قسمه، ثم يضغط «أؤكد حضوري».','The employee scans the QR code, chooses their department, then taps “I confirm my attendance”.'],ph:t=>t<1800?0:t<2900?1:t<4000?2:t<4800?3:4,r:ph=>ph?`<div class="phone"><div class="scr">${confScr(ph)}</div></div>`:invImg()},
  {t:['ألعاب الطاولات','Board games'],p:['ساعتان من الألعاب الخفيفة مع فريق Never Board، بين زملاء الميدان والمكاتب.','Two hours of light games with the Never Board team, among field and office colleagues.'],ph:()=>0,r:()=>gamesSVG()},
  {t:['سؤال العمليات الفنية','A Technical Ops question'],p:['سؤال من صميم العمل، والإجابة الصحيحة تظهر فور الاختيار.','A question straight from our work; the right answer shows as soon as one is chosen.'],ph:t=>t<3000?0:1,r:ph=>`<div class="quizbox" style="width:min(560px,100%)">${quizHTML(0,ph?1:null)}</div>`},
  {t:['تكريم أول خمسة','Honouring the top five'],p:['تظهر أعلى النقاط على الشاشة ويُكرَّم أول خمسة.','The top scores appear on screen and the top five are honoured.'],ph:()=>0,r:()=>`<div class="lb" style="width:min(560px,100%)">${lbHTML()}</div>`},
