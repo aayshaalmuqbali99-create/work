@@ -66,6 +66,15 @@ p{margin:0 0 12px}
 .hotel.pick{border-color:var(--green);box-shadow:0 0 0 2px var(--green)}
 .slot{display:grid;place-items:center;aspect-ratio:16/10;background:var(--panel) center/cover no-repeat;cursor:pointer;color:var(--muted);font-size:14px;text-align:center;position:relative}
 .slot.has span{display:none}
+.slot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;max-width:none}
+.slot img~span{display:none}
+.slot span small{font-size:12px}
+.area{color:var(--muted);font-size:14px}
+.facts{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:3px 10px;font-size:14px}
+.facts dt{color:var(--muted)}.facts dd{margin:0;font-weight:500}
+.hwarn{margin:0;font-size:13.5px;color:var(--warn);border-inline-start:3px solid var(--warn);padding-inline-start:8px}
+.links{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.links .btn{justify-content:center;font-size:14px;padding:8px;min-height:40px;text-decoration:none}
 .slot svg{width:54px;height:54px;display:block;margin:0 auto 4px;opacity:.7}
 .hb{padding:14px;display:flex;flex-direction:column;gap:10px;flex:1}
 .price{font-size:22px;font-weight:700;line-height:1.2}
@@ -239,11 +248,11 @@ footer.nav{border-top:1px solid var(--line);display:flex;align-items:center;just
 </section>
 
 <section class="slide g" data-t="الفنادق" hidden>
-  <p class="kicker">٢. الفنادق المقترحة</p>
-  <h2>أربعة فنادق مرشّحة بانتظار عروض الأسعار</h2>
-  <p class="lead">أدخل السعر الإجمالي لـ150 موظفاً وسعة القاعة وتوفر الجلسة الخارجية لكل فندق، واضغط على الصورة لإضافتها. الفندق المرشّح ينتقل إلى قسم الميزانية.</p>
+  <p class="kicker">٢. خيارات الفنادق</p>
+  <h2>أربعة فنادق في مسقط، والأسعار بانتظار عروض الفنادق</h2>
+  <p class="lead">المطلوب مساحة لـ150 موظفاً ضمن سقف إجمالي 5,000 ريال عماني لليوم المفتوح. أدخل سعر كل فندق عند وصول عرضه، والفندق المرشّح ينتقل إلى قسم الميزانية.</p>
   <div class="hotels" id="hotels"></div>
-  <p class="note" style="margin-top:12px">الأسعار والسعات تُدخل من عروض الفنادق الرسمية؛ لم تُضف أي أرقام تقديرية.</p>
+  <p class="note" style="margin-top:12px">الصور الرسمية لكل فندق عبر زر «الصور الرسمية». الأسعار تُدخل من عروض الفنادق فقط، ولم تُضف أي أرقام تقديرية.</p>
 </section>
 
 <section class="slide g" data-t="الدعوة" hidden>
@@ -367,15 +376,19 @@ footer.nav{border-top:1px solid var(--line);display:flex;align-items:center;just
 const $=s=>document.querySelector(s);
 const fmt=n=>Math.round(n).toLocaleString('en-US');
 const INVITE='زملائي وزميلاتي في العمليات الفنية، يسعدني نلتقي في يوم مفتوح نقضيه مع بعض بعيداً عن روتين العمل اليومي. ننتظركم الساعة ١٠ صباحاً. لتأكيد حضوركم، امسحوا رمز الـQR على بطاقة الدعوة. طه حسين';
-const HOTELS=[{id:'fouko',n:'فوكو'},{id:'jw',n:'JW Marriott'},{id:'ic',n:'إنتركونتننتال'},{id:'dv',n:'ديفولي'}];
+const HOTELS=[
+ {id:'voco',n:'voco Muscat Al Mouj',ar:'فوكو مسقط الموج',a:'الموج، المارينا',img:'images/hotels/voco-muscat-al-mouj.jpg',alt:'واجهة فندق voco مسقط الموج',map:'https://www.google.com/maps/search/?api=1&query=voco+Muscat+Al+Mouj',gal:'https://www.ihg.com/voco/hotels/us/en/muscat/mctal/hoteldetail/gallery',halls:'المساحات المنشورة',cap:'السعة القصوى المنشورة 70',out:'بانتظار التأكيد',warn:'يُطلب تأكيد مساحة بديلة تتسع لـ150 موظفاً'},
+ {id:'jw',n:'JW Marriott Hotel Muscat',ar:'جي دبليو ماريوت مسقط',a:'مدينة العرفان، مرتفعات المطار',img:'images/hotels/jw-marriott-muscat.jpg',alt:'قاعة احتفالات فندق JW Marriott مسقط',map:'https://www.google.com/maps/search/?api=1&query=JW+Marriott+Hotel+Muscat',gal:'https://www.marriott.com/en-us/hotels/mctmj-jw-marriott-hotel-muscat/photos/',halls:'قاعات الاحتفالات',cap:'بانتظار التأكيد',out:'بانتظار التأكيد'},
+ {id:'ic',n:'InterContinental Muscat',ar:'إنتركونتيننتال مسقط',a:'شاطئ القرم، شارع الخارجية',img:'images/hotels/intercontinental-muscat.jpg',alt:'قاعة في فندق إنتركونتيننتال مسقط',map:'https://www.google.com/maps/search/?api=1&query=InterContinental+Muscat',gal:'https://www.ihg.com/intercontinental/hotels/us/en/muscat/mscha/hoteldetail/gallery',halls:'قاعة جبرين',cap:'بانتظار التأكيد',out:'Palm Garden (للاستفسار)'},
+ {id:'tivoli',n:'Tivoli LA VIE Muscat',ar:'تيفولي لا في مسقط',a:'مدينة العرفان',img:'images/hotels/tivoli-la-vie-muscat.jpg',alt:'قاعة جُمان في فندق تيفولي لا في مسقط',map:'https://www.google.com/maps/search/?api=1&query=23.566666%2C58.306055',gal:'https://media.minorhotels.com/en-GLO/assets/241590/',halls:'قاعة جُمان',cap:'بانتظار التأكيد',out:'Hole 10 (للاستفسار)'}];
 const QS=[
  {q:'ماذا يعني PM في أعمال الصيانة؟',a:['إدارة المشاريع','الصيانة الوقائية','الصيانة الطارئة','مراقبة الأداء'],c:1},
  {q:'اقترب موعد انتهاء عقد إيجار أحد المواقع. ما الإجراء الصحيح؟',a:['الانتظار حتى انتهاء العقد','إيقاف الموقع مؤقتاً','إبلاغ فريق عقود المواقع مبكراً لبدء التجديد','الاتفاق مع المالك شفهياً'],c:2},
  {q:'وصل بلاغ عطل في أحد المواقع. ما الخطوة الأولى؟',a:['تسجيل البلاغ وتحديد أولويته حسب أثره على الخدمة','إغلاق البلاغ بعد الاتصال بالعميل','انتظار بلاغ ثانٍ للتأكد','تحويله لأي فريق دون مراجعة'],c:0}];
 const TOP=[['مريم البلوشية','فريق الميدان',960],['سالم الحارثي','الصيانة الوقائية',930],['خالد الرواحي','عقود المواقع',890],['نورة السعدية','مركز البلاغات',870],['أحمد الهنائي','فريق الميدان',845]];
 let st={h:{},pick:null,ok:{}};
-try{const v=JSON.parse(localStorage.getItem('od-omantel-v1'));if(v)st=Object.assign(st,v)}catch(e){}
-const save=()=>{try{localStorage.setItem('od-omantel-v1',JSON.stringify(st))}catch(e){}};
+try{const v=JSON.parse(localStorage.getItem('od-omantel-v2'));if(v)st=Object.assign(st,v)}catch(e){}
+const save=()=>{try{localStorage.setItem('od-omantel-v2',JSON.stringify(st))}catch(e){}};
 const check='<svg viewBox="0 0 84 84"><circle cx="42" cy="42" r="40" fill="#7cc242"/><path d="M24 43l12 12 24-26" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 
 function qr(seed){let s=seed;const r=()=>(s=s*16807%2147483647)/2147483647;const N=25;let o='';
@@ -422,13 +435,14 @@ $('#dots').innerHTML=Array.from({length:150},(_,i)=>`<i style="animation-delay:$
 
 /* s2 hotels */
 function renderHotels(){$('#hotels').innerHTML=HOTELS.map(h=>{const d=st.h[h.id]||{};const p=+d.p||0;
- return `<article class="hotel${st.pick===h.id?' pick':''}" data-id="${h.id}"><label class="slot"><input type="file" accept="image/*" hidden><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-5h6v5M9 10h.01M15 10h.01M12 10h.01"/></svg>أضف صورة الفندق</span></label>
- <div class="hb"><h3>${h.n}</h3><div class="price${p?'':' wait'}">${p?fmt(p)+' ر.ع<small>لـ150 موظفاً، نحو '+fmt(p/150)+' ر.ع للفرد</small>':'بانتظار عرض السعر'}</div>
- <label class="f">السعر لـ150 (ر.ع)<input type="number" min="0" inputmode="numeric" id="p-${h.id}" data-f="p" value="${d.p||''}" placeholder="—"></label>
- <label class="f">سعة القاعة<input type="number" min="0" inputmode="numeric" id="c-${h.id}" data-f="c" value="${d.c||''}" placeholder="بانتظار التأكيد"></label>
- <label class="f">جلسة خارجية<select id="o-${h.id}" data-f="o">${['بانتظار التأكيد','متوفرة','غير متوفرة'].map(o=>`<option${d.o===o?' selected':''}>${o}</option>`).join('')}</select></label>
- <button class="btn ${st.pick===h.id?'pri':'ghost'} pickbtn" data-pick>${st.pick===h.id?'مرشّح للاعتماد':'رشّح للاعتماد'}</button></div></article>`}).join('');
- HOTELS.forEach(h=>{const im=imgs[h.id];if(im){const s=document.querySelector(`[data-id="${h.id}"] .slot`);s.style.backgroundImage=`url(${im})`;s.classList.add('has')}})}
+ return `<article class="hotel${st.pick===h.id?' pick':''}" data-id="${h.id}"><label class="slot" title="اضغط لاستبدال الصورة"><input type="file" accept="image/*" hidden><img src="${h.img}" alt="${h.alt}" loading="lazy" onerror="this.remove()"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-5h6v5M9 10h.01M15 10h.01M12 10h.01"/></svg>${h.ar}<br><small>الصورة الرسمية في «الصور الرسمية»</small></span></label>
+ <div class="hb"><div><h3 dir="ltr" style="text-align:right">${h.n}</h3><div class="area">${h.a}</div></div><div class="price${p?'':' wait'}">${p?fmt(p)+' ر.ع<small>لـ150 موظفاً، نحو '+fmt(p/150)+' ر.ع للفرد</small>':'بانتظار عرض السعر'}</div>
+ <dl class="facts"><dt>للاستفسار</dt><dd>${h.halls}</dd><dt>السعة</dt><dd>${h.cap}</dd><dt>جلسة خارجية</dt><dd>${h.out}</dd></dl>
+ ${h.warn?`<p class="hwarn">${h.warn}</p>`:''}
+ <label class="f">السعر (ر.ع)<input type="number" min="0" inputmode="numeric" id="p-${h.id}" data-f="p" value="${d.p||''}" placeholder="—"></label>
+ <div class="links"><a class="btn ghost" href="${h.map}" target="_blank" rel="noopener">اللوكيشن</a><a class="btn ghost" href="${h.gal}" target="_blank" rel="noopener">الصور الرسمية</a></div>
+ <button class="btn ${st.pick===h.id?'pri':'blue'} pickbtn" data-pick>${st.pick===h.id?'مرشّح للاعتماد':'رشّح للاعتماد'}</button></div></article>`}).join('');
+ HOTELS.forEach(h=>{const im=imgs[h.id];if(im){const s=document.querySelector(`[data-id="${h.id}"] .slot`);s.querySelector('img')?.remove();s.style.backgroundImage=`url(${im})`;s.classList.add('has')}})}
 const imgs={};
 $('#hotels').addEventListener('change',e=>{const card=e.target.closest('.hotel');if(!card)return;const id=card.dataset.id;
  if(e.target.type==='file'){readImg(e.target.files[0],u=>{imgs[id]=u;renderHotels()});return}
@@ -503,6 +517,6 @@ document.querySelectorAll('#xpBtn,[data-xp]').forEach(b=>b.onclick=xOpen);
 $('#xpClose').onclick=xClose;$('#xPrev').onclick=()=>xGo(xi>=SC.length?SC.length-1:xi-1);$('#xNext').onclick=()=>xGo(xi+1);$('#xPlay').onclick=togglePlay;
 document.addEventListener('fullscreenchange',()=>{if(!document.fullscreenElement&&!$('#xp').hidden&&false)xClose()});
 
-renderHotels();renderBudget();go(0);fromHash();
+renderHotels();renderBudget();if(/^#s[1-7]$/.test(location.hash))fromHash();else go(0);
 }
 </script>
