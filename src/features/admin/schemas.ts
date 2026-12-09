@@ -63,7 +63,7 @@ export type FormState = {
   redirectTo?: string;
 };
 
-const KNOWN = new Set(["required", "tooLong", "invalidNumber", "invalidSlug", "passwordRules", "passwordMismatch", "invalidEmail"]);
+const KNOWN = new Set(["required", "tooLong", "invalidUrl", "invalidNumber", "invalidSlug", "passwordRules", "passwordMismatch", "invalidEmail"]);
 
 export function fieldErrors(error: z.ZodError): Record<string, string> {
   const out: Record<string, string> = {};

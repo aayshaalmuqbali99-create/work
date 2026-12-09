@@ -2,6 +2,7 @@
  * Seed / re-import. Safe to run many times:
  *  - categories are upserted by key (names refreshed),
  *  - devices are created only if their sourceKey does not exist yet — admin edits are never overwritten,
+ *  - museum pieces are created (published) only if their slug does not exist yet — never overwritten or re-created,
  *  - the first ADMIN is created only when no admin exists and ADMIN_EMAIL / ADMIN_PASSWORD are set.
  *
  * Run: npm run db:seed
@@ -13,6 +14,7 @@ import inventory from "../src/data/inventory-rows.json";
 import extra from "../content/extra-devices.json";
 import updates from "../content/device-updates.json";
 import adminReset from "../content/admin-reset.json";
+import museumPieces from "../content/museum-pieces.json";
 import { slugify } from "../src/lib/slug";
 
 const db = new PrismaClient();
@@ -252,6 +254,24 @@ async function main() {
       console.log("Administrator password reset (one-time).");
     }
   }
+
+  // 4c) Omantel Museum starter pieces (create-only; later edits and deletions in the control panel are kept)
+  let museumCreated = 0;
+  for (const { images, sections, references, ...p } of museumPieces) {
+    if (await db.museumItem.findUnique({ where: { slug: p.slug }, select: { id: true } })) continue;
+    await db.museumItem.create({
+      data: {
+        ...p,
+        kind: p.kind as "OBJECT" | "PHOTO" | "DOCUMENT",
+        status: "PUBLISHED",
+        sections: sections as Prisma.InputJsonValue,
+        references: references as Prisma.InputJsonValue,
+        images: { create: images.map((im, i) => ({ ...im, sortOrder: i })) },
+      },
+    });
+    museumCreated++;
+  }
+  if (museumCreated) console.log(`Museum pieces created: ${museumCreated}`);
 
   // 5) first administrator
   const admins = await db.user.count({ where: { role: "ADMIN" } });

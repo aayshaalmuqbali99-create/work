@@ -1,6 +1,6 @@
 # LabSouq — Development Status
 
-_Last updated: 2026-11-08_
+_Last updated: 2026-12-09_
 
 ## Completed
 - Phase 1 — project and workbook inspection (see `DEVELOPMENT_PLAN.md` §1).
@@ -52,6 +52,17 @@ _Last updated: 2026-11-08_
     docker-compose (Postgres + app + Caddy HTTPS), `/api/health`, sitemap.xml, robots.txt, canonical URLs,
     Arabic deployment guide `docs/DEPLOYMENT.md`. Standalone server tested end to end; Docker image itself not
     built here (no Docker daemon in this environment).
+
+- Omantel Museum (2026-12-09):
+  - New tables MuseumItem + MuseumImage (migration `museum`), separate from devices: display only, never in assets or requests.
+  - Control panel «متحف عُمانتل» (`/admin/museum`): list with status tabs and search; add/edit every field in Arabic and
+    English (title, subtitle, number, type, hall, order, short + full text, data table, steps/timeline, free extra
+    sections, sources with links, video caption); multiple photos with captions, reorder, delete; video upload
+    (MP4/WebM up to 4 MB) or YouTube / direct link; publish / unpublish / archive / restore; delete (admins, soft); audit log.
+  - Public pages `/museum` (grouped by hall) and `/museum/[slug]` (gallery with zoom, data, video, steps, sections, sources,
+    related pieces); header/footer link; sitemap. `/media` now serves byte ranges for video.
+  - Seed creates 4 starter pieces from `content/museum-pieces.json` (create-only, never overwrites panel edits).
+  - Verified locally (PostgreSQL 16 + production build + Playwright).
 
 ## In progress
 - Phase 2 (part 2): shadcn/ui base components (button, input, card, dialog), full design-system page.

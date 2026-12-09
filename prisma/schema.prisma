@@ -269,3 +269,71 @@ model AssetRequest {
 
   @@index([status, createdAt])
 }
+
+enum MuseumKind {
+  OBJECT // a physical piece (device, tool…)
+  PHOTO // a historical photograph
+  DOCUMENT // a paper, decree, manual…
+}
+
+/// A piece in the Omantel Museum. Display only: never for sale or donation, separate from Device.
+model MuseumItem {
+  id         String        @id @default(cuid())
+  slug       String        @unique
+  /// Inventory number shown on the label, e.g. "OMT.2026.002".
+  number     String        @default("")
+  status     ContentStatus @default(DRAFT)
+  kind       MuseumKind    @default(OBJECT)
+  hallAr     String        @default("")
+  hallEn     String        @default("")
+  titleAr    String        @default("")
+  titleEn    String        @default("")
+  /// Second line under the title (e.g. the name in the other language or a short tagline).
+  subtitleAr String        @default("")
+  subtitleEn String        @default("")
+  /// Short text for cards and the top of the page.
+  summaryAr  String        @default("")
+  summaryEn  String        @default("")
+  /// Full text; blank lines separate paragraphs.
+  bodyAr     String        @default("")
+  bodyEn     String        @default("")
+  /// Data table, one "Label: value" per entry (only verified information).
+  factsAr    String[]      @default([])
+  factsEn    String[]      @default([])
+  /// "How it worked" / timeline steps, one per entry.
+  stepsAr    String[]      @default([])
+  stepsEn    String[]      @default([])
+  stepsTitleAr String      @default("")
+  stepsTitleEn String      @default("")
+  /// Extra free sections: [{ titleAr, titleEn, bodyAr, bodyEn }]
+  sections   Json          @default("[]")
+  /// Sources: [{ label, url }]
+  references Json          @default("[]")
+  /// Uploaded file (/media/...), a file in /public, or a YouTube / web link.
+  videoUrl   String?
+  videoCaptionAr String    @default("")
+  videoCaptionEn String    @default("")
+  sortOrder  Int           @default(0)
+  deletedAt  DateTime?
+  createdAt  DateTime      @default(now())
+  updatedAt  DateTime      @updatedAt
+  images     MuseumImage[]
+
+  @@index([status, sortOrder])
+  @@index([deletedAt])
+}
+
+model MuseumImage {
+  id        String     @id @default(cuid())
+  itemId    String
+  item      MuseumItem @relation(fields: [itemId], references: [id], onDelete: Cascade)
+  url       String
+  width     Int
+  height    Int
+  captionAr String     @default("")
+  captionEn String     @default("")
+  sortOrder Int        @default(0)
+  createdAt DateTime   @default(now())
+
+  @@index([itemId, sortOrder])
+}

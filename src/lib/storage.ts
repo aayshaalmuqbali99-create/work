@@ -15,6 +15,8 @@ import sharp from "sharp";
 export const UPLOAD_DIR = path.resolve(process.env.UPLOAD_DIR || "./uploads");
 export const MAX_IMAGE_BYTES = 8 * 1024 * 1024;
 export const MAX_MODEL_BYTES = 30 * 1024 * 1024;
+/** Vercel limits one request to ~4.5 MB, so uploaded videos must stay below this; longer videos go in as a link. */
+export const MAX_VIDEO_BYTES = 4 * 1024 * 1024;
 const ALLOWED = new Set(["jpeg", "png", "webp"]);
 const useS3 = !!process.env.S3_BUCKET;
 
@@ -37,7 +39,7 @@ async function s3() {
 }
 
 /** Keys look like "devices/<uuid>.webp" — only these characters are ever accepted. */
-const KEY_RE = /^[a-z0-9-]+\/[a-f0-9-]+\.(webp|jpg|jpeg|png|glb)$/;
+const KEY_RE = /^[a-z0-9-]+\/[a-f0-9-]+\.(webp|jpg|jpeg|png|glb|mp4|webm)$/;
 
 function localPath(key: string) {
   const file = path.resolve(UPLOAD_DIR, key);
@@ -89,7 +91,7 @@ export async function deleteStored(url: string) {
 }
 
 /** Validates by decoding the actual bytes (not the file name or MIME header), re-encodes to WebP (strips metadata). */
-export async function saveImage(file: File): Promise<{ url: string; width: number; height: number }> {
+export async function saveImage(file: File, folder = "devices"): Promise<{ url: string; width: number; height: number }> {
   if (!file || file.size === 0) throw new UploadError("EMPTY");
   if (file.size > MAX_IMAGE_BYTES) throw new UploadError("TOO_LARGE");
   const input = Buffer.from(await file.arrayBuffer());
@@ -101,7 +103,7 @@ export async function saveImage(file: File): Promise<{ url: string; width: numbe
   }
   if (!meta.format || !ALLOWED.has(meta.format)) throw new UploadError("BAD_TYPE");
   const { data, info } = await sharp(input).rotate().resize({ width: 1600, height: 1600, fit: "inside", withoutEnlargement: true }).webp({ quality: 85 }).toBuffer({ resolveWithObject: true });
-  const url = await put(`devices/${randomUUID()}.webp`, data, "image/webp");
+  const url = await put(`${folder}/${randomUUID()}.webp`, data, "image/webp");
   return { url, width: info.width, height: info.height };
 }
 
@@ -109,4 +111,16 @@ export async function saveImage(file: File): Promise<{ url: string; width: numbe
 export async function saveBinary(data: Buffer, folder: string, ext: string): Promise<{ url: string }> {
   const types: Record<string, string> = { glb: "model/gltf-binary" };
   return { url: await put(`${folder}/${randomUUID()}.${ext}`, data, types[ext] ?? "application/octet-stream") };
+}
+
+/** Video upload (MP4 or WebM), checked by its file signature, not its name. */
+export async function saveVideo(file: File, folder = "museum"): Promise<{ url: string }> {
+  if (!file || file.size === 0) throw new UploadError("EMPTY");
+  if (file.size > MAX_VIDEO_BYTES) throw new UploadError("TOO_LARGE");
+  const data = Buffer.from(await file.arrayBuffer());
+  const isMp4 = data.length > 12 && data.toString("latin1", 4, 8) === "ftyp";
+  const isWebm = data.length > 4 && data.readUInt32BE(0) === 0x1a45dfa3;
+  if (!isMp4 && !isWebm) throw new UploadError("BAD_TYPE");
+  const ext = isMp4 ? "mp4" : "webm";
+  return { url: await put(`${folder}/${randomUUID()}.${ext}`, data, `video/${ext}`) };
 }

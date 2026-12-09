@@ -8,6 +8,7 @@ export const primaryNav = [
   { key: "about", href: "/about" },
   { key: "equipment", href: "/equipment" },
   { key: "new", href: "/equipment/new" },
+  { key: "museum", href: "/museum" },
   { key: "categories", href: "/#categories" },
   { key: "request", href: "/request" },
   // Opens the control panel; signed-out visitors are sent to the password-protected login page.

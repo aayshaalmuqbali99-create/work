@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import { useTranslations } from "next-intl";
 import { AnimatePresence, motion } from "motion/react";
-import { Bell, ChevronDown, Home, Info, Sparkles, LayoutGrid, LayoutDashboard, LogOut, Menu, PackageOpen, ShoppingCart, User, X, type LucideIcon } from "lucide-react";
+import { Bell, ChevronDown, Home, Info, Landmark, Sparkles, LayoutGrid, LayoutDashboard, LogOut, Menu, PackageOpen, ShoppingCart, User, X, type LucideIcon } from "lucide-react";
 import { Link, usePathname } from "@/i18n/navigation";
 import { logoutAction } from "@/features/admin/auth-actions";
 import { Logo, type BrandProps } from "./logo";
@@ -14,6 +14,7 @@ import { cn } from "@/lib/utils";
 const ICONS: Record<(typeof primaryNav)[number]["key"], LucideIcon> = {
   home: Home,
   equipment: PackageOpen,
+  museum: Landmark,
   new: Sparkles,
   categories: LayoutGrid,
   request: ShoppingCart,
