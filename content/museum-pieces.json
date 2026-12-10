@@ -281,6 +281,156 @@
   ]
  },
  {
+  "kind": "OBJECT",
+  "hallAr": "قاعة الاتصالات",
+  "hallEn": "Telecommunications Hall",
+  "bodyAr": "",
+  "bodyEn": "",
+  "references": [],
+  "videoUrl": null,
+  "videoCaptionAr": "",
+  "videoCaptionEn": "",
+  "stepsTitleAr": "",
+  "stepsTitleEn": "",
+  "stepsAr": [],
+  "stepsEn": [],
+  "slug": "green-push-button-telephone",
+  "number": "OMT.2026.005",
+  "sortOrder": 50,
+  "titleAr": "هاتف مكتبي بأزرار",
+  "titleEn": "Push-button Desk Telephone",
+  "subtitleAr": "هاتف أخضر بلوحة أزرار",
+  "subtitleEn": "Green telephone with a push-button keypad",
+  "summaryAr": "هاتف مكتبي أخضر بلونين، بلوحة أزرار للأرقام وسمّاعة متصلة بسلك حلزوني. تحت الأزرار شريط عليه شعار «CENTREL».",
+  "summaryEn": "A two-tone green desk telephone with a push-button keypad and a handset on a coiled cord. Below the keys is a strip bearing the “CENTREL” logo.",
+  "factsAr": [
+   "النوع: هاتف مكتبي بأزرار",
+   "اللون: أخضر بدرجتين",
+   "لوحة الأزرار: ١٢ زراً، منها ١٠ للأرقام",
+   "الملصق الظاهر: ⁦CENTREL⁩",
+   "حامل السمّاعة: معدني لامع",
+   "السلك: حلزوني",
+   "الشركة المصنّعة: غير موثّق",
+   "سنة الصنع: غير موثّق"
+  ],
+  "factsEn": [
+   "Type: push-button desk telephone",
+   "Colour: two-tone green",
+   "Keypad: 12 keys, 10 of them digits",
+   "Visible label: CENTREL",
+   "Handset cradle: polished metal",
+   "Cord: coiled",
+   "Maker: not documented",
+   "Year made: not documented"
+  ],
+  "sections": [],
+  "images": [
+   {
+    "url": "/museum/green-phone-handset.jpg",
+    "width": 1584,
+    "height": 1538,
+    "captionAr": "الهاتف والسمّاعة بجانبه",
+    "captionEn": "The telephone with its handset beside it"
+   },
+   {
+    "url": "/museum/green-phone-top.jpg",
+    "width": 1800,
+    "height": 1507,
+    "captionAr": "من الأعلى، والسمّاعة في مكانها",
+    "captionEn": "From above, handset in place"
+   },
+   {
+    "url": "/museum/green-phone-logo.jpg",
+    "width": 1275,
+    "height": 411,
+    "captionAr": "شعار CENTREL تحت لوحة الأزرار",
+    "captionEn": "The CENTREL logo below the keypad"
+   }
+  ]
+ },
+ {
+  "kind": "OBJECT",
+  "hallAr": "قاعة الاتصالات",
+  "hallEn": "Telecommunications Hall",
+  "bodyAr": "",
+  "bodyEn": "",
+  "references": [],
+  "videoUrl": null,
+  "videoCaptionAr": "",
+  "videoCaptionEn": "",
+  "stepsTitleAr": "",
+  "stepsTitleEn": "",
+  "stepsAr": [],
+  "stepsEn": [],
+  "slug": "hp-3556a-psophometer",
+  "number": "OMT.2026.006",
+  "sortOrder": 60,
+  "titleAr": "مقياس الضوضاء الهاتفية",
+  "titleEn": "Psophometer",
+  "subtitleAr": "HP 3556A · Hewlett Packard",
+  "subtitleEn": "HP 3556A · Hewlett Packard",
+  "summaryAr": "جهاز محمول لقياس مستوى الإشارة والضوضاء في خطوط الهاتف، بمرشّحات وزن للهاتف والبرامج. في غطائه بطاقة تعليمات التشغيل.",
+  "summaryEn": "A portable instrument for measuring signal level and noise on telephone lines, with weighting filters for telephone and programme circuits. Its lid holds the operating-instructions card.",
+  "factsAr": [
+   "الطراز: ⁦3556A PSOPHOMETER⁩",
+   "الشركة المصنّعة: ⁦Hewlett Packard⁩",
+   "نطاق القياس: ⁦−80 … +30 dBm⁩",
+   "المرشّحات: ⁦TELEPH · PROGR · 3 kHz LPF · 15 kHz LPF⁩",
+   "زمن الاستجابة: ⁦200 ms · 500 ms⁩",
+   "التشغيل: بطارية قابلة للشحن، أو كهرباء ٩٠–٢٥٠ فولت",
+   "الحمل: صندوق بغطاء ومقبض جلدي؛ على الصندوق شريط مكتوب عليه ٩",
+   "سنة الصنع: غير موثّق"
+  ],
+  "factsEn": [
+   "Model: 3556A PSOPHOMETER",
+   "Maker: Hewlett Packard",
+   "Range: −80 … +30 dBm",
+   "Filters: TELEPH · PROGR · 3 kHz LPF · 15 kHz LPF",
+   "Response: 200 ms · 500 ms",
+   "Power: rechargeable battery, or 90–250 V mains",
+   "Carrying: case with lid and leather handle; a tape on the case reads 9",
+   "Year made: not documented"
+  ],
+  "sections": [
+   {
+    "titleAr": "ماذا كان يقيس",
+    "titleEn": "What it measured",
+    "bodyAr": "بطاقة التعليمات في الغطاء تشرح ثلاثة قياسات:\nالمستوى (Level).\nالضوضاء على الخط (Noise Metallic).\nالضوضاء بالنسبة للأرضي (Noise-to-Ground).",
+    "bodyEn": "The instruction card in the lid explains three measurements:\nLevel.\nNoise Metallic.\nNoise-to-Ground."
+   }
+  ],
+  "images": [
+   {
+    "url": "/museum/psophometer-front.jpg",
+    "width": 1487,
+    "height": 1753,
+    "captionAr": "اللوحة الأمامية",
+    "captionEn": "Front panel"
+   },
+   {
+    "url": "/museum/psophometer-open.jpg",
+    "width": 1350,
+    "height": 1800,
+    "captionAr": "مع الغطاء مفتوحاً",
+    "captionEn": "With the lid open"
+   },
+   {
+    "url": "/museum/psophometer-instructions.jpg",
+    "width": 1700,
+    "height": 1700,
+    "captionAr": "بطاقة تعليمات التشغيل داخل الغطاء",
+    "captionEn": "Operating-instructions card inside the lid"
+   },
+   {
+    "url": "/museum/psophometer-case.jpg",
+    "width": 1239,
+    "height": 1218,
+    "captionAr": "الصندوق مغلقاً",
+    "captionEn": "The closed case"
+   }
+  ]
+ },
+ {
   "slug": "ericsson-line-test-telephone",
   "number": "OMT.2026.007",
   "kind": "OBJECT",
