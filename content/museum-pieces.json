@@ -4,8 +4,8 @@
   "number": "OMT.2026.001",
   "kind": "PHOTO",
   "sortOrder": 10,
-  "hallAr": "من تاريخ عمانتل",
-  "hallEn": "From Omantel's history",
+  "hallAr": "الصور",
+  "hallEn": "Photos",
   "titleAr": "مبنى وزارة البريد والبرق والهاتف",
   "titleEn": "Ministry of Posts, Telegraphs and Telephones Building",
   "subtitleAr": "صورة فوتوغرافية ملوّنة مؤطّرة",
@@ -80,12 +80,403 @@
   ]
  },
  {
+  "slug": "drafting-office",
+  "number": "OMT.2026.003",
+  "kind": "PHOTO",
+  "sortOrder": 20,
+  "hallAr": "الصور",
+  "hallEn": "Photos",
+  "titleAr": "مكتب الرسم الهندسي في عمانتل",
+  "titleEn": "The drafting office at Omantel",
+  "subtitleAr": "صورة فوتوغرافية ملوّنة مؤطّرة",
+  "subtitleEn": "Framed colour photograph",
+  "summaryAr": "موظفات وموظفون عُمانيون في عمانتل يعملون على طاولات رسم مجهّزة بآلات رسم ومصابيح، وخلفهم خزائن أدراج مسطّحة لحفظ المخططات.",
+  "summaryEn": "Omani women and men at Omantel working at drafting tables fitted with drafting machines and lamps, with flat-drawer cabinets for plans behind them.",
+  "bodyAr": "",
+  "bodyEn": "",
+  "factsAr": [
+   "النوع: صورة فوتوغرافية ملوّنة مؤطّرة",
+   "الجهة: عمانتل",
+   "تاريخ الالتقاط: غير موثّق"
+  ],
+  "factsEn": [
+   "Type: Framed colour photograph",
+   "Organisation: Omantel",
+   "Date taken: not documented"
+  ],
+  "stepsTitleAr": "",
+  "stepsTitleEn": "",
+  "stepsAr": [],
+  "stepsEn": [],
+  "sections": [],
+  "references": [],
+  "videoUrl": null,
+  "videoCaptionAr": "",
+  "videoCaptionEn": "",
+  "images": [
+   {
+    "url": "/museum/drafting-office.jpg",
+    "width": 2200,
+    "height": 1494,
+    "captionAr": "",
+    "captionEn": ""
+   }
+  ]
+ },
+ {
+  "slug": "technician-wiring",
+  "number": "OMT.2026.004",
+  "kind": "PHOTO",
+  "sortOrder": 30,
+  "hallAr": "الصور",
+  "hallEn": "Photos",
+  "titleAr": "فنّي من عمانتل أثناء توصيل الأسلاك",
+  "titleEn": "An Omantel technician wiring a connection box",
+  "subtitleAr": "صورة فوتوغرافية ملوّنة مؤطّرة",
+  "subtitleEn": "Framed colour photograph",
+  "summaryAr": "فنّي من عمانتل يوصّل أسلاكاً داخل علبة توصيل مثبّتة، مستخدماً أداة يدوية صغيرة.",
+  "summaryEn": "An Omantel technician connecting wires inside a mounted connection box with a small hand tool.",
+  "bodyAr": "",
+  "bodyEn": "",
+  "factsAr": [
+   "النوع: صورة فوتوغرافية ملوّنة مؤطّرة",
+   "الجهة: عمانتل",
+   "تاريخ الالتقاط: غير موثّق"
+  ],
+  "factsEn": [
+   "Type: Framed colour photograph",
+   "Organisation: Omantel",
+   "Date taken: not documented"
+  ],
+  "stepsTitleAr": "",
+  "stepsTitleEn": "",
+  "stepsAr": [],
+  "stepsEn": [],
+  "sections": [],
+  "references": [],
+  "videoUrl": null,
+  "videoCaptionAr": "",
+  "videoCaptionEn": "",
+  "images": [
+   {
+    "url": "/museum/technician-wiring.jpg",
+    "width": 1462,
+    "height": 2200,
+    "captionAr": "",
+    "captionEn": ""
+   }
+  ]
+ },
+ {
+  "kind": "OBJECT",
+  "hallAr": "الهواتف",
+  "hallEn": "Telephones",
+  "bodyAr": "",
+  "bodyEn": "",
+  "references": [],
+  "videoUrl": null,
+  "videoCaptionAr": "",
+  "videoCaptionEn": "",
+  "stepsTitleAr": "",
+  "stepsTitleEn": "",
+  "stepsAr": [],
+  "stepsEn": [],
+  "slug": "green-push-button-telephone",
+  "number": "OMT.2026.005",
+  "sortOrder": 110,
+  "titleAr": "هاتف مكتبي بأزرار",
+  "titleEn": "Push-button Desk Telephone",
+  "subtitleAr": "هاتف أخضر بلوحة أزرار",
+  "subtitleEn": "Green telephone with a push-button keypad",
+  "summaryAr": "هاتف مكتبي أخضر بلونين، بلوحة أزرار للأرقام وسمّاعة متصلة بسلك حلزوني. تحت الأزرار شريط عليه شعار «CENTREL».",
+  "summaryEn": "A two-tone green desk telephone with a push-button keypad and a handset on a coiled cord. Below the keys is a strip bearing the “CENTREL” logo.",
+  "factsAr": [
+   "النوع: هاتف مكتبي بأزرار",
+   "اللون: أخضر بدرجتين",
+   "لوحة الأزرار: ١٢ زراً، منها ١٠ للأرقام",
+   "الملصق الظاهر: ⁦CENTREL⁩",
+   "حامل السمّاعة: معدني لامع",
+   "السلك: حلزوني",
+   "الشركة المصنّعة: غير موثّق",
+   "سنة الصنع: غير موثّق"
+  ],
+  "factsEn": [
+   "Type: push-button desk telephone",
+   "Colour: two-tone green",
+   "Keypad: 12 keys, 10 of them digits",
+   "Visible label: CENTREL",
+   "Handset cradle: polished metal",
+   "Cord: coiled",
+   "Maker: not documented",
+   "Year made: not documented"
+  ],
+  "sections": [],
+  "images": [
+   {
+    "url": "/museum/green-phone-handset.jpg",
+    "width": 1584,
+    "height": 1538,
+    "captionAr": "الهاتف والسمّاعة بجانبه",
+    "captionEn": "The telephone with its handset beside it"
+   },
+   {
+    "url": "/museum/green-phone-top.jpg",
+    "width": 1800,
+    "height": 1507,
+    "captionAr": "من الأعلى، والسمّاعة في مكانها",
+    "captionEn": "From above, handset in place"
+   },
+   {
+    "url": "/museum/green-phone-logo.jpg",
+    "width": 1275,
+    "height": 411,
+    "captionAr": "شعار CENTREL تحت لوحة الأزرار",
+    "captionEn": "The CENTREL logo below the keypad"
+   }
+  ]
+ },
+ {
+  "slug": "ericsson-line-test-telephone",
+  "number": "OMT.2026.007",
+  "kind": "OBJECT",
+  "sortOrder": 120,
+  "hallAr": "الهواتف",
+  "hallEn": "Telephones",
+  "titleAr": "هاتف اختبار الخطوط",
+  "titleEn": "Line Test Telephone",
+  "subtitleAr": "Ericsson · صُنع في السويد",
+  "subtitleEn": "Ericsson · Made in Sweden",
+  "summaryAr": "هاتف محمول من إريكسون في صندوق معدني بحزام جلدي، فيه سمّاعة ومفاتيح للرنين والإشارة. يشبه هواتف الاختبار التي كان فنيو الخطوط يحملونها إلى الميدان.",
+  "summaryEn": "A portable Ericsson telephone in a metal case with a leather strap, holding a handset and switches for ringing and signalling. It resembles the test telephones line technicians carried into the field.",
+  "bodyAr": "",
+  "bodyEn": "",
+  "factsAr": [
+   "الشركة المصنّعة: Ericsson",
+   "بلد الصنع: السويد — ⁦MADE IN SWEDEN⁩",
+   "أرقام ظاهرة جزئياً: ⁦…DPA 0101⁩ · ⁦…A5 7310⁩",
+   "المفاتيح: ⁦RINGNING (A ↔ B)⁩ · ⁦SIGN.⁩ · ⁦NORMAL / HÖGRE / LÄGRE⁩",
+   "السمّاعة: باكلايت أسود",
+   "الحمل: صندوق معدني بغطاء منفصل وحزام جلدي",
+   "رقم الطراز الكامل: غير موثّق",
+   "سنة الصنع: غير موثّق"
+  ],
+  "factsEn": [
+   "Maker: Ericsson",
+   "Country: Sweden (MADE IN SWEDEN)",
+   "Partly visible numbers: …DPA 0101 · …A5 7310",
+   "Switches: RINGNING (A ↔ B) · SIGN. · NORMAL / HÖGRE / LÄGRE",
+   "Handset: black Bakelite",
+   "Carrying: metal case with separate lid and leather strap",
+   "Full model number: not documented",
+   "Year made: not documented"
+  ],
+  "stepsTitleAr": "",
+  "stepsTitleEn": "",
+  "stepsAr": [],
+  "stepsEn": [],
+  "sections": [
+   {
+    "titleAr": "معاني الكلمات السويدية على اللوحة",
+    "titleEn": "The Swedish words on the panel",
+    "bodyAr": "كلمة RINGNING تعني «الرنين»، ومفتاحها يتحوّل بين الوضعين A و B.\nكلمة SIGN تعني «الإشارة».\nوعبارة NORMAL / HÖGRE / LÄGRE تعني: عادي / أعلى / أدنى.",
+    "bodyEn": "RINGNING means “ringing”, and its switch moves between A and B.\nSIGN. is short for “signal”.\nNORMAL / HÖGRE / LÄGRE mean normal / higher / lower."
+   }
+  ],
+  "references": [],
+  "videoUrl": null,
+  "videoCaptionAr": "",
+  "videoCaptionEn": "",
+  "images": [
+   {
+    "url": "/museum/ericsson-test-phone-closed.jpg",
+    "width": 1422,
+    "height": 1320,
+    "captionAr": "الصندوق مغلقاً، وعلى غطائه شعار Ericsson",
+    "captionEn": "Closed case with the Ericsson logo on the lid"
+   },
+   {
+    "url": "/museum/ericsson-test-phone-open.jpg",
+    "width": 1800,
+    "height": 1350,
+    "captionAr": "مفتوحاً مع السمّاعة",
+    "captionEn": "Open, with the handset"
+   },
+   {
+    "url": "/museum/ericsson-test-phone-top.jpg",
+    "width": 1800,
+    "height": 1350,
+    "captionAr": "من الأعلى: لوحة المفاتيح والسلك الملفوف والقابس",
+    "captionEn": "From above: the switch panel, coiled cord and plug"
+   },
+   {
+    "url": "/museum/ericsson-test-phone-panel.jpg",
+    "width": 1380,
+    "height": 640,
+    "captionAr": "لوحة المفاتيح وعبارة MADE IN SWEDEN",
+    "captionEn": "Switch panel and the words MADE IN SWEDEN"
+   }
+  ]
+ },
+ {
+  "kind": "OBJECT",
+  "hallAr": "الهواتف",
+  "hallEn": "Telephones",
+  "bodyAr": "",
+  "bodyEn": "",
+  "sections": [],
+  "references": [],
+  "videoUrl": null,
+  "videoCaptionAr": "",
+  "videoCaptionEn": "",
+  "slug": "card-payphone",
+  "number": "OMT.2026.008",
+  "sortOrder": 130,
+  "titleAr": "هاتف عمومي بالبطاقة",
+  "titleEn": "Card Payphone",
+  "subtitleAr": "هاتف عمومي بإرشادات عربية وإنجليزية",
+  "subtitleEn": "Public payphone with Arabic and English instructions",
+  "summaryAr": "هاتف عمومي بيج اللون يعمل بالبطاقة، بشاشة صغيرة ولوحة أرقام معدنية وسمّاعة بسلك معدني مدرّع. على لوحته شعار فيه سمّاعة هاتف وفي وسطها الخنجر والسيفان.",
+  "summaryEn": "A beige public payphone that works with a card, with a small display, a metal keypad and a handset on an armoured metal cord. Its panel carries a logo of a telephone with the khanjar and crossed swords at its centre.",
+  "factsAr": [
+   "النوع: هاتف عمومي يعمل بالبطاقة",
+   "فتحة البطاقة: مكتوب عندها «أدخل البطاقة هنا»",
+   "الطوارئ: «الاتصال بالطوارئ رقم ٩٩٩ لا يحتاج إلى بطاقة» — ⁦EMERGENCY 999 · CARD NOT REQUIRED⁩",
+   "لوحة الأرقام: أرقام عربية وهندية، مع زرّي ✱ و ☐",
+   "زر «متابعة الاتصال» — ⁦Follow on call⁩",
+   "الشعار: سمّاعة هاتف وفي وسطها الخنجر والسيفان",
+   "السمّاعة: سوداء بسلك معدني مدرّع",
+   "نوع البطاقة: غير موثّق",
+   "الشركة المصنّعة: غير موثّق",
+   "سنة الصنع: غير موثّق"
+  ],
+  "factsEn": [
+   "Type: card-operated public payphone",
+   "Card slot: marked “insert the card here” in Arabic",
+   "Emergency: “EMERGENCY 999 · CARD NOT REQUIRED”",
+   "Keypad: Western and Arabic-Indic numerals, with ✱ and ☐ keys",
+   "“Follow on call” button",
+   "Logo: a telephone with the khanjar and crossed swords at its centre",
+   "Handset: black, on an armoured metal cord",
+   "Card type: not documented",
+   "Maker: not documented",
+   "Year made: not documented"
+  ],
+  "stepsTitleAr": "طريقة الاستخدام، كما في الرسوم على الجهاز",
+  "stepsTitleEn": "How to use it, as drawn on the phone",
+  "stepsAr": [
+   "ارفع السمّاعة — أول رسم على اللوحة.",
+   "أدخل البطاقة — في الفتحة السفلية المكتوب عندها «أدخل البطاقة هنا».",
+   "اطلب الرقم — من لوحة الأرقام، ثم تحدّث.",
+   "لمتابعة الاتصال — اضغط زر «متابعة الاتصال» أولاً، كما هو مكتوب على اللوحة."
+  ],
+  "stepsEn": [
+   "Lift the handset — the first picture on the panel.",
+   "Insert the card — into the lower slot marked “insert the card here”.",
+   "Dial the number — on the keypad, then talk.",
+   "To make another call — press the “Follow on call” button first, as written on the panel."
+  ],
+  "images": [
+   {
+    "url": "/museum/card-payphone-front.jpg",
+    "width": 1592,
+    "height": 1800,
+    "captionAr": "الواجهة والسمّاعة في مكانها",
+    "captionEn": "Front, handset in place"
+   },
+   {
+    "url": "/museum/card-payphone-handset.jpg",
+    "width": 1350,
+    "height": 1800,
+    "captionAr": "السمّاعة مرفوعة: حامل السمّاعة ولوحة التعليمات",
+    "captionEn": "Handset lifted: the cradle and the instruction panel"
+   },
+   {
+    "url": "/museum/card-payphone-angle.jpg",
+    "width": 1350,
+    "height": 1800,
+    "captionAr": "من زاوية علوية",
+    "captionEn": "From above, at an angle"
+   }
+  ]
+ },
+ {
+  "kind": "OBJECT",
+  "hallAr": "الهواتف",
+  "hallEn": "Telephones",
+  "bodyAr": "",
+  "bodyEn": "",
+  "sections": [],
+  "references": [],
+  "videoUrl": null,
+  "videoCaptionAr": "",
+  "videoCaptionEn": "",
+  "slug": "smartcard-payphone",
+  "number": "OMT.2026.009",
+  "sortOrder": 140,
+  "titleAr": "هاتف عمومي بالبطاقة الذكية",
+  "titleEn": "Smart Card Payphone",
+  "subtitleAr": "«هذا الجهاز يعمل بالبطاقة الذكية فقط»",
+  "subtitleEn": "“Smart card only”",
+  "summaryAr": "هاتف عمومي أبيض يعمل بالبطاقة الذكية فقط، بشاشة رقمية وأزرار للتكلّم ومتابعة المكالمة وإعادة الاتصال واختيار اللغة. على سمّاعته رمز المساعدة السمعية.",
+  "summaryEn": "A white public payphone that works with a smart card only, with a digital display and buttons to talk, follow on a call, redial and choose the language. Its handset carries the hearing-assistance symbol.",
+  "factsAr": [
+   "النوع: هاتف عمومي بالبطاقة الذكية فقط — ⁦SMART CARD ONLY⁩",
+   "الأزرار: تكلّم · تابع المكالمة · أعد الاتصال · اللغة · مدفوعة القيمة · استبدل البطاقة",
+   "الطوارئ: «للطوارئ اتصل على ٩٩٩» — ⁦FOR EMERGENCY DIAL 999⁩",
+   "تنبيه على اللوحة: «لطفاً اسحب البطاقة الذكية بعد إنهاء المحادثة»",
+   "السمّاعة: عليها رمز المساعدة السمعية (أذن)، وسلكها معدني مدرّع",
+   "الشاشة: شاشة رقمية بخلفية خضراء",
+   "الشركة المصنّعة: غير موثّق",
+   "سنة الصنع: غير موثّق"
+  ],
+  "factsEn": [
+   "Type: smart-card-only public payphone (SMART CARD ONLY)",
+   "Buttons: Talk · Follow on Call · Redial · Language · Pre Paid · Change Card",
+   "Emergency: “FOR EMERGENCY DIAL 999”",
+   "Notice on the panel: “Please pull out smart card after call is over”",
+   "Handset: hearing-assistance (ear) symbol; armoured metal cord",
+   "Display: digital, green backlight",
+   "Maker: not documented",
+   "Year made: not documented"
+  ],
+  "stepsTitleAr": "طريقة الاستخدام، كما هي مرقّمة على الجهاز",
+  "stepsTitleEn": "How to use it, as numbered on the phone",
+  "stepsAr": [
+   "ارفع السمّاعة — الخطوة ١ على اللوحة.",
+   "أدخل البطاقة الذكية — الخطوة ٢، في الفتحة باتجاه السهم.",
+   "اطلب الرقم — الخطوة ٣، من لوحة الأرقام.",
+   "بعد انتهاء المكالمة — اسحب البطاقة الذكية، كما هو مكتوب أسفل اللوحة."
+  ],
+  "stepsEn": [
+   "Lift the handset — step 1 on the panel.",
+   "Insert the smart card — step 2, into the slot in the direction of the arrow.",
+   "Dial the number — step 3, on the keypad.",
+   "When the call is over — pull out the smart card, as written at the bottom of the panel."
+  ],
+  "images": [
+   {
+    "url": "/museum/smartcard-payphone-front.jpg",
+    "width": 1350,
+    "height": 1800,
+    "captionAr": "الواجهة",
+    "captionEn": "Front"
+   },
+   {
+    "url": "/museum/smartcard-payphone-top.jpg",
+    "width": 1350,
+    "height": 1800,
+    "captionAr": "من الأعلى: الأزرار وفتحة البطاقة وخطوات الاستخدام",
+    "captionEn": "From above: buttons, card slot and the usage steps"
+   }
+  ]
+ },
+ {
   "slug": "manual-telephone-switchboard",
   "number": "OMT.2026.002",
   "kind": "OBJECT",
-  "sortOrder": 20,
-  "hallAr": "قاعة الاتصالات",
-  "hallEn": "Telecommunications Hall",
+  "sortOrder": 210,
+  "hallAr": "أجهزة ومعدّات",
+  "hallEn": "Equipment",
   "titleAr": "البدالة اليدوية",
   "titleEn": "Manual Telephone Switchboard",
   "subtitleAr": "Manual Telephone Switchboard",
@@ -193,165 +584,9 @@
   ]
  },
  {
-  "slug": "drafting-office",
-  "number": "OMT.2026.003",
-  "kind": "PHOTO",
-  "sortOrder": 30,
-  "hallAr": "من تاريخ عمانتل",
-  "hallEn": "From Omantel's history",
-  "titleAr": "مكتب الرسم الهندسي في عمانتل",
-  "titleEn": "The drafting office at Omantel",
-  "subtitleAr": "صورة فوتوغرافية ملوّنة مؤطّرة",
-  "subtitleEn": "Framed colour photograph",
-  "summaryAr": "موظفات وموظفون عُمانيون في عمانتل يعملون على طاولات رسم مجهّزة بآلات رسم ومصابيح، وخلفهم خزائن أدراج مسطّحة لحفظ المخططات.",
-  "summaryEn": "Omani women and men at Omantel working at drafting tables fitted with drafting machines and lamps, with flat-drawer cabinets for plans behind them.",
-  "bodyAr": "",
-  "bodyEn": "",
-  "factsAr": [
-   "النوع: صورة فوتوغرافية ملوّنة مؤطّرة",
-   "الجهة: عمانتل",
-   "تاريخ الالتقاط: غير موثّق"
-  ],
-  "factsEn": [
-   "Type: Framed colour photograph",
-   "Organisation: Omantel",
-   "Date taken: not documented"
-  ],
-  "stepsTitleAr": "",
-  "stepsTitleEn": "",
-  "stepsAr": [],
-  "stepsEn": [],
-  "sections": [],
-  "references": [],
-  "videoUrl": null,
-  "videoCaptionAr": "",
-  "videoCaptionEn": "",
-  "images": [
-   {
-    "url": "/museum/drafting-office.jpg",
-    "width": 2200,
-    "height": 1494,
-    "captionAr": "",
-    "captionEn": ""
-   }
-  ]
- },
- {
-  "slug": "technician-wiring",
-  "number": "OMT.2026.004",
-  "kind": "PHOTO",
-  "sortOrder": 40,
-  "hallAr": "من تاريخ عمانتل",
-  "hallEn": "From Omantel's history",
-  "titleAr": "فنّي من عمانتل أثناء توصيل الأسلاك",
-  "titleEn": "An Omantel technician wiring a connection box",
-  "subtitleAr": "صورة فوتوغرافية ملوّنة مؤطّرة",
-  "subtitleEn": "Framed colour photograph",
-  "summaryAr": "فنّي من عمانتل يوصّل أسلاكاً داخل علبة توصيل مثبّتة، مستخدماً أداة يدوية صغيرة.",
-  "summaryEn": "An Omantel technician connecting wires inside a mounted connection box with a small hand tool.",
-  "bodyAr": "",
-  "bodyEn": "",
-  "factsAr": [
-   "النوع: صورة فوتوغرافية ملوّنة مؤطّرة",
-   "الجهة: عمانتل",
-   "تاريخ الالتقاط: غير موثّق"
-  ],
-  "factsEn": [
-   "Type: Framed colour photograph",
-   "Organisation: Omantel",
-   "Date taken: not documented"
-  ],
-  "stepsTitleAr": "",
-  "stepsTitleEn": "",
-  "stepsAr": [],
-  "stepsEn": [],
-  "sections": [],
-  "references": [],
-  "videoUrl": null,
-  "videoCaptionAr": "",
-  "videoCaptionEn": "",
-  "images": [
-   {
-    "url": "/museum/technician-wiring.jpg",
-    "width": 1462,
-    "height": 2200,
-    "captionAr": "",
-    "captionEn": ""
-   }
-  ]
- },
- {
   "kind": "OBJECT",
-  "hallAr": "قاعة الاتصالات",
-  "hallEn": "Telecommunications Hall",
-  "bodyAr": "",
-  "bodyEn": "",
-  "references": [],
-  "videoUrl": null,
-  "videoCaptionAr": "",
-  "videoCaptionEn": "",
-  "stepsTitleAr": "",
-  "stepsTitleEn": "",
-  "stepsAr": [],
-  "stepsEn": [],
-  "slug": "green-push-button-telephone",
-  "number": "OMT.2026.005",
-  "sortOrder": 50,
-  "titleAr": "هاتف مكتبي بأزرار",
-  "titleEn": "Push-button Desk Telephone",
-  "subtitleAr": "هاتف أخضر بلوحة أزرار",
-  "subtitleEn": "Green telephone with a push-button keypad",
-  "summaryAr": "هاتف مكتبي أخضر بلونين، بلوحة أزرار للأرقام وسمّاعة متصلة بسلك حلزوني. تحت الأزرار شريط عليه شعار «CENTREL».",
-  "summaryEn": "A two-tone green desk telephone with a push-button keypad and a handset on a coiled cord. Below the keys is a strip bearing the “CENTREL” logo.",
-  "factsAr": [
-   "النوع: هاتف مكتبي بأزرار",
-   "اللون: أخضر بدرجتين",
-   "لوحة الأزرار: ١٢ زراً، منها ١٠ للأرقام",
-   "الملصق الظاهر: ⁦CENTREL⁩",
-   "حامل السمّاعة: معدني لامع",
-   "السلك: حلزوني",
-   "الشركة المصنّعة: غير موثّق",
-   "سنة الصنع: غير موثّق"
-  ],
-  "factsEn": [
-   "Type: push-button desk telephone",
-   "Colour: two-tone green",
-   "Keypad: 12 keys, 10 of them digits",
-   "Visible label: CENTREL",
-   "Handset cradle: polished metal",
-   "Cord: coiled",
-   "Maker: not documented",
-   "Year made: not documented"
-  ],
-  "sections": [],
-  "images": [
-   {
-    "url": "/museum/green-phone-handset.jpg",
-    "width": 1584,
-    "height": 1538,
-    "captionAr": "الهاتف والسمّاعة بجانبه",
-    "captionEn": "The telephone with its handset beside it"
-   },
-   {
-    "url": "/museum/green-phone-top.jpg",
-    "width": 1800,
-    "height": 1507,
-    "captionAr": "من الأعلى، والسمّاعة في مكانها",
-    "captionEn": "From above, handset in place"
-   },
-   {
-    "url": "/museum/green-phone-logo.jpg",
-    "width": 1275,
-    "height": 411,
-    "captionAr": "شعار CENTREL تحت لوحة الأزرار",
-    "captionEn": "The CENTREL logo below the keypad"
-   }
-  ]
- },
- {
-  "kind": "OBJECT",
-  "hallAr": "قاعة الاتصالات",
-  "hallEn": "Telecommunications Hall",
+  "hallAr": "أجهزة ومعدّات",
+  "hallEn": "Equipment",
   "bodyAr": "",
   "bodyEn": "",
   "references": [],
@@ -364,7 +599,7 @@
   "stepsEn": [],
   "slug": "hp-3556a-psophometer",
   "number": "OMT.2026.006",
-  "sortOrder": 60,
+  "sortOrder": 220,
   "titleAr": "مقياس الضوضاء الهاتفية",
   "titleEn": "Psophometer",
   "subtitleAr": "HP 3556A · Hewlett Packard",
@@ -427,241 +662,6 @@
     "height": 1218,
     "captionAr": "الصندوق مغلقاً",
     "captionEn": "The closed case"
-   }
-  ]
- },
- {
-  "slug": "ericsson-line-test-telephone",
-  "number": "OMT.2026.007",
-  "kind": "OBJECT",
-  "sortOrder": 70,
-  "hallAr": "قاعة الاتصالات",
-  "hallEn": "Telecommunications Hall",
-  "titleAr": "هاتف اختبار الخطوط",
-  "titleEn": "Line Test Telephone",
-  "subtitleAr": "Ericsson · صُنع في السويد",
-  "subtitleEn": "Ericsson · Made in Sweden",
-  "summaryAr": "هاتف محمول من إريكسون في صندوق معدني بحزام جلدي، فيه سمّاعة ومفاتيح للرنين والإشارة. يشبه هواتف الاختبار التي كان فنيو الخطوط يحملونها إلى الميدان.",
-  "summaryEn": "A portable Ericsson telephone in a metal case with a leather strap, holding a handset and switches for ringing and signalling. It resembles the test telephones line technicians carried into the field.",
-  "bodyAr": "",
-  "bodyEn": "",
-  "factsAr": [
-   "الشركة المصنّعة: Ericsson",
-   "بلد الصنع: السويد — ⁦MADE IN SWEDEN⁩",
-   "أرقام ظاهرة جزئياً: ⁦…DPA 0101⁩ · ⁦…A5 7310⁩",
-   "المفاتيح: ⁦RINGNING (A ↔ B)⁩ · ⁦SIGN.⁩ · ⁦NORMAL / HÖGRE / LÄGRE⁩",
-   "السمّاعة: باكلايت أسود",
-   "الحمل: صندوق معدني بغطاء منفصل وحزام جلدي",
-   "رقم الطراز الكامل: غير موثّق",
-   "سنة الصنع: غير موثّق"
-  ],
-  "factsEn": [
-   "Maker: Ericsson",
-   "Country: Sweden (MADE IN SWEDEN)",
-   "Partly visible numbers: …DPA 0101 · …A5 7310",
-   "Switches: RINGNING (A ↔ B) · SIGN. · NORMAL / HÖGRE / LÄGRE",
-   "Handset: black Bakelite",
-   "Carrying: metal case with separate lid and leather strap",
-   "Full model number: not documented",
-   "Year made: not documented"
-  ],
-  "stepsTitleAr": "",
-  "stepsTitleEn": "",
-  "stepsAr": [],
-  "stepsEn": [],
-  "sections": [
-   {
-    "titleAr": "معاني الكلمات السويدية على اللوحة",
-    "titleEn": "The Swedish words on the panel",
-    "bodyAr": "كلمة RINGNING تعني «الرنين»، ومفتاحها يتحوّل بين الوضعين A و B.\nكلمة SIGN تعني «الإشارة».\nوعبارة NORMAL / HÖGRE / LÄGRE تعني: عادي / أعلى / أدنى.",
-    "bodyEn": "RINGNING means “ringing”, and its switch moves between A and B.\nSIGN. is short for “signal”.\nNORMAL / HÖGRE / LÄGRE mean normal / higher / lower."
-   }
-  ],
-  "references": [],
-  "videoUrl": null,
-  "videoCaptionAr": "",
-  "videoCaptionEn": "",
-  "images": [
-   {
-    "url": "/museum/ericsson-test-phone-closed.jpg",
-    "width": 1422,
-    "height": 1320,
-    "captionAr": "الصندوق مغلقاً، وعلى غطائه شعار Ericsson",
-    "captionEn": "Closed case with the Ericsson logo on the lid"
-   },
-   {
-    "url": "/museum/ericsson-test-phone-open.jpg",
-    "width": 1800,
-    "height": 1350,
-    "captionAr": "مفتوحاً مع السمّاعة",
-    "captionEn": "Open, with the handset"
-   },
-   {
-    "url": "/museum/ericsson-test-phone-top.jpg",
-    "width": 1800,
-    "height": 1350,
-    "captionAr": "من الأعلى: لوحة المفاتيح والسلك الملفوف والقابس",
-    "captionEn": "From above: the switch panel, coiled cord and plug"
-   },
-   {
-    "url": "/museum/ericsson-test-phone-panel.jpg",
-    "width": 1380,
-    "height": 640,
-    "captionAr": "لوحة المفاتيح وعبارة MADE IN SWEDEN",
-    "captionEn": "Switch panel and the words MADE IN SWEDEN"
-   }
-  ]
- },
- {
-  "kind": "OBJECT",
-  "hallAr": "قاعة الاتصالات",
-  "hallEn": "Telecommunications Hall",
-  "bodyAr": "",
-  "bodyEn": "",
-  "sections": [],
-  "references": [],
-  "videoUrl": null,
-  "videoCaptionAr": "",
-  "videoCaptionEn": "",
-  "slug": "card-payphone",
-  "number": "OMT.2026.008",
-  "sortOrder": 80,
-  "titleAr": "هاتف عمومي بالبطاقة",
-  "titleEn": "Card Payphone",
-  "subtitleAr": "هاتف عمومي بإرشادات عربية وإنجليزية",
-  "subtitleEn": "Public payphone with Arabic and English instructions",
-  "summaryAr": "هاتف عمومي بيج اللون يعمل بالبطاقة، بشاشة صغيرة ولوحة أرقام معدنية وسمّاعة بسلك معدني مدرّع. على لوحته شعار فيه سمّاعة هاتف وفي وسطها الخنجر والسيفان.",
-  "summaryEn": "A beige public payphone that works with a card, with a small display, a metal keypad and a handset on an armoured metal cord. Its panel carries a logo of a telephone with the khanjar and crossed swords at its centre.",
-  "factsAr": [
-   "النوع: هاتف عمومي يعمل بالبطاقة",
-   "فتحة البطاقة: مكتوب عندها «أدخل البطاقة هنا»",
-   "الطوارئ: «الاتصال بالطوارئ رقم ٩٩٩ لا يحتاج إلى بطاقة» — ⁦EMERGENCY 999 · CARD NOT REQUIRED⁩",
-   "لوحة الأرقام: أرقام عربية وهندية، مع زرّي ✱ و ☐",
-   "زر «متابعة الاتصال» — ⁦Follow on call⁩",
-   "الشعار: سمّاعة هاتف وفي وسطها الخنجر والسيفان",
-   "السمّاعة: سوداء بسلك معدني مدرّع",
-   "نوع البطاقة: غير موثّق",
-   "الشركة المصنّعة: غير موثّق",
-   "سنة الصنع: غير موثّق"
-  ],
-  "factsEn": [
-   "Type: card-operated public payphone",
-   "Card slot: marked “insert the card here” in Arabic",
-   "Emergency: “EMERGENCY 999 · CARD NOT REQUIRED”",
-   "Keypad: Western and Arabic-Indic numerals, with ✱ and ☐ keys",
-   "“Follow on call” button",
-   "Logo: a telephone with the khanjar and crossed swords at its centre",
-   "Handset: black, on an armoured metal cord",
-   "Card type: not documented",
-   "Maker: not documented",
-   "Year made: not documented"
-  ],
-  "stepsTitleAr": "طريقة الاستخدام، كما في الرسوم على الجهاز",
-  "stepsTitleEn": "How to use it, as drawn on the phone",
-  "stepsAr": [
-   "ارفع السمّاعة — أول رسم على اللوحة.",
-   "أدخل البطاقة — في الفتحة السفلية المكتوب عندها «أدخل البطاقة هنا».",
-   "اطلب الرقم — من لوحة الأرقام، ثم تحدّث.",
-   "لمتابعة الاتصال — اضغط زر «متابعة الاتصال» أولاً، كما هو مكتوب على اللوحة."
-  ],
-  "stepsEn": [
-   "Lift the handset — the first picture on the panel.",
-   "Insert the card — into the lower slot marked “insert the card here”.",
-   "Dial the number — on the keypad, then talk.",
-   "To make another call — press the “Follow on call” button first, as written on the panel."
-  ],
-  "images": [
-   {
-    "url": "/museum/card-payphone-front.jpg",
-    "width": 1592,
-    "height": 1800,
-    "captionAr": "الواجهة والسمّاعة في مكانها",
-    "captionEn": "Front, handset in place"
-   },
-   {
-    "url": "/museum/card-payphone-handset.jpg",
-    "width": 1350,
-    "height": 1800,
-    "captionAr": "السمّاعة مرفوعة: حامل السمّاعة ولوحة التعليمات",
-    "captionEn": "Handset lifted: the cradle and the instruction panel"
-   },
-   {
-    "url": "/museum/card-payphone-angle.jpg",
-    "width": 1350,
-    "height": 1800,
-    "captionAr": "من زاوية علوية",
-    "captionEn": "From above, at an angle"
-   }
-  ]
- },
- {
-  "kind": "OBJECT",
-  "hallAr": "قاعة الاتصالات",
-  "hallEn": "Telecommunications Hall",
-  "bodyAr": "",
-  "bodyEn": "",
-  "sections": [],
-  "references": [],
-  "videoUrl": null,
-  "videoCaptionAr": "",
-  "videoCaptionEn": "",
-  "slug": "smartcard-payphone",
-  "number": "OMT.2026.009",
-  "sortOrder": 90,
-  "titleAr": "هاتف عمومي بالبطاقة الذكية",
-  "titleEn": "Smart Card Payphone",
-  "subtitleAr": "«هذا الجهاز يعمل بالبطاقة الذكية فقط»",
-  "subtitleEn": "“Smart card only”",
-  "summaryAr": "هاتف عمومي أبيض يعمل بالبطاقة الذكية فقط، بشاشة رقمية وأزرار للتكلّم ومتابعة المكالمة وإعادة الاتصال واختيار اللغة. على سمّاعته رمز المساعدة السمعية.",
-  "summaryEn": "A white public payphone that works with a smart card only, with a digital display and buttons to talk, follow on a call, redial and choose the language. Its handset carries the hearing-assistance symbol.",
-  "factsAr": [
-   "النوع: هاتف عمومي بالبطاقة الذكية فقط — ⁦SMART CARD ONLY⁩",
-   "الأزرار: تكلّم · تابع المكالمة · أعد الاتصال · اللغة · مدفوعة القيمة · استبدل البطاقة",
-   "الطوارئ: «للطوارئ اتصل على ٩٩٩» — ⁦FOR EMERGENCY DIAL 999⁩",
-   "تنبيه على اللوحة: «لطفاً اسحب البطاقة الذكية بعد إنهاء المحادثة»",
-   "السمّاعة: عليها رمز المساعدة السمعية (أذن)، وسلكها معدني مدرّع",
-   "الشاشة: شاشة رقمية بخلفية خضراء",
-   "الشركة المصنّعة: غير موثّق",
-   "سنة الصنع: غير موثّق"
-  ],
-  "factsEn": [
-   "Type: smart-card-only public payphone (SMART CARD ONLY)",
-   "Buttons: Talk · Follow on Call · Redial · Language · Pre Paid · Change Card",
-   "Emergency: “FOR EMERGENCY DIAL 999”",
-   "Notice on the panel: “Please pull out smart card after call is over”",
-   "Handset: hearing-assistance (ear) symbol; armoured metal cord",
-   "Display: digital, green backlight",
-   "Maker: not documented",
-   "Year made: not documented"
-  ],
-  "stepsTitleAr": "طريقة الاستخدام، كما هي مرقّمة على الجهاز",
-  "stepsTitleEn": "How to use it, as numbered on the phone",
-  "stepsAr": [
-   "ارفع السمّاعة — الخطوة ١ على اللوحة.",
-   "أدخل البطاقة الذكية — الخطوة ٢، في الفتحة باتجاه السهم.",
-   "اطلب الرقم — الخطوة ٣، من لوحة الأرقام.",
-   "بعد انتهاء المكالمة — اسحب البطاقة الذكية، كما هو مكتوب أسفل اللوحة."
-  ],
-  "stepsEn": [
-   "Lift the handset — step 1 on the panel.",
-   "Insert the smart card — step 2, into the slot in the direction of the arrow.",
-   "Dial the number — step 3, on the keypad.",
-   "When the call is over — pull out the smart card, as written at the bottom of the panel."
-  ],
-  "images": [
-   {
-    "url": "/museum/smartcard-payphone-front.jpg",
-    "width": 1350,
-    "height": 1800,
-    "captionAr": "الواجهة",
-    "captionEn": "Front"
-   },
-   {
-    "url": "/museum/smartcard-payphone-top.jpg",
-    "width": 1350,
-    "height": 1800,
-    "captionAr": "من الأعلى: الأزرار وفتحة البطاقة وخطوات الاستخدام",
-    "captionEn": "From above: buttons, card slot and the usage steps"
    }
   ]
  }

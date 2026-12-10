@@ -38,7 +38,7 @@ export interface MuseumFormValues {
 
 const empty: MuseumSection = { titleAr: "", titleEn: "", bodyAr: "", bodyEn: "" };
 
-export function MuseumForm({ values }: { values: MuseumFormValues }) {
+export function MuseumForm({ values, halls = [] }: { values: MuseumFormValues; halls?: { ar: string; en: string }[] }) {
   const t = useTranslations("MuseumAdmin");
   const [state, action, pending] = useActionState<FormState, FormData>(saveMuseumItemAction, { ok: false });
   const [sections, setSections] = useState<MuseumSection[]>(values.sections);
@@ -54,11 +54,11 @@ export function MuseumForm({ values }: { values: MuseumFormValues }) {
     }
   }, [state.ok, state.at]);
 
-  const ar = (name: keyof MuseumFormValues, label: string, opts: { rows?: number; help?: string; join?: boolean } = {}) => {
+  const ar = (name: keyof MuseumFormValues, label: string, opts: { rows?: number; help?: string; join?: boolean; list?: string } = {}) => {
     const v = values[name];
     const def = Array.isArray(v) ? (v as string[]).join("\n") : String(v ?? "");
     const isAr = name.endsWith("Ar");
-    const props = { id: name, name, defaultValue: def, dir: isAr ? "rtl" : "ltr", lang: isAr ? "ar" : "en", className: inputCls, ...inv(name) } as const;
+    const props = { id: name, name, defaultValue: def, dir: isAr ? "rtl" : "ltr", lang: isAr ? "ar" : "en", className: inputCls, list: opts.list, ...inv(name) } as const;
     return (
       <Field key={name} label={label} htmlFor={name} help={opts.help} error={err(name)}>
         {opts.rows ? <textarea rows={opts.rows} {...props} /> : <input {...props} />}
@@ -94,8 +94,10 @@ export function MuseumForm({ values }: { values: MuseumFormValues }) {
               {(["OBJECT", "PHOTO", "DOCUMENT"] as const).map((k) => <option key={k} value={k}>{t(`kind_${k}`)}</option>)}
             </select>
           </Field>
-          {ar("hallAr", t("hallAr"), { help: t("hallHelp") })}
-          {ar("hallEn", t("hallEn"))}
+          {ar("hallAr", t("hallAr"), { help: t("hallHelp"), list: "museum-halls-ar" })}
+          {ar("hallEn", t("hallEn"), { list: "museum-halls-en" })}
+          <datalist id="museum-halls-ar">{[...new Set(halls.map((h) => h.ar).filter(Boolean))].map((h) => <option key={h} value={h} />)}</datalist>
+          <datalist id="museum-halls-en">{[...new Set(halls.map((h) => h.en).filter(Boolean))].map((h) => <option key={h} value={h} />)}</datalist>
           <Field label={t("slug")} htmlFor="slug" help={t("slugHelp")} error={err("slug")}>
             <input id="slug" name="slug" defaultValue={values.slug} dir="ltr" className={`${inputCls} font-mono`} {...inv("slug")} />
           </Field>

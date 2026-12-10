@@ -17,7 +17,8 @@ export default async function MuseumPage({ params }: { params: Promise<{ locale:
   setRequestLocale(locale);
   const t = await getTranslations("Museum");
   const pieces = await getMuseumPieces(locale);
-  const halls = [...new Set(pieces.map((p) => p.hall || t("otherHall")))];
+  const hallOf = (p: (typeof pieces)[number]) => p.hall || t("otherHall");
+  const halls = [...new Set(pieces.map(hallOf))].map((name, i) => ({ name, id: `hall-${i + 1}`, items: pieces.filter((p) => hallOf(p) === name) }));
 
   return (
     <div>
@@ -29,13 +30,30 @@ export default async function MuseumPage({ params }: { params: Promise<{ locale:
           <p className="mt-5 inline-flex rounded-full border border-white/20 px-4 py-1.5 text-sm text-white/80">{t("displayOnly")}</p>
         </div>
       </section>
+      {halls.length > 1 && (
+        <nav aria-label={t("sectionsNav")} className="border-b border-line bg-white">
+          <ul className="mx-auto flex max-w-7xl flex-wrap gap-2 px-4 py-3 sm:px-6 lg:px-8">
+            {halls.map((h) => (
+              <li key={h.id}>
+                <a href={`#${h.id}`} className="inline-flex min-h-10 items-center gap-2 rounded-full border border-line px-4 text-sm font-semibold text-ink transition hover:border-navy hover:text-navy focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-navy">
+                  {h.name}
+                  <span className="rounded-full bg-navy/10 px-2 py-0.5 text-xs font-semibold text-navy">{h.items.length}</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </nav>
+      )}
       <div className="mx-auto max-w-7xl space-y-12 px-4 py-12 sm:px-6 lg:px-8">
         {pieces.length === 0 && <p className="rounded-card border border-dashed border-line p-10 text-center text-muted">{t("empty")}</p>}
         {halls.map((h) => (
-          <section key={h} aria-labelledby={`hall-${h}`}>
-            <h2 id={`hall-${h}`} className="border-b-2 border-ink pb-2 text-2xl font-bold text-navy">{h}</h2>
+          <section key={h.id} id={h.id} aria-labelledby={`${h.id}-title`} className="scroll-mt-24">
+            <h2 id={`${h.id}-title`} className="flex items-baseline gap-3 border-b-2 border-ink pb-2 text-2xl font-bold text-navy">
+              {h.name}
+              <span className="text-sm font-medium text-muted">{t("piecesCount", { count: h.items.length })}</span>
+            </h2>
             <ul className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-              {pieces.filter((p) => (p.hall || t("otherHall")) === h).map((p) => <li key={p.slug}><MuseumCard p={p} /></li>)}
+              {h.items.map((p) => <li key={p.slug}><MuseumCard p={p} /></li>)}
             </ul>
           </section>
         ))}

@@ -38,7 +38,8 @@ const load = unstable_cache(
       include: { images: { orderBy: [{ sortOrder: "asc" }, { createdAt: "asc" }] } },
       orderBy: [{ sortOrder: "asc" }, { createdAt: "asc" }],
     }),
-  ["museum-published"],
+  // Keyed per deployment: migrations and the seed run at deploy time without calling revalidateTag.
+  ["museum-published", process.env.VERCEL_GIT_COMMIT_SHA ?? process.env.VERCEL_DEPLOYMENT_ID ?? "local"],
   { tags: [MUSEUM_TAG] },
 );
 

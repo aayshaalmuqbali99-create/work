@@ -17,6 +17,7 @@ export default async function EditMuseumItemPage({ params }: { params: Promise<{
   const it = await db.museumItem.findFirst({ where: { id, deletedAt: null }, include: { images: { orderBy: [{ sortOrder: "asc" }, { createdAt: "asc" }] } } });
   if (!it) notFound();
   const t = await getTranslations("MuseumAdmin");
+  const halls = (await db.museumItem.findMany({ where: { deletedAt: null }, select: { hallAr: true, hallEn: true }, distinct: ["hallAr", "hallEn"], orderBy: { sortOrder: "asc" } })).map((h) => ({ ar: h.hallAr, en: h.hallEn }));
   const ta = await getTranslations("Admin");
   const title = locale === "ar" ? it.titleAr || it.titleEn : it.titleEn || it.titleAr;
 
@@ -45,6 +46,7 @@ export default async function EditMuseumItemPage({ params }: { params: Promise<{
             sections: (it.sections as unknown as MuseumSection[]) ?? [], references: (it.references as unknown as MuseumReference[]) ?? [],
             videoCaptionAr: it.videoCaptionAr, videoCaptionEn: it.videoCaptionEn, sortOrder: it.sortOrder,
           }}
+          halls={halls}
         />
         <div className="space-y-5">
           <Card title={t("secStatus")}>

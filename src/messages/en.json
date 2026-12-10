@@ -622,7 +622,9 @@
     "steps": "How it worked",
     "about": "About this piece",
     "references": "Sources",
-    "related": "More from the museum"
+    "related": "More from the museum",
+    "sectionsNav": "Museum sections",
+    "piecesCount": "{count, plural, =1 {1 piece} other {# pieces}}"
   },
   "MuseumAdmin": {
     "title": "Omantel Museum",
@@ -651,9 +653,9 @@
     "subtitleHelp": "Optional, e.g. the name in the other language or a short tagline.",
     "number": "Piece number",
     "numberHelp": "e.g. OMT.2026.005",
-    "hallAr": "Hall (Arabic)",
-    "hallEn": "Hall (English)",
-    "hallHelp": "Pieces with the same hall are shown together.",
+    "hallAr": "Section (Arabic)",
+    "hallEn": "Section (English)",
+    "hallHelp": "Pick an existing section from the list so pieces appear together, or type a new name for a new section.",
     "slug": "Page address (slug)",
     "slugHelp": "Lowercase English letters, numbers and hyphens. Leave empty to create it automatically.",
     "sortOrder": "Display order",
