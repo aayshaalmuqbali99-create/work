@@ -664,5 +664,83 @@
     "captionEn": "The closed case"
    }
   ]
+ },
+ {
+  "slug": "thermohygrograph",
+  "number": "OMT.2026.010",
+  "kind": "OBJECT",
+  "sortOrder": 230,
+  "hallAr": "أجهزة ومعدّات",
+  "hallEn": "Equipment",
+  "titleAr": "مسجّل الحرارة والرطوبة",
+  "titleEn": "Thermohygrograph",
+  "subtitleAr": "Thermohygrograph",
+  "subtitleEn": "Temperature and humidity recorder",
+  "summaryAr": "جهاز يرسم الحرارة والرطوبة على ورقة ملفوفة حول أسطوانة نحاسية تدور ببطء. يظهر بداخله حزمة الشعر التي تتمدّد وتنكمش مع الرطوبة، وذراعا التسجيل.",
+  "summaryEn": "An instrument that draws temperature and humidity on a paper chart wrapped around a slowly turning brass drum. Inside you can see the hair bundle that stretches and shrinks with humidity, and the recording arms.",
+  "bodyAr": "",
+  "bodyEn": "",
+  "factsAr": [
+   "النوع: مسجّل حرارة ورطوبة (ثيرموهيجروغراف)",
+   "الشركة المصنّعة: ⁦Wilh. Lambrecht GmbH, Göttingen⁩ — من لوحة الاسم داخل الجهاز",
+   "أسطوانة التسجيل: نحاسية، خلف نافذة زجاجية",
+   "حسّاس الرطوبة: حزمة شعر ظاهرة خلف القضبان",
+   "التسجيل: ذراعان معدنيان ينتهيان عند الأسطوانة",
+   "الهيكل: معدني أبيض بمقبض كروم وجانب يُفتح بمفصّلات",
+   "الطراز والرقم التسلسلي: غير موثّق",
+   "سنة الصنع: غير موثّق"
+  ],
+  "factsEn": [
+   "Type: temperature and humidity recorder (thermohygrograph)",
+   "Maker: Wilh. Lambrecht GmbH, Göttingen — from the nameplate inside",
+   "Recording drum: brass, behind a glass window",
+   "Humidity sensor: hair bundle visible behind the bars",
+   "Recording: two metal arms reaching the drum",
+   "Case: white metal, chrome handle, hinged side panel",
+   "Model and serial number: not documented",
+   "Year made: not documented"
+  ],
+  "stepsTitleAr": "كيف كان يعمل",
+  "stepsTitleEn": "How it worked",
+  "stepsAr": [
+   "الورقة على الأسطوانة — تُلفّ ورقة مخطّطة حول الأسطوانة النحاسية، فتدور ببطء مع الوقت.",
+   "الرطوبة — حزمة الشعر تطول مع الرطوبة وتقصر مع الجفاف، فتحرّك ذراعاً للأعلى والأسفل.",
+   "الحرارة — حسّاس حراري يحرّك الذراع الثاني مع تغيّر الحرارة.",
+   "الرسم — طرفا الذراعين يرسمان خطّين على الورقة، فيبقى سجلّ الحرارة والرطوبة طوال المدة."
+  ],
+  "stepsEn": [
+   "The chart on the drum — a printed chart is wrapped around the brass drum, which turns slowly over time.",
+   "Humidity — the hair bundle lengthens when the air is damp and shortens when it is dry, moving one arm up and down.",
+   "Temperature — a temperature sensor moves the second arm as the temperature changes.",
+   "Recording — the tips of the arms draw two lines on the chart, keeping a record of temperature and humidity over the whole period."
+  ],
+  "sections": [],
+  "references": [],
+  "videoUrl": null,
+  "videoCaptionAr": "",
+  "videoCaptionEn": "",
+  "images": [
+   {
+    "url": "/museum/thermohygrograph-front.jpg",
+    "width": 1350,
+    "height": 1800,
+    "captionAr": "الأسطوانة النحاسية وحسّاس الرطوبة",
+    "captionEn": "The brass drum and the humidity sensor"
+   },
+   {
+    "url": "/museum/thermohygrograph-back.jpg",
+    "width": 1350,
+    "height": 1800,
+    "captionAr": "الجهة الأخرى: ذراعا التسجيل وحزمة الشعر ولوحة الاسم",
+    "captionEn": "The other side: recording arms, hair bundle and nameplate"
+   },
+   {
+    "url": "/museum/thermohygrograph-side.jpg",
+    "width": 1350,
+    "height": 1800,
+    "captionAr": "من الجانب: اللوح المفصّلي",
+    "captionEn": "From the side: the hinged panel"
+   }
+  ]
  }
 ]
