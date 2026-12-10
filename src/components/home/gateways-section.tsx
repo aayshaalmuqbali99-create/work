@@ -4,6 +4,7 @@ import { ArrowLeft } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { getDevices, getStats } from "@/features/catalog/data";
 import { getMuseumPieces } from "@/features/museum/data";
+import type { SectionText } from "./types";
 
 /** Preferred showcase pieces for each gateway; any other piece with a photo fills the remaining tiles. */
 const DEVICE_PICKS = ["hewlett-packard-laboratory-oscilloscope", "rohde-schwarz-smt03-signal-generator", "huntron-tracker-2700", "metrix-ax-322-dual-dc-power-supply"];
@@ -16,7 +17,7 @@ function pickFour<T extends { slug: string }>(all: T[], prefer: string[], hasPho
 }
 
 /** The two doors of the platform: assets (for sale or donation) and the Omantel Museum (display only). */
-export async function GatewaysSection() {
+export async function GatewaysSection({ text }: { text?: SectionText }) {
   const locale = await getLocale();
   const t = await getTranslations("Home");
   const [stats, devices, pieces] = await Promise.all([getStats(), getDevices(locale), getMuseumPieces(locale)]);
@@ -38,8 +39,8 @@ export async function GatewaysSection() {
             <span aria-hidden="true" className="size-2 rotate-45 bg-[#FF7800]" />
             {t("gwKicker")}
           </p>
-          <h2 id="gateways-title" className="mt-3 text-h2 font-bold tracking-tight text-ink">{t("gwTitle")}</h2>
-          <p className="mt-3 text-muted">{t("gwSubtitle")}</p>
+          <h2 id="gateways-title" className="mt-3 text-h2 font-bold tracking-tight text-ink">{text?.title || t("gwTitle")}</h2>
+          <p className="mt-3 text-muted">{text?.subtitle || t("gwSubtitle")}</p>
         </div>
 
         <div className="mt-10 grid gap-6 lg:grid-cols-2">

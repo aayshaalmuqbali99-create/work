@@ -14,6 +14,7 @@ import type { SectionKey } from "@/features/site/schema";
 export const dynamic = "force-dynamic";
 
 const SECTIONS: Record<SectionKey, (p: { text: SectionText }) => React.ReactNode> = {
+  gateways: (p) => <GatewaysSection {...p} />,
   features: () => <FeaturesSection />,
   stats: (p) => <StatsSection {...p} />,
   featured: (p) => <FeaturedSection {...p} />,
@@ -30,7 +31,6 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
   return (
     <>
       <Hero text={{ eyebrow: pick(h, "eyebrow", locale, ""), title: pick(h, "title", locale, ""), subtitle: pick(h, "subtitle", locale, ""), showVisual: site.hero.showVisual }} slides={site.hero.slides} />
-      <GatewaysSection />
       {site.sections
         .filter((s) => s.enabled)
         .map((s) => {

@@ -7,9 +7,11 @@ import { z } from "zod";
 const hex = z.string().regex(/^#[0-9a-fA-F]{6}$/);
 const t = (max: number) => z.string().trim().max(max).default("");
 
-export const SECTION_KEYS = ["features", "stats", "featured", "categories", "why", "how"] as const;
+export const SECTION_KEYS = ["gateways", "features", "stats", "featured", "categories", "why", "how"] as const;
 /** Sections shown on a fresh homepage (the others can be switched on in the website editor). */
-const DEFAULT_ON: readonly string[] = ["features"];
+const DEFAULT_ON: readonly string[] = ["gateways", "features"];
+/** Sections that join older saved versions at the top (right under the banner) instead of the bottom. */
+const ADD_FIRST: readonly string[] = ["gateways"];
 export type SectionKey = (typeof SECTION_KEYS)[number];
 
 export const siteSchema = z.object({
@@ -40,12 +42,13 @@ export const siteSchema = z.object({
         { url: "/hero/equipment.webp", width: 1440, height: 780 },
       ]),
   }),
-  // Older saved versions may miss newer sections: unknown keys are dropped and missing ones appended (visible).
+  // Older saved versions may miss newer sections: unknown keys are dropped and missing ones added (the gateways at the top).
   sections: z.preprocess(
     (raw) => {
       const list = Array.isArray(raw) ? (raw as { key?: string }[]).filter((s) => SECTION_KEYS.includes(s?.key as SectionKey)) : [];
       const seen = new Set(list.map((s) => s.key));
-      return [...list, ...SECTION_KEYS.filter((k) => !seen.has(k)).map((key) => ({ key, enabled: DEFAULT_ON.includes(key) }))];
+      const add = (keys: readonly string[]) => keys.filter((k) => !seen.has(k)).map((key) => ({ key, enabled: DEFAULT_ON.includes(key) }));
+      return [...add(ADD_FIRST), ...list, ...add(SECTION_KEYS.filter((k) => !ADD_FIRST.includes(k)))];
     },
     z
       .array(z.object({ key: z.enum(SECTION_KEYS), enabled: z.boolean(), titleEn: t(120), titleAr: t(120), subtitleEn: t(300), subtitleAr: t(300) }))
