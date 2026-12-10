@@ -742,5 +742,148 @@
     "captionEn": "From the side: the hinged panel"
    }
   ]
+ },
+ {
+  "kind": "OBJECT",
+  "hallAr": "أجهزة ومعدّات",
+  "hallEn": "Equipment",
+  "bodyAr": "",
+  "bodyEn": "",
+  "references": [],
+  "videoUrl": null,
+  "videoCaptionAr": "",
+  "videoCaptionEn": "",
+  "stepsTitleAr": "",
+  "stepsTitleEn": "",
+  "stepsAr": [],
+  "stepsEn": [],
+  "slug": "siemens-9752-display",
+  "number": "OMT.2026.011",
+  "sortOrder": 240,
+  "titleAr": "شاشة عرض سيمنس 9752",
+  "titleEn": "Siemens 9752 Display Unit",
+  "subtitleAr": "وحدة عرض مرئي (VDU)",
+  "subtitleEn": "Visual display unit (VDU)",
+  "summaryAr": "شاشة عرض من سيمنس بأنبوب أشعة، عليها ملصقات صفراء «VDU 4» و«CP2» و«56». في خلفها ملصق ألماني يقول إن الأشعة السينية الناتجة داخل الجهاز محجوبة بما يكفي.",
+  "summaryEn": "A Siemens display unit with a cathode-ray tube, marked with yellow labels “VDU 4”, “CP2” and “56”. A German label on the back states that the X-rays produced inside are sufficiently shielded.",
+  "factsAr": [
+   "الشركة المصنّعة: ⁦SIEMENS⁩",
+   "الطراز: ⁦9752⁩ — وعلى لوحة الخلف ⁦DSG 9752-1 · S26381-K23-V1⁩",
+   "الملصقات الصفراء: ⁦VDU 4 · CP2 · 56⁩",
+   "الأزرار: مفتاح تشغيل وإطفاء، وأربعة أزرار دائرية، ومقبضان أحدهما للسطوع",
+   "الكهرباء: ⁦220 V~ / 50 Hz / 200 VA⁩",
+   "جهد التسريع: ⁦26 kV⁩ كحدّ أقصى، كما في ملصق الخلف",
+   "رقم الترخيص: ⁦BY 272/83/Rö⁩",
+   "سنة الصنع: غير موثّق"
+  ],
+  "factsEn": [
+   "Maker: SIEMENS",
+   "Model: 9752 — rear plate DSG 9752-1 · S26381-K23-V1",
+   "Yellow labels: VDU 4 · CP2 · 56",
+   "Controls: on/off switch, four round buttons, two knobs, one for brightness",
+   "Power: 220 V~ / 50 Hz / 200 VA",
+   "Acceleration voltage: 26 kV maximum, as on the rear label",
+   "Approval number: BY 272/83/Rö",
+   "Year made: not documented"
+  ],
+  "sections": [
+   {
+    "titleAr": "ماذا تقول الملصقات",
+    "titleEn": "What the labels say",
+    "bodyAr": "VDU اختصار لعبارة Visual Display Unit، أي وحدة العرض المرئي.\nالملصق الألماني في الخلف ترجمته: «الأشعة السينية الناتجة في هذا الجهاز محجوبة بما يكفي. أقصى جهد تسريع ٢٦ كيلوفولت».\nمعنى «CP2» و«56» غير موثّق.",
+    "bodyEn": "VDU stands for Visual Display Unit.\nThe German label on the back reads: “The X-rays produced in this device are sufficiently shielded. Maximum acceleration voltage 26 kV.”\nThe meaning of “CP2” and “56” is not documented."
+   }
+  ],
+  "images": [
+   {
+    "url": "/museum/siemens-9752-front.jpg",
+    "width": 1411,
+    "height": 1179,
+    "captionAr": "الواجهة والملصقات الصفراء",
+    "captionEn": "Front with the yellow labels"
+   },
+   {
+    "url": "/museum/siemens-9752-back.jpg",
+    "width": 1350,
+    "height": 1800,
+    "captionAr": "الخلف: لوحة الطراز وملصقا الكهرباء والأشعة",
+    "captionEn": "Back: model plate, power and X-ray labels"
+   },
+   {
+    "url": "/museum/siemens-9752-side.jpg",
+    "width": 1350,
+    "height": 1800,
+    "captionAr": "من الجانب",
+    "captionEn": "Side view"
+   }
+  ]
+ },
+ {
+  "kind": "OBJECT",
+  "hallAr": "أجهزة ومعدّات",
+  "hallEn": "Equipment",
+  "bodyAr": "",
+  "bodyEn": "",
+  "references": [],
+  "videoUrl": null,
+  "videoCaptionAr": "",
+  "videoCaptionEn": "",
+  "stepsTitleAr": "",
+  "stepsTitleEn": "",
+  "stepsAr": [],
+  "stepsEn": [],
+  "slug": "narda-3073-reflectometer",
+  "number": "OMT.2026.012",
+  "sortOrder": 250,
+  "titleAr": "طقم قياس الانعكاس",
+  "titleEn": "Reflectometer Set",
+  "subtitleAr": "Narda 3073 · High Directivity Reflectometer Set",
+  "subtitleEn": "Narda 3073 · High Directivity Reflectometer Set",
+  "summaryAr": "طقم في صندوق خشبي لقياس الموجات الدقيقة بين ١٫٧ و٤٫٢ جيجاهرتز. يقارن الإشارة الذاهبة في الخط بالإشارة التي ترجع منه.",
+  "summaryEn": "A set in a wooden case for microwave measurements between 1.7 and 4.2 GHz. It compares the signal going down a line with the signal reflected back from it.",
+  "factsAr": [
+   "الطراز: ⁦MODEL 3073 — HIGH DIRECTIVITY REFLECTOMETER SET⁩",
+   "الشركة المصنّعة: ⁦The Narda Microwave Corporation⁩، هاوبوغ، نيويورك، الولايات المتحدة",
+   "نطاق التردد: ⁦1.7–4.2 GHz⁩",
+   "القطعة الرئيسية: مقرن عاكس دقيق عليه مخطط الاقتران للإشارة الساقطة ⁦INCIDENT⁩ والمنعكسة ⁦REFLECTED⁩",
+   "خانات مكتوبة في الصندوق: ⁦TERMINATION 5370 · SHORT CIRCUIT 5230 · 5066 · 5067⁩",
+   "قطعة اختيارية: ⁦HIGH DIRECTIVITY COUPLER MODEL 3093⁩",
+   "الصندوق: خشبي بمقبض ألمنيوم وقفل",
+   "سنة الصنع: غير موثّق"
+  ],
+  "factsEn": [
+   "Model: MODEL 3073 — HIGH DIRECTIVITY REFLECTOMETER SET",
+   "Maker: The Narda Microwave Corporation, Hauppauge, New York, U.S.A.",
+   "Frequency range: 1.7–4.2 GHz",
+   "Main part: precision reflectometer coupler with INCIDENT and REFLECTED coupling charts",
+   "Marked places in the case: TERMINATION 5370 · SHORT CIRCUIT 5230 · 5066 · 5067",
+   "Optional part: HIGH DIRECTIVITY COUPLER MODEL 3093",
+   "Case: wood, aluminium handle and lock",
+   "Year made: not documented"
+  ],
+  "sections": [
+   {
+    "titleAr": "ماذا يقيس",
+    "titleEn": "What it measures",
+    "bodyAr": "عندما تُرسل إشارة في خط أو إلى هوائي، يرجع جزء منها إذا لم يكن الخط متوافقاً تماماً.\nيأخذ المقرن جزءاً صغيراً من الإشارة الذاهبة (INCIDENT) وجزءاً من الراجعة (REFLECTED)، فيُقارَنان لمعرفة جودة التوصيل.\nالنهاية ودائرة القصر قطع معروفة القيمة تُستخدم لمعايرة القياس.",
+    "bodyEn": "When a signal is sent down a line or into an antenna, part of it comes back if the line is not perfectly matched.\nThe coupler samples a small part of the outgoing (INCIDENT) and returning (REFLECTED) signals so they can be compared to judge the connection.\nThe termination and the short circuit are parts of known value used to calibrate the measurement."
+   }
+  ],
+  "images": [
+   {
+    "url": "/museum/narda-3073-case.jpg",
+    "width": 1800,
+    "height": 1350,
+    "captionAr": "الصندوق الخشبي ولوحة الاسم",
+    "captionEn": "The wooden case and nameplate"
+   },
+   {
+    "url": "/museum/narda-3073-open.jpg",
+    "width": 1350,
+    "height": 1800,
+    "captionAr": "من الداخل: المقرن العاكس وقطع المعايرة",
+    "captionEn": "Inside: the reflectometer coupler and calibration parts"
+   }
+  ]
  }
 ]
