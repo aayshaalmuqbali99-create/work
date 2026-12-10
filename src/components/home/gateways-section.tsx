@@ -1,0 +1,122 @@
+import Image from "next/image";
+import { getLocale, getTranslations } from "next-intl/server";
+import { ArrowLeft } from "lucide-react";
+import { Link } from "@/i18n/navigation";
+import { getDevices, getStats } from "@/features/catalog/data";
+import { getMuseumPieces } from "@/features/museum/data";
+
+/** Preferred showcase pieces for each gateway; any other piece with a photo fills the remaining tiles. */
+const DEVICE_PICKS = ["hewlett-packard-laboratory-oscilloscope", "rohde-schwarz-smt03-signal-generator", "huntron-tracker-2700", "metrix-ax-322-dual-dc-power-supply"];
+const MUSEUM_PICKS = ["manual-telephone-switchboard", "green-push-button-telephone", "hp-3556a-psophometer", "card-payphone"];
+
+function pickFour<T extends { slug: string }>(all: T[], prefer: string[], hasPhoto: (x: T) => boolean): T[] {
+  const withPhoto = all.filter(hasPhoto);
+  const first = prefer.map((s) => withPhoto.find((x) => x.slug === s)).filter((x): x is T => !!x);
+  return [...first, ...withPhoto.filter((x) => !first.includes(x))].slice(0, 4);
+}
+
+/** The two doors of the platform: assets (for sale or donation) and the Omantel Museum (display only). */
+export async function GatewaysSection() {
+  const locale = await getLocale();
+  const t = await getTranslations("Home");
+  const [stats, devices, pieces] = await Promise.all([getStats(), getDevices(locale), getMuseumPieces(locale)]);
+  const categories = Object.values(stats.byCategory).filter((n) => n > 0).length;
+  const devicePhotos = pickFour(devices, DEVICE_PICKS, (d) => !!d.photo);
+  const museumPhotos = pickFour(pieces, MUSEUM_PICKS, (p) => p.photos.length > 0);
+  const halls = [...new Set(pieces.map((p) => p.hall).filter(Boolean))];
+  const nums = [
+    { v: stats.devices, l: t("gwDevices") },
+    { v: stats.units, l: t("gwUnits") },
+    { v: categories, l: t("gwCategories") },
+  ];
+
+  return (
+    <section aria-labelledby="gateways-title" className="py-14 sm:py-16">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-3xl text-center">
+          <p className="inline-flex items-center gap-2 text-sm font-semibold text-[#FF7800]">
+            <span aria-hidden="true" className="size-2 rotate-45 bg-[#FF7800]" />
+            {t("gwKicker")}
+          </p>
+          <h2 id="gateways-title" className="mt-3 text-h2 font-bold tracking-tight text-ink">{t("gwTitle")}</h2>
+          <p className="mt-3 text-muted">{t("gwSubtitle")}</p>
+        </div>
+
+        <div className="mt-10 grid gap-6 lg:grid-cols-2">
+          {/* Assets: for sale or donation */}
+          <article className="flex flex-col rounded-[28px] bg-gradient-to-br from-[#3A20F5] via-[#2D13EA] to-[#2410C4] p-6 text-white shadow-2xl shadow-navy/20 sm:p-9">
+            <span className="inline-flex w-fit items-center gap-2 rounded-full bg-white/15 px-3 py-1 text-sm font-semibold">
+              <span aria-hidden="true" className="size-2 rotate-45 bg-[#FF7800]" />
+              {t("gwAssetsBadge")}
+            </span>
+            <h3 className="mt-5 text-3xl font-bold sm:text-4xl">{t("gwAssetsTitle")}</h3>
+            <p className="mt-3 leading-relaxed text-white/85">{t("gwAssetsText")}</p>
+            <dl className="mt-6 flex flex-wrap gap-x-10 gap-y-3">
+              {nums.map((n) => (
+                <div key={n.l} className="flex flex-col-reverse">
+                  <dt className="text-sm text-white/70">{n.l}</dt>
+                  <dd className="text-3xl font-bold">{n.v}</dd>
+                </div>
+              ))}
+            </dl>
+            {devicePhotos.length > 0 && (
+              <ul className="mt-6 grid grid-cols-4 gap-2 sm:gap-3" aria-label={t("gwAssetsPhotos")}>
+                {devicePhotos.map((d) => (
+                  <li key={d.slug} className="relative aspect-square overflow-hidden rounded-2xl bg-white">
+                    <Image src={d.photo!.src} alt={d.name} fill sizes="(min-width:1024px) 140px, 22vw" className="object-contain p-2" />
+                  </li>
+                ))}
+              </ul>
+            )}
+            <div className="mt-auto flex flex-wrap items-center justify-between gap-4 pt-8">
+              <Link href="/equipment" className="inline-flex min-h-12 items-center gap-2 rounded-full bg-[#FF7800] px-6 font-bold text-white transition hover:bg-[#e86d00] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
+                {t("gwAssetsCta")}
+                <ArrowLeft className="size-4 ltr:-scale-x-100" aria-hidden="true" />
+              </Link>
+              <Link href="/request" className="text-sm text-white/80 underline-offset-4 hover:text-white hover:underline">{t("gwAssetsSecondary")}</Link>
+            </div>
+          </article>
+
+          {/* Museum: display only */}
+          <article className="flex flex-col rounded-[28px] bg-[#121018] p-6 text-white shadow-2xl shadow-black/20 sm:p-9">
+            <span className="inline-flex w-fit items-center gap-2 rounded-full bg-[#FF7800]/15 px-3 py-1 text-sm font-semibold text-[#FF9A3D]">
+              <span aria-hidden="true" className="size-2 rotate-45 bg-[#FF7800]" />
+              {t("gwMuseumBadge")}
+            </span>
+            <h3 className="mt-5 text-3xl font-bold sm:text-4xl">{t("gwMuseumTitle")}</h3>
+            <p className="mt-3 leading-relaxed text-white/80">{t("gwMuseumText")}</p>
+            {halls.length > 0 && (
+              <ul className="mt-6 flex flex-wrap gap-2" aria-label={t("gwMuseumHalls")}>
+                {halls.map((h, i) => (
+                  <li key={h}>
+                    <Link href={`/museum#hall-${i + 1}`} className="inline-flex min-h-10 items-center rounded-full border border-white/25 px-4 text-sm text-white/90 transition hover:border-white hover:text-white">
+                      {h}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            )}
+            {museumPhotos.length > 0 && (
+              <ul className="mt-6 grid grid-cols-4 gap-2 sm:gap-3" aria-label={t("gwMuseumPhotos")}>
+                {museumPhotos.map((p) => (
+                  <li key={p.slug} className="relative aspect-square overflow-hidden rounded-2xl bg-white">
+                    <Link href={`/museum/${p.slug}`} className="block size-full">
+                      <Image src={p.photos[0].src} alt={p.title} fill sizes="(min-width:1024px) 140px, 22vw" className="object-cover transition duration-500 hover:scale-105" />
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            )}
+            <div className="mt-auto flex flex-wrap items-center justify-between gap-4 pt-8">
+              <Link href="/museum" className="inline-flex min-h-12 items-center gap-2 rounded-full bg-white px-6 font-bold text-ink transition hover:bg-white/90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
+                {t("gwMuseumCta")}
+                <ArrowLeft className="size-4 ltr:-scale-x-100" aria-hidden="true" />
+              </Link>
+              <span className="text-sm text-white/70">{t("gwMuseumCount", { count: pieces.length })}</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  );
+}

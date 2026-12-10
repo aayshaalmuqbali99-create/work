@@ -5,6 +5,7 @@ import { FeaturedSection } from "@/components/home/featured-section";
 import { WhySection, HowSection } from "@/components/home/why-section";
 import { StatsSection } from "@/components/home/stats-section";
 import { FeaturesSection } from "@/components/home/features-section";
+import { GatewaysSection } from "@/components/home/gateways-section";
 import type { SectionText } from "@/components/home/types";
 import { getSiteContent, pick } from "@/features/site/data";
 import type { SectionKey } from "@/features/site/schema";
@@ -29,6 +30,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
   return (
     <>
       <Hero text={{ eyebrow: pick(h, "eyebrow", locale, ""), title: pick(h, "title", locale, ""), subtitle: pick(h, "subtitle", locale, ""), showVisual: site.hero.showVisual }} slides={site.hero.slides} />
+      <GatewaysSection />
       {site.sections
         .filter((s) => s.enabled)
         .map((s) => {
