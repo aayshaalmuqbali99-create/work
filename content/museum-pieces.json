@@ -361,5 +361,158 @@
     "captionEn": "Switch panel and the words MADE IN SWEDEN"
    }
   ]
+ },
+ {
+  "kind": "OBJECT",
+  "hallAr": "قاعة الاتصالات",
+  "hallEn": "Telecommunications Hall",
+  "bodyAr": "",
+  "bodyEn": "",
+  "sections": [],
+  "references": [],
+  "videoUrl": null,
+  "videoCaptionAr": "",
+  "videoCaptionEn": "",
+  "slug": "card-payphone",
+  "number": "OMT.2026.008",
+  "sortOrder": 80,
+  "titleAr": "هاتف عمومي بالبطاقة",
+  "titleEn": "Card Payphone",
+  "subtitleAr": "هاتف عمومي بإرشادات عربية وإنجليزية",
+  "subtitleEn": "Public payphone with Arabic and English instructions",
+  "summaryAr": "هاتف عمومي بيج اللون يعمل بالبطاقة، بشاشة صغيرة ولوحة أرقام معدنية وسمّاعة بسلك معدني مدرّع. على لوحته شعار فيه سمّاعة هاتف وفي وسطها الخنجر والسيفان.",
+  "summaryEn": "A beige public payphone that works with a card, with a small display, a metal keypad and a handset on an armoured metal cord. Its panel carries a logo of a telephone with the khanjar and crossed swords at its centre.",
+  "factsAr": [
+   "النوع: هاتف عمومي يعمل بالبطاقة",
+   "فتحة البطاقة: مكتوب عندها «أدخل البطاقة هنا»",
+   "الطوارئ: «الاتصال بالطوارئ رقم ٩٩٩ لا يحتاج إلى بطاقة» — ⁦EMERGENCY 999 · CARD NOT REQUIRED⁩",
+   "لوحة الأرقام: أرقام عربية وهندية، مع زرّي ✱ و ☐",
+   "زر «متابعة الاتصال» — ⁦Follow on call⁩",
+   "الشعار: سمّاعة هاتف وفي وسطها الخنجر والسيفان",
+   "السمّاعة: سوداء بسلك معدني مدرّع",
+   "نوع البطاقة: غير موثّق",
+   "الشركة المصنّعة: غير موثّق",
+   "سنة الصنع: غير موثّق"
+  ],
+  "factsEn": [
+   "Type: card-operated public payphone",
+   "Card slot: marked “insert the card here” in Arabic",
+   "Emergency: “EMERGENCY 999 · CARD NOT REQUIRED”",
+   "Keypad: Western and Arabic-Indic numerals, with ✱ and ☐ keys",
+   "“Follow on call” button",
+   "Logo: a telephone with the khanjar and crossed swords at its centre",
+   "Handset: black, on an armoured metal cord",
+   "Card type: not documented",
+   "Maker: not documented",
+   "Year made: not documented"
+  ],
+  "stepsTitleAr": "طريقة الاستخدام، كما في الرسوم على الجهاز",
+  "stepsTitleEn": "How to use it, as drawn on the phone",
+  "stepsAr": [
+   "ارفع السمّاعة — أول رسم على اللوحة.",
+   "أدخل البطاقة — في الفتحة السفلية المكتوب عندها «أدخل البطاقة هنا».",
+   "اطلب الرقم — من لوحة الأرقام، ثم تحدّث.",
+   "لمتابعة الاتصال — اضغط زر «متابعة الاتصال» أولاً، كما هو مكتوب على اللوحة."
+  ],
+  "stepsEn": [
+   "Lift the handset — the first picture on the panel.",
+   "Insert the card — into the lower slot marked “insert the card here”.",
+   "Dial the number — on the keypad, then talk.",
+   "To make another call — press the “Follow on call” button first, as written on the panel."
+  ],
+  "images": [
+   {
+    "url": "/museum/card-payphone-front.jpg",
+    "width": 1592,
+    "height": 1800,
+    "captionAr": "الواجهة والسمّاعة في مكانها",
+    "captionEn": "Front, handset in place"
+   },
+   {
+    "url": "/museum/card-payphone-handset.jpg",
+    "width": 1350,
+    "height": 1800,
+    "captionAr": "السمّاعة مرفوعة: حامل السمّاعة ولوحة التعليمات",
+    "captionEn": "Handset lifted: the cradle and the instruction panel"
+   },
+   {
+    "url": "/museum/card-payphone-angle.jpg",
+    "width": 1350,
+    "height": 1800,
+    "captionAr": "من زاوية علوية",
+    "captionEn": "From above, at an angle"
+   }
+  ]
+ },
+ {
+  "kind": "OBJECT",
+  "hallAr": "قاعة الاتصالات",
+  "hallEn": "Telecommunications Hall",
+  "bodyAr": "",
+  "bodyEn": "",
+  "sections": [],
+  "references": [],
+  "videoUrl": null,
+  "videoCaptionAr": "",
+  "videoCaptionEn": "",
+  "slug": "smartcard-payphone",
+  "number": "OMT.2026.009",
+  "sortOrder": 90,
+  "titleAr": "هاتف عمومي بالبطاقة الذكية",
+  "titleEn": "Smart Card Payphone",
+  "subtitleAr": "«هذا الجهاز يعمل بالبطاقة الذكية فقط»",
+  "subtitleEn": "“Smart card only”",
+  "summaryAr": "هاتف عمومي أبيض يعمل بالبطاقة الذكية فقط، بشاشة رقمية وأزرار للتكلّم ومتابعة المكالمة وإعادة الاتصال واختيار اللغة. على سمّاعته رمز المساعدة السمعية.",
+  "summaryEn": "A white public payphone that works with a smart card only, with a digital display and buttons to talk, follow on a call, redial and choose the language. Its handset carries the hearing-assistance symbol.",
+  "factsAr": [
+   "النوع: هاتف عمومي بالبطاقة الذكية فقط — ⁦SMART CARD ONLY⁩",
+   "الأزرار: تكلّم · تابع المكالمة · أعد الاتصال · اللغة · مدفوعة القيمة · استبدل البطاقة",
+   "الطوارئ: «للطوارئ اتصل على ٩٩٩» — ⁦FOR EMERGENCY DIAL 999⁩",
+   "تنبيه على اللوحة: «لطفاً اسحب البطاقة الذكية بعد إنهاء المحادثة»",
+   "السمّاعة: عليها رمز المساعدة السمعية (أذن)، وسلكها معدني مدرّع",
+   "الشاشة: شاشة رقمية بخلفية خضراء",
+   "الشركة المصنّعة: غير موثّق",
+   "سنة الصنع: غير موثّق"
+  ],
+  "factsEn": [
+   "Type: smart-card-only public payphone (SMART CARD ONLY)",
+   "Buttons: Talk · Follow on Call · Redial · Language · Pre Paid · Change Card",
+   "Emergency: “FOR EMERGENCY DIAL 999”",
+   "Notice on the panel: “Please pull out smart card after call is over”",
+   "Handset: hearing-assistance (ear) symbol; armoured metal cord",
+   "Display: digital, green backlight",
+   "Maker: not documented",
+   "Year made: not documented"
+  ],
+  "stepsTitleAr": "طريقة الاستخدام، كما هي مرقّمة على الجهاز",
+  "stepsTitleEn": "How to use it, as numbered on the phone",
+  "stepsAr": [
+   "ارفع السمّاعة — الخطوة ١ على اللوحة.",
+   "أدخل البطاقة الذكية — الخطوة ٢، في الفتحة باتجاه السهم.",
+   "اطلب الرقم — الخطوة ٣، من لوحة الأرقام.",
+   "بعد انتهاء المكالمة — اسحب البطاقة الذكية، كما هو مكتوب أسفل اللوحة."
+  ],
+  "stepsEn": [
+   "Lift the handset — step 1 on the panel.",
+   "Insert the smart card — step 2, into the slot in the direction of the arrow.",
+   "Dial the number — step 3, on the keypad.",
+   "When the call is over — pull out the smart card, as written at the bottom of the panel."
+  ],
+  "images": [
+   {
+    "url": "/museum/smartcard-payphone-front.jpg",
+    "width": 1350,
+    "height": 1800,
+    "captionAr": "الواجهة",
+    "captionEn": "Front"
+   },
+   {
+    "url": "/museum/smartcard-payphone-top.jpg",
+    "width": 1350,
+    "height": 1800,
+    "captionAr": "من الأعلى: الأزرار وفتحة البطاقة وخطوات الاستخدام",
+    "captionEn": "From above: buttons, card slot and the usage steps"
+   }
+  ]
  }
 ]
