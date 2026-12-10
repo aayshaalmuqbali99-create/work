@@ -279,5 +279,87 @@
     "captionEn": ""
    }
   ]
+ },
+ {
+  "slug": "ericsson-line-test-telephone",
+  "number": "OMT.2026.007",
+  "kind": "OBJECT",
+  "sortOrder": 70,
+  "hallAr": "قاعة الاتصالات",
+  "hallEn": "Telecommunications Hall",
+  "titleAr": "هاتف اختبار الخطوط",
+  "titleEn": "Line Test Telephone",
+  "subtitleAr": "Ericsson · صُنع في السويد",
+  "subtitleEn": "Ericsson · Made in Sweden",
+  "summaryAr": "هاتف محمول من إريكسون في صندوق معدني بحزام جلدي، فيه سمّاعة ومفاتيح للرنين والإشارة. يشبه هواتف الاختبار التي كان فنيو الخطوط يحملونها إلى الميدان.",
+  "summaryEn": "A portable Ericsson telephone in a metal case with a leather strap, holding a handset and switches for ringing and signalling. It resembles the test telephones line technicians carried into the field.",
+  "bodyAr": "",
+  "bodyEn": "",
+  "factsAr": [
+   "الشركة المصنّعة: Ericsson",
+   "بلد الصنع: السويد — ⁦MADE IN SWEDEN⁩",
+   "أرقام ظاهرة جزئياً: ⁦…DPA 0101⁩ · ⁦…A5 7310⁩",
+   "المفاتيح: ⁦RINGNING (A ↔ B)⁩ · ⁦SIGN.⁩ · ⁦NORMAL / HÖGRE / LÄGRE⁩",
+   "السمّاعة: باكلايت أسود",
+   "الحمل: صندوق معدني بغطاء منفصل وحزام جلدي",
+   "رقم الطراز الكامل: غير موثّق",
+   "سنة الصنع: غير موثّق"
+  ],
+  "factsEn": [
+   "Maker: Ericsson",
+   "Country: Sweden (MADE IN SWEDEN)",
+   "Partly visible numbers: …DPA 0101 · …A5 7310",
+   "Switches: RINGNING (A ↔ B) · SIGN. · NORMAL / HÖGRE / LÄGRE",
+   "Handset: black Bakelite",
+   "Carrying: metal case with separate lid and leather strap",
+   "Full model number: not documented",
+   "Year made: not documented"
+  ],
+  "stepsTitleAr": "",
+  "stepsTitleEn": "",
+  "stepsAr": [],
+  "stepsEn": [],
+  "sections": [
+   {
+    "titleAr": "معاني الكلمات السويدية على اللوحة",
+    "titleEn": "The Swedish words on the panel",
+    "bodyAr": "كلمة RINGNING تعني «الرنين»، ومفتاحها يتحوّل بين الوضعين A و B.\nكلمة SIGN تعني «الإشارة».\nوعبارة NORMAL / HÖGRE / LÄGRE تعني: عادي / أعلى / أدنى.",
+    "bodyEn": "RINGNING means “ringing”, and its switch moves between A and B.\nSIGN. is short for “signal”.\nNORMAL / HÖGRE / LÄGRE mean normal / higher / lower."
+   }
+  ],
+  "references": [],
+  "videoUrl": null,
+  "videoCaptionAr": "",
+  "videoCaptionEn": "",
+  "images": [
+   {
+    "url": "/museum/ericsson-test-phone-closed.jpg",
+    "width": 1422,
+    "height": 1320,
+    "captionAr": "الصندوق مغلقاً، وعلى غطائه شعار Ericsson",
+    "captionEn": "Closed case with the Ericsson logo on the lid"
+   },
+   {
+    "url": "/museum/ericsson-test-phone-open.jpg",
+    "width": 1800,
+    "height": 1350,
+    "captionAr": "مفتوحاً مع السمّاعة",
+    "captionEn": "Open, with the handset"
+   },
+   {
+    "url": "/museum/ericsson-test-phone-top.jpg",
+    "width": 1800,
+    "height": 1350,
+    "captionAr": "من الأعلى: لوحة المفاتيح والسلك الملفوف والقابس",
+    "captionEn": "From above: the switch panel, coiled cord and plug"
+   },
+   {
+    "url": "/museum/ericsson-test-phone-panel.jpg",
+    "width": 1380,
+    "height": 640,
+    "captionAr": "لوحة المفاتيح وعبارة MADE IN SWEDEN",
+    "captionEn": "Switch panel and the words MADE IN SWEDEN"
+   }
+  ]
  }
 ]
