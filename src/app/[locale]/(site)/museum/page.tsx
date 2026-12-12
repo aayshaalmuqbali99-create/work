@@ -1,3 +1,4 @@
+import { Link } from "@/i18n/navigation";
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Landmark } from "lucide-react";
@@ -57,6 +58,13 @@ export default async function MuseumPage({ params }: { params: Promise<{ locale:
             </ul>
           </section>
         ))}
+        <aside className="flex flex-col items-start gap-4 rounded-[24px] border border-[#FFD9B8] bg-[#FFF3E8] p-6 sm:flex-row sm:items-center sm:justify-between sm:p-8">
+          <div>
+            <h2 className="text-xl font-bold text-ink">{t("shareTitle")}</h2>
+            <p className="mt-1 text-muted">{t("shareText")}</p>
+          </div>
+          <Link href="/contribute" className="inline-flex min-h-12 shrink-0 items-center rounded-full bg-[#FF7800] px-6 font-bold text-white transition hover:bg-[#e86d00]">{t("shareCta")}</Link>
+        </aside>
       </div>
     </div>
   );

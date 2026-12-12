@@ -2,7 +2,7 @@
 
 import { useSearchParams } from "next/navigation";
 import { useTranslations } from "next-intl";
-import { ClipboardCheck, Cpu, History, Inbox, Landmark, LayoutDashboard, Palette, Sparkles, UserCog, Users } from "lucide-react";
+import { ClipboardCheck, HandHeart, Cpu, History, Inbox, Landmark, LayoutDashboard, Palette, Sparkles, UserCog, Users } from "lucide-react";
 import { Link, usePathname } from "@/i18n/navigation";
 import { cn } from "@/lib/utils";
 
@@ -13,13 +13,14 @@ const items = [
   { href: "/admin/new-devices", key: "navNewDevices", icon: Sparkles, adminOnly: true },
   { href: "/admin/museum", key: "navMuseum", icon: Landmark },
   { href: "/admin/requests", key: "navRequests", icon: Inbox },
+  { href: "/admin/contributions", key: "navContributions", icon: HandHeart, adminOnly: true },
   { href: "/admin/activity", key: "navActivity", icon: History },
   { href: "/admin/site", key: "navSite", icon: Palette, adminOnly: true },
   { href: "/admin/users", key: "navUsers", icon: Users, adminOnly: true },
   { href: "/admin/account", key: "navAccount", icon: UserCog },
 ] as const;
 
-export function AdminNav({ reviewCount, isAdmin }: { reviewCount: number; isAdmin: boolean }) {
+export function AdminNav({ reviewCount, newContributions = 0, isAdmin }: { reviewCount: number; newContributions?: number; isAdmin: boolean }) {
   const t = useTranslations("Admin");
   const pathname = usePathname();
   const isReview = useSearchParams().get("status") === "REVIEW";
@@ -49,6 +50,9 @@ export function AdminNav({ reviewCount, isAdmin }: { reviewCount: number; isAdmi
             {t(key)}
             {key === "navReview" && reviewCount > 0 && (
               <span className="ms-auto rounded-full bg-amber-400 px-2 py-0.5 text-[11px] font-bold text-navy">{reviewCount}</span>
+            )}
+            {key === "navContributions" && newContributions > 0 && (
+              <span className="ms-auto rounded-full bg-[#FF7800] px-2 py-0.5 text-[11px] font-bold text-white">{newContributions}</span>
             )}
           </Link>
         );

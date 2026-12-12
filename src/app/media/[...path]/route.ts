@@ -1,5 +1,6 @@
 import path from "node:path";
-import { readStored } from "@/lib/storage";
+import { isPrivateKey, readStored } from "@/lib/storage";
+import { getCurrentUser } from "@/lib/auth/session";
 
 const TYPES: Record<string, string> = {
   ".webp": "image/webp", ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".png": "image/png",
@@ -14,11 +15,14 @@ const TYPES: Record<string, string> = {
 export async function GET(req: Request, { params }: { params: Promise<{ path: string[] }> }) {
   const key = (await params).path.join("/");
   const type = TYPES[path.extname(key).toLowerCase()];
+  // Employee contributions stay private until an admin copies them into the museum.
+  const priv = isPrivateKey(key);
+  if (priv && (await getCurrentUser())?.role !== "ADMIN") return new Response("Not found", { status: 404 });
   const data = type ? await readStored(key) : null;
   if (!data) return new Response("Not found", { status: 404 });
   const headers: Record<string, string> = {
     "Content-Type": type,
-    "Cache-Control": "public, max-age=31536000, s-maxage=31536000, immutable",
+    "Cache-Control": priv ? "private, max-age=3600" : "public, max-age=31536000, s-maxage=31536000, immutable",
     "X-Content-Type-Options": "nosniff",
     "Accept-Ranges": "bytes",
   };

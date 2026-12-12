@@ -107,6 +107,20 @@ export async function saveImage(file: File, folder = "devices"): Promise<{ url: 
   return { url, width: info.width, height: info.height };
 }
 
+/** Folders whose files are private: served to signed-in admins only (see the /media route). */
+export const PRIVATE_FOLDERS = ["contributions"];
+export const isPrivateKey = (key: string) => PRIVATE_FOLDERS.some((f) => key.startsWith(`${f}/`));
+
+/** Copy a stored file (by its `/media/...` URL) into another folder, e.g. a private upload into the public museum. */
+export async function copyStored(url: string, folder: string): Promise<string | null> {
+  const key = url.startsWith("/media/") ? url.slice("/media/".length) : "";
+  const data = await readStored(key);
+  if (!data) return null;
+  const ext = key.split(".").pop()!;
+  const types: Record<string, string> = { webp: "image/webp", jpg: "image/jpeg", jpeg: "image/jpeg", png: "image/png" };
+  return put(`${folder}/${randomUUID()}.${ext}`, data, types[ext] ?? "application/octet-stream");
+}
+
 /** Store an already-validated binary file (e.g. a GLB). */
 export async function saveBinary(data: Buffer, folder: string, ext: string): Promise<{ url: string }> {
   const types: Record<string, string> = { glb: "model/gltf-binary" };

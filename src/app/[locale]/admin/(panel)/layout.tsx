@@ -12,7 +12,10 @@ export default async function PanelLayout({ children }: { children: React.ReactN
   const user = await requirePageUser();
   const t = await getTranslations("Admin");
   const tb = await getTranslations("Brand");
-  const reviewCount = await db.device.count({ where: { status: "REVIEW", deletedAt: null } });
+  const [reviewCount, newContributions] = await Promise.all([
+    db.device.count({ where: { status: "REVIEW", deletedAt: null } }),
+    user.role === "ADMIN" ? db.contribution.count({ where: { status: "NEW", deletedAt: null } }) : 0,
+  ]);
   return (
     <div className="lg:grid lg:min-h-dvh lg:grid-cols-[250px_1fr]">
       <aside className="bg-navy px-4 py-4 text-white lg:sticky lg:top-0 lg:flex lg:h-dvh lg:flex-col lg:py-6">
@@ -21,7 +24,7 @@ export default async function PanelLayout({ children }: { children: React.ReactN
             {tb("name")} <span className="text-sm font-medium text-white/60">· {t("title")}</span>
           </Link>
         </div>
-        <Suspense><AdminNav reviewCount={reviewCount} isAdmin={user.role === "ADMIN"} /></Suspense>
+        <Suspense><AdminNav reviewCount={reviewCount} newContributions={newContributions} isAdmin={user.role === "ADMIN"} /></Suspense>
         <div className="mt-4 flex flex-wrap items-center gap-2 border-t border-white/10 pt-4 text-sm lg:mt-auto lg:flex-col lg:items-stretch">
           <p className="truncate text-white/70">{user.name}</p>
           <Link href="/" className="inline-flex items-center gap-2 rounded-xl px-3 py-2 text-white/70 hover:bg-white/5 hover:text-white">

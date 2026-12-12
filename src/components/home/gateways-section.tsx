@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { getLocale, getTranslations } from "next-intl/server";
-import { ArrowLeft } from "lucide-react";
+import { ArrowLeft, Camera, Cpu, FileText, Lightbulb } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { getDevices, getStats } from "@/features/catalog/data";
 import { getMuseumPieces } from "@/features/museum/data";
@@ -114,6 +114,41 @@ export async function GatewaysSection({ text }: { text?: SectionText }) {
                 <ArrowLeft className="size-4 ltr:-scale-x-100" aria-hidden="true" />
               </Link>
               <span className="text-sm text-white/70">{t("gwMuseumCount", { count: pieces.length })}</span>
+            </div>
+          </article>
+
+          {/* Employees: share heritage material with the museum team */}
+          <article className="relative overflow-hidden rounded-[28px] border border-[#FFD9B8] bg-[#FFF3E8] p-6 sm:p-9 lg:col-span-2">
+            <div aria-hidden="true" className="pointer-events-none absolute -end-16 -top-16 size-56 rounded-full bg-[#FF7800]/10" />
+            <div className="relative grid gap-8 lg:grid-cols-[1.2fr_1fr] lg:items-center">
+              <div>
+                <span className="inline-flex w-fit items-center gap-2 rounded-full bg-[#FF7800] px-3 py-1 text-sm font-semibold text-white">
+                  <span aria-hidden="true" className="size-2 rotate-45 bg-white" />
+                  {t("gwShareBadge")}
+                </span>
+                <h3 className="mt-5 text-3xl font-bold text-ink sm:text-4xl">{t("gwShareTitle")}</h3>
+                <p className="mt-3 max-w-2xl leading-relaxed text-muted">{t("gwShareText")}</p>
+                <div className="mt-6 flex flex-wrap items-center gap-4">
+                  <Link href="/contribute" className="inline-flex min-h-12 items-center gap-2 rounded-full bg-[#FF7800] px-6 font-bold text-white transition hover:bg-[#e86d00] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#2D13EA]">
+                    {t("gwShareCta")}
+                    <ArrowLeft className="size-4 ltr:-scale-x-100" aria-hidden="true" />
+                  </Link>
+                  <span className="text-sm text-muted">{t("gwShareNote")}</span>
+                </div>
+              </div>
+              <ul className="grid grid-cols-2 gap-3" aria-label={t("gwShareKinds")}>
+                {([
+                  [Camera, t("gwSharePhoto")],
+                  [Cpu, t("gwShareDevice")],
+                  [FileText, t("gwShareDocument")],
+                  [Lightbulb, t("gwShareInfo")],
+                ] as const).map(([Icon, label]) => (
+                  <li key={label} className="flex items-center gap-3 rounded-2xl bg-white p-4 text-sm font-semibold text-ink shadow-sm">
+                    <span className="grid size-10 shrink-0 place-items-center rounded-xl bg-[#FF7800]/12 text-[#E06A00]"><Icon className="size-5" aria-hidden="true" /></span>
+                    {label}
+                  </li>
+                ))}
+              </ul>
             </div>
           </article>
         </div>
