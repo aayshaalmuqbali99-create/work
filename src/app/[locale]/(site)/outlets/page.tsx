@@ -67,6 +67,30 @@ export default async function OutletsPage({ params }: { params: Promise<{ locale
         </div>
       </section>
 
+      <section aria-labelledby="video-title" className="bg-[#0d0b14] pb-14 text-white sm:pb-16">
+        <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
+          <Reveal className="text-center">
+            <h2 id="video-title" className="text-2xl font-bold sm:text-3xl">{t("videoTitle")}</h2>
+            <p className="mt-2 text-white/70">{t("videoText")}</p>
+          </Reveal>
+          <Reveal className="mt-8">
+            <div className="rounded-[22px] border-[6px] border-[#26222f] bg-black shadow-2xl shadow-black/60">
+              <video
+                className="aspect-video w-full rounded-2xl bg-black"
+                src="/heritage/screen-demo.mp4"
+                poster="/heritage/screen-demo-poster.jpg"
+                controls
+                muted
+                playsInline
+                preload="metadata"
+                aria-label={t("videoTitle")}
+              />
+            </div>
+            <div aria-hidden="true" className="mx-auto h-4 w-32 rounded-b-xl bg-[#26222f]" />
+          </Reveal>
+        </div>
+      </section>
+
       <section aria-labelledby="aims-title" className="py-14 sm:py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <Reveal className="text-center">
