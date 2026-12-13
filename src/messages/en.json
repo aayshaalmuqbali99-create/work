@@ -140,7 +140,7 @@
     "more": "More",
     "gwKicker": "Omantel Assets platform",
     "gwTitle": "Assets given new life, and a history preserved",
-    "gwSubtitle": "One place for two things: equipment and tools available for sale or donation, and the Omantel Museum collection telling the story of telecommunications in Oman.",
+    "gwSubtitle": "One place with four doors: equipment and tools for sale or donation, the Omantel Museum collection, employee contributions to preserving the company's history, and the proposed «Erth Watan» screen for Omantel retail outlets.",
     "gwAssetsBadge": "For sale or donation",
     "gwAssetsTitle": "Available assets",
     "gwAssetsText": "Test, telecom and training equipment, documented with photos and specifications. Request what you need to buy, or as a donation to an educational body.",
@@ -166,7 +166,18 @@
     "gwSharePhoto": "Heritage photos",
     "gwShareDevice": "Old devices and equipment",
     "gwShareDocument": "Documents and papers",
-    "gwShareInfo": "Information and stories"
+    "gwShareInfo": "Information and stories",
+    "gwOutletBadge": "Proposal for Omantel outlets",
+    "gwOutletTitle": "The «Erth Watan» screen",
+    "gwOutletText": "A digital screen in Omantel retail outlets that customers watch while they wait, showing the company's history, archive photos and historic equipment from the Omantel Museum. Every piece has a QR code that opens its full story on the phone.",
+    "gwOutletScreenKicker": "Omantel Heritage · Omantel Museum",
+    "gwOutletScan": "Scan to learn more",
+    "gwOutletAims": "Aims of the proposal",
+    "gwOutletAim1": "A deeper bond with the brand",
+    "gwOutletAim2": "Celebrating Omantel's heritage",
+    "gwOutletAim3": "A better waiting experience",
+    "gwOutletCta": "Watch the screen",
+    "gwOutletNote": "Starts as a pilot in one outlet"
   },
   "Equipment": {
     "title": "Equipment",
