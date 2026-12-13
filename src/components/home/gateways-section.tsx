@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { getLocale, getTranslations } from "next-intl/server";
-import { ArrowLeft, Camera, Cpu, FileText, Lightbulb, MonitorPlay, QrCode } from "lucide-react";
+import { ArrowLeft, Camera, Cpu, FileText, Lightbulb, MonitorPlay } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { getDevices, getStats } from "@/features/catalog/data";
 import { getMuseumPieces } from "@/features/museum/data";
@@ -160,29 +160,16 @@ export async function GatewaysSection({ text }: { text?: SectionText }) {
             <h3 className="mt-5 text-3xl font-bold sm:text-4xl">{t("gwOutletTitle")}</h3>
             <p className="mt-3 leading-relaxed text-white/80">{t("gwOutletText")}</p>
 
-            {/* A small TV showing what customers would see while they wait */}
-            <Link href="/heritage-screen" aria-label={t("gwOutletCta")} className="group mt-6 block">
-              <div className="rounded-2xl border-4 border-[#26222f] bg-[#0d0b14] p-1 shadow-xl shadow-black/40">
-                <div className="relative aspect-video overflow-hidden rounded-lg bg-[#0d0b14]">
-                  {museumPhotos[0] && (
-                    <Image src={museumPhotos[0].photos[0].src} alt="" fill sizes="(min-width:1024px) 300px, 50vw" className="object-contain p-2 ps-[48%] transition duration-700 group-hover:scale-105" />
-                  )}
-                  <div className="absolute inset-y-0 start-0 flex w-[52%] flex-col justify-center gap-1 from-[#0d0b14] via-[#0d0b14]/95 to-transparent ps-4 pe-2 ltr:bg-gradient-to-r rtl:bg-gradient-to-l">
-                    <span className="text-[10px] font-semibold text-[#FF9A3D] sm:text-xs">{t("gwOutletScreenKicker")}</span>
-                    <span className="text-lg font-bold leading-tight sm:text-2xl">{museumPhotos[0]?.title ?? t("gwOutletTitle")}</span>
-                    <span className="mt-1 inline-flex items-center gap-1 text-[10px] text-white/60 sm:text-xs"><QrCode className="size-3.5" aria-hidden="true" />{t("gwOutletScan")}</span>
-                  </div>
-                  <span className="absolute inset-0 grid place-items-center bg-black/0 opacity-0 transition group-hover:bg-black/40 group-hover:opacity-100">
-                    <MonitorPlay className="size-10" aria-hidden="true" />
-                  </span>
-                  <div aria-hidden="true" className="absolute inset-x-3 bottom-2 flex gap-1">
-                    <span className="h-0.5 flex-1 rounded bg-[#FF7800]" />
-                    <span className="h-0.5 flex-[3] rounded bg-white/20" />
-                  </div>
-                </div>
-              </div>
-              <div aria-hidden="true" className="mx-auto h-3 w-24 rounded-b-lg bg-[#26222f]" />
-            </Link>
+            {/* Concept image of the screen in an Omantel outlet (shown whole, not cropped) */}
+            <figure className="mt-6">
+              <Link href="/heritage-screen" aria-label={t("gwOutletCta")} className="group relative block overflow-hidden rounded-2xl shadow-xl shadow-black/40 ring-1 ring-white/15">
+                <Image src="/heritage/outlet-concept.jpg" alt={t("gwOutletConceptAlt")} width={1672} height={941} sizes="(min-width:1024px) 640px, 92vw" className="h-auto w-full transition duration-700 group-hover:scale-[1.02]" />
+                <span className="absolute inset-0 grid place-items-center bg-black/0 opacity-0 transition group-hover:bg-black/35 group-hover:opacity-100">
+                  <MonitorPlay className="size-12" aria-hidden="true" />
+                </span>
+              </Link>
+              <figcaption className="mt-2 text-xs text-white/60">{t("gwOutletConceptCaption")}</figcaption>
+            </figure>
 
             <ul className="mt-5 flex flex-wrap gap-2" aria-label={t("gwOutletAims")}>
               {[t("gwOutletAim1"), t("gwOutletAim2"), t("gwOutletAim3")].map((a) => (

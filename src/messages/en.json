@@ -170,14 +170,14 @@
     "gwOutletBadge": "Proposal for Omantel outlets",
     "gwOutletTitle": "The «Erth Watan» screen",
     "gwOutletText": "A digital screen in Omantel retail outlets that customers watch while they wait, showing the company's history, archive photos and historic equipment from the Omantel Museum. Every piece has a QR code that opens its full story on the phone.",
-    "gwOutletScreenKicker": "Omantel Heritage · Omantel Museum",
-    "gwOutletScan": "Scan to learn more",
     "gwOutletAims": "Aims of the proposal",
     "gwOutletAim1": "A deeper bond with the brand",
     "gwOutletAim2": "Celebrating Omantel's heritage",
     "gwOutletAim3": "A better waiting experience",
     "gwOutletCta": "Watch the screen",
-    "gwOutletNote": "Starts as a pilot in one outlet"
+    "gwOutletNote": "Starts as a pilot in one outlet",
+    "gwOutletConceptAlt": "Concept of the «Erth Watan» screen on the wall of an Omantel outlet, beside the customer waiting area",
+    "gwOutletConceptCaption": "Illustrative concept of the screen in an outlet"
   },
   "Equipment": {
     "title": "Equipment",
