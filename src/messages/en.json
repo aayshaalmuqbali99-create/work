@@ -811,7 +811,9 @@
     "err_videoBadLink": "The link must be a YouTube link or a direct link to an MP4 file.",
     "err_museumPublishNeeds": "To publish: add an Arabic title and at least one photo.",
     "err_forbidden": "You do not have permission for this action.",
-    "err_saved": "Saved."
+    "err_saved": "Saved.",
+    "screen": "“Erth Watan” outlet screen",
+    "screenHelp": "Opens a self-running show of the published museum pieces for screens in Omantel outlets. Open it on the screen and tap to go full screen."
   },
   "Contribute": {
     "kicker": "For Omantel employees",

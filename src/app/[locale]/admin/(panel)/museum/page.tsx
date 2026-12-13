@@ -1,11 +1,11 @@
 import Image from "next/image";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import type { ContentStatus, Prisma } from "@prisma/client";
-import { ImageOff, Landmark, Plus, Search } from "lucide-react";
+import { ImageOff, Landmark, MonitorPlay, Plus, Search } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { db } from "@/lib/db";
 import { requirePageUser } from "@/features/admin/queries";
-import { btnPrimary, inputCls, StatusBadge } from "@/components/admin/ui";
+import { btnPrimary, btnSecondary, inputCls, StatusBadge } from "@/components/admin/ui";
 import { cn } from "@/lib/utils";
 
 const STATUSES: ContentStatus[] = ["PUBLISHED", "DRAFT", "ARCHIVED"];
@@ -42,7 +42,10 @@ export default async function AdminMuseumPage({ params, searchParams }: { params
           <h1 className="flex items-center gap-2 text-2xl font-bold text-navy"><Landmark className="size-6" aria-hidden="true" />{t("title")}</h1>
           <p className="mt-1 text-sm text-muted">{t("intro")}</p>
         </div>
-        <Link href="/admin/museum/new" className={btnPrimary}><Plus className="size-4" />{t("new")}</Link>
+        <div className="flex flex-wrap gap-2">
+          <a href={`/${locale}/heritage-screen`} target="_blank" rel="noopener" className={btnSecondary} title={t("screenHelp")}><MonitorPlay className="size-4" />{t("screen")}</a>
+          <Link href="/admin/museum/new" className={btnPrimary}><Plus className="size-4" />{t("new")}</Link>
+        </div>
       </div>
 
       <div className="flex flex-col gap-3 lg:flex-row lg:items-center">
