@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import { useTranslations } from "next-intl";
 import { AnimatePresence, motion } from "motion/react";
-import { Bell, ChevronDown, Home, Info, Landmark, Sparkles, LayoutGrid, LayoutDashboard, LogOut, Menu, PackageOpen, ShoppingCart, User, X, type LucideIcon } from "lucide-react";
+import { Bell, ChevronDown, FlaskConical, HandHeart, Home, Info, Landmark, LayoutDashboard, LogOut, Menu, MonitorPlay, User, X, type LucideIcon } from "lucide-react";
 import { Link, usePathname } from "@/i18n/navigation";
 import { logoutAction } from "@/features/admin/auth-actions";
 import { Logo, type BrandProps } from "./logo";
@@ -13,11 +13,10 @@ import { cn } from "@/lib/utils";
 
 const ICONS: Record<(typeof primaryNav)[number]["key"], LucideIcon> = {
   home: Home,
-  equipment: PackageOpen,
+  equipment: FlaskConical,
   museum: Landmark,
-  new: Sparkles,
-  categories: LayoutGrid,
-  request: ShoppingCart,
+  contribute: HandHeart,
+  outlets: MonitorPlay,
   about: Info,
   admin: LayoutDashboard,
 };
@@ -50,13 +49,13 @@ export function SiteHeader({ brand, user = null }: { brand?: BrandProps; user?: 
   }, [menu]);
 
   const isActive = (href: string) =>
-    href === "/" ? pathname === "/" : href === "/equipment" ? pathname.startsWith(href) && !pathname.startsWith("/equipment/new") : !href.includes("#") && pathname.startsWith(href);
+    href === "/" ? pathname === "/" : href === "/equipment" ? pathname.startsWith(href) || pathname.startsWith("/request") : pathname.startsWith(href);
 
   return (
     <header className={cn("sticky top-0 z-40 border-b bg-surface/95 backdrop-blur-md transition-shadow duration-300", scrolled ? "border-line shadow-sm" : "border-transparent")}>
       <div className="mx-auto flex h-[72px] max-w-7xl items-center gap-4 px-4 sm:px-6 lg:px-8">
         <Logo brand={brand} />
-        <nav className="hidden flex-1 justify-center lg:flex" aria-label={t("menu")}>
+        <nav className="hidden flex-1 justify-center min-[1440px]:flex" aria-label={t("menu")}>
           <ul className="flex items-center gap-1">
             {primaryNav.filter((item) => item.key !== "home").map((item) => {
               const Icon = ICONS[item.key];
@@ -67,7 +66,7 @@ export function SiteHeader({ brand, user = null }: { brand?: BrandProps; user?: 
                     href={item.href}
                     aria-current={active ? "page" : undefined}
                     className={cn(
-                      "inline-flex items-center gap-1.5 whitespace-nowrap rounded-xl px-2.5 py-2 text-sm font-semibold transition-colors",
+                      "inline-flex items-center gap-1.5 whitespace-nowrap rounded-xl px-2 py-2 text-sm font-semibold transition-colors",
                       active ? "bg-[#EEEBFF] text-[#2D13EA]" : "text-ink hover:bg-canvas hover:text-navy",
                     )}
                   >
@@ -80,7 +79,7 @@ export function SiteHeader({ brand, user = null }: { brand?: BrandProps; user?: 
           </ul>
         </nav>
 
-        <div className="ms-auto flex items-center gap-2 lg:ms-0">
+        <div className="ms-auto flex items-center gap-2 min-[1440px]:ms-0">
           {user && (
             <>
               <Link href="/admin/requests" className="relative inline-flex size-10 items-center justify-center rounded-full text-navy hover:bg-canvas" aria-label={`${t("notifications")}: ${user.newRequests}`}>
@@ -109,7 +108,7 @@ export function SiteHeader({ brand, user = null }: { brand?: BrandProps; user?: 
           <LanguageSwitcher className="hidden sm:inline-flex" />
           <button
             type="button"
-            className="inline-flex size-10 items-center justify-center rounded-full text-navy hover:bg-teal-light lg:hidden"
+            className="inline-flex size-10 items-center justify-center rounded-full text-navy hover:bg-teal-light min-[1440px]:hidden"
             aria-expanded={open}
             aria-controls="mobile-nav"
             aria-label={open ? t("close") : t("menu")}
@@ -128,7 +127,7 @@ export function SiteHeader({ brand, user = null }: { brand?: BrandProps; user?: 
             animate={{ height: "auto", opacity: 1 }}
             exit={{ height: 0, opacity: 0 }}
             transition={{ duration: 0.25, ease: [0.22, 1, 0.36, 1] }}
-            className="overflow-hidden border-t border-line bg-surface lg:hidden"
+            className="overflow-hidden border-t border-line bg-surface min-[1440px]:hidden"
           >
             <ul className="space-y-1 px-4 py-3">
               {primaryNav.map((item) => {

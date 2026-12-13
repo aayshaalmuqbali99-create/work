@@ -1,16 +1,17 @@
 /**
  * Primary navigation (icons are attached in site-header.tsx).
  * Only routes/anchors that exist are listed here.
- * Header order: Omantel logo, platform name (links home), About, Assets, ... (home is footer-only).
+ * Header order: the platform's four doors (Omantel Lab, the museum, employee contributions,
+ * the retail-outlet proposal), then About and the control panel (home is footer-only).
+ * New devices and purchase requests live in the control panel; the request form is reached from Omantel Lab.
  */
 export const primaryNav = [
   { key: "home", href: "/" },
-  { key: "about", href: "/about" },
   { key: "equipment", href: "/equipment" },
-  { key: "new", href: "/equipment/new" },
   { key: "museum", href: "/museum" },
-  { key: "categories", href: "/#categories" },
-  { key: "request", href: "/request" },
+  { key: "contribute", href: "/contribute" },
+  { key: "outlets", href: "/outlets" },
+  { key: "about", href: "/about" },
   // Opens the control panel; signed-out visitors are sent to the password-protected login page.
   { key: "admin", href: "/admin" },
 ] as const;

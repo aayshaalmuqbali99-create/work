@@ -162,7 +162,7 @@ export async function GatewaysSection({ text }: { text?: SectionText }) {
 
             {/* Concept image of the screen in an Omantel outlet (shown whole, not cropped) */}
             <figure className="mt-6">
-              <Link href="/heritage-screen" aria-label={t("gwOutletCta")} className="group relative block overflow-hidden rounded-2xl shadow-xl shadow-black/40 ring-1 ring-white/15">
+              <Link href="/outlets" aria-label={t("gwOutletCta")} className="group relative block overflow-hidden rounded-2xl shadow-xl shadow-black/40 ring-1 ring-white/15">
                 <Image src="/heritage/outlet-concept.jpg" alt={t("gwOutletConceptAlt")} width={1672} height={941} sizes="(min-width:1024px) 640px, 92vw" className="h-auto w-full transition duration-700 group-hover:scale-[1.02]" />
                 <span className="absolute inset-0 grid place-items-center bg-black/0 opacity-0 transition group-hover:bg-black/35 group-hover:opacity-100">
                   <MonitorPlay className="size-12" aria-hidden="true" />
@@ -177,7 +177,7 @@ export async function GatewaysSection({ text }: { text?: SectionText }) {
               ))}
             </ul>
             <div className="mt-auto flex flex-wrap items-center justify-between gap-4 pt-8">
-              <Link href="/heritage-screen" className="inline-flex min-h-12 items-center gap-2 rounded-full bg-white px-6 font-bold text-ink transition hover:bg-white/90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
+              <Link href="/outlets" className="inline-flex min-h-12 items-center gap-2 rounded-full bg-white px-6 font-bold text-ink transition hover:bg-white/90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
                 <MonitorPlay className="size-5" aria-hidden="true" />
                 {t("gwOutletCta")}
               </Link>

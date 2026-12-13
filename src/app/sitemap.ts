@@ -10,7 +10,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const devices = await db.device.findMany({ where: { status: "PUBLISHED", deletedAt: null }, select: { slug: true, updatedAt: true } });
   const pieces = await db.museumItem.findMany({ where: { status: "PUBLISHED", deletedAt: null }, select: { slug: true, updatedAt: true } });
   const paths = [
-    { path: "", updatedAt: new Date() }, { path: "/equipment", updatedAt: new Date() }, { path: "/about", updatedAt: new Date() }, { path: "/museum", updatedAt: new Date() },
+    { path: "", updatedAt: new Date() }, { path: "/equipment", updatedAt: new Date() }, { path: "/about", updatedAt: new Date() }, { path: "/museum", updatedAt: new Date() }, { path: "/contribute", updatedAt: new Date() }, { path: "/outlets", updatedAt: new Date() },
     ...devices.map((d) => ({ path: `/equipment/${d.slug}`, updatedAt: d.updatedAt })),
     ...pieces.map((p) => ({ path: `/museum/${p.slug}`, updatedAt: p.updatedAt })),
   ];
