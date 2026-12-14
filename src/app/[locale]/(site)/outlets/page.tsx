@@ -67,27 +67,49 @@ export default async function OutletsPage({ params }: { params: Promise<{ locale
         </div>
       </section>
 
-      <section aria-labelledby="video-title" className="bg-[#0d0b14] pb-14 text-white sm:pb-16">
+      <section aria-labelledby="proposal-video-title" className="bg-[#0d0b14] pb-14 text-white sm:pb-16">
         <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
           <Reveal className="text-center">
-            <h2 id="video-title" className="text-2xl font-bold sm:text-3xl">{t("videoTitle")}</h2>
-            <p className="mt-2 text-white/70">{t("videoText")}</p>
+            <h2 id="proposal-video-title" className="text-2xl font-bold sm:text-3xl">{t("proposalVideoTitle")}</h2>
+            <p className="mt-2 text-white/70">{t("proposalVideoText")}</p>
           </Reveal>
           <Reveal className="mt-8">
-            <div className="rounded-[22px] border-[6px] border-[#26222f] bg-black shadow-2xl shadow-black/60">
-              <video
-                className="aspect-video w-full rounded-2xl bg-black"
-                src="/heritage/screen-demo.mp4"
-                poster="/heritage/screen-demo-poster.jpg"
-                controls
-                muted
-                playsInline
-                preload="metadata"
-                aria-label={t("videoTitle")}
-              />
-            </div>
-            <div aria-hidden="true" className="mx-auto h-4 w-32 rounded-b-xl bg-[#26222f]" />
+            <video
+              className="aspect-video w-full rounded-[22px] bg-black shadow-2xl shadow-black/60 ring-1 ring-white/10"
+              src="/heritage/proposal-video.mp4"
+              poster="/heritage/proposal-video-poster.jpg"
+              controls
+              playsInline
+              preload="metadata"
+              aria-label={t("proposalVideoTitle")}
+            />
           </Reveal>
+
+          <div className="mt-14 grid items-center gap-8 lg:grid-cols-[1fr_1.4fr]">
+            <Reveal>
+              <h3 id="video-title" className="text-xl font-bold sm:text-2xl">{t("videoTitle")}</h3>
+              <p className="mt-2 leading-relaxed text-white/70">{t("videoText")}</p>
+              <Link href="/heritage-screen" className="mt-5 inline-flex min-h-11 items-center gap-2 rounded-full border border-white/30 px-5 text-sm font-semibold text-white transition hover:border-white">
+                <MonitorPlay className="size-4" aria-hidden="true" />
+                {t("watch")}
+              </Link>
+            </Reveal>
+            <Reveal>
+              <div className="rounded-[18px] border-[5px] border-[#26222f] bg-black shadow-2xl shadow-black/60">
+                <video
+                  className="aspect-video w-full rounded-xl bg-black"
+                  src="/heritage/screen-demo.mp4"
+                  poster="/heritage/screen-demo-poster.jpg"
+                  controls
+                  muted
+                  playsInline
+                  preload="metadata"
+                  aria-labelledby="video-title"
+                />
+              </div>
+              <div aria-hidden="true" className="mx-auto h-3 w-24 rounded-b-lg bg-[#26222f]" />
+            </Reveal>
+          </div>
         </div>
       </section>
 
