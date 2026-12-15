@@ -5,6 +5,8 @@
  * Usage (with the site running, e.g. `npm run build && npm start`):
  *   node scripts/export-html.cjs --base http://localhost:3000 --out export/omantel-html --public-url https://example.com
  *
+ * --only /ar/heritage-screen,/en/heritage-screen re-exports just those pages into an existing copy.
+ *
  * --public-url is the address where the copy will be published; the QR codes on the «إرث وطن»
  * screen point to museum pages under it.
  *
@@ -26,6 +28,7 @@ const args = Object.fromEntries(
 const BASE = (args.base || "http://localhost:3000").replace(/\/$/, "");
 const OUT = path.resolve(args.out || "export/omantel-html");
 const CONCURRENCY = Number(args.concurrency || 4);
+const ONLY = args.only ? args.only.split(",").map((r) => r.trim()).filter(Boolean) : null;
 const ORIGIN = new URL(BASE).origin;
 const PUBLIC = args["public-url"] ? new URL(args["public-url"]) : null;
 
@@ -173,7 +176,7 @@ async function crawl() {
     // QR codes are built from the request host; point them at the address of the published copy.
     extraHTTPHeaders: PUBLIC ? { "x-forwarded-host": PUBLIC.host, "x-forwarded-proto": PUBLIC.protocol.replace(":", "") } : {},
   });
-  const queue = ["/ar", "/en"];
+  const queue = ONLY ? [...ONLY] : ["/ar", "/en"];
   const seen = new Set(queue);
   let active = 0;
 
@@ -193,7 +196,7 @@ async function crawl() {
               try { u = new URL(l); } catch { continue; }
               if (u.origin !== ORIGIN) continue;
               const p = u.pathname.replace(/\/+$/, "") || "/";
-              if (isPage(p) && !seen.has(p)) { seen.add(p); queue.push(p); }
+              if (!ONLY && isPage(p) && !seen.has(p)) { seen.add(p); queue.push(p); }
             }
             if (/\/heritage-screen$/.test(route)) await captureHeritage(page);
             else {
@@ -253,6 +256,8 @@ async function mapUrl(raw, fromFile, exported) {
   if (!raw) return raw;
   let u = raw.trim().replace(/&amp;/g, "&");
   if (u.startsWith(ORIGIN)) u = u.slice(ORIGIN.length) || "/";
+  // Absolute links the site builds from its own address (metadata, social images).
+  if (/^https?:\/\/localhost(:\d+)?/.test(u)) u = u.replace(/^https?:\/\/localhost(:\d+)?/, "") || "/";
   if (!u.startsWith("/") || u.startsWith("//")) return raw; // external, mailto:, tel:, #, data:
   if (u.startsWith("/__static__/")) return rel(fromFile, u.slice("/__static__/".length));
   if (u.startsWith("/_next/image")) {
@@ -270,20 +275,24 @@ async function mapUrl(raw, fromFile, exported) {
   return rel(fromFile, await download(pathPart));
 }
 
+const isUrlContent = (v) => v.startsWith("/") || /^https?:\/\/localhost(:\d+)?\//.test(v);
+
 async function rewritePage(route, html, exported) {
   const file = fileForRoute(route);
   // Next.js serves optimised copies; the static copy uses the original files.
   html = html.replace(/\s(srcset|sizes|imagesrcset|imagesizes)="[^"]*"/g, "");
+  // Canonical and language-alternate links name the live site's address; the copy has none.
+  html = html.replace(/<link rel="(?:canonical|alternate)"[^>]*>/g, "");
   const attr = /(\s(?:href|src|poster|content|data-src))="([^"]*)"/g;
   const jobs = [];
   html.replace(attr, (m, a, v) => {
-    if (a.trim() === "content" && !v.startsWith("/")) return m;
+    if (a.trim() === "content" && !isUrlContent(v)) return m;
     jobs.push(v);
     return m;
   });
   const mapped = new Map();
   for (const v of new Set(jobs)) mapped.set(v, await mapUrl(v, file, exported));
-  html = html.replace(attr, (m, a, v) => (a.trim() === "content" && !v.startsWith("/") ? m : `${a}="${mapped.get(v) ?? v}"`));
+  html = html.replace(attr, (m, a, v) => (a.trim() === "content" && !isUrlContent(v) ? m : `${a}="${mapped.get(v) ?? v}"`));
   // Inline style url(...)
   const styleUrls = [...html.matchAll(/url\((?:&quot;|['"])?(\/[^)'"&]+)(?:&quot;|['"])?\)/g)].map((m) => m[1]);
   for (const u of new Set(styleUrls)) html = html.split(u).join(await mapUrl(u, file, exported));
@@ -459,11 +468,20 @@ const README = (count) => `# أصول عُمانتل — نسخة HTML
 `;
 
 (async () => {
-  fs.rmSync(OUT, { recursive: true, force: true });
+  if (!ONLY) fs.rmSync(OUT, { recursive: true, force: true });
   fs.mkdirSync(OUT, { recursive: true });
   log("crawling", BASE);
   await crawl();
+  // With --only, links may point at pages exported earlier: count every page already in the folder.
   const exported = new Set(pages.keys());
+  if (ONLY) {
+    const walk = (dir) => fs.readdirSync(dir, { withFileTypes: true }).forEach((e) => {
+      const full = path.join(dir, e.name);
+      if (e.isDirectory()) walk(full);
+      else if (e.name === "index.html" && dir !== OUT) exported.add("/" + path.relative(OUT, dir).split(path.sep).join("/"));
+    });
+    walk(OUT);
+  }
   log("rewriting", exported.size, "pages");
   for (const [route, html] of pages) await rewritePage(route, html, exported);
   fs.mkdirSync(path.join(OUT, "assets"), { recursive: true });
@@ -473,6 +491,6 @@ const README = (count) => `# أصول عُمانتل — نسخة HTML
     path.join(OUT, "index.html"),
     '<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta http-equiv="refresh" content="0; url=ar/index.html"><title>أصول عُمانتل</title></head><body><a href="ar/index.html">أصول عُمانتل</a> · <a href="en/index.html">Omantel Assets</a></body></html>\n',
   );
-  fs.writeFileSync(path.join(OUT, "README.md"), README(exported.size));
+  if (!ONLY) fs.writeFileSync(path.join(OUT, "README.md"), README(exported.size));
   log("done:", exported.size, "pages,", assets.size, "files →", OUT);
 })();
