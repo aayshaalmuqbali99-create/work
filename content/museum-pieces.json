@@ -1080,5 +1080,436 @@
     "captionEn": "The original NEC folder with the unit label"
    }
   ]
+ },
+ {
+  "slug": "encom-control-console",
+  "number": "OMT.2026.015",
+  "kind": "OBJECT",
+  "sortOrder": 280,
+  "hallAr": "أجهزة ومعدّات",
+  "hallEn": "Equipment",
+  "titleAr": "منصّة تحكّم خشبية",
+  "titleEn": "Wooden Control Console",
+  "subtitleAr": "EnCom",
+  "subtitleEn": "EnCom",
+  "summaryAr": "منصّة عمل بإطار خشبي، في أعلاها لوحات تحكّم عن بُعد تحمل اسم EnCom، وفي أسفلها لوحة توصيل بمقابس، وأمامها سطح مكتب بفتحتين لتمرير الأسلاك.",
+  "summaryEn": "A wood-framed operator console. Its top holds remote-control panels marked EnCom, its lower section a jack panel, and in front is a desk surface with two cable grommets.",
+  "bodyAr": "",
+  "bodyEn": "",
+  "factsAr": [
+   "الاسم على اللوحات: ⁦EnCom⁩",
+   "اللوحة العلوية اليسرى: ⁦REMOTE FREQUENCY SELECTOR⁩، فيها ثلاث خانات لاختيار التردد بالأرقام",
+   "اللوحة العلوية اليمنى: ⁦RECEIVER REMOTE CONTROL PANEL⁩",
+   "وفوقها لوحة: ⁦POLARIZATION CONTROL PANEL⁩",
+   "الأسفل: لوحة توصيل بصفّين من المقابس، وبقية الفتحات مغطّاة بألواح فارغة",
+   "على اللوحات ملصقات ترقيم مكتوبة بخط اليد",
+   "سنة الصنع: غير موثّق"
+  ],
+  "factsEn": [
+   "Name on the panels: EnCom",
+   "Upper left panel: REMOTE FREQUENCY SELECTOR, with three numeric frequency-selection blocks",
+   "Upper right panel: RECEIVER REMOTE CONTROL PANEL",
+   "Above it: POLARIZATION CONTROL PANEL",
+   "Lower section: a jack panel with two rows of sockets; the other openings are covered with blank plates",
+   "Handwritten numbering stickers on the panels",
+   "Year made: not documented"
+  ],
+  "stepsTitleAr": "",
+  "stepsTitleEn": "",
+  "stepsAr": [],
+  "stepsEn": [],
+  "sections": [
+   {
+    "titleAr": "ما تقوله اللوحات",
+    "titleEn": "What the panels tell us",
+    "bodyAr": "أسماء اللوحات تدلّ على أن المشغّل كان يتحكّم من هذه المنصّة عن بُعد في أجهزة استقبال:\nيختار التردد بالأرقام.\nويتحكّم في المستقبِل.\nويضبط الاستقطاب (اتجاه الموجة).\nأين استُخدمت هذه المنصّة في عُمانتل: غير موثّق.",
+    "bodyEn": "The panel names show that an operator used this console to control receiving equipment remotely:\nselecting the frequency numerically,\ncontrolling the receiver,\nand setting the polarization (the orientation of the wave).\nWhere this console was used at Omantel is not documented."
+   }
+  ],
+  "references": [],
+  "videoUrl": null,
+  "videoCaptionAr": "",
+  "videoCaptionEn": "",
+  "images": [
+   {
+    "url": "/museum/encom-console.jpg",
+    "width": 1199,
+    "height": 1024,
+    "captionAr": "المنصّة من الأمام",
+    "captionEn": "The console from the front"
+   }
+  ]
+ },
+ {
+  "slug": "nec-waveguide-switch",
+  "number": "OMT.2026.016",
+  "kind": "OBJECT",
+  "sortOrder": 290,
+  "hallAr": "أجهزة ومعدّات",
+  "hallEn": "Equipment",
+  "titleAr": "مفتاح دليل موجي مع وحدة تشغيله",
+  "titleEn": "Waveguide Switch with Driver",
+  "subtitleAr": "NEC · WG SWITCH 94151A",
+  "subtitleEn": "NEC · WG SWITCH 94151A",
+  "summaryAr": "مفتاح ميكروويف من صنع NEC، يحوّل مسار الإشارة داخل الدليل الموجي بين وضعين، وفوقه وحدة تشغيل كهربائية. على الملصقين تاريخ يوليو ١٩٨٩.",
+  "summaryEn": "A microwave switch made by NEC that moves the signal path inside a waveguide between two positions, topped by an electric driver unit. Both labels are dated July 1989.",
+  "bodyAr": "",
+  "bodyEn": "",
+  "factsAr": [
+   "المفتاح: ⁦WG SWITCH 94151A⁩",
+   "وحدة التشغيل: ⁦WG SW DRIVER 95601A⁩",
+   "الشركة المصنّعة: ⁦NEC Corporation⁩ — ⁦MADE IN JAPAN⁩",
+   "التاريخ على الملصقين: يوليو ١٩٨٩ ⁦(JUL. 1989)⁩",
+   "الرقم على الملصقين: ⁦No. 799⁩",
+   "نطاق التردد: ⁦5850–6725 MHz⁩",
+   "التغذية: ⁦DC −24V⁩",
+   "أطراف الاختيار ⁦(SELECT)⁩: ⁦POS1 (+) · COM (−) · POS2 (+)⁩",
+   "أطراف التأكيد ⁦(ANS. BACK)⁩: ⁦POS1 · COM · POS2⁩",
+   "ملصق إضافي: ⁦SW2⁩"
+  ],
+  "factsEn": [
+   "Switch: WG SWITCH 94151A",
+   "Driver: WG SW DRIVER 95601A",
+   "Maker: NEC Corporation — MADE IN JAPAN",
+   "Date on both labels: JUL. 1989",
+   "Number on both labels: No. 799",
+   "Frequency range: 5850–6725 MHz",
+   "Supply: DC −24V",
+   "SELECT terminals: POS1 (+) · COM (−) · POS2 (+)",
+   "ANS. BACK terminals: POS1 · COM · POS2",
+   "Extra sticker: SW2"
+  ],
+  "stepsTitleAr": "",
+  "stepsTitleEn": "",
+  "stepsAr": [],
+  "stepsEn": [],
+  "sections": [
+   {
+    "titleAr": "كيف يعمل",
+    "titleEn": "How it works",
+    "bodyAr": "الدليل الموجي أنبوب معدني مستطيل تسير فيه موجات الميكروويف، وتظهر فتحته في إحدى الصور.\nيُرسَل أمر كهربائي إلى وحدة التشغيل عبر أطراف SELECT، فيتحوّل مسار الإشارة إلى POS1 أو POS2.\nأطراف ANS. BACK تردّ للمشغّل بالوضع الحالي للمفتاح.\nالنطاق 5850–6725 MHz يقع في النطاق C الذي يُستخدم عادةً للإرسال من الأرض إلى الأقمار الصناعية. أين استُخدم هذا المفتاح في عُمانتل: غير موثّق.",
+    "bodyEn": "A waveguide is a rectangular metal tube that carries microwaves; its opening is visible in one of the photos.\nAn electrical command on the SELECT terminals drives the unit, moving the signal path to POS1 or POS2.\nThe ANS. BACK terminals report the switch’s current position back to the operator.\n5850–6725 MHz lies in the C band, commonly used for ground-to-satellite transmission. Where this switch was used at Omantel is not documented."
+   }
+  ],
+  "references": [],
+  "videoUrl": null,
+  "videoCaptionAr": "",
+  "videoCaptionEn": "",
+  "images": [
+   {
+    "url": "/museum/nec-wg-switch-front.jpg",
+    "width": 803,
+    "height": 1318,
+    "captionAr": "الملصقان: المفتاح ووحدة التشغيل",
+    "captionEn": "The two labels: switch and driver"
+   },
+   {
+    "url": "/museum/nec-wg-switch-side.jpg",
+    "width": 1027,
+    "height": 1357,
+    "captionAr": "من الجانب مع المقبس الدائري",
+    "captionEn": "Side view with the circular connector"
+   },
+   {
+    "url": "/museum/nec-wg-switch-flange.jpg",
+    "width": 692,
+    "height": 1156,
+    "captionAr": "فتحة الدليل الموجي",
+    "captionEn": "The waveguide opening"
+   },
+   {
+    "url": "/museum/nec-wg-switch-back.jpg",
+    "width": 872,
+    "height": 1262,
+    "captionAr": "الجهة الأخرى ومسامير التثبيت",
+    "captionEn": "The other side with the mounting bolts"
+   }
+  ]
+ },
+ {
+  "slug": "scientific-atlanta-racks",
+  "number": "OMT.2026.017",
+  "kind": "OBJECT",
+  "sortOrder": 300,
+  "hallAr": "أجهزة ومعدّات",
+  "hallEn": "Equipment",
+  "titleAr": "خزائن معدّات اتصالات الأقمار الصناعية",
+  "titleEn": "Satellite Communications Equipment Racks",
+  "subtitleAr": "Scientific-Atlanta",
+  "subtitleEn": "Scientific-Atlanta",
+  "summaryAr": "ست خزائن على كل منها لوحة Scientific-Atlanta، فيها وحدات للتحكّم في الهوائي وتتبّعه، ومضخّمات القدرة، والمضخّمات منخفضة الضوضاء، وتحويل التردد، والفيديو.",
+  "summaryEn": "Six racks, each bearing a Scientific-Atlanta plate, holding units for antenna control and tracking, power amplifiers, low-noise amplifiers, frequency conversion and video.",
+  "bodyAr": "",
+  "bodyEn": "",
+  "factsAr": [
+   "اللوحة على الخزائن: ⁦Scientific Atlanta⁩",
+   "عدد الخزائن في الصور: ٦",
+   "أرقام مقروءة على ثلاث منها: ⁦RACK A2 · RACK A3 · RACK A15⁩",
+   "شركات أخرى على الوحدات: ⁦varian · Specialty Microwave · ELECTROSPACE · DAYTRONIC · COMPAQ⁩",
+   "سنة الصنع: غير موثّق"
+  ],
+  "factsEn": [
+   "Plate on the racks: Scientific Atlanta",
+   "Racks in the photos: 6",
+   "Legible numbers on three of them: RACK A2 · RACK A3 · RACK A15",
+   "Other makers on the units: varian · Specialty Microwave · ELECTROSPACE · DAYTRONIC · COMPAQ",
+   "Year made: not documented"
+  ],
+  "stepsTitleAr": "",
+  "stepsTitleEn": "",
+  "stepsAr": [],
+  "stepsEn": [],
+  "sections": [
+   {
+    "titleAr": "خزانة A2 — التبديل والدمج",
+    "titleEn": "Rack A2 — switching and combining",
+    "bodyAr": "لوحة ⁦1:4 SWITCHING & COMBINING⁩ من ⁦Specialty Microwave Corporation⁩ ترسم مسار أربعة مداخل ⁦(IN 1–4)⁩ عبر أربعة مضخّمات قدرة ⁦(HPA 1–4)⁩ ومضخّم ⁦KLY⁩، إلى مخارج ⁦LHCP⁩ و⁦RHCP⁩ (استقطاب دائري يساري ويميني).\nتحتها لوحة ⁦varian⁩ فيها ⁦RF POWER OUTPUT⁩ وزرّ ⁦EMERGENCY OFF⁩ وأزرار ⁦HIGH VOLTAGE⁩.\nثم لوحتا ⁦varian REMOTE CONTROL⁩، ولوحة مفاتيح.",
+    "bodyEn": "The 1:4 SWITCHING & COMBINING panel by Specialty Microwave Corporation maps four inputs (IN 1–4) through four power amplifiers (HPA 1–4) and a KLY amplifier to LHCP and RHCP outputs (left- and right-hand circular polarization).\nBelow it is a varian panel with RF POWER OUTPUT, an EMERGENCY OFF button and HIGH VOLTAGE controls.\nThen two varian REMOTE CONTROL panels and a keyboard."
+   },
+   {
+    "titleAr": "خزانة A3 — مراقبة مضخّمات القدرة",
+    "titleEn": "Rack A3 — power-amplifier monitoring",
+    "bodyAr": "لوحتا ⁦varian REMOTE CONTROL⁩ فيهما ⁦HPA STATUS⁩ و⁦ALARMS⁩ و⁦GAIN⁩ و⁦HIGH VOLTAGE CONTROL⁩.\nشاشة ⁦DAYTRONIC System 10⁩ تحت عنوان ⁦Power Monitor Display⁩.\nعدّاد تردد ⁦MICROWAVE FREQUENCY COUNTER⁩.\nلوحة اختبار ⁦HPA LNA TEST PANEL⁩ بمقابس.",
+    "bodyEn": "Two varian REMOTE CONTROL panels with HPA STATUS, ALARMS, GAIN and HIGH VOLTAGE CONTROL.\nA DAYTRONIC System 10 display headed Power Monitor Display.\nA MICROWAVE FREQUENCY COUNTER.\nAn HPA LNA TEST PANEL with connectors."
+   },
+   {
+    "titleAr": "خزانة الهوائي",
+    "titleEn": "Antenna rack",
+    "bodyAr": "وحدة ⁦TRACKING RECEIVER⁩ من ⁦ELECTROSPACE⁩ بعدّادات ⁦CROSS-ELEVATION⁩ و⁦ELEVATION⁩.\nشاشتا ⁦WIND SPEED⁩ و⁦WIND DIRECTION⁩.\nوحدة ⁦ANTENNA CONTROL⁩ من ⁦ELECTROSPACE⁩ بأزرار ⁦AZIMUTH⁩ و⁦ELEVATION⁩.\nووحدتا ⁦DOWN CONVERTER POWER SUPPLY⁩ و⁦DOWN CONVERTER⁩.",
+    "bodyEn": "An ELECTROSPACE TRACKING RECEIVER with CROSS-ELEVATION and ELEVATION meters.\nWIND SPEED and WIND DIRECTION displays.\nAn ELECTROSPACE ANTENNA CONTROL unit with AZIMUTH and ELEVATION controls.\nA DOWN CONVERTER POWER SUPPLY and a DOWN CONVERTER."
+   },
+   {
+    "titleAr": "خزانة المضخّمات منخفضة الضوضاء",
+    "titleEn": "Low-noise amplifier rack",
+    "bodyAr": "لوحتا ⁦LOW NOISE AMPLIFIER — LOCAL CHANNEL SELECT AND MONITOR⁩.\nشاشتا مراقبة صغيرتان.\nلوحة ⁦TELEPHONE PANEL⁩.\nأربع وحدات ⁦LNA POWER SUPPLY⁩.",
+    "bodyEn": "Two LOW NOISE AMPLIFIER — LOCAL CHANNEL SELECT AND MONITOR panels.\nTwo small monitors.\nA TELEPHONE PANEL.\nFour LNA POWER SUPPLY units."
+   },
+   {
+    "titleAr": "خزانة A15 — الفيديو",
+    "titleEn": "Rack A15 — video",
+    "bodyAr": "وحدة ⁦7550B 5.8–6.4 GHz Up Converter⁩.\nوحدة ⁦Video Receiver 7514⁩ من ⁦Scientific-Atlanta⁩.\nلوحات توصيل: ⁦FROM TV EXCITERS⁩ و⁦TO TV RECEIVERS⁩ و⁦FROM LNAS⁩.\nوصورة خلفية لخزانة مفتوحة فيها وحدتان، على إحداهما ⁦230 VOLTS⁩ و⁦AC POWER SUPPLY⁩، وعلى الأخرى ⁦240 VOLTS⁩.",
+    "bodyEn": "A 7550B 5.8–6.4 GHz Up Converter.\nA Scientific-Atlanta Video Receiver 7514.\nPatch panels: FROM TV EXCITERS, TO TV RECEIVERS and FROM LNAS.\nAnd a rear view of an open rack with two units, one marked 230 VOLTS and AC POWER SUPPLY, the other 240 VOLTS."
+   },
+   {
+    "titleAr": "الخزانة ذات الحاسوب",
+    "titleEn": "Computer rack",
+    "bodyAr": "شاشة خلف غطاء زجاجي، وتحتها حاسوب ⁦COMPAQ⁩ مكتوب عليه ⁦386s⁩.",
+    "bodyEn": "A monitor behind a glass cover, and below it a COMPAQ computer marked 386s."
+   },
+   {
+    "titleAr": "ماذا تعني هذه الوحدات",
+    "titleEn": "What these units mean",
+    "bodyAr": "أسماء الوحدات — تتبّع الهوائي، ومضخّمات القدرة (HPA)، والمضخّمات منخفضة الضوضاء (LNA)، والمحوّل الصاعد 5.8–6.4 جيجاهرتز، والمحوّل الهابط — هي ما يُستخدم عادةً في محطة أرضية للأقمار الصناعية: ترسل الإشارة إلى القمر وتستقبلها منه.\nأين ومتى عملت هذه الخزائن في عُمانتل: غير موثّق.",
+    "bodyEn": "The unit names — antenna tracking, high-power amplifiers (HPA), low-noise amplifiers (LNA), a 5.8–6.4 GHz up converter and a down converter — are what a satellite earth station typically uses to send signals to a satellite and receive them back.\nWhere and when these racks operated at Omantel is not documented."
+   }
+  ],
+  "references": [],
+  "videoUrl": null,
+  "videoCaptionAr": "",
+  "videoCaptionEn": "",
+  "images": [
+   {
+    "url": "/museum/sa-rack-a2.jpg",
+    "width": 873,
+    "height": 1636,
+    "captionAr": "خزانة A2: التبديل والدمج",
+    "captionEn": "Rack A2: switching and combining"
+   },
+   {
+    "url": "/museum/sa-rack-a3.jpg",
+    "width": 894,
+    "height": 1753,
+    "captionAr": "خزانة A3: مراقبة مضخّمات القدرة",
+    "captionEn": "Rack A3: power-amplifier monitoring"
+   },
+   {
+    "url": "/museum/sa-racks-antenna-lna.jpg",
+    "width": 1048,
+    "height": 1431,
+    "captionAr": "خزانة الهوائي وخزانة المضخّمات منخفضة الضوضاء",
+    "captionEn": "The antenna rack and the low-noise amplifier rack"
+   },
+   {
+    "url": "/museum/sa-rack-a15.jpg",
+    "width": 1007,
+    "height": 1726,
+    "captionAr": "خزانة A15: الفيديو والمحوّل الصاعد",
+    "captionEn": "Rack A15: video and up converter"
+   },
+   {
+    "url": "/museum/sa-rack-rear.jpg",
+    "width": 670,
+    "height": 520,
+    "captionAr": "خزانة مفتوحة من الخلف",
+    "captionEn": "An open rack from the rear"
+   },
+   {
+    "url": "/museum/sa-rack-computer.jpg",
+    "width": 886,
+    "height": 1759,
+    "captionAr": "الخزانة ذات الحاسوب",
+    "captionEn": "The computer rack"
+   }
+  ]
+ },
+ {
+  "slug": "nec-ncm-501-dcme",
+  "number": "OMT.2026.018",
+  "kind": "OBJECT",
+  "sortOrder": 310,
+  "hallAr": "أجهزة ومعدّات",
+  "hallEn": "Equipment",
+  "titleAr": "جهاز مضاعفة الدوائر الرقمية",
+  "titleEn": "Digital Circuit Multiplication Equipment",
+  "subtitleAr": "NEC NCM-501 DCME",
+  "subtitleEn": "NEC NCM-501 DCME",
+  "summaryAr": "خزانة طويلة من NEC مكتوب أعلاها NCM-501 DCME، فيها رفوف من البطاقات الإلكترونية، وعلى أغطيتها جداول ترتيب البطاقات.",
+  "summaryEn": "A tall NEC cabinet marked NCM-501 DCME at the top, holding shelves of electronic cards, with card-layout charts on their covers.",
+  "bodyAr": "",
+  "bodyEn": "",
+  "factsAr": [
+   "الاسم على الخزانة: ⁦NEC NCM-501 DCME⁩",
+   "الشركة المصنّعة: ⁦NEC⁩",
+   "المحتوى: رفوف بطاقات إلكترونية، وأغطية عليها جداول ترتيب البطاقات",
+   "سنة الصنع: غير موثّق"
+  ],
+  "factsEn": [
+   "Name on the cabinet: NEC NCM-501 DCME",
+   "Maker: NEC",
+   "Contents: shelves of electronic cards, with covers carrying card-layout charts",
+   "Year made: not documented"
+  ],
+  "stepsTitleAr": "",
+  "stepsTitleEn": "",
+  "stepsAr": [],
+  "stepsEn": [],
+  "sections": [
+   {
+    "titleAr": "ما هو الـ DCME",
+    "titleEn": "What DCME is",
+    "bodyAr": "‏DCME اختصار لـ Digital Circuit Multiplication Equipment.\nهذا النوع من الأجهزة يضغط المكالمات الهاتفية رقمياً، فيمرّ عدد أكبر منها على عدد أقل من القنوات.\nيُستخدم عادةً في الروابط الدولية عبر الأقمار الصناعية والكوابل البحرية. أين استُخدم هذا الجهاز في عُمانتل: غير موثّق.",
+    "bodyEn": "DCME stands for Digital Circuit Multiplication Equipment.\nThis type of equipment compresses telephone calls digitally so that more of them fit on fewer channels.\nIt is typically used on international satellite and submarine-cable links. Where this unit was used at Omantel is not documented."
+   }
+  ],
+  "references": [],
+  "videoUrl": null,
+  "videoCaptionAr": "",
+  "videoCaptionEn": "",
+  "images": [
+   {
+    "url": "/museum/nec-ncm-501-dcme.jpg",
+    "width": 805,
+    "height": 1856,
+    "captionAr": "الخزانة مفتوحة",
+    "captionEn": "The open cabinet"
+   }
+  ]
+ },
+ {
+  "slug": "telephone-wooden-box",
+  "number": "OMT.2026.019",
+  "kind": "OBJECT",
+  "sortOrder": 320,
+  "hallAr": "أجهزة ومعدّات",
+  "hallEn": "Equipment",
+  "titleAr": "هاتف في صندوق خشبي",
+  "titleEn": "Telephone in a Wooden Box",
+  "subtitleAr": "الصانع: غير موثّق",
+  "subtitleEn": "Maker: not documented",
+  "summaryAr": "سمّاعة هاتف سوداء فوق صندوق خشبي مطليّ بالرمادي، فيه لوحة معدنية بمفاتيح وفتحات صوت، وسلك ملوّن مضفور.",
+  "summaryEn": "A black telephone handset on a grey-painted wooden box with a metal panel of switches and sound holes, and a braided coloured cord.",
+  "bodyAr": "",
+  "bodyEn": "",
+  "factsAr": [
+   "السمّاعة: سوداء، موصولة بسلك مضفور بالأحمر والأخضر والأصفر",
+   "الصندوق: خشب مطليّ بالرمادي، في جانبه فتحة دائرية ومقبض معدني",
+   "اللوحة العلوية: معدنية، فيها مفاتيح وفتحات صوت",
+   "داخل الصندوق: ملصق قديم عليه مخطط كهربائي، أغلب نصّه غير مقروء",
+   "الصانع والطراز: غير موثّق",
+   "سنة الصنع: غير موثّق"
+  ],
+  "factsEn": [
+   "Handset: black, on a cord braided in red, green and yellow",
+   "Box: grey-painted wood with a round opening and a metal handle on one side",
+   "Top panel: metal, with switches and sound holes",
+   "Inside the box: an old label with a wiring diagram, most of its text illegible",
+   "Maker and model: not documented",
+   "Year made: not documented"
+  ],
+  "stepsTitleAr": "",
+  "stepsTitleEn": "",
+  "stepsAr": [],
+  "stepsEn": [],
+  "sections": [],
+  "references": [],
+  "videoUrl": null,
+  "videoCaptionAr": "",
+  "videoCaptionEn": "",
+  "images": [
+   {
+    "url": "/museum/telephone-wooden-box.jpg",
+    "width": 1060,
+    "height": 822,
+    "captionAr": "الهاتف والصندوق الخشبي",
+    "captionEn": "The telephone and its wooden box"
+   }
+  ]
+ },
+ {
+  "slug": "oscilloscope-d7210",
+  "number": "OMT.2026.020",
+  "kind": "OBJECT",
+  "sortOrder": 330,
+  "hallAr": "أجهزة ومعدّات",
+  "hallEn": "Equipment",
+  "titleAr": "راسم إشارات (أوسيلوسكوب)",
+  "titleEn": "Oscilloscope",
+  "subtitleAr": "D7210 · 7201 · 7212",
+  "subtitleEn": "D7210 · 7201 · 7212",
+  "summaryAr": "جهاز لعرض شكل الإشارة الكهربائية على شاشة، مكوّن من وحدة عرض في الوسط ووحدتين تُركّبان على جانبيها، ومقبض للحمل.",
+  "summaryEn": "An instrument that shows the shape of an electrical signal on a screen, made of a central display unit with two plug-in units on either side, and a carrying handle.",
+  "bodyAr": "",
+  "bodyEn": "",
+  "factsAr": [
+   "وحدة العرض: ⁦D7210 DISPLAY UNIT⁩",
+   "الوحدة اليسرى: ⁦7201⁩ — ⁦TIME/DIV⁩ و⁦X IN⁩ و⁦TRIG IN⁩",
+   "الوحدة اليمنى: ⁦7212⁩ — قناتان ⁦CH1⁩ و⁦CH2⁩ مع ⁦VOLTS/DIV⁩ وأوضاع ⁦CHOP · ALT · ADD⁩",
+   "على الشاشة: خطّ مرسوم باليد فوق الشبكة",
+   "الشركة المصنّعة: غير موثّق",
+   "سنة الصنع: غير موثّق"
+  ],
+  "factsEn": [
+   "Display: D7210 DISPLAY UNIT",
+   "Left plug-in: 7201 — TIME/DIV, X IN and TRIG IN",
+   "Right plug-in: 7212 — two channels CH1 and CH2 with VOLTS/DIV and CHOP · ALT · ADD modes",
+   "On the screen: a hand-drawn line over the graticule",
+   "Maker: not documented",
+   "Year made: not documented"
+  ],
+  "stepsTitleAr": "",
+  "stepsTitleEn": "",
+  "stepsAr": [],
+  "stepsEn": [],
+  "sections": [
+   {
+    "titleAr": "كيف يُقرأ",
+    "titleEn": "How it is read",
+    "bodyAr": "المحور الأفقي هو الزمن، ويُضبط بمفتاح TIME/DIV في الوحدة اليسرى.\nالمحور الرأسي هو الجهد، ويُضبط لكل قناة بمفتاح VOLTS/DIV في الوحدة اليمنى.\nبذلك يرى الفنّي شكل الإشارة: ارتفاعها وتردّدها وأي تشويه فيها.",
+    "bodyEn": "The horizontal axis is time, set with the TIME/DIV knob on the left unit.\nThe vertical axis is voltage, set per channel with the VOLTS/DIV knobs on the right unit.\nThis lets a technician see the shape of a signal: its amplitude, frequency and any distortion."
+   }
+  ],
+  "references": [],
+  "videoUrl": null,
+  "videoCaptionAr": "",
+  "videoCaptionEn": "",
+  "images": [
+   {
+    "url": "/museum/oscilloscope-d7210.jpg",
+    "width": 1359,
+    "height": 831,
+    "captionAr": "الواجهة الأمامية",
+    "captionEn": "Front panel"
+   }
+  ]
  }
 ]
