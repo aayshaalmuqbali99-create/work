@@ -1511,5 +1511,313 @@
     "captionEn": "Front panel"
    }
   ]
+ },
+ {
+  "slug": "viking-connector-tool",
+  "number": "OMT.2026.021",
+  "kind": "OBJECT",
+  "sortOrder": 340,
+  "hallAr": "أجهزة ومعدّات",
+  "hallEn": "Equipment",
+  "titleAr": "أداة تركيب موصلات في حقيبتها",
+  "titleEn": "Connector Tool in its Case",
+  "subtitleAr": "Viking Industries, Inc. · Telecom Division",
+  "subtitleEn": "Viking Industries, Inc. · Telecom Division",
+  "summaryAr": "أداة يدوية بذراع وقاعدة معدنية، محفوظة في حقيبة زرقاء داكنة. داخل غطاء الحقيبة لوحة تعليمات لتثبيت الموصل في القاعدة.",
+  "summaryEn": "A hand-operated tool with a lever arm and a metal base, kept in a dark-blue case. Inside the lid is an instruction plate for mounting the connector in the pedestal.",
+  "bodyAr": "",
+  "bodyEn": "",
+  "factsAr": [
+   "الشركة على اللوحة: ⁦VIKING INDUSTRIES, INC. — TELECOM DIVISION⁩",
+   "نصّ اللوحة: ⁦NOTE: MOUNT CONNECTOR IN PEDESTAL WITH LONGER SIDE TOWARD LEFT AS SHOWN⁩",
+   "الأداة: ذراع ومفصل على قاعدة معدنية رمادية، وعليها أمشاط معدنية بأسنان",
+   "الحقيبة: زرقاء داكنة بغطاء وأقفال معدنية",
+   "الطراز وسنة الصنع: غير موثّق"
+  ],
+  "factsEn": [
+   "Maker on the plate: VIKING INDUSTRIES, INC. — TELECOM DIVISION",
+   "Plate text: NOTE: MOUNT CONNECTOR IN PEDESTAL WITH LONGER SIDE TOWARD LEFT AS SHOWN",
+   "Tool: a lever arm and hinge on a grey metal base, with toothed metal combs",
+   "Case: dark blue with a lid and metal latches",
+   "Model and year made: not documented"
+  ],
+  "stepsTitleAr": "",
+  "stepsTitleEn": "",
+  "stepsAr": [],
+  "stepsEn": [],
+  "sections": [
+   {
+    "titleAr": "ما تقوله اللوحة",
+    "titleEn": "What the plate says",
+    "bodyAr": "اللوحة تطلب تثبيت الموصل في القاعدة وجانبه الأطول إلى اليسار، كما في الرسم المجاور لها.\nيعني أن الأداة كانت تُستخدم مع الموصلات متعددة الأطراف. طريقة استخدامها بالتفصيل: غير موثّق.",
+    "bodyEn": "The plate says to mount the connector in the pedestal with its longer side to the left, as in the drawing beside it.\nThis shows the tool was used with multi-pin connectors. Exactly how it was operated is not documented."
+   }
+  ],
+  "references": [],
+  "videoUrl": null,
+  "videoCaptionAr": "",
+  "videoCaptionEn": "",
+  "images": [
+   {
+    "url": "/museum/viking-tool-open.jpg",
+    "width": 1458,
+    "height": 1001,
+    "captionAr": "الحقيبة مفتوحة والأداة بداخلها",
+    "captionEn": "The open case with the tool inside"
+   },
+   {
+    "url": "/museum/viking-tool-note.jpg",
+    "width": 1320,
+    "height": 490,
+    "captionAr": "لوحة التعليمات داخل الغطاء",
+    "captionEn": "The instruction plate inside the lid"
+   }
+  ]
+ },
+ {
+  "slug": "ericsson-line-test-panel",
+  "number": "OMT.2026.022",
+  "kind": "OBJECT",
+  "sortOrder": 160,
+  "hallAr": "الهواتف",
+  "hallEn": "Telephones",
+  "titleAr": "لوحة اختبار خطوط بقرص دوّار",
+  "titleEn": "Line Test Panel with Rotary Dial",
+  "subtitleAr": "Ericsson",
+  "subtitleEn": "Ericsson",
+  "summaryAr": "لوحة خضراء من إريكسون، فيها سمّاعة هاتف وقرص اتصال دوّار وعدّاد كبير، ومفاتيح ومقابض لاختيار قيم المقاومة.",
+  "summaryEn": "A green Ericsson panel with a telephone handset, a rotary dial, a large meter, and switches and knobs for selecting resistance values.",
+  "bodyAr": "",
+  "bodyEn": "",
+  "factsAr": [
+   "الشعار: ⁦Ericsson⁩",
+   "السمّاعة: بيج، بسلك حلزوني",
+   "قرص الاتصال: دوّار بالأرقام من ١ إلى ٠",
+   "مفاتيح: ⁦LLS / LSS · a / b · 0Ω · 10× / 100× · %⁩",
+   "أزرار: ⁦AL · + · − · RG⁩، ومقابس ⁦LL · LB · CB · +− · a · b⁩",
+   "مقبض المقاومة الأيسر: من ⁦1.25 kΩ⁩ إلى ⁦20 kΩ⁩",
+   "مقبض المقاومة الأوسط: من ⁦50 Ω⁩ إلى ⁦800 Ω⁩",
+   "سنة الصنع: غير موثّق"
+  ],
+  "factsEn": [
+   "Logo: Ericsson",
+   "Handset: beige, on a coiled cord",
+   "Dial: rotary, digits 1 to 0",
+   "Switches: LLS / LSS · a / b · 0Ω · 10× / 100× · %",
+   "Buttons: AL · + · − · RG, and sockets LL · LB · CB · +− · a · b",
+   "Left resistance knob: 1.25 kΩ to 20 kΩ",
+   "Middle resistance knob: 50 Ω to 800 Ω",
+   "Year made: not documented"
+  ],
+  "stepsTitleAr": "",
+  "stepsTitleEn": "",
+  "stepsAr": [],
+  "stepsEn": [],
+  "sections": [
+   {
+    "titleAr": "ما تقوله اللوحة",
+    "titleEn": "What the panel tells us",
+    "bodyAr": "الحرفان a وb يرمزان عادةً لسلكي خط الهاتف.\nمقابض المقاومة والعدّاد تتيح قياس الخط، والسمّاعة والقرص تتيح الاتصال عليه للتجربة.\nهذه لوحة غير هاتف اختبار الخطوط المحمول من إريكسون (OMT.2026.007).",
+    "bodyEn": "The letters a and b usually denote the two wires of a telephone line.\nThe resistance knobs and meter allow the line to be measured, while the handset and dial allow test calls on it.\nThis is a different item from the portable Ericsson line test telephone (OMT.2026.007)."
+   }
+  ],
+  "references": [],
+  "videoUrl": null,
+  "videoCaptionAr": "",
+  "videoCaptionEn": "",
+  "images": [
+   {
+    "url": "/museum/ericsson-test-panel.jpg",
+    "width": 1792,
+    "height": 1009,
+    "captionAr": "اللوحة من الأعلى",
+    "captionEn": "The panel from above"
+   }
+  ]
+ },
+ {
+  "slug": "telecom-tower-model",
+  "number": "OMT.2026.023",
+  "kind": "OBJECT",
+  "sortOrder": 350,
+  "hallAr": "أجهزة ومعدّات",
+  "hallEn": "Equipment",
+  "titleAr": "مجسّم برج اتصالات",
+  "titleEn": "Telecom Tower Model",
+  "subtitleAr": "الصانع: غير موثّق",
+  "subtitleEn": "Maker: not documented",
+  "summaryAr": "مجسّم لبرج شبكي بالأحمر والأبيض، في أعلاه طبق دائري، ومعه صندوق صغير موصول بسلك.",
+  "summaryEn": "A model of a red-and-white lattice tower with a round dish at the top and a small box attached by a cable.",
+  "bodyAr": "",
+  "bodyEn": "",
+  "factsAr": [
+   "الهيكل: قضبان معدنية بشكل شبكي، مطليّة بالأحمر والأبيض",
+   "في الأعلى: طبق دائري",
+   "على جانبه: صندوق صغير أبيض موصول بسلك أسود",
+   "الصانع وسنة الصنع: غير موثّق"
+  ],
+  "factsEn": [
+   "Structure: metal bars in a lattice, painted red and white",
+   "At the top: a round dish",
+   "On its side: a small white box attached by a black cable",
+   "Maker and year made: not documented"
+  ],
+  "stepsTitleAr": "",
+  "stepsTitleEn": "",
+  "stepsAr": [],
+  "stepsEn": [],
+  "sections": [],
+  "references": [],
+  "videoUrl": null,
+  "videoCaptionAr": "",
+  "videoCaptionEn": "",
+  "images": [
+   {
+    "url": "/museum/tower-model.jpg",
+    "width": 851,
+    "height": 1544,
+    "captionAr": "المجسّم",
+    "captionEn": "The model"
+   }
+  ]
+ },
+ {
+  "slug": "gossen-mf3-meter",
+  "number": "OMT.2026.024",
+  "kind": "OBJECT",
+  "sortOrder": 360,
+  "hallAr": "أجهزة ومعدّات",
+  "hallEn": "Equipment",
+  "titleAr": "وحدة قياس بعدّاد",
+  "titleEn": "Meter Unit",
+  "subtitleAr": "MF3 · GOSSEN",
+  "subtitleEn": "MF3 · GOSSEN",
+  "summaryAr": "صندوق معدني صغير في واجهته عدّاد من GOSSEN ومفتاح اختيار، وموصول بسلك حلزوني رمادي طويل.",
+  "summaryEn": "A small metal box with a GOSSEN meter and a selector switch on its front, attached to a long grey coiled cable.",
+  "bodyAr": "",
+  "bodyEn": "",
+  "factsAr": [
+   "الاسم على الواجهة: ⁦MF3⁩",
+   "العدّاد: ⁦GOSSEN⁩، بتدريج ⁦0–150⁩ وعليه ⁦25 µA⁩",
+   "مفتاح اختيار: مواضع من ⁦0⁩ إلى ⁦7⁩",
+   "التوصيل: مقبس متعدد الأطراف وسلك حلزوني رمادي",
+   "على الغطاء العلوي ملصق برقم مكتوب باليد",
+   "سنة الصنع: غير موثّق"
+  ],
+  "factsEn": [
+   "Name on the front: MF3",
+   "Meter: GOSSEN, scaled 0–150 and marked 25 µA",
+   "Selector switch: positions 0 to 7",
+   "Connection: a multi-pin plug and a grey coiled cable",
+   "A handwritten number label on the top cover",
+   "Year made: not documented"
+  ],
+  "stepsTitleAr": "",
+  "stepsTitleEn": "",
+  "stepsAr": [],
+  "stepsEn": [],
+  "sections": [],
+  "references": [],
+  "videoUrl": null,
+  "videoCaptionAr": "",
+  "videoCaptionEn": "",
+  "images": [
+   {
+    "url": "/museum/gossen-mf3-front.jpg",
+    "width": 802,
+    "height": 1318,
+    "captionAr": "الواجهة",
+    "captionEn": "Front"
+   },
+   {
+    "url": "/museum/gossen-mf3-cable.jpg",
+    "width": 938,
+    "height": 1058,
+    "captionAr": "مع السلك الحلزوني",
+    "captionEn": "With the coiled cable"
+   },
+   {
+    "url": "/museum/gossen-mf3-top.jpg",
+    "width": 984,
+    "height": 1117,
+    "captionAr": "من الأعلى",
+    "captionEn": "From above"
+   }
+  ]
+ },
+ {
+  "slug": "slo-syn-synchronous-motor",
+  "number": "OMT.2026.025",
+  "kind": "OBJECT",
+  "sortOrder": 370,
+  "hallAr": "أجهزة ومعدّات",
+  "hallEn": "Equipment",
+  "titleAr": "محرّك تزامني",
+  "titleEn": "Synchronous Motor",
+  "subtitleAr": "Superior Electric · SLO-SYN SS252B",
+  "subtitleEn": "Superior Electric · SLO-SYN SS252B",
+  "summaryAr": "محرّك كهربائي صغير أزرق من Superior Electric، يدور بسرعة ثابتة مرتبطة بتردد الكهرباء.",
+  "summaryEn": "A small blue electric motor by Superior Electric that turns at a fixed speed tied to the mains frequency.",
+  "bodyAr": "",
+  "bodyEn": "",
+  "factsAr": [
+   "الشركة: ⁦Superior Electric⁩ — ⁦ROCKFORD, ILLINOIS U.S.A.⁩",
+   "الاسم: ⁦SLO-SYN MOTOR⁩ — ⁦SYNCHRONOUS MOTOR⁩",
+   "النوع: ⁦SS252B⁩",
+   "الكهرباء: ⁦1-PHASE · 240 VAC · 0.4 AMPS · 50/60 HZ⁩",
+   "السرعة: ⁦60/72 RPM⁩",
+   "على الملصق أيضاً: ⁦IMPEDANCE PROTECTED⁩",
+   "رقمان على الملصق: ⁦040939871⁩ و⁦CONNECT PER 223489-020⁩",
+   "سنة الصنع: غير موثّق"
+  ],
+  "factsEn": [
+   "Maker: Superior Electric — ROCKFORD, ILLINOIS U.S.A.",
+   "Name: SLO-SYN MOTOR — SYNCHRONOUS MOTOR",
+   "Type: SS252B",
+   "Power: 1-PHASE · 240 VAC · 0.4 AMPS · 50/60 HZ",
+   "Speed: 60/72 RPM",
+   "Also on the label: IMPEDANCE PROTECTED",
+   "Numbers on the label: 040939871 and CONNECT PER 223489-020",
+   "Year made: not documented"
+  ],
+  "stepsTitleAr": "",
+  "stepsTitleEn": "",
+  "stepsAr": [],
+  "stepsEn": [],
+  "sections": [
+   {
+    "titleAr": "معنى ٦٠/٧٢ دورة",
+    "titleEn": "What 60/72 RPM means",
+    "bodyAr": "المحرّك التزامني تتبع سرعته تردد الكهرباء.\nلذلك يدور ٦٠ دورة في الدقيقة على كهرباء ٥٠ هرتز، و٧٢ دورة على ٦٠ هرتز.\nأين استُخدم هذا المحرّك في عُمانتل: غير موثّق.",
+    "bodyEn": "A synchronous motor’s speed follows the mains frequency.\nSo it turns at 60 RPM on 50 Hz power and 72 RPM on 60 Hz.\nWhere this motor was used at Omantel is not documented."
+   }
+  ],
+  "references": [],
+  "videoUrl": null,
+  "videoCaptionAr": "",
+  "videoCaptionEn": "",
+  "images": [
+   {
+    "url": "/museum/slo-syn-label.jpg",
+    "width": 818,
+    "height": 950,
+    "captionAr": "الملصق",
+    "captionEn": "The label"
+   },
+   {
+    "url": "/museum/slo-syn-side.jpg",
+    "width": 1067,
+    "height": 767,
+    "captionAr": "من الجانب",
+    "captionEn": "Side view"
+   },
+   {
+    "url": "/museum/slo-syn-shaft.jpg",
+    "width": 943,
+    "height": 1056,
+    "captionAr": "عمود الدوران",
+    "captionEn": "The shaft"
+   }
+  ]
  }
 ]
