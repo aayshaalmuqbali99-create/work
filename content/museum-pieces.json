@@ -885,5 +885,200 @@
     "captionEn": "Inside: the reflectometer coupler and calibration parts"
    }
   ]
+ },
+ {
+  "slug": "lem-saturn-geo-x-earth-tester",
+  "number": "OMT.2026.013",
+  "kind": "OBJECT",
+  "sortOrder": 260,
+  "hallAr": "أجهزة ومعدّات",
+  "hallEn": "Equipment",
+  "titleAr": "جهاز قياس مقاومة التأريض",
+  "titleEn": "Earth / Ground Resistance Tester",
+  "subtitleAr": "SATURN GEO X · LEM",
+  "subtitleEn": "SATURN GEO X · LEM",
+  "summaryAr": "جهاز محمول لقياس مقاومة التأريض، محفوظ في حقيبته الصلبة مع ملحقاته: ملقط تيار، وبكرات أسلاك حمراء، وقضيب معدني.",
+  "summaryEn": "A portable instrument for measuring earth (ground) resistance, kept in its hard case with its accessories: a current clamp, red cable reels and a metal rod.",
+  "bodyAr": "",
+  "bodyEn": "",
+  "factsAr": [
+   "الطراز: ⁦SATURN GEO X⁩",
+   "الشركة المصنّعة: ⁦LEM⁩",
+   "الوصف على الجهاز: ⁦NORMA Earth / Ground Tester⁩",
+   "قياس مقاومة التأريض ⁦RA⁩: بثلاثة أو أربعة أقطاب",
+   "قياس المقاومة بالتيار المتردّد ⁦R~⁩: بقطبين أو أربعة",
+   "قياس المقاومة بالتيار المستمر ⁦R=⁩: بقطبين",
+   "أطراف التوصيل: ⁦C2 (H) · P2 (S) · P1 (ES) · C1 (E)⁩",
+   "الأزرار: ⁦START · DISPLAY · CHANGE · SELECT⁩",
+   "الملحقات في الحقيبة: ملقط تيار يحمل شعار ⁦LEM⁩، وثلاث بكرات أسلاك حمراء، وقضيب معدني",
+   "الحمل: حقيبة رمادية صلبة مبطّنة بالإسفنج، وعلى غطائها ملصق ⁦LEM⁩",
+   "سنة الصنع: غير موثّق"
+  ],
+  "factsEn": [
+   "Model: SATURN GEO X",
+   "Maker: LEM",
+   "Marking on the unit: NORMA Earth / Ground Tester",
+   "Earth resistance RA: 3-pole or 4-pole",
+   "AC resistance R~: 2-pole or 4-pole",
+   "DC resistance R=: 2-pole",
+   "Terminals: C2 (H) · P2 (S) · P1 (ES) · C1 (E)",
+   "Buttons: START · DISPLAY · CHANGE · SELECT",
+   "Accessories in the case: a current clamp bearing the LEM logo, three red cable reels and a metal rod",
+   "Carrying: grey hard case lined with foam; a LEM sticker on the lid",
+   "Year made: not documented"
+  ],
+  "stepsTitleAr": "",
+  "stepsTitleEn": "",
+  "stepsAr": [],
+  "stepsEn": [],
+  "sections": [
+   {
+    "titleAr": "ماذا كان يقيس",
+    "titleEn": "What it measured",
+    "bodyAr": "يقيس مقاومة نظام التأريض، أي مدى جودة اتصال المنشأة بالأرض.\nالتأريض الجيد يحمي المعدّات والعاملين من الصواعق وتسرّب التيار.\nتُمدّ الأسلاك من البكرات إلى أوتاد في التربة، ثم يُقرأ الناتج على الشاشة.",
+    "bodyEn": "It measures the resistance of an earthing system: how well an installation is connected to the ground.\nGood earthing protects equipment and people from lightning and leakage currents.\nCables are run from the reels to stakes in the soil, and the result is read on the display."
+   }
+  ],
+  "references": [],
+  "videoUrl": null,
+  "videoCaptionAr": "",
+  "videoCaptionEn": "",
+  "images": [
+   {
+    "url": "/museum/lem-saturn-geo-x-kit.jpg",
+    "width": 1631,
+    "height": 2000,
+    "captionAr": "الحقيبة مفتوحة: الجهاز وملحقاته",
+    "captionEn": "The open case: the tester and its accessories"
+   },
+   {
+    "url": "/museum/lem-saturn-geo-x-kit-2.jpg",
+    "width": 1529,
+    "height": 2000,
+    "captionAr": "زاوية أخرى للحقيبة المفتوحة",
+    "captionEn": "Another view of the open case"
+   },
+   {
+    "url": "/museum/lem-saturn-geo-x-case.jpg",
+    "width": 2000,
+    "height": 1646,
+    "captionAr": "الحقيبة مغلقة وعليها ملصق LEM",
+    "captionEn": "The closed case with the LEM sticker"
+   }
+  ]
+ },
+ {
+  "slug": "nec-4ghz-lna-spare-panel",
+  "number": "OMT.2026.014",
+  "kind": "OBJECT",
+  "sortOrder": 270,
+  "hallAr": "أجهزة ومعدّات",
+  "hallEn": "Equipment",
+  "titleAr": "لوحة احتياطية لمضخّم منخفض الضوضاء ٤ جيجاهرتز",
+  "titleEn": "4 GHz LNA Spare Panel",
+  "subtitleAr": "NEC Corporation",
+  "subtitleEn": "NEC Corporation",
+  "summaryAr": "وحدة تُركّب في رفّ، من صنع NEC، بقيت مع ملفّها الأصلي. ملصق الملف يسمّيها «4GHZ LNA SPARE PANEL»، واسم الموقع عليه «OMAN GTO».",
+  "summaryEn": "A rack-mounted unit made by NEC, kept with its original document folder. The folder label names it “4GHZ LNA SPARE PANEL”, with the site name “OMAN GTO”.",
+  "bodyAr": "",
+  "bodyEn": "",
+  "factsAr": [
+   "الاسم على الملصق: ⁦4GHZ LNA SPARE PANEL⁩",
+   "الشركة المصنّعة: ⁦NEC Corporation⁩",
+   "الرقم التسلسلي: ⁦721-682009⁩",
+   "اسم الموقع على الملصق: ⁦OMAN GTO⁩",
+   "بالكاتاكانا على الملصق: ⁦オーマン GTO⁩",
+   "رقم آخر على الملصق: ⁦118-12762⁩",
+   "الكمية على الملصق: ١",
+   "مكتوب بخط اليد على الملف: ⁦4GHz LNA · A5731C⁩",
+   "مصابيح الواجهة: ⁦AC PWR · TEMP ALM · FET ALM · MAINT⁩",
+   "المفاتيح: مفتاح ⁦NORMAL / MAINT⁩ وقاطع ⁦ON / OFF⁩",
+   "العدّاد: ⁦V.A.mA · TYPE Y-64 · CLASS 2.5⁩",
+   "مواضع مفتاح الاختيار: ⁦DC+15V · DC−15V · AC · METER SHORT · COOLER PS · TEMP CONT PS⁩",
+   "الخلف: مروحة تبريد ومشتّت حراري أسود وأربعة مقابس دائرية",
+   "سنة الصنع: غير موثّق"
+  ],
+  "factsEn": [
+   "Name on the label: 4GHZ LNA SPARE PANEL",
+   "Maker: NEC Corporation",
+   "Serial number: 721-682009",
+   "Site name on the label: OMAN GTO",
+   "In katakana on the label: オーマン GTO",
+   "Other number on the label: 118-12762",
+   "Quantity on the label: 1",
+   "Handwritten on the folder: 4GHz LNA · A5731C",
+   "Front indicators: AC PWR · TEMP ALM · FET ALM · MAINT",
+   "Switches: NORMAL / MAINT switch and ON / OFF breaker",
+   "Meter: V.A.mA · TYPE Y-64 · CLASS 2.5",
+   "Selector positions: DC+15V · DC−15V · AC · METER SHORT · COOLER PS · TEMP CONT PS",
+   "Rear: cooling fan, black heatsink and four circular connectors",
+   "Year made: not documented"
+  ],
+  "stepsTitleAr": "",
+  "stepsTitleEn": "",
+  "stepsAr": [],
+  "stepsEn": [],
+  "sections": [
+   {
+    "titleAr": "ما هو الـ LNA",
+    "titleEn": "What an LNA is",
+    "bodyAr": "‏LNA اختصار لـ Low-Noise Amplifier، أي مضخّم منخفض الضوضاء.\nيقوّي الإشارة الضعيفة جداً القادمة من الهوائي دون أن يضيف إليها تشويشاً يُذكر.\nتردّد ٤ جيجاهرتز يقع في النطاق C الذي يُستخدم عادةً لاستقبال إشارات الأقمار الصناعية. أين وكيف استُخدمت هذه الوحدة في عُمانتل: غير موثّق.",
+    "bodyEn": "LNA stands for Low-Noise Amplifier.\nIt boosts the very weak signal arriving from an antenna while adding almost no noise of its own.\n4 GHz lies in the C band, commonly used for receiving satellite signals. Where and how this unit was used at Omantel is not documented."
+   },
+   {
+    "titleAr": "ما تقوله الواجهة",
+    "titleEn": "What the front panel tells us",
+    "bodyAr": "المؤشر TEMP ALM ومفتاح COOLER PS يدلّان على أن الوحدة تراقب الحرارة وتغذّي مبرّداً.\nالمؤشر FET ALM ينبّه إلى عطل في الترانزستورات (FET).\nالعدّاد مع مفتاح الاختيار يتيح للفنّي فحص كل جهد تغذية على حدة.",
+    "bodyEn": "The TEMP ALM lamp and the COOLER PS position show that the unit monitored temperature and powered a cooler.\nThe FET ALM lamp warned of a fault in the FET transistors.\nThe meter and selector let a technician check each supply voltage in turn."
+   }
+  ],
+  "references": [],
+  "videoUrl": null,
+  "videoCaptionAr": "",
+  "videoCaptionEn": "",
+  "images": [
+   {
+    "url": "/museum/nec-4ghz-lna-front.jpg",
+    "width": 1895,
+    "height": 1008,
+    "captionAr": "الواجهة الأمامية",
+    "captionEn": "Front panel"
+   },
+   {
+    "url": "/museum/nec-4ghz-lna-panel.jpg",
+    "width": 1955,
+    "height": 735,
+    "captionAr": "لوحة المؤشرات والعدّاد عن قرب",
+    "captionEn": "Close-up of the indicators and meter"
+   },
+   {
+    "url": "/museum/nec-4ghz-lna-rear.jpg",
+    "width": 1702,
+    "height": 1329,
+    "captionAr": "الخلف: المروحة والمشتّت الحراري والمقابس",
+    "captionEn": "Rear: fan, heatsink and connectors"
+   },
+   {
+    "url": "/museum/nec-4ghz-lna-top.jpg",
+    "width": 2000,
+    "height": 1529,
+    "captionAr": "الغطاء العلوي المثقّب",
+    "captionEn": "The perforated top cover"
+   },
+   {
+    "url": "/museum/nec-4ghz-lna-bottom.jpg",
+    "width": 1925,
+    "height": 1056,
+    "captionAr": "الواجهة مع القاعدة السفلية",
+    "captionEn": "Front panel with the underside"
+   },
+   {
+    "url": "/museum/nec-4ghz-lna-folder.jpg",
+    "width": 1615,
+    "height": 2000,
+    "captionAr": "الملف الأصلي من NEC وعليه ملصق الوحدة",
+    "captionEn": "The original NEC folder with the unit label"
+   }
+  ]
  }
 ]
