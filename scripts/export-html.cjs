@@ -33,7 +33,9 @@ const ONLY = args.only ? args.only.split(",").map((r) => r.trim()).filter(Boolea
 const ORIGIN = new URL(BASE).origin;
 const PUBLIC = args["public-url"] ? new URL(args["public-url"]) : null;
 
-const SKIP = [/^\/(ar|en)\/admin(\/|$)/, /^\/(ar|en)\/login/, /^\/api\//];
+// The control panel needs the server; /ar/admin and /en/admin become a short page that says so.
+const ADMIN_STUB = /^\/(ar|en)\/admin$/;
+const SKIP = [/^\/(ar|en)\/admin\//, /^\/(ar|en)\/login/, /^\/api\//];
 const isPage = (p) => /^\/(ar|en)(\/|$)/.test(p) && !SKIP.some((r) => r.test(p)) && !/\.[a-z0-9]{2,5}$/i.test(p);
 
 const pages = new Map(); // route -> html (before URL rewriting)
@@ -116,11 +118,34 @@ async function cleanDom(page, route) {
     document.querySelectorAll("script, link[rel=preload][as=script], link[rel=modulepreload], next-route-announcer, nextjs-portal").forEach((e) => e.remove());
     document.querySelectorAll("link[rel=preload][as=image], link[rel=preload][as=font]").forEach((e) => e.remove());
 
-    // The control panel needs the server.
+    // The control panel needs the server: its links go to a page that explains this.
     document.querySelectorAll("a[href]").forEach((a) => {
-      const h = a.getAttribute("href");
-      if (/^\/(ar|en)\/admin(\/|$)/.test(h)) (a.closest("li") || a).remove();
+      if (/^\/(ar|en)\/admin(\/|$)/.test(a.getAttribute("href"))) a.setAttribute("href", `/${locale}/admin`);
     });
+    if (/^\/(ar|en)\/admin$/.test(route)) {
+      const ar = locale === "ar";
+      const main = document.querySelector("main");
+      // The page is built from the about page, so move the active state to the control panel link.
+      document.querySelectorAll('header a[aria-current="page"]').forEach((cur) => {
+        const admin = cur.closest("ul")?.querySelector(`a[href="/${locale}/admin"]`);
+        if (!admin) return;
+        const c = cur.className;
+        cur.className = admin.className;
+        admin.className = c;
+        cur.removeAttribute("aria-current");
+        admin.setAttribute("aria-current", "page");
+      });
+      document.title = (ar ? "لوحة التحكم" : "Control panel") + " · " + document.title.split(" · ").pop();
+      main.innerHTML = `<section style="max-width:720px;margin:0 auto;padding:96px 24px;text-align:center">
+        <div style="width:72px;height:72px;margin:0 auto 24px;border-radius:20px;background:#EEEBFF;color:#2D13EA;display:grid;place-items:center">
+          <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="7" height="9" x="3" y="3" rx="1"/><rect width="7" height="5" x="14" y="3" rx="1"/><rect width="7" height="9" x="14" y="12" rx="1"/><rect width="7" height="5" x="3" y="16" rx="1"/></svg>
+        </div>
+        <h1 style="font-size:32px;font-weight:800;color:#1D1D1D;margin:0 0 16px">${ar ? "لوحة التحكم" : "Control panel"}</h1>
+        <p style="font-size:18px;line-height:1.9;color:#4b4b57;margin:0">${ar
+          ? "لوحة التحكم تحتاج تسجيل الدخول والخادم، فلا تعمل في نسخة HTML هذه. كل الصفحات الأخرى متاحة للتصفح."
+          : "The control panel needs sign-in and the server, so it does not work in this HTML copy. Every other page can be browsed."}</p>
+      </section>`;
+    }
 
     // Language switch: plain links to the same page in the other language.
     document.querySelectorAll("[role=group] button[lang]").forEach((b) => {
@@ -190,7 +215,8 @@ async function crawl() {
         (async () => {
           const page = await ctx.newPage();
           try {
-            await page.goto(BASE + route, { waitUntil: "networkidle", timeout: 90000 });
+            const src = ADMIN_STUB.test(route) ? route.replace(/admin$/, "about") : route;
+            await page.goto(BASE + src, { waitUntil: "networkidle", timeout: 90000 });
             const links = await page.evaluate(() => [...document.querySelectorAll("a[href]")].map((a) => a.href));
             for (const l of links) {
               let u;
