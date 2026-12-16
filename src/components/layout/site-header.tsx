@@ -51,12 +51,13 @@ export function SiteHeader({ brand, user = null }: { brand?: BrandProps; user?: 
   const isActive = (href: string) =>
     href === "/" ? pathname === "/" : href === "/equipment" ? pathname.startsWith(href) || pathname.startsWith("/request") : pathname.startsWith(href);
 
-  // Signed-in users reach the control panel from the bell and their name menu, so the bar leaves that link out to fit.
+  // Visitors get the full bar from 1024px (icons from 1280px). Signed-in users also have the bell and name menu,
+  // so their bar starts at 1280px and leaves out the control panel link, which that menu already has.
   return (
     <header className={cn("sticky top-0 z-40 border-b bg-surface/95 backdrop-blur-md transition-shadow duration-300", scrolled ? "border-line shadow-sm" : "border-transparent")}>
-      <div className="mx-auto flex h-[72px] max-w-7xl items-center gap-3 px-4 sm:px-6 xl:px-5">
+      <div className="mx-auto flex h-[72px] max-w-7xl items-center gap-2 px-4 sm:px-6 lg:px-5 xl:gap-3">
         <Logo brand={brand} />
-        <nav className="hidden flex-1 justify-center xl:flex" aria-label={t("menu")}>
+        <nav className={cn("hidden flex-1 justify-center", user ? "xl:flex" : "lg:flex")} aria-label={t("menu")}>
           <ul className="flex items-center gap-0.5">
             {primaryNav.filter((item) => item.key !== "home" && !(user && item.key === "admin")).map((item) => {
               const Icon = ICONS[item.key];
@@ -67,11 +68,11 @@ export function SiteHeader({ brand, user = null }: { brand?: BrandProps; user?: 
                     href={item.href}
                     aria-current={active ? "page" : undefined}
                     className={cn(
-                      "inline-flex items-center gap-1 whitespace-nowrap rounded-xl px-1.5 py-2 text-[13px] font-semibold transition-colors",
+                      "inline-flex items-center gap-1 whitespace-nowrap rounded-xl px-1 py-2 text-xs font-semibold transition-colors xl:px-1.5 xl:text-[13px]",
                       active ? "bg-[#EEEBFF] text-[#2D13EA]" : "text-ink hover:bg-canvas hover:text-navy",
                     )}
                   >
-                    <Icon className="size-4" aria-hidden="true" />
+                    <Icon className="hidden size-4 xl:block" aria-hidden="true" />
                     {t(item.key)}
                   </Link>
                 </li>
@@ -80,7 +81,7 @@ export function SiteHeader({ brand, user = null }: { brand?: BrandProps; user?: 
           </ul>
         </nav>
 
-        <div className="ms-auto flex items-center gap-2 xl:ms-0">
+        <div className={cn("ms-auto flex items-center gap-2", user ? "xl:ms-0" : "lg:ms-0")}>
           {user && (
             <>
               <Link href="/admin/requests" className="relative inline-flex size-10 items-center justify-center rounded-full text-navy hover:bg-canvas" aria-label={`${t("notifications")}: ${user.newRequests}`}>
@@ -106,10 +107,10 @@ export function SiteHeader({ brand, user = null }: { brand?: BrandProps; user?: 
               </div>
             </>
           )}
-          <LanguageSwitcher className="hidden sm:inline-flex" />
+          <LanguageSwitcher className="hidden sm:inline-flex lg:max-xl:*:px-2.5" />
           <button
             type="button"
-            className="inline-flex size-10 items-center justify-center rounded-full text-navy hover:bg-teal-light xl:hidden"
+            className={cn("inline-flex size-10 items-center justify-center rounded-full text-navy hover:bg-teal-light", user ? "xl:hidden" : "lg:hidden")}
             aria-expanded={open}
             aria-controls="mobile-nav"
             aria-label={open ? t("close") : t("menu")}
@@ -128,7 +129,7 @@ export function SiteHeader({ brand, user = null }: { brand?: BrandProps; user?: 
             animate={{ height: "auto", opacity: 1 }}
             exit={{ height: 0, opacity: 0 }}
             transition={{ duration: 0.25, ease: [0.22, 1, 0.36, 1] }}
-            className="overflow-hidden border-t border-line bg-surface xl:hidden"
+            className={cn("overflow-hidden border-t border-line bg-surface", user ? "xl:hidden" : "lg:hidden")}
           >
             <ul className="space-y-1 px-4 py-3">
               {primaryNav.map((item) => {
