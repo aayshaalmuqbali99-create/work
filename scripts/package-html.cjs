@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+/* eslint-disable @typescript-eslint/no-require-imports */
 /**
  * Package a static HTML export (from export-html.cjs) into an easy-to-open folder:
  *
