@@ -12,6 +12,8 @@
  */
 const fs = require("fs");
 const path = require("path");
+const zlib = require("zlib");
+const { execFileSync } = require("child_process");
 const sharp = require("sharp");
 
 const arg = (name, def) => {
@@ -22,6 +24,7 @@ const SRC = path.resolve(arg("src", "export/omantel-html"));
 const OUT = path.resolve(arg("out", "export/omantel-platform.html"));
 const MAX = Number(arg("max", "1400"));
 const Q = Number(arg("quality", "72"));
+const VCRF = Number(arg("video-crf", "0")); // 0 keeps videos as they are; e.g. 30 makes them smaller
 const HOME = "/ar";
 
 const MIME = { ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".png": "image/png", ".webp": "image/webp", ".gif": "image/gif", ".svg": "image/svg+xml", ".mp4": "video/mp4", ".xlsx": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet", ".woff2": "font/woff2", ".pdf": "application/pdf" };
@@ -112,8 +115,10 @@ css += "\n#sh-loading{position:fixed;inset:0;display:grid;place-items:center;fon
 const staticJs = fs.readFileSync(path.join(SRC, "assets/static.js"), "utf8");
 
 const RUNTIME = `
-(function(){
-  var P = JSON.parse(document.getElementById("sh-pages").textContent);
+(async function(){
+  // Pages are stored gzipped (they repeat the same header and footer), then unpacked here.
+  var gz = Uint8Array.from(atob(document.getElementById("sh-pages").textContent), function(c){ return c.charCodeAt(0); });
+  var P = JSON.parse(await new Response(new Blob([gz]).stream().pipeThrough(new DecompressionStream("gzip"))).text());
   var cache = {};
   function url(i){
     if (cache[i]) return cache[i];
@@ -173,17 +178,30 @@ const RUNTIME = `
         /* keep the original bytes */
       }
     }
+    if (ext === ".mp4" && VCRF) {
+      // Re-encode videos smaller (same picture, lower bit rate); keep the original if that is not smaller.
+      const tmp = path.join(require("os").tmpdir(), `sh-video-${i}.mp4`);
+      try {
+        execFileSync("ffmpeg", ["-y", "-loglevel", "error", "-i", a.file, "-vf", "scale='min(1280,iw)':-2", "-c:v", "libx264", "-preset", "slow", "-crf", String(VCRF), "-c:a", "aac", "-b:a", "96k", "-movflags", "+faststart", tmp]);
+        const out = fs.readFileSync(tmp);
+        if (out.length < buf.length) buf = out;
+      } catch {
+        /* keep the original video */
+      } finally {
+        fs.rmSync(tmp, { force: true });
+      }
+    }
     bytes += buf.length;
     parts.push(`<script type="text/plain" id="sh-a${i}" data-type="${mime}">${buf.toString("base64")}</script>`);
     if ((i + 1) % 100 === 0) console.log(`assets ${i + 1}/${assets.length}`);
   }
-  const pagesJson = JSON.stringify(P).replace(/<\//g, "<\\/");
+  const pagesGz = zlib.gzipSync(JSON.stringify(P), { level: 9 }).toString("base64");
   const first = P[HOME];
   const doc = `<!DOCTYPE html>
 <html lang="${first.l}" dir="${first.d}">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${first.t}</title>
 <style>${css}</style>
-<script type="application/json" id="sh-pages">${pagesJson}</script>
+<script type="text/plain" id="sh-pages">${pagesGz}</script>
 ${parts.join("\n")}
 </head>
 <body><div id="sh-loading">جاري فتح المنصة…</div>
