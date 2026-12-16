@@ -51,13 +51,14 @@ export function SiteHeader({ brand, user = null }: { brand?: BrandProps; user?: 
   const isActive = (href: string) =>
     href === "/" ? pathname === "/" : href === "/equipment" ? pathname.startsWith(href) || pathname.startsWith("/request") : pathname.startsWith(href);
 
+  // Signed-in users reach the control panel from the bell and their name menu, so the bar leaves that link out to fit.
   return (
     <header className={cn("sticky top-0 z-40 border-b bg-surface/95 backdrop-blur-md transition-shadow duration-300", scrolled ? "border-line shadow-sm" : "border-transparent")}>
-      <div className="mx-auto flex h-[72px] max-w-7xl items-center gap-4 px-4 sm:px-6 lg:px-8">
+      <div className="mx-auto flex h-[72px] max-w-7xl items-center gap-3 px-4 sm:px-6 xl:px-5">
         <Logo brand={brand} />
-        <nav className="hidden flex-1 justify-center min-[1440px]:flex" aria-label={t("menu")}>
-          <ul className="flex items-center gap-1">
-            {primaryNav.filter((item) => item.key !== "home").map((item) => {
+        <nav className="hidden flex-1 justify-center xl:flex" aria-label={t("menu")}>
+          <ul className="flex items-center gap-0.5">
+            {primaryNav.filter((item) => item.key !== "home" && !(user && item.key === "admin")).map((item) => {
               const Icon = ICONS[item.key];
               const active = isActive(item.href);
               return (
@@ -66,11 +67,11 @@ export function SiteHeader({ brand, user = null }: { brand?: BrandProps; user?: 
                     href={item.href}
                     aria-current={active ? "page" : undefined}
                     className={cn(
-                      "inline-flex items-center gap-1.5 whitespace-nowrap rounded-xl px-2 py-2 text-sm font-semibold transition-colors",
+                      "inline-flex items-center gap-1 whitespace-nowrap rounded-xl px-1.5 py-2 text-[13px] font-semibold transition-colors",
                       active ? "bg-[#EEEBFF] text-[#2D13EA]" : "text-ink hover:bg-canvas hover:text-navy",
                     )}
                   >
-                    <Icon className="size-[18px]" aria-hidden="true" />
+                    <Icon className="size-4" aria-hidden="true" />
                     {t(item.key)}
                   </Link>
                 </li>
@@ -79,7 +80,7 @@ export function SiteHeader({ brand, user = null }: { brand?: BrandProps; user?: 
           </ul>
         </nav>
 
-        <div className="ms-auto flex items-center gap-2 min-[1440px]:ms-0">
+        <div className="ms-auto flex items-center gap-2 xl:ms-0">
           {user && (
             <>
               <Link href="/admin/requests" className="relative inline-flex size-10 items-center justify-center rounded-full text-navy hover:bg-canvas" aria-label={`${t("notifications")}: ${user.newRequests}`}>
@@ -91,7 +92,7 @@ export function SiteHeader({ brand, user = null }: { brand?: BrandProps; user?: 
               <div ref={menuRef} className="relative hidden sm:block">
                 <button type="button" onClick={() => setMenu((v) => !v)} aria-expanded={menu} className="inline-flex items-center gap-2 rounded-full py-1 pe-2 ps-1 text-sm font-medium text-navy hover:bg-canvas">
                   <span className="grid size-8 place-items-center rounded-full bg-navy text-white"><User className="size-4" /></span>
-                  <span className="max-w-40 truncate">{t("greeting", { name: user.name })}</span>
+                  <span className="max-w-40 truncate xl:hidden">{t("greeting", { name: user.name })}</span>
                   <ChevronDown className="size-4" />
                 </button>
                 {menu && (
@@ -108,7 +109,7 @@ export function SiteHeader({ brand, user = null }: { brand?: BrandProps; user?: 
           <LanguageSwitcher className="hidden sm:inline-flex" />
           <button
             type="button"
-            className="inline-flex size-10 items-center justify-center rounded-full text-navy hover:bg-teal-light min-[1440px]:hidden"
+            className="inline-flex size-10 items-center justify-center rounded-full text-navy hover:bg-teal-light xl:hidden"
             aria-expanded={open}
             aria-controls="mobile-nav"
             aria-label={open ? t("close") : t("menu")}
@@ -127,7 +128,7 @@ export function SiteHeader({ brand, user = null }: { brand?: BrandProps; user?: 
             animate={{ height: "auto", opacity: 1 }}
             exit={{ height: 0, opacity: 0 }}
             transition={{ duration: 0.25, ease: [0.22, 1, 0.36, 1] }}
-            className="overflow-hidden border-t border-line bg-surface min-[1440px]:hidden"
+            className="overflow-hidden border-t border-line bg-surface xl:hidden"
           >
             <ul className="space-y-1 px-4 py-3">
               {primaryNav.map((item) => {
