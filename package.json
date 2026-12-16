@@ -14,7 +14,8 @@
     "catalog:build": "python3 scripts/build_catalog.py",
     "postinstall": "prisma generate",
     "vercel-build": "sh scripts/vercel-build.sh",
-    "export:html": "node scripts/export-html.cjs --base http://localhost:3000 --out export/omantel-html"
+    "export:html": "node scripts/export-html.cjs --base http://localhost:3000 --out export/omantel-html",
+    "package:html": "node scripts/package-html.cjs --src export/omantel-html --out export/omantel-platform"
   },
   "dependencies": {
     "@aws-sdk/client-s3": "3.1129.0",
