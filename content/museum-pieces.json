@@ -2933,5 +2933,66 @@
     "captionEn": "The platform in place"
    }
   ]
+ },
+ {
+  "slug": "seg-earth-fault-relay",
+  "number": "OMT.2026.043",
+  "kind": "OBJECT",
+  "sortOrder": 550,
+  "hallAr": "أجهزة ومعدّات",
+  "hallEn": "Equipment",
+  "titleAr": "مرحّل الحماية من التيار الأرضي",
+  "titleEn": "Earth-fault Protection Relay",
+  "subtitleAr": "Erdstromrelais · SEG",
+  "subtitleEn": "Erdstromrelais · SEG",
+  "summaryAr": "مرحّل حماية من شركة SEG الألمانية، مكتوب عليه بالألمانية ⁦Erdstromrelais⁩ أي «مرحّل التيار الأرضي». يراقب التيار المتسرّب إلى الأرض في الشبكة الكهربائية، وإذا تجاوز الحدّ المضبوط مدة معيّنة يُصدر أمر فصل لحماية المعدّات والأشخاص.",
+  "summaryEn": "A protection relay by the German company SEG, labelled Erdstromrelais, German for “earth-current relay”. It watches for current leaking to earth in an electrical system, and if the leak stays above the set limit for a set time it sends a trip command to protect equipment and people.",
+  "bodyAr": "",
+  "bodyEn": "",
+  "factsAr": [
+   "مكتوب على اللوحة: ⁦SEG · Erdstromrelais⁩",
+   "معنى الاسم: مرحّل التيار الأرضي (بالألمانية)",
+   "ضبط التيار ⁦(Strom)⁩: تدريج من ⁦0⁩ إلى ⁦2.0⁩ أمبير",
+   "ضبط الزمن ⁦(Zeit)⁩: من ⁦0.5⁩ إلى ⁦4⁩ ثوانٍ",
+   "على اللوحة أيضاً: ⁦I> · Trip · IWE⁩",
+   "الشكل: غطاء شفاف ومقبضان أحمران، وصف من براغي التوصيل في الأسفل",
+   "الطراز الدقيق والحقبة: غير موثّق",
+   "سنة الصنع وفترة الاستخدام في عُمانتل: غير موثّق"
+  ],
+  "factsEn": [
+   "On the panel: SEG · Erdstromrelais",
+   "Meaning: earth-current relay (German)",
+   "Current setting (Strom): scale 0 to 2.0 A",
+   "Time setting (Zeit): 0.5 to 4 s",
+   "Also on the panel: I> · Trip · IWE",
+   "Form: clear cover, two red knobs and a row of screw terminals below",
+   "Exact model and era: not documented",
+   "Year made and service at Omantel: not documented"
+  ],
+  "stepsTitleAr": "",
+  "stepsTitleEn": "",
+  "stepsAr": [],
+  "stepsEn": [],
+  "sections": [
+   {
+    "titleAr": "كيف كان يُستخدم؟",
+    "titleEn": "How was it used?",
+    "bodyAr": "في الشبكة السليمة يعود التيار كله من الطريق الذي خرج منه. إذا تلف عازل أو لمس سلك هيكلاً معدنياً، يتسرّب جزء من التيار إلى الأرض، وهذا خطر على الأشخاص وقد يسبّب حريقاً.\nالمرحّل يقيس هذا التيار المتسرّب. بالمقبض الأيسر يضبط الفنّي الحدّ الذي يُعدّ عطلاً على تدريج ⁦Strom⁩، وبالمقبض الأيمن يضبط مدة الانتظار على تدريج ⁦Zeit⁩ قبل الفصل، حتى لا يفصل بسبب تسرّب لحظي.\nإذا استمر العطل، يُصدر المرحّل أمر الفصل ⁦(Trip)⁩ إلى قاطع الدائرة. الرمز ⁦I>⁩ يعني «التيار أكبر من الحدّ».\nتُوصل الأسلاك ببراغي التوصيل المرقّمة في أسفل الجهاز.\nمعنى ⁦IWE⁩ على اللوحة غير موثّق.\nأين استُخدم هذا الجهاز في عُمانتل ومتى: غير موثّق.",
+    "bodyEn": "In a healthy system all the current returns the way it went out. If insulation fails or a wire touches a metal frame, some current leaks to earth, which endangers people and can start a fire.\nThe relay measures this leakage. With the left knob the technician sets the limit that counts as a fault on the Strom scale, and with the right knob the delay before tripping on the Zeit scale, so a momentary leak does not cut the power.\nIf the fault persists, the relay sends a trip command to the circuit breaker. I> means “current above the limit”.\nWires connect to the numbered screw terminals along the bottom.\nThe meaning of IWE on the panel is not documented.\nWhere and when this unit was used at Omantel is not documented."
+   }
+  ],
+  "references": [],
+  "videoUrl": null,
+  "videoCaptionAr": "",
+  "videoCaptionEn": "",
+  "images": [
+   {
+    "url": "/museum/seg-earth-fault-relay.jpg",
+    "width": 571,
+    "height": 728,
+    "captionAr": "الواجهة",
+    "captionEn": "Front"
+   }
+  ]
  }
 ]
