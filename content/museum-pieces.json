@@ -2994,5 +2994,660 @@
     "captionEn": "Front"
    }
   ]
+ },
+ {
+  "slug": "wg-dt10-data-tester",
+  "number": "OMT.2026.044",
+  "kind": "OBJECT",
+  "sortOrder": 560,
+  "hallAr": "أجهزة ومعدّات",
+  "hallEn": "Equipment",
+  "titleAr": "جهاز فحص واجهات البيانات",
+  "titleEn": "Data Interface Tester",
+  "subtitleAr": "DT-10 · Wandel & Goltermann",
+  "subtitleEn": "DT-10 · Wandel & Goltermann",
+  "summaryAr": "جهاز محمول من شركة Wandel & Goltermann الألمانية، يُفتح مثل الحقيبة: في الأعلى شاشة، وفي الأسفل لوحة مفاتيح وصفّان من المؤشرات والمفاتيح الصغيرة. يوضع بين الحاسوب والمودم ليبيّن حالة إشارات التوصيل بينهما ويكشف أعطالها.",
+  "summaryEn": "A portable unit from the German company Wandel & Goltermann that opens like a case: a display on top, and below it a keypad and two rows of indicators and small switches. It sits between a computer and a modem to show the state of the signals between them and find faults.",
+  "bodyAr": "",
+  "bodyEn": "",
+  "factsAr": [
+   "مكتوب على الواجهة: ⁦W&G · DT-10 · DATA TESTER⁩",
+   "الشاشة: شاشة ⁦LCD⁩ تحتها ستة مفاتيح ⁦S1–S6⁩",
+   "لوحة المفاتيح: أرقام ⁦0–9⁩ وحروف ⁦A–F⁩ وأسهم و⁦RESET · EXIT · ON · OFF⁩",
+   "صفّا التوصيل: صف ⁦TO DTE⁩ وصف ⁦TO DCE⁩، بأطراف مرقّمة من ⁦1⁩ إلى ⁦25⁩",
+   "أسماء الإشارات: ⁦TD · RD · RTS · CTS · DSR · DCD · DTR · TC · RC⁩",
+   "الحقبة وسنة الصنع وفترة الاستخدام في عُمانتل: غير موثّق"
+  ],
+  "factsEn": [
+   "Front reads: W&G · DT-10 · DATA TESTER",
+   "Display: LCD with six soft keys S1–S6 below",
+   "Keypad: 0–9, A–F, arrows, RESET · EXIT · ON · OFF",
+   "Two connection rows: TO DTE and TO DCE, pins numbered 1 to 25",
+   "Signal names: TD · RD · RTS · CTS · DSR · DCD · DTR · TC · RC",
+   "Era, year made and service at Omantel: not documented"
+  ],
+  "stepsTitleAr": "",
+  "stepsTitleEn": "",
+  "stepsAr": [],
+  "stepsEn": [],
+  "sections": [
+   {
+    "titleAr": "كيف كان يُستخدم؟",
+    "titleEn": "How was it used?",
+    "bodyAr": "بين الحاسوب ⁦(DTE)⁩ والمودم ⁦(DCE)⁩ كابل بخمسة وعشرين طرفاً، لكل طرف إشارة: إرسال البيانات ⁦TD⁩، واستقبالها ⁦RD⁩، وطلب الإرسال ⁦RTS⁩، والسماح به ⁦CTS⁩، وغيرها.\nيوضع الجهاز في منتصف هذا الكابل، فتضيء مؤشراته لتبيّن أي الإشارات تعمل وأيها غائبة.\nبالمفاتيح الصغيرة بين الصفّين يفصل الفنّي أي طرف أو يوصله، ليعرف هل العطل في الحاسوب أو في المودم أو في الكابل.\nالأرقام الصغيرة تحت الأسماء، مثل ⁦103⁩ و⁦104⁩، هي أرقام الدوائر في توصية ⁦V.24⁩ الدولية لنفس الإشارات.\nأين استُخدم هذا الجهاز في عُمانتل ومتى: غير موثّق.",
+    "bodyEn": "Between a computer (DTE) and a modem (DCE) runs a 25-pin cable, each pin carrying a signal: transmitted data TD, received data RD, request to send RTS, clear to send CTS, and others.\nThe tester goes in the middle of that cable, and its lights show which signals are present and which are missing.\nWith the small switches between the two rows the technician opens or closes any pin, to tell whether the fault is in the computer, the modem or the cable.\nThe small numbers under the names, such as 103 and 104, are the circuit numbers for the same signals in the international V.24 recommendation.\nWhere and when this unit was used at Omantel is not documented."
+   }
+  ],
+  "references": [],
+  "videoUrl": null,
+  "videoCaptionAr": "",
+  "videoCaptionEn": "",
+  "images": [
+   {
+    "url": "/museum/wg-dt10-data-tester.jpg",
+    "width": 806,
+    "height": 1000,
+    "captionAr": "الواجهة",
+    "captionEn": "Front"
+   }
+  ]
+ },
+ {
+  "slug": "weller-soldering-station",
+  "number": "OMT.2026.045",
+  "kind": "OBJECT",
+  "sortOrder": 570,
+  "hallAr": "أجهزة ومعدّات",
+  "hallEn": "Equipment",
+  "titleAr": "محطة لحام",
+  "titleEn": "Soldering Station",
+  "subtitleAr": "Weller",
+  "subtitleEn": "Weller",
+  "summaryAr": "وحدة لحام من Weller بحامل حلزوني لقلم اللحام وحوض للإسفنجة، ومفتاح تشغيل ومقابس في الواجهة. كانت تُستخدم في ورش الصيانة للحام القطع الإلكترونية على اللوحات. قلم اللحام نفسه غير موجود مع القطعة.",
+  "summaryEn": "A Weller soldering unit with a coiled holder for the iron, a sponge tray, a power switch and sockets on the front. It was used in repair workshops to solder components onto circuit boards. The soldering iron itself is not with the piece.",
+  "bodyAr": "",
+  "bodyEn": "",
+  "factsAr": [
+   "العلامة: ⁦Weller⁩",
+   "مكتوب على الواجهة بأربع لغات: «أبقِ الإسفنجة مبلّلة» ⁦(Keep sponge wet)⁩",
+   "الواجهة: مفتاح تشغيل أحمر وحاضن مصهر ومقابس حمراء وصفراء",
+   "رمز التأريض: علامة أرضي مع ⁦100 kΩ⁩",
+   "الملحقات: حامل حلزوني للقلم وحوض إسفنجة وكابل كهرباء بقابس أوروبي",
+   "قلم اللحام: غير موجود مع القطعة",
+   "الطراز: غير موثّق (غير ظاهر في الصورة)",
+   "الحقبة وسنة الصنع وفترة الاستخدام في عُمانتل: غير موثّق"
+  ],
+  "factsEn": [
+   "Brand: Weller",
+   "Front reads, in four languages: Keep sponge wet",
+   "Front: red power switch, fuse holder, red and yellow sockets",
+   "Earth marking: earth symbol with 100 kΩ",
+   "Accessories: coiled iron holder, sponge tray, power cable with European plug",
+   "Soldering iron: not with the piece",
+   "Model: not documented (not visible in the photo)",
+   "Era, year made and service at Omantel: not documented"
+  ],
+  "stepsTitleAr": "",
+  "stepsTitleEn": "",
+  "stepsAr": [],
+  "stepsEn": [],
+  "sections": [
+   {
+    "titleAr": "كيف كان يُستخدم؟",
+    "titleEn": "How was it used?",
+    "bodyAr": "يُركّب قلم اللحام في الوحدة فيسخن رأسه، ثم يلمس الفنّي به طرف القطعة على اللوحة ويُذيب سلك القصدير، فيتصلان اتصالاً كهربائياً ثابتاً.\nبين كل لحام وآخر يوضع القلم في الحامل الحلزوني حتى لا يلمس الطاولة.\nالإسفنجة المبلّلة لتنظيف رأس القلم من بقايا القصدير، ولهذا كُتب على الواجهة بالألمانية والفرنسية والهولندية والإنجليزية: «أبقِ الإسفنجة مبلّلة».\nرمز الأرضي مع ⁦100 kΩ⁩ يدلّ غالباً على مقبس لتوصيل الفنّي أو الطاولة بالأرضي عبر مقاومة، لتفريغ الشحنات الساكنة التي قد تتلف القطع الحساسة.\nأين استُخدم هذا الجهاز في عُمانتل ومتى: غير موثّق.",
+    "bodyEn": "The iron plugs into the unit and its tip heats up; the technician touches it to a component lead on the board and melts solder wire, making a firm electrical joint.\nBetween joints the iron rests in the coiled holder so it does not touch the bench.\nThe wet sponge cleans old solder off the tip, which is why the front says in German, French, Dutch and English: Keep sponge wet.\nThe earth symbol with 100 kΩ most likely marks a socket for bonding the technician or bench to earth through a resistor, draining static charge that can damage sensitive parts.\nWhere and when this unit was used at Omantel is not documented."
+   }
+  ],
+  "references": [],
+  "videoUrl": null,
+  "videoCaptionAr": "",
+  "videoCaptionEn": "",
+  "images": [
+   {
+    "url": "/museum/weller-soldering-station.jpg",
+    "width": 1395,
+    "height": 1007,
+    "captionAr": "الواجهة",
+    "captionEn": "Front"
+   }
+  ]
+ },
+ {
+  "slug": "simpson-270-multimeter",
+  "number": "OMT.2026.046",
+  "kind": "OBJECT",
+  "sortOrder": 580,
+  "hallAr": "أجهزة ومعدّات",
+  "hallEn": "Equipment",
+  "titleAr": "جهاز قياس متعدد تناظري",
+  "titleEn": "Analogue Multimeter",
+  "subtitleAr": "270 · Simpson",
+  "subtitleEn": "270 · Simpson",
+  "summaryAr": "جهاز قياس من شركة Simpson الأمريكية بعدّاد إبرة كبير ومفتاح دوّار لاختيار نوع القياس ونطاقه. يقيس الجهد والتيار والمقاومة، وكان من الأدوات الأساسية للفنيين قبل انتشار أجهزة القياس الرقمية.",
+  "summaryEn": "A meter from the American company Simpson with a large needle dial and a rotary switch for choosing what to measure and the range. It measures voltage, current and resistance, and was a basic technician’s tool before digital meters spread.",
+  "bodyAr": "",
+  "bodyEn": "",
+  "factsAr": [
+   "مكتوب على العدّاد: ⁦Simpson 270 · SERIES 4 · VOLT-OHM-MILLIAMMETER⁩",
+   "التدريجات: ⁦OHMS · DC · AC · DB⁩",
+   "نطاقات الجهد: من ⁦2.5⁩ إلى ⁦1000⁩ فولت",
+   "نطاقات التيار: من ⁦50 µA⁩ إلى ⁦10 A⁩",
+   "نطاقات المقاومة: ⁦R×1 · R×100 · R×10,000⁩",
+   "الواجهة: مفتاح ⁦−D.C. · +D.C. · A.C.⁩ ومقبض ⁦ZERO OHMS⁩",
+   "الحقبة وسنة الصنع وفترة الاستخدام في عُمانتل: غير موثّق"
+  ],
+  "factsEn": [
+   "Dial reads: Simpson 270 · SERIES 4 · VOLT-OHM-MILLIAMMETER",
+   "Scales: OHMS · DC · AC · DB",
+   "Voltage ranges: 2.5 to 1000 V",
+   "Current ranges: 50 µA to 10 A",
+   "Resistance ranges: R×1 · R×100 · R×10,000",
+   "Front: −D.C. · +D.C. · A.C. switch and ZERO OHMS knob",
+   "Era, year made and service at Omantel: not documented"
+  ],
+  "stepsTitleAr": "",
+  "stepsTitleEn": "",
+  "stepsAr": [],
+  "stepsEn": [],
+  "sections": [
+   {
+    "titleAr": "كيف كان يُستخدم؟",
+    "titleEn": "How was it used?",
+    "bodyAr": "يختار الفنّي بالمفتاح الأيسر نوع التيار: مستمر موجب أو سالب، أو متردد. وبالمفتاح الأوسط يختار ما يقيسه ونطاقه، ثم يوصل السلكين بالمقابس المناسبة ويقرأ موضع الإبرة على التدريج الملائم.\nقبل قياس المقاومة يلمس طرفي السلكين ببعضهما ويدير مقبض ⁦ZERO OHMS⁩ حتى تقف الإبرة على الصفر، لأن البطارية الداخلية تضعف مع الوقت.\nموضع ⁦TRANSIT⁩ على المفتاح يُترك عليه الجهاز عند نقله لحماية العدّاد من الاهتزاز.\nتدريج ⁦DB⁩ يحوّل قراءة الجهد إلى ديسيبل، وهي الوحدة المستخدمة لقياس مستوى الإشارات في خطوط الاتصالات.\nأين استُخدم هذا الجهاز في عُمانتل ومتى: غير موثّق.",
+    "bodyEn": "With the left switch the technician picks the current type: positive or negative DC, or AC. The centre switch picks what to measure and the range; then the leads go into the right sockets and the needle is read on the matching scale.\nBefore measuring resistance, the two leads are touched together and ZERO OHMS turned until the needle sits on zero, because the internal battery weakens over time.\nThe TRANSIT position is where the switch is left when the meter is carried, to protect the movement from shocks.\nThe DB scale turns a voltage reading into decibels, the unit used for signal levels on communication lines.\nWhere and when this unit was used at Omantel is not documented."
+   }
+  ],
+  "references": [],
+  "videoUrl": null,
+  "videoCaptionAr": "",
+  "videoCaptionEn": "",
+  "images": [
+   {
+    "url": "/museum/simpson-270-multimeter.jpg",
+    "width": 640,
+    "height": 938,
+    "captionAr": "الواجهة",
+    "captionEn": "Front"
+   }
+  ]
+ },
+ {
+  "slug": "philips-sbc811-multimeter",
+  "number": "OMT.2026.047",
+  "kind": "OBJECT",
+  "sortOrder": 590,
+  "hallAr": "أجهزة ومعدّات",
+  "hallEn": "Equipment",
+  "titleAr": "جهاز قياس متعدد رقمي",
+  "titleEn": "Digital Multimeter",
+  "subtitleAr": "SBC 811 · Philips",
+  "subtitleEn": "SBC 811 · Philips",
+  "summaryAr": "جهاز قياس رقمي محمول من Philips في حقيبته القماشية، بشاشة رقمية ومفتاح دوّار. يقيس الجهد والتيار والمقاومة ويفحص الثنائيات والتوصيل، ويمكنه تثبيت القراءة على الشاشة.",
+  "summaryEn": "A handheld Philips digital meter in its fabric case, with a digital display and a rotary switch. It measures voltage, current and resistance, checks diodes and continuity, and can hold a reading on the screen.",
+  "bodyAr": "",
+  "bodyEn": "",
+  "factsAr": [
+   "مكتوب على الواجهة: ⁦PHILIPS SBC 811 · Digital multimeter⁩",
+   "المفتاح الجانبي: ⁦DATA HOLD · ON · OFF⁩",
+   "الأزرار: زر ⁦AC.DC⁩، وزر ⁦AUTO.MAN⁩ لاختيار النطاق تلقائياً أو يدوياً",
+   "نطاقات التيار: ⁦200 µA · 2000 µA · 20 mA · 200 mA · 10 A⁩",
+   "المقابس: ⁦10A · mA.Ω · COM · V⁩",
+   "الحدّ الأقصى للجهد: ⁦750V AC · 1000V DC⁩",
+   "الحقبة وسنة الصنع وفترة الاستخدام في عُمانتل: غير موثّق"
+  ],
+  "factsEn": [
+   "Front reads: PHILIPS SBC 811 · Digital multimeter",
+   "Side switch: DATA HOLD · ON · OFF",
+   "Buttons: AC.DC and AUTO.MAN for automatic or manual ranging",
+   "Current ranges: 200 µA · 2000 µA · 20 mA · 200 mA · 10 A",
+   "Sockets: 10A · mA.Ω · COM · V",
+   "Maximum voltage: 750V AC · 1000V DC",
+   "Era, year made and service at Omantel: not documented"
+  ],
+  "stepsTitleAr": "",
+  "stepsTitleEn": "",
+  "stepsAr": [],
+  "stepsEn": [],
+  "sections": [
+   {
+    "titleAr": "كيف كان يُستخدم؟",
+    "titleEn": "How was it used?",
+    "bodyAr": "يوصل الفنّي السلك الأسود بمقبس ⁦COM⁩ والأحمر بمقبس الجهد أو التيار حسب القياس، ويدير المفتاح إلى ⁦V⁩ أو ⁦Ω⁩ أو نطاق التيار، فيقرأ القيمة مباشرة بالأرقام بدل تقدير موضع إبرة.\nفي وضع ⁦AUTO⁩ يختار الجهاز النطاق المناسب بنفسه. ووضع ⁦DATA HOLD⁩ يثبّت القراءة على الشاشة، فيرفع الفنّي السلكين ثم يقرأ.\nرمز الصوت بجانب ⁦Ω⁩ يعني فحص التوصيل: يصدر الجهاز صوتاً إذا كان السلك أو المسار متصلاً.\nبجانب جهاز ⁦Simpson 270⁩ التناظري يبيّن الانتقال من العدّاد بالإبرة إلى الشاشة الرقمية.\nأين استُخدم هذا الجهاز في عُمانتل ومتى: غير موثّق.",
+    "bodyEn": "The black lead goes into COM and the red into the voltage or current socket; the switch is turned to V, Ω or a current range, and the value is read as digits instead of judging a needle.\nIn AUTO the meter picks the range itself, and DATA HOLD freezes the reading so the technician can lift the leads and then read.\nThe sound symbol beside Ω marks the continuity test: the meter beeps if a wire or track is connected.\nNext to the analogue Simpson 270 it shows the move from needle meters to digital displays.\nWhere and when this unit was used at Omantel is not documented."
+   }
+  ],
+  "references": [],
+  "videoUrl": null,
+  "videoCaptionAr": "",
+  "videoCaptionEn": "",
+  "images": [
+   {
+    "url": "/museum/philips-sbc811-multimeter.jpg",
+    "width": 737,
+    "height": 923,
+    "captionAr": "الواجهة",
+    "captionEn": "Front"
+   }
+  ]
+ },
+ {
+  "slug": "hameg-hm203-oscilloscope",
+  "number": "OMT.2026.048",
+  "kind": "OBJECT",
+  "sortOrder": 600,
+  "hallAr": "أجهزة ومعدّات",
+  "hallEn": "Equipment",
+  "titleAr": "راسم إشارة بقناتين",
+  "titleEn": "Dual-channel Oscilloscope",
+  "subtitleAr": "HM203 · Hameg",
+  "subtitleEn": "HM203 · Hameg",
+  "summaryAr": "راسم إشارة من شركة Hameg الألمانية بقناتين وعرض نطاق ⁦20 MHz⁩، فيه شاشة بشبكة تدريج ومقابض لكل قناة، ومعه فاحص للقطع الإلكترونية. يعرض شكل إشارتين معاً ليقارن الفنّي بينهما.",
+  "summaryEn": "A two-channel oscilloscope from the German company Hameg with 20 MHz bandwidth, a gridded screen, controls for each channel and a built-in component tester. It shows two signals at once so they can be compared.",
+  "bodyAr": "",
+  "bodyEn": "",
+  "factsAr": [
+   "مكتوب على الواجهة: ⁦HAMEG · 20MHz Oscilloscope · HM203⁩",
+   "القناتان: قناة ⁦CH.I⁩ وقناة ⁦CH.II⁩، لكل قناة مقبض ⁦VOLTS/DIV⁩",
+   "أزرار العرض: ⁦DUAL · ADD · CHOP · INV.I⁩",
+   "المزامنة: ⁦TRIGGER SELECTOR — AC · DC · HF · LF · LINE⁩",
+   "أخرى: فاحص القطع ⁦COMPONENT TESTER⁩ والتكبير ⁦X-MAG. x10⁩ ومخرج معايرة ⁦CAL. 0.2V · 2V⁩",
+   "رقم الإصدار بعد ⁦HM203⁩: غير واضح في الصورة",
+   "الحقبة وسنة الصنع وفترة الاستخدام في عُمانتل: غير موثّق"
+  ],
+  "factsEn": [
+   "Front reads: HAMEG · 20MHz Oscilloscope · HM203",
+   "Channels: CH.I and CH.II, each with a VOLTS/DIV knob",
+   "Display buttons: DUAL · ADD · CHOP · INV.I",
+   "Triggering: TRIGGER SELECTOR — AC · DC · HF · LF · LINE",
+   "Other: COMPONENT TESTER, X-MAG. x10 and CAL. 0.2V · 2V output",
+   "Version suffix after HM203: unclear in the photo",
+   "Era, year made and service at Omantel: not documented"
+  ],
+  "stepsTitleAr": "",
+  "stepsTitleEn": "",
+  "stepsAr": [],
+  "stepsEn": [],
+  "sections": [
+   {
+    "titleAr": "كيف كان يُستخدم؟",
+    "titleEn": "How was it used?",
+    "bodyAr": "بزر ⁦DUAL⁩ تظهر الإشارتان معاً، فيرى الفنّي مثلاً الإشارة الداخلة إلى دائرة والخارجة منها، ويعرف أين تتشوّه. وزر ⁦ADD⁩ يجمع الإشارتين في خط واحد.\nقسم ⁦TRIGGER⁩ يثبّت الإشارة على الشاشة حتى لا تنزلق، وزر ⁦X-MAG. x10⁩ يكبّر جزءاً منها أفقياً عشر مرات.\nمخرج ⁦CAL.⁩ يعطي إشارة معروفة للتأكد من دقة الجهاز قبل القياس.\nفاحص القطع ⁦COMPONENT TESTER⁩ يرسم على الشاشة شكلاً مميزاً لكل قطعة، مثل المقاومة أو الثنائي أو المكثّف، فيعرف الفنّي إن كانت سليمة.\nأين استُخدم هذا الجهاز في عُمانتل ومتى: غير موثّق.",
+    "bodyEn": "DUAL shows both signals at once, for example the signal going into a circuit and the one coming out, so the technician can see where it is distorted. ADD sums them into one trace.\nThe TRIGGER section holds the signal still on the screen, and X-MAG. x10 stretches part of it ten times horizontally.\nThe CAL. output gives a known signal to check the instrument before measuring.\nThe COMPONENT TESTER draws a characteristic shape for each part, such as a resistor, diode or capacitor, so the technician can tell whether it is sound.\nWhere and when this unit was used at Omantel is not documented."
+   }
+  ],
+  "references": [],
+  "videoUrl": null,
+  "videoCaptionAr": "",
+  "videoCaptionEn": "",
+  "images": [
+   {
+    "url": "/museum/hameg-hm203-oscilloscope.jpg",
+    "width": 1008,
+    "height": 763,
+    "captionAr": "الواجهة",
+    "captionEn": "Front"
+   }
+  ]
+ },
+ {
+  "slug": "seba-lmg1201-length-meter",
+  "number": "OMT.2026.049",
+  "kind": "OBJECT",
+  "sortOrder": 610,
+  "hallAr": "أجهزة ومعدّات",
+  "hallEn": "Equipment",
+  "titleAr": "جهاز قياس أطوال الكوابل وتحديد أعطالها",
+  "titleEn": "Cable Length and Fault Locator",
+  "subtitleAr": "LMG 1201 · seba dynatronic",
+  "subtitleEn": "LMG 1201 · seba dynatronic",
+  "summaryAr": "جهاز من شركة seba dynatronic الألمانية، مكتوب عليه ⁦Längenmessgerät⁩ أي «جهاز قياس الطول». يرسل نبضة كهربائية في الكابل ويلتقط صداها، فيعرض على شاشته المسافة إلى نهاية الكابل أو إلى مكان القطع أو التماس.",
+  "summaryEn": "An instrument from the German company seba dynatronic, labelled Längenmessgerät, German for “length measuring instrument”. It sends an electrical pulse down a cable and catches its echo, showing on its screen the distance to the cable’s end or to a break or short.",
+  "bodyAr": "",
+  "bodyEn": "",
+  "factsAr": [
+   "مكتوب على الواجهة: ⁦seba dynatronic · LÄNGENMESSGERÄT · LMG 1201⁩",
+   "الشاشة: أنبوب أشعة صغير بشبكة تدريج، وتحته عرض بالأمتار ⁦(m)⁩",
+   "ضبط سرعة الإشارة: عدّاد ⁦V/2⁩ بوحدة ⁦m/µs⁩، مضبوط على ⁦073⁩ في الصورة",
+   "مفاتيح: مفتاح ⁦ECHO / KOPPLUNG⁩، ومفتاح ⁦X1 / X2⁩، ومفتاح ⁦Lx / Lo⁩",
+   "المداخل: مداخل ⁦N⁩ و⁦X1⁩ و⁦X2⁩، ومقبض ⁦INT. N ABGLEICH⁩",
+   "الحقبة وسنة الصنع وفترة الاستخدام في عُمانتل: غير موثّق"
+  ],
+  "factsEn": [
+   "Front reads: seba dynatronic · LÄNGENMESSGERÄT · LMG 1201",
+   "Screen: small CRT with a grid, and a metre readout (m) below",
+   "Velocity setting: V/2 dial in m/µs, set to 073 in the photo",
+   "Switches: ECHO / KOPPLUNG, X1 / X2, Lx / Lo",
+   "Inputs: N, X1 and X2, with an INT. N ABGLEICH knob",
+   "Era, year made and service at Omantel: not documented"
+  ],
+  "stepsTitleAr": "",
+  "stepsTitleEn": "",
+  "stepsAr": [],
+  "stepsEn": [],
+  "sections": [
+   {
+    "titleAr": "كيف يحدّد مكان العطل؟",
+    "titleEn": "How does it find a fault?",
+    "bodyAr": "حين تصل النبضة إلى نهاية الكابل، أو إلى مكان مقطوع أو متلامس، يرتدّ جزء منها مثل الصدى ويظهر على الشاشة.\nالجهاز يقيس الزمن بين إرسال النبضة ورجوع صداها. ولأن النبضة تقطع المسافة ذهاباً وإياباً، يُضبط عدّاد ⁦V/2⁩ على نصف سرعة الإشارة في نوع الكابل المستخدم، فيحوّل الجهاز الزمن إلى مسافة بالأمتار.\nشكل الصدى يدلّ على نوع العطل: قطع في السلك يعطي صدى في اتجاه، وتلامس السلكين يعطي صدى في الاتجاه المعاكس.\nبهذا يعرف الفريق أين يحفر أو يفتح الكابل بدل البحث على طوله كله.",
+    "bodyEn": "When the pulse reaches the cable’s end, or a break or short, part of it bounces back like an echo and shows on the screen.\nThe instrument times the gap between sending the pulse and the echo’s return. Because the pulse travels there and back, the V/2 dial is set to half the signal speed for the cable type, and the time is turned into a distance in metres.\nThe echo’s shape shows the type of fault: a break gives an echo one way, a short between the wires gives it the opposite way.\nThat tells the crew where to dig or open the cable instead of searching its whole length."
+   },
+   {
+    "titleAr": "ماذا تعني بقية المفاتيح؟",
+    "titleEn": "What do the other switches do?",
+    "bodyAr": "مفتاح ⁦ECHO / KOPPLUNG⁩ يبدّل بين قياس الصدى وقياس «الاقتران»، أي تسرّب الإشارة من زوج أسلاك إلى زوج آخر في الكابل نفسه.\nالمدخلان ⁦X1⁩ و⁦X2⁩ لتوصيل زوجين من الأسلاك والمقارنة بينهما، ومقبض ⁦INT. N ABGLEICH⁩ لموازنة الجهاز مع الكابل قبل القياس.\nالاستخدام الدقيق لمفتاح ⁦Lx / Lo⁩ غير موثّق.\nأين استُخدم هذا الجهاز في عُمانتل ومتى: غير موثّق.",
+    "bodyEn": "ECHO / KOPPLUNG switches between echo measurement and “coupling”, signal leaking from one wire pair to another in the same cable.\nX1 and X2 take two wire pairs to compare, and INT. N ABGLEICH balances the instrument to the cable before measuring.\nThe exact use of the Lx / Lo switch is not documented.\nWhere and when this unit was used at Omantel is not documented."
+   }
+  ],
+  "references": [],
+  "videoUrl": null,
+  "videoCaptionAr": "",
+  "videoCaptionEn": "",
+  "images": [
+   {
+    "url": "/museum/seba-lmg1201-length-meter.jpg",
+    "width": 1540,
+    "height": 824,
+    "captionAr": "الواجهة",
+    "captionEn": "Front"
+   }
+  ]
+ },
+ {
+  "slug": "hp-37732a-analyzer",
+  "number": "OMT.2026.050",
+  "kind": "OBJECT",
+  "sortOrder": 620,
+  "hallAr": "أجهزة ومعدّات",
+  "hallEn": "Equipment",
+  "titleAr": "محلّل خطوط الاتصالات والبيانات",
+  "titleEn": "Telecom/Datacom Analyzer",
+  "subtitleAr": "37732A · Hewlett-Packard",
+  "subtitleEn": "37732A · Hewlett-Packard",
+  "summaryAr": "جهاز محمول من Hewlett-Packard في حقيبة تُفتح، يفحص خطوط الاتصالات الرقمية وواجهات البيانات. يرسل نمطاً معروفاً من البيانات ويستقبله، ويبيّن الأخطاء وفقد الإشارة والإنذارات بمؤشرات وشاشة.",
+  "summaryEn": "A portable Hewlett-Packard analyzer in an opening case that tests digital telecom lines and data interfaces. It sends and receives a known data pattern and shows errors, signal loss and alarms on lights and a screen.",
+  "bodyAr": "",
+  "bodyEn": "",
+  "factsAr": [
+   "مكتوب على الواجهة: ⁦HEWLETT PACKARD 37732A — TELECOM/DATACOM ANALYZER⁩",
+   "المنافذ: منافذ ⁦SIGNAL IN/OUT⁩ و⁦CLOCK IN/OUT⁩ بمعاوقة ⁦75Ω⁩ و⁦120Ω⁩",
+   "مؤشرات الحالة: ⁦SIGNAL LOSS · AIS · FRAME LOSS · CRC MFRAME LOSS · CAS MFRAME LOSS · ERRORS⁩",
+   "واجهات البيانات: ⁦RS-232/V.24 · RS-449/V.11 · V.35⁩",
+   "الأوضاع: وضعا ⁦TELECOM / DATACOM⁩، ومحاكاة ⁦DTE / DCE⁩",
+   "الأزرار: ⁦AUTO SETUP · SINGLE ERROR ADD · START/STOP · PRINT NOW⁩",
+   "الحقبة وسنة الصنع وفترة الاستخدام في عُمانتل: غير موثّق"
+  ],
+  "factsEn": [
+   "Front reads: HEWLETT PACKARD 37732A — TELECOM/DATACOM ANALYZER",
+   "Ports: SIGNAL IN/OUT and CLOCK IN/OUT at 75Ω and 120Ω",
+   "Status lights: SIGNAL LOSS · AIS · FRAME LOSS · CRC MFRAME LOSS · CAS MFRAME LOSS · ERRORS",
+   "Data interfaces: RS-232/V.24 · RS-449/V.11 · V.35",
+   "Modes: TELECOM / DATACOM and DTE / DCE emulation",
+   "Keys: AUTO SETUP · SINGLE ERROR ADD · START/STOP · PRINT NOW",
+   "Era, year made and service at Omantel: not documented"
+  ],
+  "stepsTitleAr": "",
+  "stepsTitleEn": "",
+  "stepsAr": [],
+  "stepsEn": [],
+  "sections": [
+   {
+    "titleAr": "كيف كان يُستخدم؟",
+    "titleEn": "How was it used?",
+    "bodyAr": "في وضع ⁦TELECOM⁩ يوصل الفنّي الجهاز بخط رقمي عبر منافذ ⁦75Ω⁩ أو ⁦120Ω⁩، وهما المعاوقتان المستخدمتان في خطوط ⁦2 Mbit/s⁩ ⁦(E1)⁩. يرسل الجهاز نمطاً معروفاً ويستقبله من الطرف الآخر، ويحسب الأخطاء.\nمؤشرات ⁦CRC MFRAME⁩ و⁦CAS MFRAME⁩ تتابع تنظيم الإطارات في هذه الخطوط، و⁦AIS⁩ إشارة إنذار تصل حين يكون العطل في مكان سابق من الشبكة.\nفي وضع ⁦DATACOM⁩ يُوصل بواجهات البيانات في الأسفل، ويتظاهر بأنه حاسوب ⁦(DTE)⁩ أو مودم ⁦(DCE)⁩ لفحص الطرف الآخر.\nزر ⁦SINGLE ERROR ADD⁩ يُدخل خطأً واحداً عمداً للتأكد من أن الطرف الآخر يكتشفه.\nأين استُخدم هذا الجهاز في عُمانتل ومتى: غير موثّق.",
+    "bodyEn": "In TELECOM mode the technician connects to a digital line through the 75Ω or 120Ω ports, the impedances used on 2 Mbit/s (E1) lines. The analyzer sends a known pattern, receives it from the far end and counts errors.\nThe CRC MFRAME and CAS MFRAME lights follow the frame structure of these lines, and AIS is an alarm signal that arrives when the fault is further back in the network.\nIn DATACOM mode it connects to the data interfaces below and acts as a computer (DTE) or a modem (DCE) to test the other side.\nSINGLE ERROR ADD inserts one deliberate error to check that the far end detects it.\nWhere and when this unit was used at Omantel is not documented."
+   }
+  ],
+  "references": [],
+  "videoUrl": null,
+  "videoCaptionAr": "",
+  "videoCaptionEn": "",
+  "images": [
+   {
+    "url": "/museum/hp-37732a-analyzer.jpg",
+    "width": 1033,
+    "height": 1002,
+    "captionAr": "الواجهة",
+    "captionEn": "Front"
+   }
+  ]
+ },
+ {
+  "slug": "ando-tsd502a-modem-tester",
+  "number": "OMT.2026.051",
+  "kind": "OBJECT",
+  "sortOrder": 630,
+  "hallAr": "أجهزة ومعدّات",
+  "hallEn": "Equipment",
+  "titleAr": "جهاز فحص المودمات",
+  "titleEn": "Modem Tester",
+  "subtitleAr": "TSD-502A · Ando",
+  "subtitleEn": "TSD-502A · Ando",
+  "summaryAr": "جهاز فحص في حقيبة من شركة Ando اليابانية، بثلاث شاشات رقمية حمراء ولوحة ملوّنة مقسّمة حسب الوظيفة. يفحص المودمات وخطوطها: يقيس التردد ومستوى الإشارة، ويرسل بيانات اختبار ويعدّ أخطاءها. في غطائه جدول يقارن أسماء إشارات التوصيل في المعيارين ⁦V.24⁩ و⁦RS-232⁩.",
+  "summaryEn": "A cased tester from the Japanese company Ando, with three red digital displays and a colour-coded panel grouped by function. It tests modems and their lines: it measures frequency and signal level, and sends test data and counts errors. The lid carries a table matching signal names in the V.24 and RS-232 standards.",
+  "bodyAr": "",
+  "bodyEn": "",
+  "factsAr": [
+   "مكتوب على الواجهة: ⁦ANDO · TYPE TSD-502A MODEM TESTER⁩",
+   "الشاشات: شاشة ⁦FREQUENCY/LEVEL⁩، وشاشة ⁦ERROR/INDIVIDUAL DIST⁩، وشاشة ⁦VOLT(DC)/BIAS DIST⁩",
+   "المذبذب: تردد يُضبط بالأرقام، ومستوى خرج من ⁦−40⁩ إلى ⁦0 dBm⁩",
+   "سرعات الاختبار: من ⁦50⁩ إلى ⁦9600 bit/s⁩",
+   "معاوقة الدخل: ⁦HIGH / 600Ω⁩",
+   "في الغطاء: جدول ⁦COMPARISON TABLE — C.C.I.T.T. V.24 / RS232⁩",
+   "الحقبة وسنة الصنع وفترة الاستخدام في عُمانتل: غير موثّق"
+  ],
+  "factsEn": [
+   "Front reads: ANDO · TYPE TSD-502A MODEM TESTER",
+   "Displays: FREQUENCY/LEVEL, ERROR/INDIVIDUAL DIST, VOLT(DC)/BIAS DIST",
+   "Oscillator: frequency set on thumbwheels, output level −40 to 0 dBm",
+   "Test rates: 50 to 9600 bit/s",
+   "Input impedance: HIGH / 600Ω",
+   "In the lid: COMPARISON TABLE — C.C.I.T.T. V.24 / RS232",
+   "Era, year made and service at Omantel: not documented"
+  ],
+  "stepsTitleAr": "",
+  "stepsTitleEn": "",
+  "stepsAr": [],
+  "stepsEn": [],
+  "sections": [
+   {
+    "titleAr": "كيف كان يُستخدم؟",
+    "titleEn": "How was it used?",
+    "bodyAr": "اللوحة مقسّمة بالألوان: الأزرق لقياس التردد والمستوى على الخط، والأخضر للمذبذب الذي يرسل نغمة بتردد ومستوى محددين، والبرتقالي لاختبار البيانات، والوردي لاختيار إشارات التوصيل ومراقبتها.\nفي اختبار البيانات يختار الفنّي النمط ⁦(ASYNC / SYNC)⁩ والسرعة، فيرسل الجهاز بيانات معروفة عبر المودم ويستقبلها، ويعرض نسبة الأخطاء في البتات والكتل.\nشاشة ⁦BIAS DIST⁩ تقيس تشوّه توقيت النبضات، وهو سبب شائع لأخطاء البيانات على الخطوط الطويلة.\nالجدول في الغطاء مرجع سريع: يبيّن أن الإشارة نفسها لها رقم في توصية ⁦V.24⁩ الدولية، مثل ⁦103⁩ لإرسال البيانات، واسم مختصر مثل ⁦TD⁩.\nأين استُخدم هذا الجهاز في عُمانتل ومتى: غير موثّق.",
+    "bodyEn": "The panel is colour-coded: blue for measuring frequency and level on the line, green for the oscillator that sends a tone at a set frequency and level, orange for data testing, and pink for selecting and monitoring interface signals.\nFor a data test the technician picks the mode (ASYNC / SYNC) and rate; the tester sends known data through the modem, receives it and shows the bit and block error rates.\nThe BIAS DIST display measures timing distortion of the pulses, a common cause of data errors on long lines.\nThe table in the lid is a quick reference: the same signal has a number in the international V.24 recommendation, such as 103 for transmitted data, and a short name such as TD.\nWhere and when this unit was used at Omantel is not documented."
+   }
+  ],
+  "references": [],
+  "videoUrl": null,
+  "videoCaptionAr": "",
+  "videoCaptionEn": "",
+  "images": [
+   {
+    "url": "/museum/ando-tsd502a-modem-tester.jpg",
+    "width": 1058,
+    "height": 1531,
+    "captionAr": "الواجهة",
+    "captionEn": "Front"
+   }
+  ]
+ },
+ {
+  "slug": "raven-test-telephone",
+  "number": "OMT.2026.052",
+  "kind": "OBJECT",
+  "sortOrder": 640,
+  "hallAr": "أجهزة ومعدّات",
+  "hallEn": "Equipment",
+  "titleAr": "وحدة هاتف لاختبار الخطوط",
+  "titleEn": "Line Test Telephone Unit",
+  "subtitleAr": "Raven Electronics Corporation",
+  "subtitleEn": "Raven Electronics Corporation",
+  "summaryAr": "وحدة تُركّب في الرف من شركة Raven Electronics، فيها سمّاعة هاتف ولوحة أرقام ومقابس للإرسال والاستقبال ونغمة اختبار. يُرجَّح أنها كانت تُستخدم للتحدّث على الخطوط وفحصها أثناء أعمال التشغيل والصيانة.",
+  "summaryEn": "A rack-mounted unit from Raven Electronics with a telephone handset, a keypad and jacks for transmit, receive and a test tone. It was most likely used to talk on and test lines during operations and maintenance work.",
+  "bodyAr": "",
+  "bodyEn": "",
+  "factsAr": [
+   "مكتوب على الواجهة: ⁦Raven · electronics corporation⁩",
+   "المؤشرات: ⁦ALERT · OFF HOOK · PWR⁩",
+   "المقابس: ⁦XMT IN · RCV OUT · XMT · RCV · TEST TONE · 4W OUT · 4W H.S⁩",
+   "لوحة أرقام: أزرار ⁦0–9 · * · #⁩، ومقبض لمستوى الصوت",
+   "الوظيفة: هاتف خدمة واختبار للخطوط (مرجّحة، غير موثّقة)",
+   "الطراز: غير موثّق (غير ظاهر في الصورة)",
+   "الحقبة وسنة الصنع وفترة الاستخدام في عُمانتل: غير موثّق"
+  ],
+  "factsEn": [
+   "Front reads: Raven · electronics corporation",
+   "Indicators: ALERT · OFF HOOK · PWR",
+   "Jacks: XMT IN · RCV OUT · XMT · RCV · TEST TONE · 4W OUT · 4W H.S",
+   "Keypad: 0–9 · * · #, and a volume knob",
+   "Function: service and line-test telephone (likely, not documented)",
+   "Model: not documented (not visible in the photo)",
+   "Era, year made and service at Omantel: not documented"
+  ],
+  "stepsTitleAr": "",
+  "stepsTitleEn": "",
+  "stepsAr": [],
+  "stepsEn": [],
+  "sections": [
+   {
+    "titleAr": "ماذا تعني المقابس والمؤشرات؟",
+    "titleEn": "What do the jacks and lights mean?",
+    "bodyAr": "⁦XMT⁩ اختصار للإرسال و⁦RCV⁩ للاستقبال. و⁦4W⁩ تعني «أربعة أسلاك»: زوج للإرسال وزوج للاستقبال، وهي الطريقة المستخدمة في خطوط النقل بين المراكز.\n⁦TEST TONE⁩ لإرسال نغمة اختبار على الخط، و⁦OFF HOOK⁩ يضيء حين تُرفع السمّاعة، و⁦ALERT⁩ للتنبيه بمكالمة واردة.\nبهذا يستطيع الفنّي في مركز أن يتصل بزميله في مركز آخر على الخط نفسه، ويرسل نغمة ليقيسها الطرف الآخر.\nهذا الاستخدام مرجّح من أسماء المقابس، والطراز والوظيفة الدقيقة غير موثّقة.\nأين استُخدم هذا الجهاز في عُمانتل ومتى: غير موثّق.",
+    "bodyEn": "XMT is short for transmit and RCV for receive. 4W means four-wire: one pair to send and one to receive, the way transmission lines between exchanges are run.\nTEST TONE sends a test tone down the line, OFF HOOK lights when the handset is lifted, and ALERT signals an incoming call.\nSo a technician at one centre could talk to a colleague at another over the same line, and send a tone for the far end to measure.\nThis use is likely from the jack names; the model and exact function are not documented.\nWhere and when this unit was used at Omantel is not documented."
+   }
+  ],
+  "references": [],
+  "videoUrl": null,
+  "videoCaptionAr": "",
+  "videoCaptionEn": "",
+  "images": [
+   {
+    "url": "/museum/raven-test-telephone.jpg",
+    "width": 1580,
+    "height": 590,
+    "captionAr": "الوحدة كما صُوّرت في مكانها",
+    "captionEn": "The unit as photographed in place"
+   }
+  ]
+ },
+ {
+  "slug": "wg-ps6-level-generator",
+  "number": "OMT.2026.053",
+  "kind": "OBJECT",
+  "sortOrder": 650,
+  "hallAr": "أجهزة ومعدّات",
+  "hallEn": "Equipment",
+  "titleAr": "مولّد مستوى الإشارة",
+  "titleEn": "Level Generator",
+  "subtitleAr": "PS-6 · Wandel & Goltermann",
+  "subtitleEn": "PS-6 · Wandel & Goltermann",
+  "summaryAr": "جهاز من شركة Wandel & Goltermann في ريوتلنغن بألمانيا، يُرسل إشارة بتردد دقيق ومستوى معروف من ⁦6 kHz⁩ إلى ⁦18.6 MHz⁩ لفحص خطوط الاتصالات. عليه ملصق أصول أصلي باسم ⁦OMANTEL⁩، وهو دليل مادي على أنه من معدّات الشركة.",
+  "summaryEn": "An instrument from Wandel & Goltermann of Reutlingen, Germany, that sends a signal at a precise frequency and known level, from 6 kHz to 18.6 MHz, to test communication lines. It carries an original OMANTEL asset label, physical evidence that it belonged to the company.",
+  "bodyAr": "",
+  "bodyEn": "",
+  "factsAr": [
+   "مكتوب على الواجهة: ⁦Pegelsender 6kHz…18,6MHz · LEVEL GENERATOR · PS-6⁩",
+   "الشركة: ⁦Wandel u. Goltermann · Reutlingen · Germany⁩",
+   "ملصق الأصول: ملصق أصلي باسم ⁦OMANTEL⁩ مع رمز شريطي",
+   "عدّاد التردد: يعرض ⁦18,092 MHz⁩ في الصورة",
+   "المعاوقة ⁦Z/Ω⁩: ⁦50 · 60 · 65 · 75 · 124 · 135 · 150⁩",
+   "المرجع: ⁦0 dB ≙ 0.775 V⁩",
+   "التشغيل: يعمل ببطارية قابلة للشحن، ومفتاحه ⁦Aus · Kontrolle · Laden ~14h · Senden⁩",
+   "الحقبة وسنة الصنع وفترة الاستخدام في عُمانتل: غير موثّق"
+  ],
+  "factsEn": [
+   "Front reads: Pegelsender 6kHz…18,6MHz · LEVEL GENERATOR · PS-6",
+   "Maker: Wandel u. Goltermann · Reutlingen · Germany",
+   "Asset label: original OMANTEL label with a barcode",
+   "Frequency counter: shows 18,092 MHz in the photo",
+   "Impedance Z/Ω: 50 · 60 · 65 · 75 · 124 · 135 · 150",
+   "Reference: 0 dB ≙ 0.775 V",
+   "Operation: Aus · Kontrolle · Laden ~14h · Senden (rechargeable battery)",
+   "Era, year made and service at Omantel: not documented"
+  ],
+  "stepsTitleAr": "",
+  "stepsTitleEn": "",
+  "stepsAr": [],
+  "stepsEn": [],
+  "sections": [
+   {
+    "titleAr": "كيف كان يُستخدم؟",
+    "titleEn": "How was it used?",
+    "bodyAr": "لفحص خط أو نظام إرسال، يوصل الفنّي هذا الجهاز في طرف ويرسل إشارة بتردد ومستوى محددين، وفي الطرف الآخر جهاز قياس مستوى يقرأ ما وصل. الفرق بينهما هو الفقد في الخط عند ذلك التردد.\nبتكرار القياس على ترددات مختلفة يتبيّن هل الخط ينقل كل الترددات بالقوة نفسها.\nمفتاح ⁦Z/Ω⁩ يطابق معاوقة الجهاز مع نوع الخط أو الكابل، و⁦0 dB ≙ 0.775 V⁩ هو المرجع المعتاد لقياس المستوى في الاتصالات.\nوضع ⁦Laden⁩ لشحن البطارية الداخلية نحو ⁦14⁩ ساعة، فيمكن حمله إلى المواقع وتشغيله دون كهرباء.\nعلى الواجهة ملصق بخط اليد، ومعناه غير موثّق.\nأين استُخدم هذا الجهاز في عُمانتل ومتى: غير موثّق.",
+    "bodyEn": "To test a line or transmission system, the technician connects this unit at one end and sends a signal at a set frequency and level, while a level meter at the other end reads what arrives. The difference is the line’s loss at that frequency.\nRepeating this across frequencies shows whether the line carries them all equally.\nThe Z/Ω switch matches the unit to the line or cable type, and 0 dB ≙ 0.775 V is the usual reference for levels in telecommunications.\nThe Laden setting charges the internal battery for about 14 hours, so it can be carried to sites and run without mains power.\nThere is a handwritten sticker on the front; its meaning is not documented.\nWhere and when this unit was used at Omantel is not documented."
+   }
+  ],
+  "references": [],
+  "videoUrl": null,
+  "videoCaptionAr": "",
+  "videoCaptionEn": "",
+  "images": [
+   {
+    "url": "/museum/wg-ps6-level-generator.jpg",
+    "width": 1635,
+    "height": 774,
+    "captionAr": "الواجهة",
+    "captionEn": "Front"
+   }
+  ]
+ },
+ {
+  "slug": "siemens-w2108-level-oscillator",
+  "number": "OMT.2026.054",
+  "kind": "OBJECT",
+  "sortOrder": 660,
+  "hallAr": "أجهزة ومعدّات",
+  "hallEn": "Equipment",
+  "titleAr": "مذبذب مستوى الإشارة",
+  "titleEn": "Level Oscillator",
+  "subtitleAr": "W 2108 · Siemens",
+  "subtitleEn": "W 2108 · Siemens",
+  "summaryAr": "جهاز من Siemens يُرسل إشارة بتردد ومستوى يُضبطان بالأرقام، من ⁦200 Hz⁩ إلى ⁦30 MHz⁩، لفحص خطوط الاتصالات وأنظمة الإرسال. يستطيع أيضاً أن يمسح نطاقاً من الترددات تلقائياً، وأن يحفظ الإعدادات في ذاكرة.",
+  "summaryEn": "A Siemens instrument that sends a signal at a frequency and level entered on a keypad, from 200 Hz to 30 MHz, to test communication lines and transmission systems. It can also sweep a band of frequencies automatically and store settings in memory.",
+  "bodyAr": "",
+  "bodyEn": "",
+  "factsAr": [
+   "مكتوب على الواجهة: ⁦SIEMENS · W 2108 · PEGELSENDER · LEVEL OSCILLATOR 200Hz – 30MHz⁩",
+   "لوحة الأرقام: أزرار ⁦Hz · kHz · MHz⁩ و⁦FREQ · LEVEL · PROGR⁩",
+   "المسح: مسح الترددات ⁦Wobbeln SWEEP · START/STOP⁩ بسرعة ⁦0.01–25 Hz⁩",
+   "أزرار أخرى: ⁦Speicher MEMORY · Übernahme ENTER · Pegelsperre LEVEL BLOCK · SYNCHR⁩",
+   "الشاشات: التردد ⁦(MHz · kHz · Hz)⁩ والمستوى ⁦(dB)⁩",
+   "التحكم عن بُعد: مؤشر ⁦Fernsteuerung REMOTE CONTROL⁩",
+   "الحقبة وسنة الصنع وفترة الاستخدام في عُمانتل: غير موثّق"
+  ],
+  "factsEn": [
+   "Front reads: SIEMENS · W 2108 · PEGELSENDER · LEVEL OSCILLATOR 200Hz – 30MHz",
+   "Keypad: Hz · kHz · MHz and FREQ · LEVEL · PROGR keys",
+   "Sweep: Wobbeln SWEEP · START/STOP at 0.01–25 Hz",
+   "Other keys: Speicher MEMORY · Übernahme ENTER · Pegelsperre LEVEL BLOCK · SYNCHR",
+   "Displays: frequency (MHz · kHz · Hz) and level (dB)",
+   "Remote control: Fernsteuerung REMOTE CONTROL light",
+   "Era, year made and service at Omantel: not documented"
+  ],
+  "stepsTitleAr": "",
+  "stepsTitleEn": "",
+  "stepsAr": [],
+  "stepsEn": [],
+  "sections": [
+   {
+    "titleAr": "كيف كان يُستخدم؟",
+    "titleEn": "How was it used?",
+    "bodyAr": "مثل مولّد المستوى ⁦PS-6⁩، يرسل الجهاز إشارة معروفة في طرف الخط، ويقيس جهاز آخر ما يصل في الطرف الثاني. الفرق أن التردد والمستوى هنا يُكتبان بالأرقام على لوحة المفاتيح بدل إدارة المقابض.\nبزر ⁦SWEEP⁩ يتحرّك التردد تلقائياً بين حدّين، فتظهر على جهاز القياس صورة كاملة لاستجابة الخط عبر النطاق كله.\nالكلمات الألمانية على الأزرار، مثل ⁦Pegelsender⁩ «مرسل المستوى» و⁦Speicher⁩ «ذاكرة»، مكتوب تحتها معناها بالإنجليزية.\nفي لاب عُمانتل جهازا قياس المستوى ⁦Siemens D2108⁩، ويحملان رقم الطراز نفسه.\nأين استُخدم هذا الجهاز في عُمانتل ومتى: غير موثّق.",
+    "bodyEn": "Like the PS-6 level generator, it sends a known signal into one end of a line while another instrument measures what arrives at the other. The difference is that frequency and level are typed on the keypad instead of set with knobs.\nWith SWEEP the frequency moves automatically between two limits, so the meter shows the line’s whole response across the band.\nThe German key labels, such as Pegelsender (level transmitter) and Speicher (memory), have their English meaning printed beneath.\nOmantel Lab has two Siemens D2108 level meters, which carry the same model number.\nWhere and when this unit was used at Omantel is not documented."
+   }
+  ],
+  "references": [],
+  "videoUrl": null,
+  "videoCaptionAr": "",
+  "videoCaptionEn": "",
+  "images": [
+   {
+    "url": "/museum/siemens-w2108-level-oscillator.jpg",
+    "width": 1775,
+    "height": 890,
+    "captionAr": "الواجهة",
+    "captionEn": "Front"
+   }
+  ]
  }
 ]
