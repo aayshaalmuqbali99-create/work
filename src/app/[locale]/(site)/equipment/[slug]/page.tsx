@@ -5,6 +5,7 @@ import { Activity, ArrowLeft, CheckCircle2, Cpu, FlaskConical, GraduationCap, In
 import { Link } from "@/i18n/navigation";
 import { formatOMR, getDevice, getDevices, pricingNotes } from "@/features/catalog/data";
 import { ViewerLoader } from "@/components/viewer3d/viewer-loader";
+import type { ViewerModel } from "@/components/viewer3d/types";
 import { DeviceCard } from "@/components/equipment/device-card";
 import { DeviceGallery } from "@/components/equipment/device-gallery";
 
@@ -30,6 +31,7 @@ export default async function DevicePage({ params }: { params: Promise<{ locale:
   const t = await getTranslations("Equipment");
   const tc = await getTranslations("Categories");
   const tr = await getTranslations("Request");
+  const viewerModel: ViewerModel | null = d.model3d ? { type: "verified", ...d.model3d } : d.archetype ? { type: "illustrative", key: d.archetype } : null;
   const related = d.category ? (await getDevices(locale)).filter((x) => x.category === d.category && x.slug !== d.slug).slice(0, 4) : [];
   const conditionLabel = { unverified: t("conditionUnverified"), new: t("conditionNew"), used: t("conditionUsed") }[d.condition];
 
@@ -114,11 +116,10 @@ export default async function DevicePage({ params }: { params: Promise<{ locale:
               <figcaption className="rounded-full border border-white/20 px-3 py-1 text-xs text-white/80">{t("photo")}</figcaption>
             </figure>
           )}
-          <ViewerLoader
-            model={d.model3d ? { type: "verified", ...d.model3d } : d.archetype ? { type: "illustrative", key: d.archetype } : null}
-            deviceName={d.name}
-            fallbackImage={d.photo}
-          />
+          {/* data-viewer3d lets the offline HTML copy start the same 3D viewer (scripts/viewer3d-static). */}
+          <div className="min-w-0" data-viewer3d={JSON.stringify({ model: viewerModel, deviceName: d.name, fallbackImage: d.photo })}>
+            <ViewerLoader model={viewerModel} deviceName={d.name} fallbackImage={d.photo} />
+          </div>
         </div>
       </section>
 

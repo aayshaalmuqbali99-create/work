@@ -107,6 +107,25 @@ async function capture3d(page, route) {
       el.replaceWith(img);
     }, "/__static__/" + file.split(path.sep).join("/"));
   }
+  // The copy runs the real 3D viewer (scripts/viewer3d-static): keep the photos it uses as textures
+  // inside the viewer box, so they are copied and three.js can load them offline.
+  await page.evaluate(() => {
+    const box = document.querySelector("[data-viewer3d]");
+    if (!box) return;
+    const used = performance.getEntriesByType("resource").map((e) => new URL(e.name).pathname).filter((u) => /^\/(devices|equipment|demo-models|media)\/.+\.(jpe?g|png|webp|glb)$/i.test(u));
+    try {
+      const fb = JSON.parse(box.dataset.viewer3d || "{}").fallbackImage;
+      if (fb && fb.src) used.push(fb.src);
+    } catch {}
+    for (const u of new Set(used)) {
+      const img = document.createElement("img");
+      img.src = u;
+      img.alt = "";
+      img.hidden = true;
+      img.setAttribute("data-v3d-src", u);
+      box.appendChild(img);
+    }
+  });
 }
 
 async function cleanDom(page, route) {
@@ -326,7 +345,8 @@ async function rewritePage(route, html, exported) {
 
   const assetsRel = rel(file, "assets/static.js").replace(/static\.js$/, "");
   html = html.replace("</head>", `<link rel="stylesheet" href="${assetsRel}static.css"></head>`);
-  html = html.replace("</body>", `<script src="${assetsRel}static.js"></script></body>`);
+  const v3d = html.includes("data-viewer3d=") ? `<script src="${assetsRel}viewer3d.js"></script>` : "";
+  html = html.replace("</body>", `${v3d}<script src="${assetsRel}static.js"></script></body>`);
   fs.mkdirSync(path.join(OUT, path.dirname(file)), { recursive: true });
   fs.writeFileSync(path.join(OUT, file), html);
 }
@@ -459,6 +479,8 @@ const STATIC_JS = `/* Replaces the interactive parts that needed the server. Pla
       if (!document.fullscreenElement && document.documentElement.requestFullscreen) document.documentElement.requestFullscreen().catch(function () {});
     });
   }
+  // The 3D viewer (assets/viewer3d.js, only on device pages) starts here, after the page is in place.
+  if (window.__v3d) window.__v3d.mount();
 })();
 `;
 
@@ -514,6 +536,7 @@ const README = (count) => `# أصول عُمانتل — نسخة HTML
   fs.mkdirSync(path.join(OUT, "assets"), { recursive: true });
   fs.writeFileSync(path.join(OUT, "assets/static.css"), STATIC_CSS);
   fs.writeFileSync(path.join(OUT, "assets/static.js"), STATIC_JS);
+  require("child_process").execFileSync(process.execPath, [path.join(__dirname, "viewer3d-static/build.cjs"), "--out", path.join(OUT, "assets/viewer3d.js")], { stdio: "inherit" });
   fs.writeFileSync(
     path.join(OUT, "index.html"),
     '<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta http-equiv="refresh" content="0; url=ar/index.html"><title>أصول عُمانتل</title></head><body><a href="ar/index.html">أصول عُمانتل</a> · <a href="en/index.html">Omantel Assets</a></body></html>\n',

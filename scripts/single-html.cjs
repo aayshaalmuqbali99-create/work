@@ -113,6 +113,9 @@ for (const f of cssFiles) {
 css += "\n#sh-loading{position:fixed;inset:0;display:grid;place-items:center;font:600 18px system-ui;color:#2D13EA;background:#F6F6F8}";
 
 const staticJs = fs.readFileSync(path.join(SRC, "assets/static.js"), "utf8");
+// The real 3D viewer (React + three.js), included once and started by static.js on device pages.
+const v3dFile = path.join(SRC, "assets/viewer3d.js");
+const viewer3dJs = fs.existsSync(v3dFile) ? fs.readFileSync(v3dFile, "utf8").replace(/<\/script/gi, "<\\/script") : "";
 
 const RUNTIME = `
 (async function(){
@@ -139,6 +142,7 @@ const RUNTIME = `
     var p = P[r];
     if (!p) { r = "${HOME}"; p = P[r]; }
     clearTimers();
+    if (window.__v3d) window.__v3d.unmount();
     if (document.fullscreenElement && document.exitFullscreen) document.exitFullscreen().catch(function(){});
     var h = document.documentElement;
     h.lang = p.l || "ar"; h.dir = p.d || "rtl"; h.className = p.c || ""; h.setAttribute("style", p.s || "");
@@ -205,6 +209,7 @@ const RUNTIME = `
 ${parts.join("\n")}
 </head>
 <body><div id="sh-loading">جاري فتح المنصة…</div>
+${viewer3dJs ? `<script>${viewer3dJs}</script>` : ""}
 <script>${RUNTIME}</script>
 </body></html>
 `;
