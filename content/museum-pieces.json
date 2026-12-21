@@ -2487,5 +2487,451 @@
     "captionEn": "Illustration generated with AI, not from the Omantel archive: installing and maintaining transport equipment at network sites."
    }
   ]
+ },
+ {
+  "slug": "telequipment-d61a-oscilloscope",
+  "number": "OMT.2026.027",
+  "kind": "OBJECT",
+  "sortOrder": 390,
+  "hallAr": "أجهزة ومعدّات",
+  "hallEn": "Equipment",
+  "titleAr": "راسم الإشارة التناظري",
+  "titleEn": "Analogue Oscilloscope",
+  "subtitleAr": "D61a · Telequipment",
+  "subtitleEn": "D61a · Telequipment",
+  "summaryAr": "راسم إشارة من Telequipment بشاشة أنبوب أشعة مهبطية ⁦(CRT)⁩ ومقابض تحكم تناظرية. يعرض شكل الإشارات الكهربائية على الشاشة ليحلّل الفنيون الدوائر ويكتشفوا الأعطال.",
+  "summaryEn": "A Telequipment oscilloscope with a cathode-ray tube (CRT) screen and analogue controls. It draws electrical signals on the screen so technicians can analyse circuits and find faults.",
+  "bodyAr": "",
+  "bodyEn": "",
+  "factsAr": [
+   "الاسم على الواجهة: ⁦TelequipmenT D61a⁩",
+   "العلامة: علامة ⁦Telequipment⁩ البريطانية",
+   "الشاشة: أنبوب أشعة مهبطية ⁦(CRT)⁩ عليه شبكة تدريج",
+   "المقابض: ⁦intensity · focus · volts/div · time/div⁩",
+   "الحقبة: السبعينيات تقريباً (تقديرية)",
+   "سنة الصنع وفترة الاستخدام في عُمانتل: غير موثّق"
+  ],
+  "factsEn": [
+   "Name on the front: TelequipmenT D61a",
+   "Brand: Telequipment, a British brand",
+   "Screen: cathode-ray tube (CRT) with a measuring grid",
+   "Controls: intensity · focus · volts/div · time/div",
+   "Era: around the 1970s (estimated)",
+   "Year made and service at Omantel: not documented"
+  ],
+  "stepsTitleAr": "",
+  "stepsTitleEn": "",
+  "stepsAr": [],
+  "stepsEn": [],
+  "sections": [
+   {
+    "titleAr": "كيف كان يُستخدم؟",
+    "titleEn": "How was it used?",
+    "bodyAr": "يوصل الفنّي مجسّ الجهاز بنقطة في الدائرة، فيظهر على الشاشة خطّ يبيّن كيف يتغيّر الجهد مع الزمن.\nمقبض ⁦volts/div⁩ يحدّد كم فولت يمثّل كل مربّع عمودياً، ومقبض ⁦time/div⁩ يحدّد كم من الزمن يمثّل كل مربّع أفقياً، فيقرأ الفنّي ارتفاع الإشارة وسرعة تكرارها من عدد المربّعات.\nفي الواجهة مقبضا ⁦volts/div⁩ لقناتين، لعرض إشارتين ومقارنتهما.\nشكل الإشارة يكشف العطل: إشارة مشوّهة أو ضعيفة أو غائبة تدلّ على المكان الذي يحتاج إصلاحاً.\nأين استُخدم هذا الجهاز في عُمانتل ومتى: غير موثّق.",
+    "bodyEn": "The technician touches the probe to a point in the circuit, and the screen draws a line showing how the voltage changes over time.\nThe volts/div knob sets how many volts each square stands for vertically, and time/div sets how much time each square stands for horizontally, so the signal’s height and repetition rate are read by counting squares.\nThe front has two volts/div knobs, one per channel, to show and compare two signals.\nThe shape of the signal reveals faults: a distorted, weak or missing signal points to the part that needs repair.\nWhere and when this unit was used at Omantel is not documented."
+   }
+  ],
+  "references": [],
+  "videoUrl": null,
+  "videoCaptionAr": "",
+  "videoCaptionEn": "",
+  "images": [
+   {
+    "url": "/museum/telequipment-d61a.jpg",
+    "width": 786,
+    "height": 1073,
+    "captionAr": "الواجهة",
+    "captionEn": "Front"
+   },
+   {
+    "url": "/museum/telequipment-d61a-scene.jpg",
+    "width": 468,
+    "height": 294,
+    "captionAr": "صورة توضيحية مولّدة بالذكاء الاصطناعي، وليست من أرشيف عُمانتل: فنّي يفحص إشارة على راسم الإشارة",
+    "captionEn": "Illustration generated with AI, not from the Omantel archive: a technician checking a signal on the oscilloscope"
+   }
+  ]
+ },
+ {
+  "slug": "hp-3400a-rms-voltmeter",
+  "number": "OMT.2026.028",
+  "kind": "OBJECT",
+  "sortOrder": 400,
+  "hallAr": "أجهزة ومعدّات",
+  "hallEn": "Equipment",
+  "titleAr": "مقياس الجهد بالقيمة الفعّالة",
+  "titleEn": "RMS Voltmeter",
+  "subtitleAr": "3400A · Hewlett-Packard",
+  "subtitleEn": "3400A · Hewlett-Packard",
+  "summaryAr": "مقياس جهد من Hewlett-Packard بعدّاد إبرة ومفتاح لاختيار نطاق القياس. يقيس القيمة الفعّالة ⁦(RMS)⁩ للجهد المتردد، ويُستخدم لتقييم مستوى الإشارات وفحص أداء معدّات الاتصالات.",
+  "summaryEn": "A Hewlett-Packard voltmeter with a needle meter and a range selector. It measures the RMS value of alternating voltage and is used to check signal levels and test communications equipment.",
+  "bodyAr": "",
+  "bodyEn": "",
+  "factsAr": [
+   "الاسم على الواجهة: ⁦HEWLETT-PACKARD 3400A RMS VOLTMETER⁩",
+   "نطاقات الجهد على المفتاح: من ⁦.001⁩ إلى ⁦300⁩ فولت",
+   "مقياس الديسيبل: من ⁦-60⁩ إلى ⁦+50⁩، ومرجعه ⁦1 mW 600Ω⁩",
+   "الواجهة: مدخل ⁦INPUT⁩ ومفتاح تشغيل ⁦LINE⁩",
+   "الحقبة: من الستينيات وما بعدها (تقديرية)",
+   "سنة الصنع وفترة الاستخدام في عُمانتل: غير موثّق"
+  ],
+  "factsEn": [
+   "Name on the front: HEWLETT-PACKARD 3400A RMS VOLTMETER",
+   "Voltage ranges on the switch: .001 to 300 V",
+   "Decibel scale: -60 to +50, referenced to 1 mW 600Ω",
+   "Front: INPUT socket and LINE power switch",
+   "Era: 1960s onwards (estimated)",
+   "Year made and service at Omantel: not documented"
+  ],
+  "stepsTitleAr": "",
+  "stepsTitleEn": "",
+  "stepsAr": [],
+  "stepsEn": [],
+  "sections": [
+   {
+    "titleAr": "ما معنى القيمة الفعّالة؟",
+    "titleEn": "What does RMS mean?",
+    "bodyAr": "الجهد المتردد يتغيّر باستمرار، فلا تكفي قراءة لحظية واحدة لوصفه.\nالقيمة الفعّالة ⁦(RMS)⁩ هي الجهد المستمر الذي يعطي نفس الطاقة، وهي الرقم المستخدم لمقارنة قوة الإشارات.",
+    "bodyEn": "Alternating voltage changes all the time, so a single instant reading does not describe it.\nThe RMS value is the steady voltage that would deliver the same power, and it is the figure used to compare signal strength."
+   },
+   {
+    "titleAr": "كيف كان يُستخدم؟",
+    "titleEn": "How was it used?",
+    "bodyAr": "يوصل الفنّي الإشارة بمدخل ⁦INPUT⁩، ويدير مفتاح ⁦RANGE⁩ حتى تستقرّ الإبرة في منتصف التدريج، ثم يقرأ الجهد أو قيمته بالديسيبل.\nمرجع ⁦600Ω⁩ هو المعاوقة المعتادة لخطوط الهاتف، فكانت قراءة الديسيبل تبيّن مباشرة هل مستوى الإشارة على الخط مناسب.\nأين استُخدم هذا الجهاز في عُمانتل ومتى: غير موثّق.",
+    "bodyEn": "The technician connects the signal to INPUT and turns the RANGE switch until the needle sits mid-scale, then reads the voltage or its value in decibels.\n600Ω is the usual impedance of telephone lines, so the decibel reading showed directly whether a line’s signal level was right.\nWhere and when this unit was used at Omantel is not documented."
+   }
+  ],
+  "references": [],
+  "videoUrl": null,
+  "videoCaptionAr": "",
+  "videoCaptionEn": "",
+  "images": [
+   {
+    "url": "/museum/hp-3400a-voltmeter.jpg",
+    "width": 709,
+    "height": 841,
+    "captionAr": "الواجهة",
+    "captionEn": "Front"
+   },
+   {
+    "url": "/museum/hp-3400a-scene.jpg",
+    "width": 508,
+    "height": 292,
+    "captionAr": "صورة توضيحية مولّدة بالذكاء الاصطناعي، وليست من أرشيف عُمانتل: فنّي يقيس مستوى إشارة بمقياس الجهد",
+    "captionEn": "Illustration generated with AI, not from the Omantel archive: a technician measuring a signal level with the voltmeter"
+   }
+  ]
+ },
+ {
+  "slug": "systron-donner-tl8-3-power-supply",
+  "number": "OMT.2026.031",
+  "kind": "OBJECT",
+  "sortOrder": 430,
+  "hallAr": "أجهزة ومعدّات",
+  "hallEn": "Equipment",
+  "titleAr": "مزوّد طاقة مستمرة ثلاثي المخارج",
+  "titleEn": "Triple-output DC Power Supply",
+  "subtitleAr": "TL 8-3 · Systron-Donner",
+  "subtitleEn": "TL 8-3 · Systron-Donner",
+  "summaryAr": "مزوّد طاقة من Systron-Donner بثلاثة مخارج ⁦A⁩ و⁦B⁩ و⁦C⁩، لكل مخرج عدّاد إبرة ومقبضان بلون مختلف: أحمر وأخضر وأصفر. يوفّر كهرباء مستمرة قابلة للضبط لتشغيل الدوائر الإلكترونية وفحصها على طاولة العمل.",
+  "summaryEn": "A Systron-Donner power supply with three outputs, A, B and C, each with its own needle meter and a pair of knobs in red, green or yellow. It gives adjustable DC power for running and testing electronic circuits on the bench.",
+  "bodyAr": "",
+  "bodyEn": "",
+  "factsAr": [
+   "مكتوب على الواجهة: ⁦SYSTRON DONNER · POWER SUPPLY · TL 8-3⁩",
+   "المخارج: ثلاثة ⁦A · B · C⁩، لكل مخرج عدّاد ⁦V/A⁩",
+   "المخرج ⁦A⁩: ⁦+8V / 3A⁩",
+   "الواجهة: مفتاح ⁦METER SELECT⁩ للجهد والتيار، ومؤشر ⁦OVERLOAD⁩، ومفتاح ⁦ON⁩",
+   "الحقبة: السبعينيات والثمانينيات (تقديرية)",
+   "حدود المخرجين B وC: غير موثّق",
+   "سنة الصنع وفترة الاستخدام في عُمانتل: غير موثّق"
+  ],
+  "factsEn": [
+   "Front reads: SYSTRON DONNER · POWER SUPPLY · TL 8-3",
+   "Outputs: three, A · B · C, each with a V/A meter",
+   "Output A: +8V / 3A",
+   "Front: METER SELECT for volts or amps, OVERLOAD light, ON switch",
+   "Era: 1970s–1980s (estimated)",
+   "Ratings of outputs B and C: not documented",
+   "Year made and service at Omantel: not documented"
+  ],
+  "stepsTitleAr": "",
+  "stepsTitleEn": "",
+  "stepsAr": [],
+  "stepsEn": [],
+  "sections": [
+   {
+    "titleAr": "كيف كان يُستخدم؟",
+    "titleEn": "How was it used?",
+    "bodyAr": "كثير من الدوائر الإلكترونية تحتاج أكثر من جهد في الوقت نفسه. هذا الجهاز يعطي ثلاثة جهود منفصلة من جهاز واحد، فيشغّل الفنّي الدائرة كلها على طاولة العمل.\nلكل مخرج لون: أحمر للمخرج ⁦A⁩ وأخضر للمخرج ⁦B⁩ وأصفر للمخرج ⁦C⁩، ومقابس التوصيل في الأسفل بالألوان نفسها، فلا تختلط الأسلاك.\nمفتاح ⁦METER SELECT⁩ يحوّل العدّادات بين قراءة الجهد ⁦(VOLTS)⁩ والتيار ⁦(AMPS)⁩، ويضيء ⁦OVERLOAD⁩ إذا طُلب من الجهاز تيار أكثر من طاقته.\nقراءة الطراز ⁦TL 8-3⁩ أوّلية كما ذكر التقرير، وتحتاج تأكيداً من لوحة البيانات الخلفية.\nأين استُخدم هذا الجهاز في عُمانتل ومتى: غير موثّق.",
+    "bodyEn": "Many circuits need more than one voltage at the same time. This unit gives three separate voltages from one box, so a technician can run a whole circuit on the bench.\nEach output has a colour: red for A, green for B and yellow for C, and the sockets below use the same colours so leads are not mixed up.\nMETER SELECT switches the meters between VOLTS and AMPS, and OVERLOAD lights when more current is drawn than the unit can give.\nThe model reading TL 8-3 is preliminary, as the report notes, and needs checking against the rear rating plate.\nWhere and when this unit was used at Omantel is not documented."
+   }
+  ],
+  "references": [],
+  "videoUrl": null,
+  "videoCaptionAr": "",
+  "videoCaptionEn": "",
+  "images": [
+   {
+    "url": "/museum/systron-donner-tl8-3.jpg",
+    "width": 966,
+    "height": 817,
+    "captionAr": "الواجهة",
+    "captionEn": "Front"
+   }
+  ]
+ },
+ {
+  "slug": "ifr-2393a-spectrum-analyzer",
+  "number": "OMT.2026.038",
+  "kind": "OBJECT",
+  "sortOrder": 500,
+  "hallAr": "أجهزة ومعدّات",
+  "hallEn": "Equipment",
+  "titleAr": "محلّل الطيف الترددي",
+  "titleEn": "Spectrum Analyzer",
+  "subtitleAr": "2393A · IFR",
+  "subtitleEn": "2393A · IFR",
+  "summaryAr": "محلّل طيف من IFR يعرض الإشارات حسب ترددها وقوتها، ليكتشف الفنيون التداخل ويقيسوا مستوى الإشارات. على الجهاز ملصق أصول أصلي باسم ⁦OMANTEL⁩، وهو دليل مادي على أنه من معدّات الشركة.",
+  "summaryEn": "An IFR spectrum analyzer that shows signals by frequency and strength, so technicians can find interference and measure signal levels. It carries an original OMANTEL asset label, physical evidence that it belonged to the company.",
+  "bodyAr": "",
+  "bodyEn": "",
+  "factsAr": [
+   "الاسم على الواجهة: ⁦IFR 2393A⁩",
+   "ملصق الأصول: ملصق أصلي باسم ⁦OMANTEL⁩",
+   "أقسام التحكم: ⁦FREQUENCY · AMPLITUDE · MODE⁩",
+   "المنافذ: ⁦ANALYZER INPUT · TRACKING GENERATOR · REF OUT · EXTERNAL INPUT⁩",
+   "الحقبة: التسعينيات وبداية الألفية (تقديرية)",
+   "نطاق التردد: غير موثّق (غير مقروء في الصورة)",
+   "سنة الصنع وفترة الاستخدام في عُمانتل: غير موثّق"
+  ],
+  "factsEn": [
+   "Name on the front: IFR 2393A",
+   "Asset label: original OMANTEL label",
+   "Control groups: FREQUENCY · AMPLITUDE · MODE",
+   "Ports: ANALYZER INPUT · TRACKING GENERATOR · REF OUT · EXTERNAL INPUT",
+   "Era: 1990s to early 2000s (estimated)",
+   "Frequency range: not documented (unreadable in the photo)",
+   "Year made and service at Omantel: not documented"
+  ],
+  "stepsTitleAr": "",
+  "stepsTitleEn": "",
+  "stepsAr": [],
+  "stepsEn": [],
+  "sections": [
+   {
+    "titleAr": "ما هو محلّل الطيف؟",
+    "titleEn": "What is a spectrum analyzer?",
+    "bodyAr": "راسم الإشارة يعرض الإشارة مع الزمن، أما محلّل الطيف فيعرضها حسب التردد: المحور الأفقي هو التردد، والارتفاع هو قوة الإشارة عند كل تردد.\nبهذا يرى الفنّي كل الإشارات الموجودة في نطاق معيّن دفعة واحدة، فيعرف هل الإرسال على تردده الصحيح وبالقوة المطلوبة، وهل توجد إشارة غريبة تسبّب تداخلاً.",
+    "bodyEn": "An oscilloscope shows a signal over time; a spectrum analyzer shows it by frequency: the horizontal axis is frequency and the height is the signal’s strength at each frequency.\nThis lets a technician see every signal in a band at once, check that a transmitter is on the right frequency at the right power, and spot a stray signal causing interference."
+   },
+   {
+    "titleAr": "كيف كان يُستخدم؟",
+    "titleEn": "How was it used?",
+    "bodyAr": "تُوصل الإشارة بمنفذ ⁦ANALYZER INPUT⁩، ثم يضبط الفنّي التردد الأوسط وعرض النطاق من قسم ⁦FREQUENCY⁩، ومستوى المرجع من قسم ⁦AMPLITUDE⁩، ويقرأ القيم على الشاشة.\nمنفذ ⁦TRACKING GENERATOR⁩ يُخرج إشارة تتبع تردد المحلّل، فيُستخدم لفحص استجابة الكوابل والمرشّحات عبر نطاق كامل من الترددات.\nأين استُخدم هذا الجهاز في عُمانتل ومتى: غير موثّق.",
+    "bodyEn": "The signal goes into ANALYZER INPUT; the technician sets the centre frequency and span in the FREQUENCY section and the reference level in AMPLITUDE, then reads the values on screen.\nThe TRACKING GENERATOR port outputs a signal that follows the analyzer’s frequency, used to test how cables and filters respond across a whole band.\nWhere and when this unit was used at Omantel is not documented."
+   }
+  ],
+  "references": [],
+  "videoUrl": null,
+  "videoCaptionAr": "",
+  "videoCaptionEn": "",
+  "images": [
+   {
+    "url": "/museum/ifr-2393a.jpg",
+    "width": 1404,
+    "height": 864,
+    "captionAr": "الواجهة",
+    "captionEn": "Front"
+   }
+  ]
+ },
+ {
+  "slug": "oman-tv-tx-extender",
+  "number": "OMT.2026.039",
+  "kind": "OBJECT",
+  "sortOrder": 510,
+  "hallAr": "أجهزة ومعدّات",
+  "hallEn": "Equipment",
+  "titleAr": "لوحة تمديد لوحدات الإرسال",
+  "titleEn": "Transmitter Extender Board",
+  "subtitleAr": "Oman TV · TX Extender",
+  "subtitleEn": "Oman TV · TX Extender",
+  "summaryAr": "لوحة معدنية طويلة على حامل، في طرفيها موصلات متعددة الأطراف، وعليها ملصق مكتوب بخط اليد: ⁦OMAN TV — TX EXTENDER⁩. يُرجَّح أنها أداة صيانة لوحدات أجهزة الإرسال.",
+  "summaryEn": "A long metal board on a stand, with multi-pin connectors at both ends and a handwritten label: OMAN TV — TX EXTENDER. It is most likely a maintenance tool for transmitter modules.",
+  "bodyAr": "",
+  "bodyEn": "",
+  "factsAr": [
+   "الملصق بخط اليد: ⁦OMAN TV — TX EXTENDER⁩",
+   "الشكل: لوحة معدنية طويلة على حامل بقائمتين",
+   "الموصلات: موصل متعدد الأطراف في كل طرف",
+   "الوظيفة: أداة تمديد للصيانة (مرجّحة، غير موثّقة)",
+   "الشركة المصنّعة والطراز: غير موثّق",
+   "الحقبة: غير موثّق"
+  ],
+  "factsEn": [
+   "Handwritten label: OMAN TV — TX EXTENDER",
+   "Form: a long metal board on a two-legged stand",
+   "Connectors: a multi-pin connector at each end",
+   "Function: a maintenance extender (likely, not documented)",
+   "Maker and model: not documented",
+   "Era: not documented"
+  ],
+  "stepsTitleAr": "",
+  "stepsTitleEn": "",
+  "stepsAr": [],
+  "stepsEn": [],
+  "sections": [
+   {
+    "titleAr": "ما هي لوحة التمديد؟",
+    "titleEn": "What is an extender board?",
+    "bodyAr": "أجهزة الإرسال تتكوّن من وحدات تُركّب داخل رفوف، وحين تكون الوحدة في مكانها لا يصل الفنّي إلى أجزائها الداخلية.\nلوحة التمديد تُركّب في مكان الوحدة، وتُوصل الوحدة في طرفها الآخر، فتعمل الوحدة وهي خارج الرف ويستطيع الفنّي قياس نقاطها وإصلاحها أثناء التشغيل.\nهذا الاستخدام مرجّح من شكل اللوحة والملصق، ووظيفتها الدقيقة غير موثّقة.",
+    "bodyEn": "Transmitters are built from modules that slot into racks, and once a module is in place its inner parts cannot be reached.\nAn extender goes into the module’s slot and the module plugs into its other end, so the module keeps working outside the rack while a technician measures and repairs it.\nThis use is likely from the board’s form and label; its exact function is not documented."
+   },
+   {
+    "titleAr": "ماذا يعني الملصق؟",
+    "titleEn": "What does the label mean?",
+    "bodyAr": "الملصق يربط القطعة بأجهزة إرسال ⁦Oman TV⁩، والمقصود غالباً وحدات الإرسال ⁦(TX)⁩، لا زيادة مدى البث.\nعلاقة القطعة بعُمانتل، ومالكها، وتاريخ استخدامها غير موثّقة.",
+    "bodyEn": "The label links the piece to Oman TV transmitters; TX most likely refers to the transmitter modules, not to extending broadcast range.\nIts link to Omantel, its owner and its service dates are not documented."
+   }
+  ],
+  "references": [],
+  "videoUrl": null,
+  "videoCaptionAr": "",
+  "videoCaptionEn": "",
+  "images": [
+   {
+    "url": "/museum/oman-tv-tx-extender.jpg",
+    "width": 374,
+    "height": 1196,
+    "captionAr": "اللوحة على حاملها",
+    "captionEn": "The board on its stand"
+   }
+  ]
+ },
+ {
+  "slug": "cisco-catalyst-6513-switch",
+  "number": "OMT.2026.041",
+  "kind": "OBJECT",
+  "sortOrder": 530,
+  "hallAr": "أجهزة ومعدّات",
+  "hallEn": "Equipment",
+  "titleAr": "مبدّل الشبكات المركزي",
+  "titleEn": "Core Network Switch",
+  "subtitleAr": "Catalyst 6513 · Cisco Systems",
+  "subtitleEn": "Catalyst 6513 · Cisco Systems",
+  "summaryAr": "مبدّل شبكات من Cisco بهيكل معياري تُركّب فيه بطاقات حسب الحاجة. صُمّم للشبكات الكبيرة لتوجيه حركة البيانات بين أجزائها، ويبيّن كيف صارت البنية التحتية للشبكات قابلة للتوسّع.",
+  "summaryEn": "A Cisco network switch with a modular chassis that takes cards as needed. Built for large networks to direct data traffic between their parts, it shows how network infrastructure became expandable.",
+  "bodyAr": "",
+  "bodyEn": "",
+  "factsAr": [
+   "الاسم على الهيكل: ⁦Cisco Systems · Catalyst-6513⁩",
+   "ملصق على الواجهة: ⁦CS2⁩",
+   "الهيكل: معياري بثلاث عشرة فتحة للبطاقات",
+   "الشركة: شركة ⁦Cisco Systems⁩ الأمريكية",
+   "الحقبة: العقد الأول من الألفية الثالثة (تقديرية)",
+   "البطاقات المركّبة ومكان التشغيل: غير موثّق",
+   "سنة الصنع وفترة الاستخدام في عُمانتل: غير موثّق"
+  ],
+  "factsEn": [
+   "Name on the chassis: Cisco Systems · Catalyst-6513",
+   "Label on the front: CS2",
+   "Chassis: modular, with thirteen card slots",
+   "Maker: Cisco Systems, United States",
+   "Era: 2000s (estimated)",
+   "Installed cards and site: not documented",
+   "Year made and service at Omantel: not documented"
+  ],
+  "stepsTitleAr": "",
+  "stepsTitleEn": "",
+  "stepsAr": [],
+  "stepsEn": [],
+  "sections": [
+   {
+    "titleAr": "كيف كان يُستخدم؟",
+    "titleEn": "How was it used?",
+    "bodyAr": "المبدّل يستقبل البيانات من أجهزة وشبكات كثيرة، ويرسل كل حزمة إلى وجهتها الصحيحة.\nالهيكل فيه ثلاث عشرة فتحة: بطاقات للتحكم في المبدّل، وبطاقات فيها منافذ لتوصيل الكوابل. لتوسيع الشبكة تُضاف بطاقة جديدة بدل شراء جهاز جديد.\nفي أسفل الهيكل وحدات الطاقة، وعلى جانبه درج المراوح للتبريد.\nالملصق ⁦CS2⁩ تسمية داخلية للجهاز، ومعناها غير موثّق.\nأين استُخدم هذا الجهاز في عُمانتل ومتى: غير موثّق.",
+    "bodyEn": "A switch takes in data from many devices and networks and sends each packet to the right destination.\nThe chassis has thirteen slots: cards that run the switch and cards with ports for cables. To grow the network, a new card is added instead of a new box.\nThe power supplies sit at the bottom, and a fan tray on the side keeps it cool.\nThe CS2 label is an internal name for the unit; its meaning is not documented.\nWhere and when this unit was used at Omantel is not documented."
+   }
+  ],
+  "references": [],
+  "videoUrl": null,
+  "videoCaptionAr": "",
+  "videoCaptionEn": "",
+  "images": [
+   {
+    "url": "/museum/cisco-catalyst-6513.jpg",
+    "width": 318,
+    "height": 542,
+    "captionAr": "الواجهة",
+    "captionEn": "Front"
+   },
+   {
+    "url": "/museum/cisco-catalyst-6513-scene.jpg",
+    "width": 453,
+    "height": 387,
+    "captionAr": "صورة توضيحية مولّدة بالذكاء الاصطناعي، وليست من أرشيف عُمانتل: فنّي يركّب بطاقة في مبدّل الشبكات",
+    "captionEn": "Illustration generated with AI, not from the Omantel archive: a technician fitting a card in the network switch"
+   }
+  ]
+ },
+ {
+  "slug": "huawei-quidway-ssp3000",
+  "number": "OMT.2026.042",
+  "kind": "OBJECT",
+  "sortOrder": 540,
+  "hallAr": "أجهزة ومعدّات",
+  "hallEn": "Equipment",
+  "titleAr": "منصّة اتصالات معيارية",
+  "titleEn": "Modular Telecommunications Platform",
+  "subtitleAr": "Quidway SSP 3000 · Huawei",
+  "subtitleEn": "Quidway SSP 3000 · Huawei",
+  "summaryAr": "منصّة اتصالات من Huawei في رف واحد، فيها شاشة وأزرار في الأعلى وطابقان من البطاقات الإلكترونية. تمثّل البنية التحتية للاتصالات التي تُوسَّع وتُصان بتبديل البطاقات، ووظيفتها الدقيقة في الشبكة غير موثّقة.",
+  "summaryEn": "A Huawei telecommunications platform in a single rack, with a display and keys at the top and two shelves of electronic cards. It represents infrastructure that is expanded and serviced by swapping cards; its exact role in the network is not documented.",
+  "bodyAr": "",
+  "bodyEn": "",
+  "factsAr": [
+   "الاسم على الجهاز: ⁦Quidway SSP 3000⁩",
+   "الشركة: شركة ⁦HUAWEI⁩ الصينية",
+   "الأعلى: شاشة وأزرار تحكم",
+   "الهيكل: طابقان من البطاقات الإلكترونية بموصلات متعددة",
+   "الحقبة: العقد الأول من الألفية الثالثة (تقديرية)",
+   "وظيفة المنصّة في الشبكة: غير موثّق",
+   "سنة الصنع وفترة الاستخدام في عُمانتل: غير موثّق"
+  ],
+  "factsEn": [
+   "Name on the unit: Quidway SSP 3000",
+   "Maker: HUAWEI, China",
+   "Top: display and control keys",
+   "Chassis: two shelves of electronic cards with many connectors",
+   "Era: 2000s (estimated)",
+   "Role in the network: not documented",
+   "Year made and service at Omantel: not documented"
+  ],
+  "stepsTitleAr": "",
+  "stepsTitleEn": "",
+  "stepsAr": [],
+  "stepsEn": [],
+  "sections": [
+   {
+    "titleAr": "ما الذي يظهر في الجهاز؟",
+    "titleEn": "What can be seen on the unit?",
+    "bodyAr": "في الأعلى لوحة فيها شاشة وأزرار للإعداد والمراقبة، وتحتها طابقان من البطاقات تُسحب وتُركّب من الأمام، فتُستبدل البطاقة المعطوبة دون إيقاف المنصّة كلها.\nصُوّرت المنصّة في مكانها، والأجهزة الموضوعة فوقها ليست جزءاً من القطعة.\nوظيفتها الدقيقة تحتاج دليل الشركة المصنّعة.\nأين استُخدم هذا الجهاز في عُمانتل ومتى: غير موثّق.",
+    "bodyEn": "At the top is a panel with a display and keys for setup and monitoring; below are two shelves of cards that slide in from the front, so a faulty card can be replaced without stopping the whole platform.\nThe platform was photographed in place, and the instruments stacked on top are not part of the piece.\nIts exact function needs the manufacturer’s manual.\nWhere and when this unit was used at Omantel is not documented."
+   }
+  ],
+  "references": [],
+  "videoUrl": null,
+  "videoCaptionAr": "",
+  "videoCaptionEn": "",
+  "images": [
+   {
+    "url": "/museum/huawei-quidway-ssp3000.jpg",
+    "width": 540,
+    "height": 1216,
+    "captionAr": "المنصّة في مكانها",
+    "captionEn": "The platform in place"
+   }
+  ]
  }
 ]
