@@ -1884,5 +1884,477 @@
     "captionEn": "Front"
    }
   ]
+ },
+ {
+  "slug": "racal-milgo-mps24-modem",
+  "number": "OMT.2026.029",
+  "kind": "OBJECT",
+  "sortOrder": 410,
+  "hallAr": "أجهزة ومعدّات",
+  "hallEn": "Equipment",
+  "titleAr": "مودم اتصالات البيانات",
+  "titleEn": "Data Communications Modem",
+  "subtitleAr": "MPS 24 · Racal-Milgo",
+  "subtitleEn": "MPS 24 · Racal-Milgo",
+  "summaryAr": "مودم بواجهة سوداء وإطار أصفر، فيه مؤشرات ضوئية وأزرار. المودم يربط الحواسيب عبر خطوط الاتصالات لنقل البيانات بينها.",
+  "summaryEn": "A modem with a black front in a yellow frame, with indicator lights and push buttons. A modem links computers over telecommunication lines to carry data between them.",
+  "bodyAr": "",
+  "bodyEn": "",
+  "factsAr": [
+   "الاسم على الواجهة: ⁦Racal-Milgo MPS 24⁩",
+   "العلامة: ⁦RACAL⁩",
+   "الواجهة: مؤشرات ضوئية وصف من الأزرار",
+   "الحقبة: من أواخر السبعينيات إلى الثمانينيات (تقديرية)",
+   "سنة الصنع وفترة الاستخدام في عُمانتل: غير موثّق",
+   "نوع المودم وسرعته: غير موثّق"
+  ],
+  "factsEn": [
+   "Name on the front: Racal-Milgo MPS 24",
+   "Brand: RACAL",
+   "Front: indicator lights and a row of push buttons",
+   "Era: late 1970s to 1980s (estimated)",
+   "Year made and service at Omantel: not documented",
+   "Modem type and speed: not documented"
+  ],
+  "stepsTitleAr": "",
+  "stepsTitleEn": "",
+  "stepsAr": [],
+  "stepsEn": [],
+  "sections": [],
+  "references": [],
+  "videoUrl": null,
+  "videoCaptionAr": "",
+  "videoCaptionEn": "",
+  "images": [
+   {
+    "url": "/museum/racal-milgo-mps24.jpg",
+    "width": 1317,
+    "height": 901,
+    "captionAr": "الواجهة",
+    "captionEn": "Front"
+   }
+  ]
+ },
+ {
+  "slug": "tellabs-martis-dxx-sbm-2048m",
+  "number": "OMT.2026.030",
+  "kind": "OBJECT",
+  "sortOrder": 420,
+  "hallAr": "أجهزة ومعدّات",
+  "hallEn": "Equipment",
+  "titleAr": "وحدة الربط الرقمي",
+  "titleEn": "Digital Telecommunications Unit",
+  "subtitleAr": "MARTIS DXX · SBM 2048M · Tellabs",
+  "subtitleEn": "MARTIS DXX · SBM 2048M · Tellabs",
+  "summaryAr": "وحدة رقمية بيضاء من عائلة ⁦MARTIS DXX⁩ من Tellabs، فيها شاشة صغيرة ومؤشرات وأزرار تحكم. أجهزة هذه العائلة تُستخدم لإدارة قنوات الاتصالات وتوزيعها في شبكات النقل الرقمي.",
+  "summaryEn": "A white digital unit from the Tellabs MARTIS DXX family, with a small display, indicators and control keys. Equipment in this family manages and distributes communication channels in digital transmission networks.",
+  "bodyAr": "",
+  "bodyEn": "",
+  "factsAr": [
+   "الاسم على الجهاز: ⁦MARTIS DXX — SBM 2048M⁩",
+   "الشركة: ⁦Tellabs⁩",
+   "الواجهة: شاشة ⁦LCD⁩ ومنفذ ⁦SC⁩ ومؤشرات ⁦IF1–IF6⁩ و⁦SYS⁩",
+   "أزرار التحكم: ⁦EXIT · ◀ · ▶ · ENTER⁩",
+   "الحقبة: التسعينيات وبداية الألفية (تقديرية)",
+   "سنة الصنع وفترة الاستخدام في عُمانتل: غير موثّق",
+   "وظيفة وحدة ⁦SBM⁩ وسعتها: غير موثّق"
+  ],
+  "factsEn": [
+   "Name on the unit: MARTIS DXX — SBM 2048M",
+   "Maker: Tellabs",
+   "Front: LCD display, SC port, IF1–IF6 and SYS indicators",
+   "Keys: EXIT · ◀ · ▶ · ENTER",
+   "Era: 1990s to early 2000s (estimated)",
+   "Year made and service at Omantel: not documented",
+   "Function and capacity of the SBM unit: not documented"
+  ],
+  "stepsTitleAr": "",
+  "stepsTitleEn": "",
+  "stepsAr": [],
+  "stepsEn": [],
+  "sections": [],
+  "references": [],
+  "videoUrl": null,
+  "videoCaptionAr": "",
+  "videoCaptionEn": "",
+  "images": [
+   {
+    "url": "/museum/tellabs-martis-dxx.jpg",
+    "width": 1602,
+    "height": 709,
+    "captionAr": "الواجهة",
+    "captionEn": "Front"
+   }
+  ]
+ },
+ {
+  "slug": "hp-3750a-attenuator",
+  "number": "OMT.2026.032",
+  "kind": "OBJECT",
+  "sortOrder": 440,
+  "hallAr": "أجهزة ومعدّات",
+  "hallEn": "Equipment",
+  "titleAr": "مخفّض الإشارة التدريجي",
+  "titleEn": "Step Attenuator",
+  "subtitleAr": "3750A · Hewlett-Packard",
+  "subtitleEn": "3750A · Hewlett-Packard",
+  "summaryAr": "جهاز من Hewlett-Packard يخفّض قوة الإشارة بخطوات محددة بالضغط على أزرار. كان يُستخدم لمحاكاة الفقد في خطوط الاتصالات، وفحص حساسية أجهزة الاستقبال، ومعايرة أجهزة القياس.",
+  "summaryEn": "A Hewlett-Packard unit that lowers a signal’s strength in set steps using push keys. It was used to simulate loss on communication lines, test receiver sensitivity and calibrate measuring instruments.",
+  "bodyAr": "",
+  "bodyEn": "",
+  "factsAr": [
+   "الاسم على الواجهة: ⁦HP 3750A — HEWLETT-PACKARD⁩",
+   "مكتوب على الواجهة: ⁦Attenuator 0—99dB⁩",
+   "القدرة والمعاوقة: ⁦250mW · 75Ω⁩",
+   "نطاق التردد: ⁦dc — 100MHz⁩",
+   "الأزرار: صف ⁦1 · 2 · 3 · 3⁩ وصف ⁦10 · 20 · 30 · 30⁩ ديسيبل",
+   "الحقبة: السبعينيات تقريباً (تقديرية)",
+   "سنة الصنع وفترة الاستخدام في عُمانتل: غير موثّق"
+  ],
+  "factsEn": [
+   "Name on the front: HP 3750A — HEWLETT-PACKARD",
+   "Front reads: Attenuator 0—99dB",
+   "Power and impedance: 250mW · 75Ω",
+   "Frequency range: dc — 100MHz",
+   "Keys: a row of 1 · 2 · 3 · 3 and a row of 10 · 20 · 30 · 30 dB",
+   "Era: around the 1970s (estimated)",
+   "Year made and service at Omantel: not documented"
+  ],
+  "stepsTitleAr": "",
+  "stepsTitleEn": "",
+  "stepsAr": [],
+  "stepsEn": [],
+  "sections": [
+   {
+    "titleAr": "كيف تصل إلى ٩٩ ديسيبل؟",
+    "titleEn": "How it reaches 99 dB",
+    "bodyAr": "كل زر يضيف قيمته من التخفيض: الصف الأول ⁦1 + 2 + 3 + 3⁩ = ٩ ديسيبل، والصف الثاني ⁦10 + 20 + 30 + 30⁩ = ٩٠ ديسيبل.\nبالجمع بين الأزرار يمكن اختيار أي قيمة من ٠ إلى ٩٩ ديسيبل.",
+    "bodyEn": "Each key adds its own amount of loss: the first row gives 1 + 2 + 3 + 3 = 9 dB, the second 10 + 20 + 30 + 30 = 90 dB.\nCombining keys sets any value from 0 to 99 dB."
+   }
+  ],
+  "references": [],
+  "videoUrl": null,
+  "videoCaptionAr": "",
+  "videoCaptionEn": "",
+  "images": [
+   {
+    "url": "/museum/hp-3750a-attenuator.jpg",
+    "width": 1390,
+    "height": 652,
+    "captionAr": "الواجهة",
+    "captionEn": "Front"
+   }
+  ]
+ },
+ {
+  "slug": "bk-precision-1791-power-supply",
+  "number": "OMT.2026.033",
+  "kind": "OBJECT",
+  "sortOrder": 450,
+  "hallAr": "أجهزة ومعدّات",
+  "hallEn": "Equipment",
+  "titleAr": "مزوّد طاقة مستمرة عالي التيار",
+  "titleEn": "High-current DC Power Supply",
+  "subtitleAr": "1791 · B&K Precision",
+  "subtitleEn": "1791 · B&K Precision",
+  "summaryAr": "مزوّد طاقة من B&K Precision بشاشتين رقميتين للجهد والتيار، يوفّر كهرباء مستمرة قابلة للضبط لفحص الدوائر وتشغيل المعدّات. يبيّن الانتقال من العدّادات بالإبرة إلى الشاشات الرقمية.",
+  "summaryEn": "A B&K Precision power supply with two digital displays for voltage and current, providing adjustable DC power for testing circuits and running equipment. It shows the move from needle meters to digital readouts.",
+  "bodyAr": "",
+  "bodyEn": "",
+  "factsAr": [
+   "الاسم على الواجهة: ⁦B&K PRECISION — HIGH CURRENT DC REGULATED POWER SUPPLY⁩",
+   "الطراز: ⁦1791⁩",
+   "المخرج: ⁦0–64 VDC · 0–10 AMPS⁩",
+   "شاشتان رقميتان: الجهد ⁦(V)⁩ والتيار ⁦(A)⁩",
+   "الضبط: مقابض خشن ودقيق ⁦(COARSE / FINE)⁩، ومؤشرا ⁦CV⁩ و⁦CC⁩",
+   "سنة الصنع وفترة الاستخدام في عُمانتل: غير موثّق"
+  ],
+  "factsEn": [
+   "Name on the front: B&K PRECISION — HIGH CURRENT DC REGULATED POWER SUPPLY",
+   "Model: 1791",
+   "Output: 0–64 VDC · 0–10 AMPS",
+   "Two digital displays: voltage (V) and current (A)",
+   "Controls: coarse and fine knobs, with CV and CC indicators",
+   "Year made and service at Omantel: not documented"
+  ],
+  "stepsTitleAr": "",
+  "stepsTitleEn": "",
+  "stepsAr": [],
+  "stepsEn": [],
+  "sections": [],
+  "references": [],
+  "videoUrl": null,
+  "videoCaptionAr": "",
+  "videoCaptionEn": "",
+  "images": [
+   {
+    "url": "/museum/bk-precision-1791.jpg",
+    "width": 1540,
+    "height": 718,
+    "captionAr": "الواجهة",
+    "captionEn": "Front"
+   }
+  ]
+ },
+ {
+  "slug": "philips-pe1646-power-supply",
+  "number": "OMT.2026.034",
+  "kind": "OBJECT",
+  "sortOrder": 460,
+  "hallAr": "أجهزة ومعدّات",
+  "hallEn": "Equipment",
+  "titleAr": "مزوّد طاقة مستمرة تناظري",
+  "titleEn": "Analogue DC Power Supply",
+  "subtitleAr": "PE 1646 · Philips",
+  "subtitleEn": "PE 1646 · Philips",
+  "summaryAr": "مزوّد طاقة من Philips بعدّادين بالإبرة للجهد والتيار، ومقابض للضبط الخشن والدقيق وحماية من الجهد الزائد. يُعرض بجانب مزوّدات الطاقة الرقمية ليبيّن تطوّر هذه الأجهزة.",
+  "summaryEn": "A Philips power supply with two needle meters for voltage and current, coarse and fine knobs and over-voltage protection. Shown beside digital power supplies, it illustrates how these instruments changed.",
+  "bodyAr": "",
+  "bodyEn": "",
+  "factsAr": [
+   "مكتوب على الواجهة: ⁦PE 1646 DC power supply 75V–6A⁩",
+   "الشركة: ⁦PHILIPS⁩",
+   "عدّادان بالإبرة: الجهد ⁦(V)⁩ والتيار ⁦(A)⁩",
+   "الضبط: مقابض ⁦COARSE / FINE⁩ للجهد ⁦0–75V⁩ وللتيار ⁦0–6A⁩",
+   "الحماية: ضبط ⁦OVERVOLTAGE ADJUST⁩ ومؤشر ⁦FAILURE⁩",
+   "الحقبة: السبعينيات والثمانينيات (تقديرية)",
+   "سنة الصنع وفترة الاستخدام في عُمانتل: غير موثّق"
+  ],
+  "factsEn": [
+   "Front reads: PE 1646 DC power supply 75V–6A",
+   "Maker: PHILIPS",
+   "Two needle meters: voltage (V) and current (A)",
+   "Adjustment: COARSE / FINE for 0–75V and 0–6A",
+   "Protection: OVERVOLTAGE ADJUST and a FAILURE light",
+   "Era: 1970s–1980s (estimated)",
+   "Year made and service at Omantel: not documented"
+  ],
+  "stepsTitleAr": "",
+  "stepsTitleEn": "",
+  "stepsAr": [],
+  "stepsEn": [],
+  "sections": [],
+  "references": [],
+  "videoUrl": null,
+  "videoCaptionAr": "",
+  "videoCaptionEn": "",
+  "images": [
+   {
+    "url": "/museum/philips-pe1646.jpg",
+    "width": 1611,
+    "height": 704,
+    "captionAr": "الواجهة",
+    "captionEn": "Front"
+   }
+  ]
+ },
+ {
+  "slug": "cdj-1366-control-unit",
+  "number": "OMT.2026.035",
+  "kind": "OBJECT",
+  "sortOrder": 470,
+  "hallAr": "أجهزة ومعدّات",
+  "hallEn": "Equipment",
+  "titleAr": "وحدة التحكم ومراقبة القنوات",
+  "titleEn": "Channel Control and Monitoring Unit",
+  "subtitleAr": "CDJ-1366",
+  "subtitleEn": "CDJ-1366",
+  "summaryAr": "لوحة مراقبة فيها أربع وحدات تحكم مركّبة، على كل وحدة مؤشرات للقناة والإنذار والمؤقت ومستوى الإرسال والاستقبال، وفي أسفلها سماعة رأس ولوحة مفاتيح. فوق الوحدات ملصقات بأسماء مناطق عُمانية.",
+  "summaryEn": "A monitoring panel holding four control modules, each with channel, alarm, timer and transmit/receive level indicators, plus a headset socket and keypad below. Above the modules are labels naming places in Oman.",
+  "bodyAr": "",
+  "bodyEn": "",
+  "factsAr": [
+   "مكتوب على الوحدات: ⁦CDJ-1366 CONTROL UNIT⁩",
+   "عدد الوحدات المركّبة: أربع، ومعها فتحات فارغة",
+   "المؤشرات: ⁦CHANNEL · ALM · TIMER · LEVEL · XMT · RCV⁩",
+   "الملصقات الأصلية: ⁦KHASSAB · SALALAH · ALASHKARAH⁩",
+   "في الأسفل: مقبس ⁦HEADSET⁩ ومقبض ⁦MONITOR VOLUME⁩ ولوحة مفاتيح",
+   "الشركة المصنّعة: غير موثّق",
+   "سنة الصنع وفترة الاستخدام في عُمانتل: غير موثّق"
+  ],
+  "factsEn": [
+   "On the modules: CDJ-1366 CONTROL UNIT",
+   "Modules fitted: four, with empty slots beside them",
+   "Indicators: CHANNEL · ALM · TIMER · LEVEL · XMT · RCV",
+   "Original labels: KHASSAB · SALALAH · ALASHKARAH",
+   "Below: HEADSET, MONITOR VOLUME and a keypad",
+   "Maker: not documented",
+   "Year made and service at Omantel: not documented"
+  ],
+  "stepsTitleAr": "",
+  "stepsTitleEn": "",
+  "stepsAr": [],
+  "stepsEn": [],
+  "sections": [
+   {
+    "titleAr": "خصب وصلالة والأشخرة",
+    "titleEn": "Khasab, Salalah and Al Ashkharah",
+    "bodyAr": "فوق الوحدات ملصقات أصلية مكتوب عليها ⁦KHASSAB⁩ و⁦SALALAH⁩ و⁦ALASHKARAH⁩، وقد تشير إلى قنوات ارتبطت بخصب وصلالة والأشخرة.\nالملصقات وحدها لا تثبت نوع الخدمة ولا مكان تركيب الجهاز، فهذا غير موثّق.",
+    "bodyEn": "Original labels above the modules read KHASSAB, SALALAH and ALASHKARAH, and may refer to channels linked with Khasab, Salalah and Al Ashkharah.\nThe labels alone do not establish the type of service or where the unit was installed; that is not documented."
+   }
+  ],
+  "references": [],
+  "videoUrl": null,
+  "videoCaptionAr": "",
+  "videoCaptionEn": "",
+  "images": [
+   {
+    "url": "/museum/cdj-1366-control-unit.jpg",
+    "width": 1393,
+    "height": 960,
+    "captionAr": "الواجهة",
+    "captionEn": "Front"
+   }
+  ]
+ },
+ {
+  "slug": "hp-3764a-transmission-analyzer",
+  "number": "OMT.2026.036",
+  "kind": "OBJECT",
+  "sortOrder": 480,
+  "hallAr": "أجهزة ومعدّات",
+  "hallEn": "Equipment",
+  "titleAr": "محلّل النقل الرقمي",
+  "titleEn": "Digital Transmission Analyzer",
+  "subtitleAr": "3764A · Hewlett-Packard",
+  "subtitleEn": "3764A · Hewlett-Packard",
+  "summaryAr": "جهاز من Hewlett-Packard يقيس موثوقية النقل الرقمي ويكتشف أخطاء البيانات، بقياس نسبة الخطأ وعدد الأخطاء والثواني التي فيها أخطاء. يبيّن تطوّر مراقبة جودة الشبكات مع التحوّل إلى الاتصالات الرقمية.",
+  "summaryEn": "A Hewlett-Packard instrument that checks how reliably digital data is carried, measuring error ratio, error count and errored seconds. It shows how network quality monitoring developed with the move to digital communications.",
+  "bodyAr": "",
+  "bodyEn": "",
+  "factsAr": [
+   "الاسم على الواجهة: ⁦HEWLETT PACKARD 3764A — DIGITAL TRANSMISSION ANALYZER⁩",
+   "الواجهة: منفذ ⁦HP-IB⁩ للتحكم من حاسوب",
+   "القياسات: ⁦ERROR RATIO · ERROR COUNT · ERROR SECS⁩",
+   "أقسام أخرى: ⁦INTERFACE · FREQUENCY · PATTERN · CONTROL⁩",
+   "الحقبة: الثمانينيات تقريباً (تقديرية)",
+   "سنة الصنع وفترة الاستخدام في عُمانتل: غير موثّق"
+  ],
+  "factsEn": [
+   "Name on the front: HEWLETT PACKARD 3764A — DIGITAL TRANSMISSION ANALYZER",
+   "Interface: HP-IB for computer control",
+   "Measurements: ERROR RATIO · ERROR COUNT · ERROR SECS",
+   "Other sections: INTERFACE · FREQUENCY · PATTERN · CONTROL",
+   "Era: around the 1980s (estimated)",
+   "Year made and service at Omantel: not documented"
+  ],
+  "stepsTitleAr": "",
+  "stepsTitleEn": "",
+  "stepsAr": [],
+  "stepsEn": [],
+  "sections": [],
+  "references": [],
+  "videoUrl": null,
+  "videoCaptionAr": "",
+  "videoCaptionEn": "",
+  "images": [
+   {
+    "url": "/museum/hp-3764a-analyzer.jpg",
+    "width": 1279,
+    "height": 699,
+    "captionAr": "الواجهة",
+    "captionEn": "Front"
+   }
+  ]
+ },
+ {
+  "slug": "huntron-dsi-700",
+  "number": "OMT.2026.037",
+  "kind": "OBJECT",
+  "sortOrder": 490,
+  "hallAr": "أجهزة ومعدّات",
+  "hallEn": "Equipment",
+  "titleAr": "جهاز فحص وتشخيص الدوائر الإلكترونية",
+  "titleEn": "Electronic Circuit Diagnostic Scanner",
+  "subtitleAr": "DSI 700 · Huntron",
+  "subtitleEn": "DSI 700 · Huntron",
+  "summaryAr": "جهاز من Huntron لفحص اللوحات الإلكترونية، يقارن الخصائص الكهربائية لنقاط لوحة سليمة بلوحة معطوبة ليحدّد مكان العطل. فيه شاشة ولوحة مفاتيح وقناتان ⁦A⁩ و⁦B⁩.",
+  "summaryEn": "A Huntron instrument for testing circuit boards: it compares the electrical signatures of a good board with a faulty one to locate the fault. It has a display, a keypad and two channels, A and B.",
+  "bodyAr": "",
+  "bodyEn": "",
+  "factsAr": [
+   "الاسم على الواجهة: ⁦HUNTRON DSI 700⁩",
+   "الوظائف: ⁦SCAN · COMPARE · EQUIVALENT⁩",
+   "المقابس: مقابس ⁦TRACKER⁩ ومقابس ⁦A · COM · B⁩",
+   "الأزرار: أزرار ⁦MENU · SIZE · PIN · TOL · LOCAL⁩ ولوحة أرقام",
+   "الموصلات: موصلان طويلان للّوحات ⁦A⁩ و⁦B⁩",
+   "سنة الصنع وفترة الاستخدام في عُمانتل: غير موثّق"
+  ],
+  "factsEn": [
+   "Name on the front: HUNTRON DSI 700",
+   "Functions: SCAN · COMPARE · EQUIVALENT",
+   "Sockets: TRACKER, and A · COM · B",
+   "Keys: MENU · SIZE · PIN · TOL · LOCAL and a number pad",
+   "Two long board connectors: A and B",
+   "Year made and service at Omantel: not documented"
+  ],
+  "stepsTitleAr": "",
+  "stepsTitleEn": "",
+  "stepsAr": [],
+  "stepsEn": [],
+  "sections": [],
+  "references": [],
+  "videoUrl": null,
+  "videoCaptionAr": "",
+  "videoCaptionEn": "",
+  "images": [
+   {
+    "url": "/museum/huntron-dsi-700.jpg",
+    "width": 1532,
+    "height": 819,
+    "captionAr": "الواجهة",
+    "captionEn": "Front"
+   }
+  ]
+ },
+ {
+  "slug": "huawei-optix-metro-6100",
+  "number": "OMT.2026.040",
+  "kind": "OBJECT",
+  "sortOrder": 520,
+  "hallAr": "أجهزة ومعدّات",
+  "hallEn": "Equipment",
+  "titleAr": "نظام النقل الضوئي",
+  "titleEn": "Optical Transmission System",
+  "subtitleAr": "OptiX Metro 6100 · Huawei",
+  "subtitleEn": "OptiX Metro 6100 · Huawei",
+  "summaryAr": "هيكل معدني من Huawei لنقل الاتصالات عبر الألياف البصرية، في أسفله لوحة توصيلات للطاقة والشبكة. يمثّل تطوّر شبكات النقل الضوئي لزيادة سعة الاتصالات داخل المدن.",
+  "summaryEn": "A Huawei metal chassis for carrying communications over optical fibre, with a connection panel for power and network at the bottom. It represents the growth of optical transport networks that raised capacity within cities.",
+  "bodyAr": "",
+  "bodyEn": "",
+  "factsAr": [
+   "الاسم على الهيكل: ⁦OptiX Metro 6100⁩",
+   "الشركة: ⁦HUAWEI⁩",
+   "في الأسفل: موصلات طاقة ومنافذ شبكة ومنافذ تسلسلية",
+   "الحقبة: العقد الأول من الألفية الثالثة (تقديرية)",
+   "سنة الصنع وفترة الاستخدام في عُمانتل: غير موثّق",
+   "التقنية والسعة وعدد الأطوال الموجية: غير موثّق"
+  ],
+  "factsEn": [
+   "Name on the chassis: OptiX Metro 6100",
+   "Maker: HUAWEI",
+   "Bottom: power connectors, network ports and serial ports",
+   "Era: 2000s (estimated)",
+   "Year made and service at Omantel: not documented",
+   "Technology, capacity and number of wavelengths: not documented"
+  ],
+  "stepsTitleAr": "",
+  "stepsTitleEn": "",
+  "stepsAr": [],
+  "stepsEn": [],
+  "sections": [],
+  "references": [],
+  "videoUrl": null,
+  "videoCaptionAr": "",
+  "videoCaptionEn": "",
+  "images": [
+   {
+    "url": "/museum/huawei-optix-metro-6100.jpg",
+    "width": 1028,
+    "height": 1237,
+    "captionAr": "الواجهة",
+    "captionEn": "Front"
+   }
+  ]
  }
 ]
