@@ -713,7 +713,13 @@
     "piecesCount": "{count, plural, =1 {1 piece} other {# pieces}}",
     "shareTitle": "Do you have a piece of Omantel's history?",
     "shareText": "Omantel employees can send photos, devices, documents and information to the museum team.",
-    "shareCta": "Send a contribution"
+    "shareCta": "Send a contribution",
+    "overview": "Overview",
+    "sceneTitle": "How it was used",
+    "sceneBadge": "Illustration · not archival",
+    "sceneNote": "Generated with AI, not from the Omantel archive",
+    "pauseMotion": "Pause motion",
+    "originalPhoto": "Original photo of the piece"
   },
   "MuseumAdmin": {
     "title": "Omantel Museum",

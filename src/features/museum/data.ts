@@ -28,6 +28,8 @@ export interface MuseumPiece {
   references: MuseumReference[];
   video: { kind: "file" | "youtube"; src: string; caption: string } | null;
   photos: Photo[];
+  /** AI-generated usage illustrations (never archival); kept apart from the real photos and always labelled. */
+  scenes: Photo[];
   updatedAt: Date;
 }
 
@@ -42,6 +44,10 @@ const load = unstable_cache(
   ["museum-published", process.env.VERCEL_GIT_COMMIT_SHA ?? process.env.VERCEL_DEPLOYMENT_ID ?? "local"],
   { tags: [MUSEUM_TAG] },
 );
+
+const AI_SCENE = /-scene\.\w+$|مولّدة بالذكاء الاصطناعي|generated with AI/i;
+/** The caption prefix that says the picture is AI-made is shown as a badge instead, so it is cut from the caption text. */
+const sceneCaption = (c: string) => c.replace(/^.*?(?:أرشيف عُمانتل|Omantel archive)\s*[:：]\s*/, "");
 
 const paragraphs = (s: string) => s.split(/\n\s*\n/).map((p) => p.trim()).filter(Boolean);
 /** "Label: value" (first colon) → pair; a line without a colon is a value with no label. */
@@ -72,7 +78,12 @@ export function localize(r: Awaited<ReturnType<typeof load>>[number], locale: st
       .filter((s) => s.title || s.body.length),
     references: (r.references as unknown as MuseumReference[]) ?? [],
     video: video ? { ...video, caption: pick(r.videoCaptionAr, r.videoCaptionEn) } : null,
-    photos: r.images.map((i) => ({ src: i.url, width: i.width, height: i.height, caption: pick(i.captionAr, i.captionEn) })),
+    photos: r.images
+      .filter((i) => !AI_SCENE.test(i.url) && !AI_SCENE.test(i.captionAr + i.captionEn))
+      .map((i) => ({ src: i.url, width: i.width, height: i.height, caption: pick(i.captionAr, i.captionEn) })),
+    scenes: r.images
+      .filter((i) => AI_SCENE.test(i.url) || AI_SCENE.test(i.captionAr + i.captionEn))
+      .map((i) => ({ src: i.url, width: i.width, height: i.height, caption: sceneCaption(pick(i.captionAr, i.captionEn)) })),
     updatedAt: r.updatedAt,
   };
 }

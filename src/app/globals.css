@@ -138,3 +138,29 @@ html[dir="rtl"] .ls-marquee { animation-name: ls-marquee-rtl; }
   .ls-ping, .ls-ripple { display: none; }
   .ls-wave { stroke-dasharray: none; }
 }
+
+/* Museum: illustrative usage scene shown like an old film (slow camera move, grain, flicker). CSS only, so it also runs in the offline HTML copy. */
+@keyframes ls-film-pan {
+  0% { transform: scale(1.04) translate(1.5%, 1%); }
+  50% { transform: scale(1.16) translate(-2%, -1.5%); }
+  100% { transform: scale(1.04) translate(1.5%, 1%); }
+}
+@keyframes ls-film-grain {
+  0%, 100% { transform: translate(0, 0); } 20% { transform: translate(-8%, 5%); } 40% { transform: translate(6%, -9%); }
+  60% { transform: translate(-4%, 8%); } 80% { transform: translate(9%, 3%); }
+}
+@keyframes ls-film-flicker { 0%, 100% { opacity: .1; } 8% { opacity: .2; } 12% { opacity: .06; } 47% { opacity: .14; } 52% { opacity: .22; } 78% { opacity: .08; } }
+@keyframes ls-film-scratch { 0%, 100% { left: 22%; opacity: 0; } 10% { opacity: .5; } 30% { left: 24%; opacity: .35; } 31%, 60% { opacity: 0; } 61% { left: 71%; opacity: .45; } 80% { left: 70%; opacity: .3; } 81% { opacity: 0; } }
+.ls-film-img { animation: ls-film-pan 18s ease-in-out infinite; filter: grayscale(1) sepia(.28) contrast(1.06); will-change: transform; }
+.ls-film-grain { position: absolute; inset: -50%; pointer-events: none; opacity: .22; mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  animation: ls-film-grain .6s steps(5) infinite; }
+.ls-film-flicker { position: absolute; inset: 0; pointer-events: none; background: #fff; mix-blend-mode: soft-light; animation: ls-film-flicker 2.4s steps(1) infinite; }
+.ls-film-scratch { position: absolute; top: 0; bottom: 0; width: 1px; pointer-events: none; background: rgba(255,255,255,.7); animation: ls-film-scratch 7s linear infinite; }
+.ls-film-vignette { position: absolute; inset: 0; pointer-events: none; box-shadow: inset 0 0 90px 18px rgba(0,0,0,.6); }
+.ls-film:has(.ls-film-pause:checked) :is(.ls-film-img, .ls-film-grain, .ls-film-flicker, .ls-film-scratch) { animation-play-state: paused; }
+@media (prefers-reduced-motion: reduce) {
+  .ls-film-img, .ls-film-grain, .ls-film-flicker, .ls-film-scratch { animation: none; }
+  .ls-film-scratch { opacity: 0; }
+  .ls-film-pause-label { display: none; }
+}
