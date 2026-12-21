@@ -1819,5 +1819,70 @@
     "captionEn": "The shaft"
    }
   ]
+ },
+ {
+  "slug": "linktest-lt3-test-set",
+  "number": "OMT.2026.026",
+  "kind": "OBJECT",
+  "sortOrder": 380,
+  "hallAr": "أجهزة ومعدّات",
+  "hallEn": "Equipment",
+  "titleAr": "جهاز اختبار وصلات البيانات",
+  "titleEn": "Data Communication Test Set",
+  "subtitleAr": "LINKTEST LT3 · KAPUSI LABS",
+  "subtitleEn": "LINKTEST LT3 · KAPUSI LABS",
+  "summaryAr": "جهاز محمول لاختبار وصلات نقل البيانات، فيه منفذ بـ٢٥ طرفاً وأزرار لإرسال إشارات الاختبار وقياسها. مكتوب على واجهته أنه جهاز اختبار هجين لاتصالات البيانات حتى ⁦20 kHz⁩ و⁦200 kbps⁩.",
+  "summaryEn": "A portable tester for data links, with a 25-pin port and buttons for sending and measuring test signals. Its front reads “20kHz/200kbps Hybrid Data Communication Test Set”.",
+  "bodyAr": "",
+  "bodyEn": "",
+  "factsAr": [
+   "الاسم على الواجهة: ⁦LINKTEST® LT3⁩",
+   "الشركة: ⁦KAPUSI LABS⁩",
+   "مكتوب تحت الاسم: ⁦20kHz/200kbps Hybrid Data Communication Test Set⁩",
+   "المنفذ: منفذ ⁦DTE/DCE⁩ بـ٢٥ طرفاً، وتحته مفاتيح صغيرة لاختيار الأطراف",
+   "الإشارات المكتوبة: ⁦TD · RD · RTS · CTS · DSR · GND · DCD · TC · RC · DTR · XTC⁩",
+   "الأزرار: ⁦Bert · Reset · Error · 5 Fox · 7 Fox · 8 Fox · Speed · Delay · Bias · Noise · Talk · Level⁩",
+   "عدّادات دوّارة: عدّاد للتردد والسرعة ⁦(TX Frequency / Speed)⁩، وعدّاد لمستوى الإرسال ⁦(TX Level, dBm)⁩",
+   "مفاتيح أخرى: ⁦CCITT / USA · Bridge / 600Ω · Sync / Async · Even / Odd / No⁩",
+   "الطاقة: مفتاح ⁦Power⁩ ومدخل ⁦Charger⁩، ووضع ⁦DMM⁩ لقياس الجهد",
+   "سنة الصنع: غير موثّق"
+  ],
+  "factsEn": [
+   "Name on the front: LINKTEST® LT3",
+   "Maker: KAPUSI LABS",
+   "Under the name: 20kHz/200kbps Hybrid Data Communication Test Set",
+   "Port: a 25-pin DTE/DCE port, with small switches below it for choosing pins",
+   "Signals marked: TD · RD · RTS · CTS · DSR · GND · DCD · TC · RC · DTR · XTC",
+   "Buttons: Bert · Reset · Error · 5 Fox · 7 Fox · 8 Fox · Speed · Delay · Bias · Noise · Talk · Level",
+   "Thumbwheels: TX Frequency / Speed and TX Level in dBm",
+   "Other switches: CCITT / USA, Bridge / 600Ω, Sync / Async, Even / Odd / No",
+   "Power: a Power switch and a Charger input, plus a DMM mode for measuring voltage",
+   "Year made: not documented"
+  ],
+  "stepsTitleAr": "",
+  "stepsTitleEn": "",
+  "stepsAr": [],
+  "stepsEn": [],
+  "sections": [
+   {
+    "titleAr": "ماذا يختبر؟",
+    "titleEn": "What it tests",
+    "bodyAr": "يوصَل الجهاز بخط البيانات من منفذ ⁦DTE/DCE⁩، ويرسل إشارات اختبار ويقيس ما يرجع منها.\nزر ⁦Bert⁩ هو اختبار معدّل الخطأ في البتات (⁦Bit Error Rate Test⁩)، وبجانبه مفتاح لاختيار ⁦10⁻⁵⁩ أو ⁦10⁻⁷⁩.\nأين استُخدم هذا الجهاز في عُمانتل: غير موثّق.",
+    "bodyEn": "The set connects to the data line through its DTE/DCE port, sends test signals and measures what comes back.\nThe Bert button is the Bit Error Rate Test, with a switch beside it for 10⁻⁵ or 10⁻⁷.\nWhere this set was used at Omantel is not documented."
+   }
+  ],
+  "references": [],
+  "videoUrl": null,
+  "videoCaptionAr": "",
+  "videoCaptionEn": "",
+  "images": [
+   {
+    "url": "/museum/linktest-lt3.jpg",
+    "width": 596,
+    "height": 1045,
+    "captionAr": "الواجهة",
+    "captionEn": "Front"
+   }
+  ]
  }
 ]
