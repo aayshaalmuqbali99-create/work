@@ -1869,6 +1869,12 @@
     "titleEn": "What it tests",
     "bodyAr": "يوصَل الجهاز بخط البيانات من منفذ ⁦DTE/DCE⁩، ويرسل إشارات اختبار ويقيس ما يرجع منها.\nزر ⁦Bert⁩ هو اختبار معدّل الخطأ في البتات (⁦Bit Error Rate Test⁩)، وبجانبه مفتاح لاختيار ⁦10⁻⁵⁩ أو ⁦10⁻⁷⁩.\nأين استُخدم هذا الجهاز في عُمانتل: غير موثّق.",
     "bodyEn": "The set connects to the data line through its DTE/DCE port, sends test signals and measures what comes back.\nThe Bert button is the Bit Error Rate Test, with a switch beside it for 10⁻⁵ or 10⁻⁷.\nWhere this set was used at Omantel is not documented."
+   },
+   {
+    "titleAr": "كيف كان يُستخدم؟",
+    "titleEn": "How it was used",
+    "bodyAr": "يوصَل الجهاز بخط البيانات بدل الحاسوب أو المودم عن طريق المنفذ ذي الـ٢٥ طرفاً، وتُختار الأطراف بالمفاتيح الصغيرة تحته.\nالمؤشرات ⁦TD · RD · RTS · CTS · DSR · DCD · DTR⁩ تبيّن أي الإشارات تعمل، فيعرف الفنّي إن كان العطل في السلك أو في الجهاز.\nبعدها يرسل الجهاز بيانات اختبار ويعدّ الأخطاء، ويضبط الفنّي السرعة والتردد ومستوى الإرسال من العدّادات الدوّارة.",
+    "bodyEn": "The set connects to the data line in place of the computer or modem through its 25-pin port, with pins chosen by the small switches below.\nThe TD · RD · RTS · CTS · DSR · DCD · DTR lights show which signals are active, telling the technician whether a fault is in the cable or the equipment.\nIt then sends test data and counts errors, with speed, frequency and transmit level set on the thumbwheels."
    }
   ],
   "references": [],
@@ -1920,7 +1926,20 @@
   "stepsTitleEn": "",
   "stepsAr": [],
   "stepsEn": [],
-  "sections": [],
+  "sections": [
+   {
+    "titleAr": "ما هو المودم؟",
+    "titleEn": "What a modem does",
+    "bodyAr": "كلمة مودم اختصار لـ«مُضمِّن ومُزيل التضمين» ⁦(Modulator–Demodulator)⁩.\nالحاسوب يتعامل مع بيانات رقمية، وخط الاتصالات ينقل إشارات، فيحوّل المودم البيانات إلى إشارة تمرّ عبر الخط، ويعيدها المودم في الطرف الآخر إلى بيانات.\nلهذا يحتاج كل اتصال إلى مودمين: واحد عند الحاسوب أو الطرفية، وآخر في الموقع البعيد.",
+    "bodyEn": "Modem is short for modulator–demodulator.\nA computer works with digital data while a communication line carries signals, so the modem turns data into a signal for the line and the modem at the other end turns it back into data.\nEvery link therefore needs two modems: one by the computer or terminal and one at the far site."
+   },
+   {
+    "titleAr": "ماذا تعني مؤشرات الواجهة؟",
+    "titleEn": "What the front lights mean",
+    "bodyAr": "المؤشرات تحمل أسماء إشارات التوصيل القياسية بين المودم والحاسوب:\n⁦PWR⁩ التشغيل، و⁦TD⁩ إرسال البيانات، و⁦RD⁩ استقبال البيانات، و⁦DCD⁩ وجود إشارة من المودم البعيد، و⁦DSR⁩ جاهزية المودم، و⁦DTR / RTS⁩ جاهزية الحاسوب وطلبه الإرسال.\nوفي الأزرار ⁦AL⁩ و⁦DL⁩، وهما اختصاران معروفان في المودمات لاختبار الحلقة التناظرية والرقمية، أي إعادة الإشارة إلى مصدرها لفحص الخط والمودم.\nأين استُخدم هذا الجهاز في عُمانتل ومتى: غير موثّق.",
+    "bodyEn": "The lights carry the standard names of the signals between modem and computer:\nPWR power, TD transmitted data, RD received data, DCD carrier from the far modem, DSR modem ready, and DTR / RTS computer ready and request to send.\nThe AL and DL buttons are the usual modem abbreviations for analogue and digital loopback, sending the signal back to its source to test the line and the modem.\nWhere and when this unit was used at Omantel is not documented."
+   }
+  ],
   "references": [],
   "videoUrl": null,
   "videoCaptionAr": "",
@@ -1979,7 +1998,20 @@
   "stepsTitleEn": "",
   "stepsAr": [],
   "stepsEn": [],
-  "sections": [],
+  "sections": [
+   {
+    "titleAr": "ما هو نظام ⁦MARTIS DXX⁩؟",
+    "titleEn": "What MARTIS DXX is",
+    "bodyAr": "⁦MARTIS DXX⁩ نظام من Tellabs لشبكات النفاذ والنقل المُدارة، وكانت علامته التجارية مسجّلة باسم ⁦Tellabs Oy⁩ في فنلندا.\nيجمع قنوات الاتصالات الرقمية ويوزّعها بين المواقع، ويتيح للمشغّل مراقبة أداء الشبكة من مركز الإدارة.",
+    "bodyEn": "MARTIS DXX is a Tellabs managed access and transport network system; its trademark was held by Tellabs Oy in Finland.\nIt gathers and distributes digital communication channels between sites and lets the operator monitor network performance from a management centre."
+   },
+   {
+    "titleAr": "كيف كانت الوحدة تُستخدم؟",
+    "titleEn": "How the unit was used",
+    "bodyAr": "الوحدة طرفية في الشبكة، تُركَّب في موقع المشترك أو المحطة وتتصل ببقية النظام.\nالشاشة والأزرار ⁦EXIT · ◀ · ▶ · ENTER⁩ للتنقّل في الإعدادات، والمؤشرات ⁦IF1–IF6⁩ و⁦SYS⁩ تبيّن حالة المنافذ والنظام، والمنفذ ⁦SC⁩ لتوصيل حاسوب الصيانة.\nوظيفة وحدة ⁦SBM 2048M⁩ بالتحديد: غير موثّق.\nأين استُخدم هذا الجهاز في عُمانتل ومتى: غير موثّق.",
+    "bodyEn": "The unit is a network terminal, installed at a customer site or station and linked to the rest of the system.\nThe display and EXIT · ◀ · ▶ · ENTER keys move through settings, the IF1–IF6 and SYS lights show port and system status, and the SC port connects a maintenance computer.\nThe exact function of the SBM 2048M unit is not documented.\nWhere and when this unit was used at Omantel is not documented."
+   }
+  ],
   "references": [],
   "videoUrl": null,
   "videoCaptionAr": "",
@@ -2032,6 +2064,12 @@
   "stepsAr": [],
   "stepsEn": [],
   "sections": [
+   {
+    "titleAr": "كيف كان يُستخدم؟",
+    "titleEn": "How it was used",
+    "bodyAr": "يوصَل المخفّض بين مصدر الإشارة والجهاز المراد فحصه، ثم تُضغط الأزرار لخفض الإشارة بقيمة معروفة بدقة.\nبهذا يستطيع الفنّي أن يحاكي خطاً طويلاً يُضعف الإشارة، أو أن يعرف أضعف إشارة يستطيع جهاز الاستقبال التعامل معها، أو أن يتحقق من صحة قراءة جهاز قياس.\nالمعاوقة ⁦75Ω⁩ هي المعاوقة المعتادة في كوابل الاتصالات المحورية.\nأين استُخدم هذا الجهاز في عُمانتل ومتى: غير موثّق.",
+    "bodyEn": "The attenuator is placed between a signal source and the equipment under test, and the keys lower the signal by a precisely known amount.\nThis lets a technician simulate a long line that weakens the signal, find the weakest signal a receiver can handle, or check a meter’s reading.\n75 Ω is the usual impedance of coaxial telecom cables.\nWhere and when this unit was used at Omantel is not documented."
+   },
    {
     "titleAr": "كيف تصل إلى ٩٩ ديسيبل؟",
     "titleEn": "How it reaches 99 dB",
@@ -2095,7 +2133,20 @@
   "stepsTitleEn": "",
   "stepsAr": [],
   "stepsEn": [],
-  "sections": [],
+  "sections": [
+   {
+    "titleAr": "ما هو مزوّد الطاقة المستمرة؟",
+    "titleEn": "What a DC power supply does",
+    "bodyAr": "يحوّل كهرباء المقبس المتردّدة إلى كهرباء مستمرة ثابتة، ويمكن اختيار قيمتها.\nهذا الجهاز يعطي حتى ⁦64⁩ فولت و⁦10⁩ أمبير، وهو تيار عالٍ نسبياً يكفي لتشغيل لوحات ومعدّات كاملة على طاولة الفحص.",
+    "bodyEn": "It turns the alternating mains supply into steady direct current at a chosen value.\nThis unit gives up to 64 V and 10 A, a fairly high current that can run whole boards and equipment on the test bench."
+   },
+   {
+    "titleAr": "ماذا يعني ⁦CV⁩ و⁦CC⁩؟",
+    "titleEn": "What CV and CC mean",
+    "bodyAr": "⁦CV⁩ اختصار جهد ثابت ⁦(Constant Voltage)⁩: يحافظ الجهاز على الجهد المضبوط مهما تغيّر الحِمل.\n⁦CC⁩ اختصار تيار ثابت ⁦(Constant Current)⁩: إذا وصل التيار إلى الحدّ المضبوط يثبّته الجهاز ولا يتجاوزه، فيحمي الدائرة المفحوصة من التلف.\nيضيء المؤشر المناسب ليعرف الفنّي في أي وضع يعمل الجهاز.\nأين استُخدم هذا الجهاز في عُمانتل ومتى: غير موثّق.",
+    "bodyEn": "CV means constant voltage: the unit holds the set voltage whatever the load.\nCC means constant current: when the current reaches the set limit the unit holds it there, protecting the circuit under test.\nThe matching light shows the technician which mode the unit is in.\nWhere and when this unit was used at Omantel is not documented."
+   }
+  ],
   "references": [],
   "videoUrl": null,
   "videoCaptionAr": "",
@@ -2147,7 +2198,14 @@
   "stepsTitleEn": "",
   "stepsAr": [],
   "stepsEn": [],
-  "sections": [],
+  "sections": [
+   {
+    "titleAr": "كيف كان يُستخدم؟",
+    "titleEn": "How it was used",
+    "bodyAr": "يضبط الفنّي الجهد بمقبضي ⁦COARSE⁩ للضبط السريع و⁦FINE⁩ للضبط الدقيق، ويحدّد أقصى تيار بالطريقة نفسها، ثم يقرأ القيم من العدّادين بالإبرة.\nيعطي الجهاز حتى ⁦75⁩ فولت و⁦6⁩ أمبير. وحماية ⁦OVERVOLTAGE⁩ تفصل الخرج إذا ارتفع الجهد فوق الحدّ المضبوط، ويضيء مؤشر ⁦FAILURE⁩.\nمقارنته بجهاز ⁦B&K 1791⁩ في المتحف تبيّن الانتقال من العدّادات بالإبرة إلى الشاشات الرقمية.\nأين استُخدم هذا الجهاز في عُمانتل ومتى: غير موثّق.",
+    "bodyEn": "The technician sets the voltage with the COARSE knob for quick changes and FINE for precise ones, sets the current limit the same way, then reads both needle meters.\nThe unit gives up to 75 V and 6 A. The OVERVOLTAGE protection cuts the output if the voltage rises above the set limit, lighting the FAILURE lamp.\nSet beside the B&K 1791 in the museum, it shows the move from needle meters to digital displays.\nWhere and when this unit was used at Omantel is not documented."
+   }
+  ],
   "references": [],
   "videoUrl": null,
   "videoCaptionAr": "",
@@ -2200,6 +2258,12 @@
   "stepsAr": [],
   "stepsEn": [],
   "sections": [
+   {
+    "titleAr": "كيف كانت تُستخدم؟",
+    "titleEn": "How it was used",
+    "bodyAr": "كل وحدة من الوحدات الأربع تتابع قناة اتصال واحدة: مؤشرات ⁦XMT⁩ و⁦RCV⁩ للإرسال والاستقبال، و⁦LEVEL⁩ لمستوى الإشارة، و⁦ALM⁩ للإنذار عند حدوث عطل، و⁦TIMER⁩ مؤقّت.\nيستطيع الموظف أن يستمع إلى القناة بسمّاعة الرأس من مقبس ⁦HEADSET⁩ ويضبط الصوت بمقبض ⁦MONITOR VOLUME⁩، ولوحة المفاتيح وأزرار ⁦TEL⁩ للاتصال.\nالفتحات الفارغة تتسع لوحدات إضافية.",
+    "bodyEn": "Each of the four modules follows one channel: XMT and RCV lights for transmit and receive, LEVEL for signal level, ALM for a fault alarm, and a TIMER.\nA staff member can listen to a channel on a headset from the HEADSET socket, adjusting MONITOR VOLUME, while the keypad and TEL keys are for calling.\nThe empty slots take extra modules."
+   },
    {
     "titleAr": "خصب وصلالة والأشخرة",
     "titleEn": "Khasab, Salalah and Al Ashkharah",
@@ -2263,7 +2327,20 @@
   "stepsTitleEn": "",
   "stepsAr": [],
   "stepsEn": [],
-  "sections": [],
+  "sections": [
+   {
+    "titleAr": "ماذا يقيس؟",
+    "titleEn": "What it measures",
+    "bodyAr": "جهاز لفحص خطوط النقل الرقمي حتى ⁦140⁩ ميغابت في الثانية. يرسل نمطاً معروفاً من البيانات في أحد طرفي الخط، ويستقبله في الطرف الآخر ويعدّ الأخطاء.\nيعمل بسرعات ⁦2⁩ و⁦8⁩ و⁦34⁩ ميغابت بترميز ⁦HDB3⁩، و⁦140⁩ ميغابت بترميز ⁦CMI⁩، وهي سرعات التسلسل الرقمي الأوروبي ⁦(E1 · E2 · E3 · E4)⁩.",
+    "bodyEn": "An instrument for testing digital transmission links up to 140 Mbit/s. It sends a known data pattern into one end of a link, receives it at the other and counts the errors.\nIt works at 2, 8 and 34 Mbit/s with HDB3 coding and at 140 Mbit/s with CMI coding, the rates of the European digital hierarchy (E1 · E2 · E3 · E4)."
+   },
+   {
+    "titleAr": "معنى مؤشرات الأداء",
+    "titleEn": "The performance figures",
+    "bodyAr": "يحلّل الجهاز الأخطاء حسب توصية ⁦G.821⁩ الدولية، وفي واجهته قسم ⁦ERROR PERFORM⁩ بمؤشراتها:\n⁦ES⁩ نسبة الثواني التي فيها أخطاء، و⁦SES⁩ نسبة الثواني كثيرة الأخطاء، و⁦DM⁩ نسبة الدقائق المتدهورة، و⁦UNAVAIL⁩ نسبة الوقت الذي كان فيه الخط غير متاح.\nبهذه الأرقام يُحكم إن كان الخط صالحاً للخدمة.\nمنفذ ⁦HP-IB⁩ يسمح بتشغيله من حاسوب لمراقبة الخط مدة طويلة.\nأين استُخدم هذا الجهاز في عُمانتل ومتى: غير موثّق.",
+    "bodyEn": "The analyzer grades errors to the international G.821 recommendation; its ERROR PERFORM section shows the figures:\n%ES errored seconds, %SES severely errored seconds, %DM degraded minutes and %UNAVAIL the share of time the link was unavailable.\nThese figures decide whether a link is fit for service.\nThe HP-IB port lets a computer run it for long unattended monitoring.\nWhere and when this unit was used at Omantel is not documented."
+   }
+  ],
   "references": [],
   "videoUrl": null,
   "videoCaptionAr": "",
@@ -2313,7 +2390,20 @@
   "stepsTitleEn": "",
   "stepsAr": [],
   "stepsEn": [],
-  "sections": [],
+  "sections": [
+   {
+    "titleAr": "كيف يكتشف العطل؟",
+    "titleEn": "How it finds a fault",
+    "bodyAr": "يعتمد على «تحليل البصمة التناظرية»: يمرّر تياراً متردداً صغيراً ومحدوداً في كل طرف من أطراف القطعة الإلكترونية واللوحة مفصولة عن الكهرباء، ويرسم العلاقة بين الجهد والتيار. هذا الرسم هو بصمة الطرف.\nالقطعة السليمة لها بصمة معروفة، والتالفة تتغيّر بصمتها.",
+    "bodyEn": "It uses analog signature analysis: with the board powered off, it passes a small, current-limited AC signal through each pin of a component and plots voltage against current. That plot is the pin’s signature.\nA good part has a known signature; a damaged one changes it."
+   },
+   {
+    "titleAr": "كيف كان يُستخدم؟",
+    "titleEn": "How it was used",
+    "bodyAr": "وحدة ⁦DSI 700⁩ تُضاف إلى جهاز ⁦Huntron Tracker⁩ لتخزين البصمات. يفحص الفنّي لوحة سليمة أولاً ويحفظ بصمات أطرافها، ثم يفحص اللوحة المعطوبة، فيقارن الجهاز بينهما ويشير إلى الأطراف المختلفة.\nتُوصَل القطع بمشابك تُركَّب فوقها، ويفحص الجهاز قطعاً حتى ⁦64⁩ طرفاً.\nفي لاب عُمانتل جهاز من العائلة نفسها: ⁦Huntron Tracker 2700⁩.\nأين استُخدم هذا الجهاز في عُمانتل ومتى: غير موثّق.",
+    "bodyEn": "The DSI 700 adds signature storage to a Huntron Tracker. The technician scans a good board first and saves its pin signatures, then scans the faulty board; the unit compares them and flags the pins that differ.\nParts are reached with clips placed over them, for components of up to 64 pins.\nOmantel Lab has a unit from the same family: the Huntron Tracker 2700.\nWhere and when this unit was used at Omantel is not documented."
+   }
+  ],
   "references": [],
   "videoUrl": null,
   "videoCaptionAr": "",
@@ -2363,7 +2453,20 @@
   "stepsTitleEn": "",
   "stepsAr": [],
   "stepsEn": [],
-  "sections": [],
+  "sections": [
+   {
+    "titleAr": "ما هي منصّة النقل الضوئي؟",
+    "titleEn": "What an optical transport platform does",
+    "bodyAr": "تنقل منصّات ⁦OptiX Metro⁩ الاتصالات عبر الألياف البصرية داخل المدن وبين المقاسم والمحطات.\nتعتمد تقنية تعدد الأطوال الموجية ⁦(WDM)⁩: كل لون من الضوء يحمل قناة مستقلة، فتمرّ قنوات كثيرة في الليف نفسه.\nوتجمع خدمات مختلفة، مثل الصوت والبيانات والإيثرنت، على الشبكة الضوئية نفسها.",
+    "bodyEn": "OptiX Metro platforms carry communications over optical fibre within cities and between exchanges and stations.\nThey use wavelength-division multiplexing (WDM): each colour of light carries its own channel, so many channels share one fibre.\nThey bring different services, such as voice, data and Ethernet, onto the same optical network."
+   },
+   {
+    "titleAr": "ما الذي يظهر في الجهاز؟",
+    "titleEn": "What the unit shows",
+    "bodyAr": "الهيكل المعدني بفتحات التهوية يحمي البطاقات الإلكترونية داخله، ولوحة التوصيلات في الأسفل فيها موصلات الطاقة ومنافذ الشبكة والمنافذ التسلسلية لإدارة الجهاز.\nسعة هذه القطعة وعدد قنواتها الضوئية: غير موثّق.\nأين استُخدم هذا الجهاز في عُمانتل ومتى: غير موثّق.",
+    "bodyEn": "The ventilated metal chassis protects the cards inside; the connection panel at the bottom holds the power connectors, network ports and serial management ports.\nThis unit’s capacity and number of optical channels are not documented.\nWhere and when this unit was used at Omantel is not documented."
+   }
+  ],
   "references": [],
   "videoUrl": null,
   "videoCaptionAr": "",
