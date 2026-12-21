@@ -3950,5 +3950,368 @@
     "captionEn": "Illustration generated with AI, not from the Omantel archive: a technician typing a frequency on the keypad of the level oscillator"
    }
   ]
+ },
+ {
+  "slug": "seeb-quram-pressure-gauge-panel",
+  "number": "OMT.2026.055",
+  "kind": "OBJECT",
+  "sortOrder": 670,
+  "hallAr": "أجهزة ومعدّات",
+  "hallEn": "Equipment",
+  "titleAr": "لوحة عدادات الضغط",
+  "titleEn": "Pressure Gauge Panel",
+  "subtitleAr": "⁦SEEB · QURAM⁩",
+  "subtitleEn": "SEEB · QURAM",
+  "summaryAr": "لوحة معدنية عليها أربعة عدادات ضغط دائرية موصولة بأنابيب، وتحت اثنين منها لوحتان صغيرتان باسمي ⁦SEEB⁩ و⁦QURAM⁩، أي السيب والقرم. الشركة الصانعة ووظيفتها بالتحديد غير موثّقتين.",
+  "summaryEn": "A metal panel carrying four round pressure gauges connected by tubes, with two small plates under them reading SEEB and QURAM. The maker and its exact role are not documented.",
+  "bodyAr": "",
+  "bodyEn": "",
+  "factsAr": [
+   "العدادات: أربعة عدادات ضغط دائرية",
+   "التدريج الظاهر: أرقام ⁦0.2 · 0.4 · 0.6 · 0.8⁩، ووحدة القياس غير واضحة",
+   "اللوحتان: مكتوب عليهما ⁦T. SEEB⁩ و⁦T. QURAM⁩",
+   "الأنابيب: موزّع أنابيب صغير وأنابيب مرنة موصولة بالعدادات",
+   "مكتوب باليد: عبارة ⁦B/D B/D⁩، ومعناه غير موثّق",
+   "الحالة: زجاج أحد العدادات مكسور",
+   "الشركة الصانعة: غير موثّق",
+   "الحقبة وسنة الصنع وفترة الاستخدام في عُمانتل: غير موثّق"
+  ],
+  "factsEn": [
+   "Gauges: four round pressure gauges",
+   "Visible scale: 0.2 · 0.4 · 0.6 · 0.8; unit not legible",
+   "Plates: T. SEEB and T. QURAM",
+   "Tubing: a small manifold and flexible tubes to the gauges",
+   "Handwritten: B/D B/D, meaning not documented",
+   "Condition: one gauge glass is broken",
+   "Maker: not documented",
+   "Era, year made and service at Omantel: not documented"
+  ],
+  "stepsTitleAr": "",
+  "stepsTitleEn": "",
+  "stepsAr": [],
+  "stepsEn": [],
+  "sections": [
+   {
+    "titleAr": "كيف كان يُستخدم؟",
+    "titleEn": "How was it used?",
+    "bodyAr": "كل عداد موصول بأنبوب، ويعرض الضغط داخل ذلك الأنبوب، فيقرأ الفنّي حالة كل خط من نظرة واحدة على اللوحة.\nاسما السيب والقرم على اللوحتين يدلّان على أن كل عداد كان يخص خطًا أو موقعًا باسمه.\nكانت كوابل الاتصالات تُعبّأ أحيانًا بهواء جاف مضغوط يمنع دخول الرطوبة، وتُراقب بعدادات مثل هذه. ربط هذه اللوحة بذلك تقديري وغير موثّق.\nأين استُخدم هذا الجهاز في عُمانتل ومتى: غير موثّق.",
+    "bodyEn": "Each gauge is connected to a tube and shows the pressure inside it, so a technician can read every line at a glance.\nThe Seeb and Qurum plates suggest that each gauge belonged to a line or site of that name.\nTelecommunication cables were sometimes filled with dry pressurised air to keep moisture out, and watched with gauges like these. Linking this panel to that use is an estimate and not documented.\nWhere and when this unit was used at Omantel is not documented."
+   }
+  ],
+  "references": [],
+  "videoUrl": null,
+  "videoCaptionAr": "",
+  "videoCaptionEn": "",
+  "images": [
+   {
+    "url": "/museum/pressure-gauge-panel.jpg",
+    "width": 963,
+    "height": 845,
+    "captionAr": "الواجهة",
+    "captionEn": "Front"
+   }
+  ]
+ },
+ {
+  "slug": "elmi-ztek-75312-mf-tester",
+  "number": "OMT.2026.056",
+  "kind": "OBJECT",
+  "sortOrder": 680,
+  "hallAr": "أجهزة ومعدّات",
+  "hallEn": "Equipment",
+  "titleAr": "جهاز اختبار إشارات الترددات المتعددة",
+  "titleEn": "Multi-Frequency Test Equipment",
+  "subtitleAr": "⁦ZTEK 75312 · ELMI⁩",
+  "subtitleEn": "ZTEK 75312 · ELMI",
+  "summaryAr": "جهاز من ⁦ELMI⁩ مكتوب عليه ⁦MULTI FREQUENCY TEST EQUIPMENT⁩. فيه مذبذبان وشاشة نتيجة ولوحة مفاتيح، وطابعة ورقية صغيرة في يساره. يختبر إشارات الترددات المتعددة التي تتبادلها المقاسم الهاتفية لنقل الأرقام المطلوبة.",
+  "summaryEn": "An ELMI unit marked MULTI FREQUENCY TEST EQUIPMENT. It has two oscillators, a result display, a keypad and a small paper printer on the left. It tests the multi-frequency signals telephone exchanges exchange to pass on dialled digits.",
+  "bodyAr": "",
+  "bodyEn": "",
+  "factsAr": [
+   "مكتوب على الواجهة: ⁦MULTI FREQUENCY TEST EQUIPMENT · ZTEK 75312⁩",
+   "العلامة: ⁦ELMI⁩",
+   "الأقسام: اختبار المولّد واختبار المستقبِل يدويًا، واختبار آلي",
+   "الشاشات: شاشات ⁦OSCILLATOR 1⁩ و⁦OSCILLATOR 2⁩ و⁦RESULT⁩ و⁦PULSE / PAUSE⁩",
+   "وحدات العرض: ⁦Hz · dBu · ms⁩",
+   "النتيجة: مؤشرا ⁦ACCEPTED⁩ و⁦REJECTED⁩",
+   "طابعة: فتحة طابعة ورقية على اليسار",
+   "الحقبة وسنة الصنع وفترة الاستخدام في عُمانتل: غير موثّق"
+  ],
+  "factsEn": [
+   "Front reads: MULTI FREQUENCY TEST EQUIPMENT · ZTEK 75312",
+   "Brand: ELMI",
+   "Sections: generator test and receiver test (manual), automatic test",
+   "Displays: OSCILLATOR 1, OSCILLATOR 2, RESULT, PULSE / PAUSE",
+   "Units shown: Hz · dBu · ms",
+   "Result: ACCEPTED and REJECTED lamps",
+   "Printer: a paper printer slot on the left",
+   "Era, year made and service at Omantel: not documented"
+  ],
+  "stepsTitleAr": "",
+  "stepsTitleEn": "",
+  "stepsAr": [],
+  "stepsEn": [],
+  "sections": [
+   {
+    "titleAr": "كيف كان يُستخدم؟",
+    "titleEn": "How was it used?",
+    "bodyAr": "في هذا النوع من الإشارات يُرسل كل رقم كمزيج من نغمتين بترددين محددين بين مقسم وآخر.\nفي اختبار المولّد يقيس الجهاز الإشارة التي يرسلها المقسم: ترددها بـ⁦Hz⁩ ومستواها بـ⁦dBu⁩ ومدتها بـ⁦ms⁩.\nفي اختبار المستقبِل يرسل الجهاز نفسه نغمات بقيم مضبوطة من المذبذبين، ويتحقق هل يتعرّف عليها المقسم.\nيظهر الحكم على مؤشري ⁦ACCEPTED⁩ أو ⁦REJECTED⁩، وتطبع الطابعة النتائج على ورق.\nأين استُخدم هذا الجهاز في عُمانتل ومتى: غير موثّق.",
+    "bodyEn": "In this kind of signalling each digit is sent between exchanges as a mix of two tones at set frequencies.\nIn a generator test the unit measures the signal the exchange sends: its frequency in Hz, level in dBu and duration in ms.\nIn a receiver test the unit sends tones with set values from its two oscillators and checks whether the exchange recognises them.\nThe verdict shows on the ACCEPTED or REJECTED lamps, and the printer records the results on paper.\nWhere and when this unit was used at Omantel is not documented."
+   }
+  ],
+  "references": [],
+  "videoUrl": null,
+  "videoCaptionAr": "",
+  "videoCaptionEn": "",
+  "images": [
+   {
+    "url": "/museum/elmi-ztek-75312.jpg",
+    "width": 1616,
+    "height": 829,
+    "captionAr": "الواجهة",
+    "captionEn": "Front"
+   }
+  ]
+ },
+ {
+  "slug": "hp-895a-regulated-power-supply",
+  "number": "OMT.2026.057",
+  "kind": "OBJECT",
+  "sortOrder": 690,
+  "hallAr": "أجهزة ومعدّات",
+  "hallEn": "Equipment",
+  "titleAr": "مصدر طاقة منظّم",
+  "titleEn": "Regulated Power Supply",
+  "subtitleAr": "⁦Model 895A · Hewlett-Packard⁩",
+  "subtitleEn": "Model 895A · Hewlett-Packard",
+  "summaryAr": "مصدر طاقة تيار مستمر من ⁦Hewlett-Packard⁩ يُركّب في خزانة، يعطي حتى ⁦320⁩ فولت و⁦1.5⁩ أمبير. فيه عدادان كبيران للجهد والتيار، ومقبضان لضبط الجهد بدقة.",
+  "summaryEn": "A rack-mounted DC power supply from Hewlett-Packard giving up to 320 volts and 1.5 amps. It has two large meters for voltage and current and two knobs to set the voltage precisely.",
+  "bodyAr": "",
+  "bodyEn": "",
+  "factsAr": [
+   "مكتوب على الواجهة: ⁦MODEL 895A · REGULATED POWER SUPPLY⁩",
+   "الشركة: ⁦Hewlett-Packard⁩",
+   "المخرج: ⁦0–320 VOLTS · 0–1.5 AMPS⁩",
+   "العدادات: عداد ⁦VOLTS D.C.⁩ حتى ⁦300⁩، و⁦AMPERES D.C.⁩ حتى ⁦1.5⁩",
+   "الضبط: مقبضا ⁦OUTPUT ADJUST⁩ الخشن ⁦COARSE⁩ والدقيق ⁦FINE⁩",
+   "الحماية: مصهر للتيار المتردد ومصهر ⁦D.C. 2A⁩",
+   "التركيب: لوحة أمامية بمقبضين لخزانة الأجهزة",
+   "الحقبة وسنة الصنع وفترة الاستخدام في عُمانتل: غير موثّق"
+  ],
+  "factsEn": [
+   "Front reads: MODEL 895A · REGULATED POWER SUPPLY",
+   "Maker: Hewlett-Packard",
+   "Output: 0–320 VOLTS · 0–1.5 AMPS",
+   "Meters: VOLTS D.C. to 300 and AMPERES D.C. to 1.5",
+   "Adjustment: OUTPUT ADJUST knobs, COARSE and FINE",
+   "Protection: an AC fuse and a D.C. 2A fuse",
+   "Mounting: rack front panel with two handles",
+   "Era, year made and service at Omantel: not documented"
+  ],
+  "stepsTitleAr": "",
+  "stepsTitleEn": "",
+  "stepsAr": [],
+  "stepsEn": [],
+  "sections": [
+   {
+    "titleAr": "كيف كان يُستخدم؟",
+    "titleEn": "How was it used?",
+    "bodyAr": "يغذّي الأجهزة الأخرى بجهد مستمر ثابت عند فحصها أو تشغيلها.\nيضبط الفنّي الجهد بالمقبض الخشن ثم الدقيق، ويقرأ الجهد على العداد الأيمن والتيار المسحوب على الأيسر.\n«منظّم» يعني أن الجهد يبقى ثابتًا حتى لو تغيّر الحمل أو جهد الكهرباء الداخلة.\nأين استُخدم هذا الجهاز في عُمانتل ومتى: غير موثّق.",
+    "bodyEn": "It feeds other equipment with a steady DC voltage while it is tested or run.\nThe technician sets the voltage with the coarse and then the fine knob, and reads voltage on the right meter and the current drawn on the left.\n“Regulated” means the voltage stays steady even when the load or the mains voltage changes.\nWhere and when this unit was used at Omantel is not documented."
+   }
+  ],
+  "references": [],
+  "videoUrl": null,
+  "videoCaptionAr": "",
+  "videoCaptionEn": "",
+  "images": [
+   {
+    "url": "/museum/hp-895a-power-supply.jpg",
+    "width": 1533,
+    "height": 738,
+    "captionAr": "الواجهة",
+    "captionEn": "Front"
+   }
+  ]
+ },
+ {
+  "slug": "delair-gd31",
+  "number": "OMT.2026.058",
+  "kind": "OBJECT",
+  "sortOrder": 700,
+  "hallAr": "أجهزة ومعدّات",
+  "hallEn": "Equipment",
+  "titleAr": "وحدة هواء مضغوط",
+  "titleEn": "Compressed Air Unit",
+  "subtitleAr": "⁦GD-31 · delair⁩",
+  "subtitleEn": "GD-31 · delair",
+  "summaryAr": "وحدة من ⁦delair⁩، شركة تابعة لـ⁦FLAIR⁩، عليها عدّاد ضغط وعدّاد ساعات تشغيل وستة مخارج على جانبها. عليها ملصق أصول باسم ⁦OMANTEL⁩. وظيفة هذا الموديل بالتحديد غير موثّقة.",
+  "summaryEn": "A unit from delair, a FLAIR company, with a pressure gauge, an hours-run counter and six outlets on its side. It carries an OMANTEL asset label. The exact role of this model is not documented.",
+  "bodyAr": "",
+  "bodyEn": "",
+  "factsAr": [
+   "مكتوب عليها: ⁦delair · a FLAIR Company · GD-31⁩",
+   "ملصق الأصول: ملصق باسم ⁦OMANTEL⁩ مع رمز شريطي",
+   "العدّادات: عدّاد ضغط بتدريج من ⁦0⁩ إلى ⁦60⁩، وعدّاد ساعات تشغيل ⁦h⁩",
+   "المخارج: ستة مخارج سوداء على الجانب",
+   "لوحة التحكم: مفتاح تشغيل ومصباح ومقبس توصيل",
+   "الحقبة وسنة الصنع وفترة الاستخدام في عُمانتل: غير موثّق"
+  ],
+  "factsEn": [
+   "Marked: delair · a FLAIR Company · GD-31",
+   "Asset label: OMANTEL label with a barcode",
+   "Meters: a pressure gauge scaled 0 to 60 and an hours-run counter (h)",
+   "Outlets: six black outlets on the side",
+   "Controls: power switch, indicator lamp and a connector socket",
+   "Era, year made and service at Omantel: not documented"
+  ],
+  "stepsTitleAr": "",
+  "stepsTitleEn": "",
+  "stepsAr": [],
+  "stepsEn": [],
+  "sections": [
+   {
+    "titleAr": "كيف كان يُستخدم؟",
+    "titleEn": "How was it used?",
+    "bodyAr": "عدّاد الضغط يبيّن ضغط الهواء الخارج من الوحدة، وعدّاد الساعات يسجّل كم ساعة اشتغلت، فيعرف الفنّي موعد الصيانة.\nالمخارج الستة توزّع الهواء على أكثر من خط في الوقت نفسه.\nتصنع ⁦delair⁩ أجهزة تجفيف الهواء، وكانت شبكات الاتصالات تعبّئ الكوابل والأدلة الموجية بهواء جاف لحمايتها من الرطوبة. أن هذه الوحدة كانت لذلك تقديري وغير موثّق.\nأين استُخدم هذا الجهاز في عُمانتل ومتى: غير موثّق.",
+    "bodyEn": "The pressure gauge shows the pressure of the air leaving the unit, and the hours counter records how long it has run, so the technician knows when service is due.\nThe six outlets feed air to several lines at once.\ndelair makes air-drying equipment, and telecom networks filled cables and waveguides with dry air to protect them from moisture. That this unit served that purpose is an estimate and not documented.\nWhere and when this unit was used at Omantel is not documented."
+   }
+  ],
+  "references": [],
+  "videoUrl": null,
+  "videoCaptionAr": "",
+  "videoCaptionEn": "",
+  "images": [
+   {
+    "url": "/museum/delair-gd31.jpg",
+    "width": 1728,
+    "height": 530,
+    "captionAr": "الواجهة",
+    "captionEn": "Front"
+   }
+  ]
+ },
+ {
+  "slug": "jrc-jrv500b-vhf-transceiver",
+  "number": "OMT.2026.059",
+  "kind": "OBJECT",
+  "sortOrder": 710,
+  "hallAr": "أجهزة ومعدّات",
+  "hallEn": "Equipment",
+  "titleAr": "جهاز إرسال واستقبال لاسلكي",
+  "titleEn": "VHF Transceiver",
+  "subtitleAr": "⁦JRV-500B · JRC⁩",
+  "subtitleEn": "JRV-500B · JRC",
+  "summaryAr": "جهاز إرسال واستقبال على موجات ⁦VHF⁩ من ⁦JRC⁩ (⁦Japan Radio Co.⁩) يُركّب في خزانة. فيه مدخل ميكروفون وسمّاعة ومفاتيح صوت وكتم ولوحة أرقام. في المجموعة وحدتان من الموديل نفسه.",
+  "summaryEn": "A rack-mounted VHF transceiver from JRC (Japan Radio Co.), with microphone and headphone sockets, volume and squelch knobs and a keypad. The collection has two units of the same model.",
+  "bodyAr": "",
+  "bodyEn": "",
+  "factsAr": [
+   "مكتوب على الواجهة: ⁦JRC JRV-500B VHF TRANSCEIVER⁩",
+   "المؤشرات: ⁦TRANSMIT · RECEIVE · OVER HEAT · LOW POWER · UNLOCK TX / RX⁩",
+   "التحكم: ⁦POWER · MIC · PHONES · VOLUME · SQUELCH⁩",
+   "الأزرار: زرّا ⁦POWER REDUCE⁩ و⁦REMOTE⁩ ولوحة أرقام من ⁦0⁩ إلى ⁦9⁩",
+   "الشاشة: ثلاث خانات رقمية",
+   "ملصق الوحدة الثانية: ⁦772-5764 JRV-500BPM · ZA64876 · IT105003 · JF20897⁩",
+   "الحقبة وسنة الصنع وفترة الاستخدام في عُمانتل: غير موثّق"
+  ],
+  "factsEn": [
+   "Front reads: JRC JRV-500B VHF TRANSCEIVER",
+   "Indicators: TRANSMIT · RECEIVE · OVER HEAT · LOW POWER · UNLOCK TX / RX",
+   "Controls: POWER · MIC · PHONES · VOLUME · SQUELCH",
+   "Buttons: POWER REDUCE, REMOTE and a 0–9 keypad",
+   "Display: three digits",
+   "Second unit label: 772-5764 JRV-500BPM · ZA64876 · IT105003 · JF20897",
+   "Era, year made and service at Omantel: not documented"
+  ],
+  "stepsTitleAr": "",
+  "stepsTitleEn": "",
+  "stepsAr": [],
+  "stepsEn": [],
+  "sections": [
+   {
+    "titleAr": "كيف كان يُستخدم؟",
+    "titleEn": "How was it used?",
+    "bodyAr": "يُوصل الميكروفون في مقبس ⁦MIC⁩ للتحدث، وتُسمع المكالمة من السمّاعة أو مقبس ⁦PHONES⁩.\nلوحة الأرقام لاختيار القناة، وتظهر على الشاشة ذات الخانات الثلاث.\n⁦SQUELCH⁩ يكتم التشويش حين لا توجد إشارة، و⁦POWER REDUCE⁩ يخفّض قدرة الإرسال، و⁦REMOTE⁩ يتيح تشغيله من بعيد.\nمؤشرات ⁦OVER HEAT⁩ و⁦LOW POWER⁩ و⁦UNLOCK⁩ تنبّه الفنّي إلى ارتفاع الحرارة أو ضعف القدرة أو خلل في ضبط التردد.\nالجهة التي كان يخدمها هذا الجهاز ونوع الاتصال: غير موثّق.\nأين استُخدم هذا الجهاز في عُمانتل ومتى: غير موثّق.",
+    "bodyEn": "A microphone plugs into the MIC socket for speaking, and the other side is heard on the speaker or the PHONES socket.\nThe keypad selects the channel, shown on the three-digit display.\nSQUELCH mutes noise when there is no signal, POWER REDUCE lowers transmit power, and REMOTE lets it be run from elsewhere.\nThe OVER HEAT, LOW POWER and UNLOCK lamps warn of overheating, weak output or a frequency lock fault.\nWho this unit served and for what kind of traffic: not documented.\nWhere and when this unit was used at Omantel is not documented."
+   }
+  ],
+  "references": [],
+  "videoUrl": null,
+  "videoCaptionAr": "",
+  "videoCaptionEn": "",
+  "images": [
+   {
+    "url": "/museum/jrc-jrv500b.jpg",
+    "width": 1687,
+    "height": 714,
+    "captionAr": "الوحدة الأولى",
+    "captionEn": "First unit"
+   },
+   {
+    "url": "/museum/jrc-jrv500b-labelled.jpg",
+    "width": 1728,
+    "height": 868,
+    "captionAr": "الوحدة الثانية، مغلّفة بالنايلون وعليها ملصق",
+    "captionEn": "Second unit, wrapped in plastic and labelled"
+   }
+  ]
+ },
+ {
+  "slug": "racal-milgo-amm",
+  "number": "OMT.2026.060",
+  "kind": "OBJECT",
+  "sortOrder": 720,
+  "hallAr": "أجهزة ومعدّات",
+  "hallEn": "Equipment",
+  "titleAr": "وحدة قنوات بيانات",
+  "titleEn": "Data Channel Unit",
+  "subtitleAr": "⁦AMM · Racal-Milgo⁩",
+  "subtitleEn": "AMM · Racal-Milgo",
+  "summaryAr": "وحدة من ⁦Racal-Milgo⁩ بإطار بيج، فيها ثمانية مؤشرات ⁦CHANNEL DCD⁩ وثمانية أزرار ⁦CHANNEL ENABLE⁩. عليها ملصق أصول باسم ⁦OMANTEL⁩ وشريط باسم ⁦NBO BU 13⁩. معنى ⁦AMM⁩ غير موثّق.",
+  "summaryEn": "A Racal-Milgo unit in a beige frame with eight CHANNEL DCD lamps and eight CHANNEL ENABLE buttons. It carries an OMANTEL asset label and a tape label reading NBO BU 13. The meaning of AMM is not documented.",
+  "bodyAr": "",
+  "bodyEn": "",
+  "factsAr": [
+   "مكتوب على الواجهة: ⁦Racal Milgo · AMM · RACAL⁩",
+   "المؤشرات: مؤشر ⁦PWR⁩ وثمانية مؤشرات ⁦CHANNEL DCD⁩",
+   "الأزرار: ثمانية أزرار ⁦CHANNEL ENABLE⁩",
+   "ملصق الأصول: ملصق باسم ⁦OMANTEL⁩ مع رمز شريطي",
+   "الشريط: مكتوب عليه ⁦NBO BU 13⁩، ومعناه غير موثّق",
+   "الحقبة وسنة الصنع وفترة الاستخدام في عُمانتل: غير موثّق"
+  ],
+  "factsEn": [
+   "Front reads: Racal Milgo · AMM · RACAL",
+   "Indicators: PWR and eight CHANNEL DCD lamps",
+   "Buttons: eight CHANNEL ENABLE buttons",
+   "Asset label: OMANTEL label with a barcode",
+   "Tape label: NBO BU 13, meaning not documented",
+   "Era, year made and service at Omantel: not documented"
+  ],
+  "stepsTitleAr": "",
+  "stepsTitleEn": "",
+  "stepsAr": [],
+  "stepsEn": [],
+  "sections": [
+   {
+    "titleAr": "كيف كان يُستخدم؟",
+    "titleEn": "How was it used?",
+    "bodyAr": "⁦DCD⁩ اختصار ⁦Data Carrier Detect⁩، ويضيء مؤشره حين تصل إشارة الحامل على تلك القناة، أي أن خط البيانات متصل.\nأزرار ⁦CHANNEL ENABLE⁩ تفعّل كل قناة من القنوات الثماني أو توقفها.\nبهذا يرى الفنّي حالة ثماني قنوات بيانات معًا، وهي من الشركة نفسها التي صنعت مودم ⁦Racal-Milgo MPS 24⁩ الموجود في المتحف.\nالوظيفة الدقيقة لهذه الوحدة: غير موثّق.\nأين استُخدم هذا الجهاز في عُمانتل ومتى: غير موثّق.",
+    "bodyEn": "DCD stands for Data Carrier Detect; its lamp lights when a carrier is present on that channel, meaning the data line is up.\nThe CHANNEL ENABLE buttons switch each of the eight channels on or off.\nSo a technician sees the state of eight data channels together. It comes from the same maker as the Racal-Milgo MPS 24 modem in this museum.\nThe exact role of this unit: not documented.\nWhere and when this unit was used at Omantel is not documented."
+   }
+  ],
+  "references": [],
+  "videoUrl": null,
+  "videoCaptionAr": "",
+  "videoCaptionEn": "",
+  "images": [
+   {
+    "url": "/museum/racal-milgo-amm.jpg",
+    "width": 908,
+    "height": 703,
+    "captionAr": "الواجهة",
+    "captionEn": "Front"
+   }
+  ]
  }
 ]
