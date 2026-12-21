@@ -273,6 +273,32 @@ async function main() {
   }
   if (museumCreated) console.log(`Museum pieces created: ${museumCreated}`);
 
+  // 4d) One-time: add the AI usage illustrations ("-scene" images) to museum pieces that existed before them.
+  //     Only missing image URLs are added; nothing else on the piece is touched, and it never runs twice,
+  //     so an illustration removed later in the control panel stays removed.
+  const SCENES_RUN = "museum-usage-scenes-v1";
+  if (!(await db.auditLog.findFirst({ where: { entity: "seed", entityId: SCENES_RUN } }))) {
+    let scenesAdded = 0;
+    for (const piece of museumPieces) {
+      const scenes = piece.images.filter((im) => im.url.includes("-scene."));
+      if (!scenes.length) continue;
+      const item = await db.museumItem.findUnique({
+        where: { slug: piece.slug },
+        select: { id: true, images: { select: { url: true, sortOrder: true } } },
+      });
+      if (!item) continue;
+      const have = new Set(item.images.map((im) => im.url));
+      let next = Math.max(-1, ...item.images.map((im) => im.sortOrder)) + 1;
+      for (const im of scenes) {
+        if (have.has(im.url)) continue;
+        await db.museumImage.create({ data: { ...im, itemId: item.id, sortOrder: next++ } });
+        scenesAdded++;
+      }
+    }
+    await db.auditLog.create({ data: { action: "museum.scenes_added", entity: "seed", entityId: SCENES_RUN, after: { added: scenesAdded } } });
+    console.log(`Museum usage illustrations added: ${scenesAdded}`);
+  }
+
   // 5) first administrator
   const admins = await db.user.count({ where: { role: "ADMIN" } });
   const { ADMIN_EMAIL, ADMIN_PASSWORD, ADMIN_NAME } = process.env;
