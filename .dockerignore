@@ -2,6 +2,7 @@ node_modules
 .next
 .git
 uploads
+my-impact-journey
 .env
 .env.*
 !.env.example

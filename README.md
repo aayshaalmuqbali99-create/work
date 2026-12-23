@@ -4,6 +4,8 @@ Scientific & engineering equipment marketplace (Oman → GCC). Arabic (RTL, defa
 
 > Status: showcase + control panel — see `DEVELOPMENT_PLAN.md` and `DEVELOPMENT_STATUS.md`.
 
+> `my-impact-journey/` is a separate, self-contained application with its own README. It shares nothing with LabSouq.
+
 ## Requirements
 - Node.js 22+
 - npm 10+
