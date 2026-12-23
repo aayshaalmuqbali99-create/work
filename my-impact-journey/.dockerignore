@@ -1,7 +1,0 @@
-node_modules
-.next
-data
-private
-.env
-.env.*
-!.env.example
