@@ -647,7 +647,11 @@
     "ckind_PHOTO": "صورة تراثية",
     "ckind_DEVICE": "جهاز أو معدّة",
     "ckind_DOCUMENT": "وثيقة",
-    "ckind_INFO": "معلومة أو قصة"
+    "ckind_INFO": "معلومة أو قصة",
+    "navRoadmap": "خارطة الطريق",
+    "roadmapTitle": "خارطة طريق التنفيذ",
+    "roadmapDownload": "تنزيل HTML",
+    "roadmapPrint": "طباعة / PDF"
   },
   "Access": {
     "title": "معاينة خاصة",

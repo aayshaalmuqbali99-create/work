@@ -9,8 +9,9 @@ const intl = createMiddleware(routing);
 /**
  * The site is closed to the public (owner's request). Every address — pages, photos, files,
  * the control panel — answers with this short notice. Set SITE_CLOSED to false to reopen.
+ * SITE_OPEN=1 opens it on one machine only (local testing); it is not set on the hosting.
  */
-const SITE_CLOSED = true;
+const SITE_CLOSED = process.env.SITE_OPEN !== "1";
 const CLOSED_PAGE = `<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>غير متاح</title><style>body{margin:0;min-height:100vh;display:grid;place-items:center;font-family:system-ui,sans-serif;background:#F6F6F8;color:#1D1D1D;text-align:center}h1{color:#2D13EA;font-size:22px;margin:0 0 8px}p{margin:4px 0;color:#555}</style></head><body><main><h1>الموقع غير متاح حالياً</h1><p>This site is not available.</p></main></body></html>`;
 
 /**
@@ -27,6 +28,9 @@ export default async function middleware(req: NextRequest) {
     });
   }
   const { pathname, search } = req.nextUrl;
+  // API routes, Next internals, uploaded media and files pass straight through (the matcher
+  // covers every address only so that the closed notice above reaches them too).
+  if (/^\/(api|_next|_vercel|media)(\/|$)/.test(pathname) || /\.[^/]+$/.test(pathname)) return NextResponse.next();
   const admin = pathname.match(/^\/(ar|en)\/admin(\/.*)?$/);
 
   const sitePassword = process.env.SITE_PASSWORD;

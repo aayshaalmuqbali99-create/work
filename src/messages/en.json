@@ -647,7 +647,11 @@
     "ckind_PHOTO": "Heritage photo",
     "ckind_DEVICE": "Device or equipment",
     "ckind_DOCUMENT": "Document",
-    "ckind_INFO": "Information or story"
+    "ckind_INFO": "Information or story",
+    "navRoadmap": "Roadmap",
+    "roadmapTitle": "Implementation roadmap",
+    "roadmapDownload": "Download HTML",
+    "roadmapPrint": "Print / PDF"
   },
   "Access": {
     "title": "Private preview",
