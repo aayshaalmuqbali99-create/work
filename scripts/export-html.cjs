@@ -42,6 +42,14 @@ const pages = new Map(); // route -> html (before URL rewriting)
 const assets = new Map(); // site path -> local relative file
 const log = (...m) => console.log(new Date().toISOString().slice(11, 19), ...m);
 
+// The implementation roadmap (a control-panel tab on the site) is shown on the copy's control panel page.
+const ROADMAP = {};
+for (const loc of ["ar", "en"]) {
+  const tmp = path.join(require("os").tmpdir(), `export-roadmap-${loc}.html`);
+  require("child_process").execFileSync("npx", ["tsx", path.join(__dirname, "roadmap-html.ts"), tmp, loc], { stdio: "ignore" });
+  ROADMAP[loc] = fs.readFileSync(tmp, "utf8");
+}
+
 const fileForRoute = (route) => path.join(route.replace(/^\/+/, "").replace(/\/+$/, ""), "index.html");
 
 function rel(fromFile, toFile) {
@@ -129,7 +137,8 @@ async function capture3d(page, route) {
 }
 
 async function cleanDom(page, route) {
-  return page.evaluate((route) => {
+  const roadmap = ROADMAP[route.split("/")[1]] || "";
+  return page.evaluate(({ route, roadmap }) => {
     const locale = route.split("/")[1];
     const other = locale === "ar" ? "en" : "ar";
 
@@ -164,6 +173,20 @@ async function cleanDom(page, route) {
           ? "لوحة التحكم تحتاج تسجيل الدخول والخادم، فلا تعمل في نسخة HTML هذه. كل الصفحات الأخرى متاحة للتصفح."
           : "The control panel needs sign-in and the server, so it does not work in this HTML copy. Every other page can be browsed."}</p>
       </section>`;
+      if (roadmap) {
+        // The roadmap keeps its own styles inside a frame, so it looks the same as in the control panel.
+        const box = document.createElement("section");
+        box.setAttribute("style", "max-width:1180px;margin:0 auto;padding:0 16px 64px");
+        box.innerHTML = `<h2 style="font-size:24px;font-weight:800;color:#2D13EA;margin:0 0 14px">${ar ? "خارطة الطريق" : "Roadmap"}</h2>`;
+        const frame = document.createElement("iframe");
+        frame.title = ar ? "خارطة الطريق" : "Roadmap";
+        frame.setAttribute("srcdoc", roadmap);
+        frame.setAttribute("onload", "try{this.style.height=this.contentDocument.body.scrollHeight+8+'px'}catch(e){}");
+        frame.setAttribute("style", "width:100%;height:3800px;border:1px solid #E5E3F0;border-radius:18px;background:#fff");
+        box.appendChild(frame);
+        main.querySelector("section").setAttribute("style", "max-width:720px;margin:0 auto;padding:56px 24px 32px;text-align:center");
+        main.appendChild(box);
+      }
     }
 
     // Language switch: plain links to the same page in the other language.
@@ -210,7 +233,7 @@ async function cleanDom(page, route) {
     });
 
     return "<!DOCTYPE html>\n" + document.documentElement.outerHTML;
-  }, route);
+  }, { route, roadmap });
 }
 
 async function crawl() {
